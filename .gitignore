@@ -1,8 +1,9 @@
-# Keep raw scraped reference sources & PDFs strictly local
+# Keep raw scraped reference sources, archives & PDFs strictly local
 A1/raw/
 A2/raw/
 B1/raw/
 B2/raw/
+*.zip
 
 # Python / OS / Editor scratch
 __pycache__/

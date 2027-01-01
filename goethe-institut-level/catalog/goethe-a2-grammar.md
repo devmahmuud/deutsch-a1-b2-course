@@ -1,0 +1,423 @@
+# Goethe-Zertifikat A2 — সম্পূর্ণ ব্যাকরণ ক্যাটালগ (30টি ইউনিট)
+
+> **স্তরের সারসংক্ষেপ:** দ্বিতীয় স্তর — দৈনন্দিন জীবন, কাজ ও প্রাথমিক অধীন বাক্য  
+> **বর্তমান প্রজেক্ট কভারেজ:** ✅ পূর্ণ কভার `19/30` · ⚠️ আংশিক `4` · 🟠 শুধু B2-তে `1` · ❌ অনুপস্থিত `6`  
+> **উৎস:** `catalog/goethe-a1-b1-master-matrix.json` থেকে স্বয়ংক্রিয়ভাবে জেনারেটেড (`check_goethe_coverage.py`)
+
+---
+
+## দ্রুত সূচিপত্র (Quick Index)
+
+| ID | ডোমেইন | জার্মান ব্যাকরণ বিষয় | বাংলা নাম | বর্তমান মডিউল | অবস্থা | টার্গেট মডিউল |
+|---|---|---|---|---|---|---|
+| `GA2-01` | Verben & Tempora | **Modalverben im Präteritum** | Modalverb-এর অতীত কাল (Präteritum) | `A2 M03` | ✅ কভার আছে (A1–B1) | `A2 M03` |
+| `GA2-02` | Verben & Tempora | **Perfekt (Vertiefung: trennbare, untrennbare, unregelmäßige & reflexive Verben)** | Perfekt-এর গভীর অনুশীলন (বিচ্ছিন্ন, অবিচ্ছিন্ন, অনিয়মিত ও আত্মবাচক) | `A2 M01` | ✅ কভার আছে (A1–B1) | `A2 M01` |
+| `GA2-03` | Verben & Tempora | **Reflexive Verben im Akkusativ und Dativ** | আত্মবাচক ক্রিয়া (Akkusativ ও Dativ রূপ) | `A2 M04` | ✅ কভার আছে (A1–B1) | `A2 M04` |
+| `GA2-04` | Präpositionen | **Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen)** | দ্বৈত প্রিপজিশন (Wechselpräpositionen — Wo? Dativ বনাম Wohin? Akkusativ) | `A2 M02` | ✅ কভার আছে (A1–B1) | `A2 M02` |
+| `GA2-05` | Verben & Tempora | **Positions- vs. Richtungsverben (stehen/stellen, liegen/legen, sitzen/setzen, hängen, stecken)** | অবস্থান ও দিকনির্দেশক ক্রিয়ার জোড়া (stehen/stellen, liegen/legen, sitzen/setzen, hängen) | `A2 M02` | ⚠️ আংশিক (A1–B1) | `A2 M02` |
+| `GA2-06` | Kasus | **Verben mit Dativobjekt (erweitert) & Verben mit Dativ + Akkusativ** | Dativ ক্রিয়া ও দ্বিকর্মক ক্রিয়া (Dativ + Akkusativ) | `A2 M09`, `A2 M11` | ✅ কভার আছে (A1–B1) | `A2 M09` |
+| `GA2-07` | Syntax & Topologie | **Objektreihenfolge im Mittelfeld: Dativ vor Akkusativ & Pronomenregel** | বাক্যে দুটি কর্মের ক্রম: Dativ আগে Akkusativ পরে, ও সর্বনামের ব্যতিক্রম | — | ❌ অনুপস্থিত (MISSING) | `A2 M09` |
+| `GA2-08` | Konnektoren | **Kausale Nebensätze mit weil (Verbletztstellung & Verb-Komma-Verb)** | weil দিয়ে কারণবাচক অধীন বাক্য (ক্রিয়া শেষে) | `A2 M01` | ✅ কভার আছে (A1–B1) | `A2 M01` |
+| `GA2-09` | Konnektoren | **Objekt-/Inhaltssätze mit dass** | dass দিয়ে অধীন বাক্য | `A2 M03` | ✅ কভার আছে (A1–B1) | `A2 M03` |
+| `GA2-10` | Konnektoren | **Konditionale & temporale Nebensätze mit wenn** | wenn দিয়ে শর্তবাচক ও সময়বাচক অধীন বাক্য | `A2 M06` | ✅ কভার আছে (A1–B1) | `A2 M06` |
+| `GA2-11` | Konnektoren | **Temporale Nebensätze: als (einmalig Vergangenheit) vs. wenn** | অতীতে একবার ঘটা (als) বনাম বারবার বা বর্তমান/ভবিষ্যৎ (wenn) | `A2 M11` | ✅ কভার আছে (A1–B1) | `A2 M11` |
+| `GA2-12` | Konnektoren | **Indirekte Fragen mit ob (Ja/Nein) und W-Wörtern** | পরোক্ষ প্রশ্ন (ob এবং W-প্রশ্নশব্দ দিয়ে) | `A2 M09`, `A2 M11` | ✅ কভার আছে (A1–B1) | `A2 M09` |
+| `GA2-13` | Konnektoren | **Konjunktionaladverb deshalb / deswegen (Position 1) vs. denn vs. weil** | কারণ ও ফলাফলের সংযোজক: deshalb/deswegen (Position 1) বনাম denn বনাম weil | `B1 M07` | ✅ কভার আছে (A1–B1) | `B1 M07` |
+| `GA2-14` | Adjektive & Adverbien | **Komparativ und Superlativ (prädikativ & adverbial + unregelmäßige Formen)** | বিশেষণের তুলনামূলক (Komparativ) ও সর্বোচ্চ মাত্রা (Superlativ) | `A2 M05` | ✅ কভার আছে (A1–B1) | `A2 M05` |
+| `GA2-15` | Adjektive & Adverbien | **Adjektivdeklination nach bestimmtem Artikel (der/die/das)** | নির্দিষ্ট আর্টিকেলের (der/die/das) পরে বিশেষণের বিভক্তি | `A2 M07` | ✅ কভার আছে (A1–B1) | `A2 M07` |
+| `GA2-16` | Adjektive & Adverbien | **Adjektivdeklination nach unbestimmtem Artikel (ein/kein/mein)** | অনির্দিষ্ট আর্টিকেলের (ein/kein/mein) পরে বিশেষণের বিভক্তি | `A2 M07` | ✅ কভার আছে (A1–B1) | `A2 M07` |
+| `GA2-17` | Adjektive & Adverbien | **Adjektivdeklination ohne Artikel (Nullartikel / starke Deklination)** | আর্টিকেল ছাড়া বিশেষণের বিভক্তি (Nullartikel / starke Deklination) | — | ❌ অনুপস্থিত (MISSING) | `A2 M07` |
+| `GA2-18` | Adjektive & Adverbien | **Besonderheiten der Adjektivdeklination (hoch, teuer, dunkel, Farben & Städtenamen)** | বিশেষণ বিভক্তির ব্যতিক্রম (hoch → hoher, teuer → teurer, dunkel → dunkler, rosa/lila/Berliner) | — | ❌ অনুপস্থিত (MISSING) | `A2 M07` |
+| `GA2-19` | Verben & Tempora | **Finalsätze mit um … zu + Infinitiv & einfacher Infinitiv mit zu** | উদ্দেশ্যবাচক um … zu এবং সরল zu + Infinitiv | `A2 M08`, `B1 M02`, `B1 M08` | ✅ কভার আছে (A1–B1) | `A2 M08` |
+| `GA2-20` | Modus | **Konjunktiv II (Basis A2): höfliche Bitten, Wünsche & Ratschläge** | ভদ্র অনুরোধ, ইচ্ছা ও পরামর্শে Konjunktiv II (könnte, sollte, hätte, wäre, würde) | `A2 M12`, `B1 M02` | ✅ কভার আছে (A1–B1) | `A2 M12` |
+| `GA2-21` | Verben & Tempora | **Futur I (werden + Infinitiv) & Vollverb werden** | ভবিষ্যৎ কাল (Futur I: werden + Infinitiv) ও মূল ক্রিয়া werden | `A2 M12`, `B1 M08` | ✅ কভার আছে (A1–B1) | `A2 M12` |
+| `GA2-22` | Passiv | **Passiv Präsens (Grundform: werden + Partizip II)** | বর্তমান কর্মবাচ্য (Passiv Präsens — প্রাথমিক রূপ) | `A2 M10`, `B1 M03` | ✅ কভার আছে (A1–B1) | `A2 M10` |
+| `GA2-23` | Konnektoren | **Relativsätze im Nominativ und Akkusativ (Basis)** | সম্বন্ধবাচক বাক্য — Nominativ ও Akkusativ (মৌলিক স্তর) | `A2 M10`, `B1 M04` | ✅ কভার আছে (A1–B1) | `A2 M10` |
+| `GA2-24` | Verben & Tempora | **Verben mit festen Präpositionen (A2-Kernliste) & erste da-/wo-Formen** | নির্দিষ্ট প্রিপজিশনযুক্ত ক্রিয়া (প্রাথমিক A2 তালিকা) | `B2 M01` | 🟠 শুধু B2-তে আছে | `A2 M12` |
+| `GA2-25` | Pronomen | **Indefinitpronomen als Stellvertreter (einer/keiner/welche, jemand, niemand)** | বিশেষ্যের পরিবর্তে অনির্দিষ্ট সর্বনাম (einer, keiner, welche, jemand, niemand) | — | ❌ অনুপস্থিত (MISSING) | `A2 M05` |
+| `GA2-26` | Pronomen | **Demonstrativpronomen & Frageartikel erweitert (was für ein, jener, betontes der/die/das)** | প্রশ্নবাচক was für ein ও জোরালো নির্দেশক সর্বনাম | `A1 M13` | ⚠️ আংশিক (A1–B1) | `A2 M05` |
+| `GA2-27` | Präpositionen | **Erweiterte lokale & temporale Präpositionen (gegenüber, entlang, bis zu, in + Zukunft)** | বিস্তৃত স্থান ও সময়বাচক প্রিপজিশন | `A2 M02`, `A2 M06` | ⚠️ আংশিক (A1–B1) | `A2 M06` |
+| `GA2-28` | Syntax & Topologie | **Mittelfeld-Grundregel TEKAMOLO & erweiterte Negation (nicht mehr, noch nicht, nie, nirgends)** | বাক্যের মধ্যভাগে TEKAMOLO ক্রম এবং বিস্তৃত না-বোধক শব্দ | — | ❌ অনুপস্থিত (MISSING) | `A2 M06` |
+| `GA2-29` | Adjektive & Adverbien | **Lokale Richtungs- und Ortsadverbien (hin/her, hinein/heraus, oben/unten, drinnen/draußen)** | স্থান ও দিকনির্দেশক ক্রিয়াবিশেষণ (hin/her, oben/unten, drinnen/draußen) | — | ❌ অনুপস্থিত (MISSING) | `A2 M02` |
+| `GA2-30` | Wortbildung & Rechtschreibung | **Wortbildung A2: Verbpräfixe (trennbar, untrennbar & dual: durch-, über-, um-, unter-) & -ung/-heit/-keit** | শব্দগঠন A2: ক্রিয়ার উপসর্গ (বিচ্ছিন্ন, অবিচ্ছিন্ন ও দ্বৈত) এবং বিশেষ্য প্রত্যয় | `A1 M12`, `B2 M11` | ⚠️ আংশিক (A1–B1) | `A2 M08` |
+
+---
+
+## বিস্তারিত ব্যাকরণ বিবরণী (উৎস, কাঠামো ও ব্যবহারিক পরিস্থিতি)
+
+### ডোমেইন: Verben & Tempora
+
+#### `GA2-01` — Modalverben im Präteritum
+- **বাংলা নাম:** Modalverb-এর অতীত কাল (Präteritum)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M03` (Arbeitswelt)
+- **টার্গেট মডিউল (A1–B1):** `A2 M03`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `konnte, musste, wollte, durfte, sollte, mochte (kein Umlaut im Präteritum!)`
+  - `Gestern musste ich Überstunden machen.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** অতীতের কাজের অভিজ্ঞতা, অনুপস্থিতির কারণ ও দৈনন্দিন ঘটনা বর্ণনায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-02` — Perfekt (Vertiefung: trennbare, untrennbare, unregelmäßige & reflexive Verben)
+- **বাংলা নাম:** Perfekt-এর গভীর অনুশীলন (বিচ্ছিন্ন, অবিচ্ছিন্ন, অনিয়মিত ও আত্মবাচক)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M01` (Kennenlernen)
+- **টার্গেট মডিউল (A1–B1):** `A2 M01`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `aufgewachsen, umgezogen, angefangen, entschieden, verstanden, sich gefreut`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** জীবনবৃত্তান্ত বলা (Lebenslauf), ভ্রমণ ও কর্মক্ষেত্রের ঘটনা বর্ণনায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-03` — Reflexive Verben im Akkusativ und Dativ
+- **বাংলা নাম:** আত্মবাচক ক্রিয়া (Akkusativ ও Dativ রূপ)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M04` (Gesundheit und Körper)
+- **টার্গেট মডিউল (A1–B1):** `A2 M04`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Akkusativ: Ich fühle mich gut. / Du beeilst dich. / Er ärgert sich.`
+  - `Dativ (mit Akk.-Objekt): Ich wasche mir die Hände. / Ich putze mir die Zähne. / Ich kaufe mir ein Buch.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** স্বাস্থ্য, দৈনন্দিন পরিচর্যা, অনুভূতি ও কর্মক্ষেত্রের প্রস্তুতিতে।
+- **অডিট / অ্যাকশন নোট:** A2 M04-এ Akkusativ টেবিল ও Dativ টিপসহ কভার আছে।
+
+#### `GA2-05` — Positions- vs. Richtungsverben (stehen/stellen, liegen/legen, sitzen/setzen, hängen, stecken)
+- **বাংলা নাম:** অবস্থান ও দিকনির্দেশক ক্রিয়ার জোড়া (stehen/stellen, liegen/legen, sitzen/setzen, hängen)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2–B1
+- **Ausbildung গুরুত্ব:** উচ্চ (Hoch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ⚠️ আংশিক (A1–B1) — `A2 M02` (Wohnen und Umziehen)
+- **টার্গেট মডিউল (A1–B1):** `A2 M02`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Position (Dativ, unregelmäßig): stehen (gestanden), liegen (gelegen), sitzen (gesessen), hängen (gehangen)`
+  - `Richtung (Akkusativ, regelmäßig): stellen (gestellt), legen (gelegt), setzen (gesetzt), hängen (gehängt)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** বাসা বদলানো, গুদাম/ওয়ার্কশপ/হাসপাতালে জিনিসপত্র কোথায় আছে ও কোথায় রাখতে হবে তা বলতে।
+- **অডিট / অ্যাকশন নোট:** A2 M02 টিপে সংক্ষেপে আছে, কিন্তু sitzen/setzen, stecken এবং নিয়মিত বনাম অনিয়মিত Perfekt পার্থক্য টেবিল যোগ করতে হবে।
+
+#### `GA2-19` — Finalsätze mit um … zu + Infinitiv & einfacher Infinitiv mit zu
+- **বাংলা নাম:** উদ্দেশ্যবাচক um … zu এবং সরল zu + Infinitiv
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M08` (Lernen und Ausbildung), `B1 M02` (Arbeit und Bewerbung), `B1 M08` (Umwelt und Mobilität)
+- **টার্গেট মডিউল (A1–B1):** `A2 M08`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Ich lerne Deutsch, um eine Ausbildung zu machen. (gleiches Subjekt)`
+  - `Es ist wichtig, pünktlich anzufangen. (trennbar: an-zu-fangen) · Kein zu bei Modalverben, gehen, fahren, bleiben, lernen`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** লক্ষ্য-উদ্দেশ্য বলা, আবেদনপত্র, ইন্টারভিউ ও পরামর্শ দেওয়া।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-21` — Futur I (werden + Infinitiv) & Vollverb werden
+- **বাংলা নাম:** ভবিষ্যৎ কাল (Futur I: werden + Infinitiv) ও মূল ক্রিয়া werden
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** উচ্চ (Hoch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M12` (Zukunftspläne), `B1 M08` (Umwelt und Mobilität)
+- **টার্গেট মডিউল (A1–B1):** `A2 M12`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Nächstes Jahr werde ich die B1-Prüfung machen.`
+  - `Vollverb werden: Ich werde Elektriker / Pflegefachkraft. / Es wird kalt.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** ভবিষ্যৎ পরিকল্পনা, লক্ষ্য, প্রতিশ্রুতি ও পেশা হওয়ার কথা বলায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-24` — Verben mit festen Präpositionen (A2-Kernliste) & erste da-/wo-Formen
+- **বাংলা নাম:** নির্দিষ্ট প্রিপজিশনযুক্ত ক্রিয়া (প্রাথমিক A2 তালিকা)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** 🟠 শুধু B2-তে আছে — `B2 M01` (Arbeitswelt im Wandel)
+- **টার্গেট মডিউল (A1–B1):** `A2 M12`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `warten auf + Akk., sich freuen auf/über + Akk., denken an + Akk., sprechen mit + Dat. über + Akk., sich interessieren für + Akk., träumen von + Dat.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** ইমেইল লেখা (Ich freue mich auf Ihre Antwort!), ইন্টারভিউ (Ich interessiere mich für diese Ausbildung) ও কথোপকথনে।
+- **অডিট / অ্যাকশন নোট:** বর্তমানে প্রথম শেখানো হয় B2 M01-এ! A2 M12-এ প্রাথমিক তালিকা ও B1 M06-এ পূর্ণ da-/wo- সিস্টেম আনতে হবে।
+
+### ডোমেইন: Präpositionen
+
+#### `GA2-04` — Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen)
+- **বাংলা নাম:** দ্বৈত প্রিপজিশন (Wechselpräpositionen — Wo? Dativ বনাম Wohin? Akkusativ)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M02` (Wohnen und Umziehen)
+- **টার্গেট মডিউল (A1–B1):** `A2 M02`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Wo? (Position/Zustand) → Dativ: Das Buch liegt auf dem Tisch.`
+  - `Wohin? (Richtung/Bewegung) → Akkusativ: Ich lege das Buch auf den Tisch.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** বাসা সাজানো, কর্মস্থলে যন্ত্রপাতি রাখা, দিকনির্দেশনা ও অফিস/হাসপাতালের অবস্থান বোঝাতে।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-27` — Erweiterte lokale & temporale Präpositionen (gegenüber, entlang, bis zu, in + Zukunft)
+- **বাংলা নাম:** বিস্তৃত স্থান ও সময়বাচক প্রিপজিশন
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** উচ্চ (Hoch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ⚠️ আংশিক (A1–B1) — `A2 M02` (Wohnen und Umziehen), `A2 M06` (Unterwegs)
+- **টার্গেট মডিউল (A1–B1):** `A2 M06`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Lokal: gegenüber (+ Dat.), die Straße entlang (+ Akk. nachgestellt), bis zum Bahnhof, durch den Tunnel`
+  - `Temporal: in zwei Wochen (Zukunft), vor einem Monat (Vergangenheit), ab nächster Woche, für drei Tage`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** পথনির্দেশ, ট্রেন ভ্রমণ, চুক্তির মেয়াদ ও কাজের সময়সূচিতে।
+- **অডিট / অ্যাকশন নোট:** Wechselpräpositionen আছে, কিন্তু in (ভবিষ্যৎ), vor (অতীত), gegenüber ও entlang A2 M06-এ সংক্ষেপে টেবিল আকারে যোগ করা দরকার।
+
+### ডোমেইন: Kasus
+
+#### `GA2-06` — Verben mit Dativobjekt (erweitert) & Verben mit Dativ + Akkusativ
+- **বাংলা নাম:** Dativ ক্রিয়া ও দ্বিকর্মক ক্রিয়া (Dativ + Akkusativ)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M09` (Medien und Alltag), `A2 M11` (Feste und Kultur)
+- **টার্গেট মডিউল (A1–B1):** `A2 M09`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Dativverben: antworten, danken, helfen, gratulieren, gefallen, gehören, passen, fehlen, glauben, raten, zuhören`
+  - `Dativ + Akkusativ: geben, schenken, zeigen, schicken, leihen, erklären, empfehlen, wünschen`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** ইমেইল পাঠানো, উপহার দেওয়া, সহকর্মীকে ব্যাখ্যা করা ও কাস্টমার সার্ভিসে।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+### ডোমেইন: Syntax & Topologie
+
+#### `GA2-07` — Objektreihenfolge im Mittelfeld: Dativ vor Akkusativ & Pronomenregel
+- **বাংলা নাম:** বাক্যে দুটি কর্মের ক্রম: Dativ আগে Akkusativ পরে, ও সর্বনামের ব্যতিক্রম
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2–B1 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ❌ অনুপস্থিত (MISSING) — কোনো মডিউলে নেই
+- **টার্গেট মডিউল (A1–B1):** `A2 M09`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `2 Nomen (Dativ vor Akkusativ): Ich gebe dem Chef den Bericht.`
+  - `Pronomen vor Nomen: Ich gebe ihm den Bericht. / Ich gebe ihn dem Chef.`
+  - `2 Pronomen (Akkusativ vor Dativ!): Ich gebe ihn ihm. / Ich schicke es dir.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** অফিসে ডকুমেন্ট পাঠানো, কাউকে কিছু দেওয়া বা ব্যাখ্যা করা—Goethe Schreiben ও Sprechen-এর অন্যতম সাধারণ ভুলের জায়গা।
+- **অডিট / অ্যাকশন নোট:** A2 M09 (Dativ ক্রিয়া)-এর সাথে পরিষ্কার ৩-সারির টেবিল ও কুইজসহ যোগ করতে হবে।
+
+#### `GA2-28` — Mittelfeld-Grundregel TEKAMOLO & erweiterte Negation (nicht mehr, noch nicht, nie, nirgends)
+- **বাংলা নাম:** বাক্যের মধ্যভাগে TEKAMOLO ক্রম এবং বিস্তৃত না-বোধক শব্দ
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2–B1 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** উচ্চ (Hoch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ❌ অনুপস্থিত (MISSING) — কোনো মডিউলে নেই
+- **টার্গেট মডিউল (A1–B1):** `A2 M06`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `TE-KA-MO-LO: Ich fahre morgen (TE) wegen der Arbeit (KA) mit dem Zug (MO) nach Hamburg (LO).`
+  - `nicht mehr (আর না), noch nicht (এখনো না), nie/niemals (কখনো না), nirgends/nirgendwo (কোথাও না)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** স্বাভাবিক জার্মান বাক্য সাজানো ও Schreiben-এ বাক্যের শুদ্ধ ক্রম বজায় রাখতে।
+- **অডিট / অ্যাকশন নোট:** A2 M06 (ভ্রমণ)-এ TEKAMOLO + erweitere Negation যুক্ত করলে উদাহরণগুলো খুব বাস্তব হবে।
+
+### ডোমেইন: Konnektoren
+
+#### `GA2-08` — Kausale Nebensätze mit weil (Verbletztstellung & Verb-Komma-Verb)
+- **বাংলা নাম:** weil দিয়ে কারণবাচক অধীন বাক্য (ক্রিয়া শেষে)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M01` (Kennenlernen)
+- **টার্গেট মডিউল (A1–B1):** `A2 M01`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Ich lerne Deutsch, weil ich eine Ausbildung machen möchte.`
+  - `Weil ich krank bin, bleibe ich zu Hause. (Verb–Komma–Verb)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** যে কোনো কারণ ব্যাখ্যা, ইন্টারভিউ (Warum möchten Sie diese Ausbildung machen?) ও ছুটি নেওয়ায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-09` — Objekt-/Inhaltssätze mit dass
+- **বাংলা নাম:** dass দিয়ে অধীন বাক্য
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M03` (Arbeitswelt)
+- **টার্গেট মডিউল (A1–B1):** `A2 M03`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Ich weiß / glaube / hoffe / finde, dass die Ausbildung sehr interessant ist.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** মতামত দেওয়া, অন্যের কথা জানানো ও ইমেইলে তথ্য নিশ্চিত করায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-10` — Konditionale & temporale Nebensätze mit wenn
+- **বাংলা নাম:** wenn দিয়ে শর্তবাচক ও সময়বাচক অধীন বাক্য
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M06` (Unterwegs)
+- **টার্গেট মডিউল (A1–B1):** `A2 M06`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Wenn der Zug Verspätung hat, verpassen wir den Anschluss.`
+  - `Separable Verben bleiben zusammen: wenn der Zug abfährt`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** শর্ত বলা, পরিকল্পনা, ভ্রমণ ও কর্মক্ষেত্রে জরুরি পরিস্থিতিতে করণীয় বলায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-11` — Temporale Nebensätze: als (einmalig Vergangenheit) vs. wenn
+- **বাংলা নাম:** অতীতে একবার ঘটা (als) বনাম বারবার বা বর্তমান/ভবিষ্যৎ (wenn)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M11` (Feste und Kultur)
+- **টার্গেট মডিউল (A1–B1):** `A2 M11`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Als ich zehn war, bekam ich mein erstes Fahrrad. (einmalig Vergangenheit)`
+  - `Immer wenn ich Zeit habe, lerne ich Deutsch. (wiederholt / Gegenwart)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** শৈশব, স্কুলজীবন, প্রথম চাকরি ও ব্যক্তিগত অভিজ্ঞতা বর্ণনায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-12` — Indirekte Fragen mit ob (Ja/Nein) und W-Wörtern
+- **বাংলা নাম:** পরোক্ষ প্রশ্ন (ob এবং W-প্রশ্নশব্দ দিয়ে)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2–B1 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M09` (Medien und Alltag), `A2 M11` (Feste und Kultur)
+- **টার্গেট মডিউল (A1–B1):** `A2 M09`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Können Sie mir sagen, wann der Zug abfährt?`
+  - `Ich möchte wissen, ob die Stelle noch frei ist. (nie wenn!)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** ভদ্রভাবে তথ্য জানতে চাওয়া, ফোন কল, অফিস ও ইন্টারভিউয়ের সবচেয়ে গুরুত্বপূর্ণ কাঠামো।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-13` — Konjunktionaladverb deshalb / deswegen (Position 1) vs. denn vs. weil
+- **বাংলা নাম:** কারণ ও ফলাফলের সংযোজক: deshalb/deswegen (Position 1) বনাম denn বনাম weil
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `B1 M07` (Medien und Meinung)
+- **টার্গেট মডিউল (A1–B1):** `B1 M07`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Ich bin krank, deshalb bleibe ich zu Hause. (Verb direkt nach deshalb!)`
+  - `Vergleich: weil (Verb Ende) · denn (Pos. 0) · deshalb (Pos. 1 → Verb + Subjekt)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** ইমেইলে যুক্তি দেওয়া, সিদ্ধান্তের কারণ জানানো ও মতামত লেখায়।
+- **অডিট / অ্যাকশন নোট:** B1 M07-এ সুন্দরভাবে কভার আছে (A1–B1-এর ভেতরেই)।
+
+#### `GA2-23` — Relativsätze im Nominativ und Akkusativ (Basis)
+- **বাংলা নাম:** সম্বন্ধবাচক বাক্য — Nominativ ও Akkusativ (মৌলিক স্তর)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2–B1 / Profile Deutsch A2–B1
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M10` (Ämter und Bank), `B1 M04` (Wohnen und Nachbarschaft)
+- **টার্গেট মডিউল (A1–B1):** `A2 M10`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Das ist der Brief, den ich heute bekommen habe. · Die Frau, die hier arbeitet, ist nett.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** মানুষ, বস্তু ও নথিপত্র স্পষ্টভাবে চিহ্নিত করায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+### ডোমেইন: Adjektive & Adverbien
+
+#### `GA2-14` — Komparativ und Superlativ (prädikativ & adverbial + unregelmäßige Formen)
+- **বাংলা নাম:** বিশেষণের তুলনামূলক (Komparativ) ও সর্বোচ্চ মাত্রা (Superlativ)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M05` (Einkaufen und Konsum)
+- **টার্গেট মডিউল (A1–B1):** `A2 M05`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `günstiger als · (genau)so bequem wie · am günstigsten`
+  - `Unregelmäßig: gut/besser/am besten, viel/mehr/am meisten, gern/lieber/am liebsten, hoch/höher, nah/näher`
+  - `Verstärkung: immer besser (ক্রমশ আরও ভালো)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** কেনাকাটা, বাসা/চাকরির অফার তুলনা ও প্রেজেন্টেশনে।
+- **অডিট / অ্যাকশন নোট:** মূল রূপ A2 M05-এ কভার আছে (attributive তুলনা GB1-32-তে আলাদাভাবে ট্র্যাক করা হয়েছে)।
+
+#### `GA2-15` — Adjektivdeklination nach bestimmtem Artikel (der/die/das)
+- **বাংলা নাম:** নির্দিষ্ট আর্টিকেলের (der/die/das) পরে বিশেষণের বিভক্তি
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M07` (Essen und Einladungen)
+- **টার্গেট মডিউল (A1–B1):** `A2 M07`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Nur 5 Stellen -e (Nom. m/f/n + Akk. f/n), sonst überall -en (inkl. Dativ & Plural)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** বস্তু, খাবার, পোশাক, ফ্ল্যাট ও কাজের পরিবেশ বর্ণনায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-16` — Adjektivdeklination nach unbestimmtem Artikel (ein/kein/mein)
+- **বাংলা নাম:** অনির্দিষ্ট আর্টিকেলের (ein/kein/mein) পরে বিশেষণের বিভক্তি
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M07` (Essen und Einladungen)
+- **টার্গেট মডিউল (A1–B1):** `A2 M07`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `ein leckerer Kuchen (m Nom.), eine scharfe Suppe (f), ein frisches Brot (n Nom./Akk.), einen frischen Salat (m Akk.), mit einem netten Gast (Dat.)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** রেস্তোরাঁ, কেনাকাটা, বাসা খোঁজা ও আবেদনপত্রে বর্ণনায়।
+- **অডিট / অ্যাকশন নোট:** সম্পূর্ণ কভার আছে।
+
+#### `GA2-17` — Adjektivdeklination ohne Artikel (Nullartikel / starke Deklination)
+- **বাংলা নাম:** আর্টিকেল ছাড়া বিশেষণের বিভক্তি (Nullartikel / starke Deklination)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2–B1 / Profile Deutsch A2–B1
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ❌ অনুপস্থিত (MISSING) — কোনো মডিউলে নেই
+- **টার্গেট মডিউল (A1–B1):** `A2 M07`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Nom.: guter Kaffee, frische Milch, kaltes Wasser, gute Freunde`
+  - `Akk.: guten Kaffee, frische Milch, kaltes Wasser, gute Freunde`
+  - `Dat.: mit gutem Kaffee, mit frischer Milch, mit kaltem Wasser, mit guten Freunden`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** খাবার-পানীয়, আবহাওয়া (bei schönem Wetter), কাজের অভিজ্ঞতা (mit großer Motivation, nach langer Erfahrung) ও চিঠির সম্ভাষণে (Liebe Freunde, Sehr geehrter Herr…) অত্যন্ত জরুরি!
+- **অডিট / অ্যাকশন নোট:** Claude-এর ধরা বড় ফাঁক! A2 M07-এ পূর্ণ Nullartikel টেবিল ও কুইজ যুক্ত করতে হবে (মূল নিয়ম ১-এ আজ সতর্কতা যোগ করা হয়েছে)।
+
+#### `GA2-18` — Besonderheiten der Adjektivdeklination (hoch, teuer, dunkel, Farben & Städtenamen)
+- **বাংলা নাম:** বিশেষণ বিভক্তির ব্যতিক্রম (hoch → hoher, teuer → teurer, dunkel → dunkler, rosa/lila/Berliner)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2–B1 / Profile Deutsch A2–B1
+- **Ausbildung গুরুত্ব:** মধ্যম (Mittel)
+- **প্রজেক্টে বর্তমান অবস্থা:** ❌ অনুপস্থিত (MISSING) — কোনো মডিউলে নেই
+- **টার্গেট মডিউল (A1–B1):** `A2 M07`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `hoch → ein hoher Berg (c fällt weg) · teuer → ein teures Auto · dunkel → ein dunkler Raum`
+  - `Indeklinabel: rosa, lila, prima, super, extra, Städtenamen auf -er (die Berliner U-Bahn)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** বর্ণনা, পোশাক, বাসা ও শহরের জায়গার নাম বলার সময় সঠিক বানান ও উচ্চারণে।
+- **অডিট / অ্যাকশন নোট:** A2 M07-এ ছোট ব্যতিক্রম বক্স ও ১টি কুইজ প্রশ্ন হিসেবে যুক্ত করতে হবে।
+
+#### `GA2-29` — Lokale Richtungs- und Ortsadverbien (hin/her, hinein/heraus, oben/unten, drinnen/draußen)
+- **বাংলা নাম:** স্থান ও দিকনির্দেশক ক্রিয়াবিশেষণ (hin/her, oben/unten, drinnen/draußen)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** মধ্যম (Mittel)
+- **প্রজেক্টে বর্তমান অবস্থা:** ❌ অনুপস্থিত (MISSING) — কোনো মডিউলে নেই
+- **টার্গেট মডিউল (A1–B1):** `A2 M02`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `hin (vom Sprecher weg) vs. her (zum Sprecher hin): Komm herein! / Geh hinaus!`
+  - `oben, unten, vorn, hinten, drinnen, draußen, rechts, links, geradeaus, dorthin, daher`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** ভবনের ভেতর ও কর্মক্ষেত্রে নির্দেশনা বোঝা (Hören ও Alltag)।
+- **অডিট / অ্যাকশন নোট:** A2 M02 (বাসস্থান)-এ সংক্ষিপ্ত নোট হিসেবে যোগ করা যায়।
+
+### ডোমেইন: Modus
+
+#### `GA2-20` — Konjunktiv II (Basis A2): höfliche Bitten, Wünsche & Ratschläge
+- **বাংলা নাম:** ভদ্র অনুরোধ, ইচ্ছা ও পরামর্শে Konjunktiv II (könnte, sollte, hätte, wäre, würde)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** অত্যন্ত জরুরি (Kritisch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M12` (Zukunftspläne), `B1 M02` (Arbeit und Bewerbung)
+- **টার্গেট মডিউল (A1–B1):** `A2 M12`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Könnten Sie mir helfen? · Ich hätte gern einen Termin. · Wäre 15 Uhr gut? · Du solltest mehr schlafen. · Ich würde gern in München leben.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** অফিস, রেস্তোরাঁ, ডাক্তার, সহকর্মীকে ভদ্র অনুরোধ ও Goethe Sprechen যৌথ পরিকল্পনায়।
+- **অডিট / অ্যাকশন নোট:** ভদ্র অনুরোধ ও ইচ্ছা সম্পূর্ণ কভার আছে (অবাস্তব শর্তবাক্য `Wenn ich Zeit hätte, würde ich…` GB1-14-এ আলাদাভাবে ট্র্যাক করা হয়েছে)।
+
+### ডোমেইন: Passiv
+
+#### `GA2-22` — Passiv Präsens (Grundform: werden + Partizip II)
+- **বাংলা নাম:** বর্তমান কর্মবাচ্য (Passiv Präsens — প্রাথমিক রূপ)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2–B1 / Profile Deutsch A2–B1
+- **Ausbildung গুরুত্ব:** উচ্চ (Hoch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ✅ কভার আছে (A1–B1) — `A2 M10` (Ämter und Bank), `B1 M03` (Ausbildung und Beruf)
+- **টার্গেট মডিউল (A1–B1):** `A2 M10`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Das Formular wird geprüft. · Der Brief wird von der Bank geschickt.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** সরকারি অফিস, ব্যাংক, ওয়ার্কশপ ও হাসপাতালের প্রক্রিয়া বোঝায়।
+- **অডিট / অ্যাকশন নোট:** A2 M10 ও B1 M03-এ ভালোভাবে কভার আছে।
+
+### ডোমেইন: Pronomen
+
+#### `GA2-25` — Indefinitpronomen als Stellvertreter (einer/keiner/welche, jemand, niemand)
+- **বাংলা নাম:** বিশেষ্যের পরিবর্তে অনির্দিষ্ট সর্বনাম (einer, keiner, welche, jemand, niemand)
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** উচ্চ (Hoch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ❌ অনুপস্থিত (MISSING) — কোনো মডিউলে নেই
+- **টার্গেট মডিউল (A1–B1):** `A2 M05`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Hast du einen Kuli? — Ja, ich habe einen. / Nein, ich habe keinen.`
+  - `Hast du Äpfel? — Ja, ich habe welche. / Nein, ich habe keine.`
+  - `Ist jemand da? — Nein, niemand.`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** স্বাভাবিক দৈনন্দিন কথোপকথন, দোকান, অফিস ও Hören পরীক্ষায় শব্দ পুনরাবৃত্তি এড়াতে।
+- **অডিট / অ্যাকশন নোট:** A2 M05 (কেনাকাটা)-এ টেবিল ও কুইজসহ যোগ করতে হবে।
+
+#### `GA2-26` — Demonstrativpronomen & Frageartikel erweitert (was für ein, jener, betontes der/die/das)
+- **বাংলা নাম:** প্রশ্নবাচক was für ein ও জোরালো নির্দেশক সর্বনাম
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** মধ্যম (Mittel)
+- **প্রজেক্টে বর্তমান অবস্থা:** ⚠️ আংশিক (A1–B1) — `A1 M13` (Kleidung und Farben)
+- **টার্গেট মডিউল (A1–B1):** `A2 M05`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Was für eine Wohnung suchen Sie? — Eine große mit Balkon. (Art/Qualität vs. welcher = Auswahl)`
+  - `Kennst du den Mann? — Ja, den kenne ich! · jener / jene / jenes`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** বাসা খোঁজা, কেনাকাটা ও কোনো কিছুর ধরন/মান জিজ্ঞাসা করায়।
+- **অডিট / অ্যাকশন নোট:** dieser/welcher A1 M13-এ আছে; was für ein (বনাম welcher) ও betontes der/die/das A2 M05-এ যোগ করতে হবে।
+
+### ডোমেইন: Wortbildung & Rechtschreibung
+
+#### `GA2-30` — Wortbildung A2: Verbpräfixe (trennbar, untrennbar & dual: durch-, über-, um-, unter-) & -ung/-heit/-keit
+- **বাংলা নাম:** শব্দগঠন A2: ক্রিয়ার উপসর্গ (বিচ্ছিন্ন, অবিচ্ছিন্ন ও দ্বৈত) এবং বিশেষ্য প্রত্যয়
+- **অফিসিয়াল উৎস:** Goethe-Zertifikat A2 / Profile Deutsch A2
+- **Ausbildung গুরুত্ব:** উচ্চ (Hoch)
+- **প্রজেক্টে বর্তমান অবস্থা:** ⚠️ আংশিক (A1–B1) — `A1 M12` (Termine und Vergangenheit), `B2 M11` (Schreiben auf B2-Niveau)
+- **টার্গেট মডিউল (A1–B1):** `A2 M08`
+- **মূল কাঠামো ও উদাহরণ:**
+  - `Untrennbar (kein ge-): be-, emp-, ent-, er-, ge-, miss-, ver-, zer-`
+  - `Dual (Betonung entscheidet): übersetzen (trennbar: Fähre) vs. übersetzen (untrennbar: Sprache); umsteigen vs. umarmen`
+  - `Nomen-Suffixe (immer die!): -ung (Ausbildung), -heit (Gesundheit), -keit (Möglichkeit)`
+- **বাস্তব ব্যবহার ও পরিস্থিতি (Situations):** নতুন শব্দের আর্টিকেল অনুমান (৯৯% নির্ভুলতা!) ও পার্টিসিপল গঠনে।
+- **অডিট / অ্যাকশন নোট:** A2 M08 (পড়াশোনা ও Ausbildung)-এ -ung/-heit/-keit ও উপসর্গ গাইড যোগ করলে শিক্ষার্থীরা হাজারো শব্দের আর্টিকেল নিজেই বুঝতে পারবে।

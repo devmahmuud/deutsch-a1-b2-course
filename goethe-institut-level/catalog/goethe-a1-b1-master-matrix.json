@@ -1,0 +1,1915 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2027-01-01",
+  "target_standard": "Goethe-Institut A1–B1 (Start Deutsch 1 + Goethe-Zertifikat A2 + Zertifikat B1 / Profile Deutsch)",
+  "primary_goal": "Ausbildung-ready complete A1–B1 grammar parity (cross-level placement within A1–B1 permitted; B2 secondary)",
+  "status_legend": {
+    "COVERED_A1_B1": "A1–B1-এর ভেতরেই স্পষ্ট ব্যাখ্যা, টেবিল/উদাহরণ ও কুইজসহ শেখানো আছে।",
+    "PARTIAL_A1_B1": "আংশিকভাবে আছে, কিন্তু কিছু গুরুত্বপূর্ণ উপ-নিয়ম বা ফর্ম বাকি।",
+    "IN_B2_ONLY": "বর্তমানে শুধু B2-তে আছে; Goethe মানদণ্ড ও Ausbildung লক্ষ্যের জন্য A1–B1-এ আনা প্রয়োজন।",
+    "MISSING": "A1–B2 কোথাও ব্যাকরণ বিষয় হিসেবে শেখানো হয়নি; A1–B1-এ নতুন করে যুক্ত করতে হবে।"
+  },
+  "units": [
+    {
+      "id": "GA1-01",
+      "goethe_level": "A1",
+      "domain": "Verben & Tempora",
+      "name_de": "Verbkonjugation im Präsens (regelmäßige Verben & Stammbesonderheiten)",
+      "name_bn": "বর্তমান কালে নিয়মিত ক্রিয়ার রূপান্তর (Präsens)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en (lernen, wohnen, kommen)",
+        "Stamm auf -t/-d: arbeiten → du arbeitest, er arbeitet, ihr arbeitet",
+        "Stamm auf -s/-ß/-z: heißen → du heißt, reisen → du reist"
+      ],
+      "situations_bn": "নিজের পরিচয়, ঠিকানা, পেশা, দৈনন্দিন কাজকর্ম ও ফর্ম পূরণে প্রতিটি বাক্যে ব্যবহৃত হয়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M02", "A1 M08"],
+      "recommended_target_module": "A1 M02",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-02",
+      "goethe_level": "A1",
+      "domain": "Verben & Tempora",
+      "name_de": "Unregelmäßige Verben mit Vokalwechsel im Präsens",
+      "name_bn": "বর্তমান কালে স্বরবর্ণ পরিবর্তনশীল অনিয়মিত ক্রিয়া",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "e → i: sprechen (sprichst/spricht), essen (isst), nehmen (nimmst/nimmt), helfen (hilfst)",
+        "e → ie: lesen (liest), sehen (sieht)",
+        "a → ä: fahren (fährst/fährt), schlafen (schläft), waschen (wäscht) — niemals bei ihr!"
+      ],
+      "situations_bn": "রেস্তোরাঁয় খাবার অর্ডার, কেনাকাটা, যাতায়াত, অবসর ও কর্মক্ষেত্রে কথোপকথনে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M04", "A1 M05", "A1 M11"],
+      "recommended_target_module": "A1 M04",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-03",
+      "goethe_level": "A1",
+      "domain": "Verben & Tempora",
+      "name_de": "Hilfsverben sein & haben im Präsens; Anrede du vs. Sie",
+      "name_bn": "sein ও haben ক্রিয়া এবং du বনাম Sie সম্বোধন",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind",
+        "haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben",
+        "Sie (formell: Amt, Arbeit, Fremde) vs. du (informell: Freunde, Familie)"
+      ],
+      "situations_bn": "প্রথম পরিচয়, ইন্টারভিউ, অফিস-আদালত, পরিবার ও মালিকানা প্রকাশে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M01", "A1 M03"],
+      "recommended_target_module": "A1 M01",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-04",
+      "goethe_level": "A1",
+      "domain": "Verben & Tempora",
+      "name_de": "Trennbare und untrennbare Verben im Präsens (Satzklammer)",
+      "name_bn": "বিচ্ছিন্ন (trennbar) ও অবিচ্ছিন্ন (untrennbar) ক্রিয়া",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Trennbar: aufstehen → Ich stehe um 7 Uhr auf. (ab-, an-, auf-, aus-, ein-, mit-, fern-, zurück-)",
+        "Untrennbar: verstehen → Ich verstehe das. (be-, er-, ver-, ge-, ent-, zer-)"
+      ],
+      "situations_bn": "দৈনন্দিন রুটিন, ফোন কল, কেনাকাটা, ট্রেন বদলানো (umsteigen) ও অফিসের শিফট বর্ণনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A1 M07", "A1 M12"],
+      "recommended_target_module": "A1 M07",
+      "gap_notes_bn": "বিচ্ছিন্ন ক্রিয়া A1 M07-এ ভালোভাবে আছে; অবিচ্ছিন্ন উপসর্গ (be-, ver-, er-) শুধু M12 Perfekt-এ উল্লেখ আছে—M07-এ দুই লাইনের তুলনা যোগ করলে পূর্ণাঙ্গ হবে।"
+    },
+    {
+      "id": "GA1-05",
+      "goethe_level": "A1",
+      "domain": "Verben & Tempora",
+      "name_de": "Modalverben im Präsens + Satzklammer",
+      "name_bn": "Modalverb (können, müssen, wollen, möchten, dürfen, sollen) ও বাক্য-বন্ধনী",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Position 2 (Modalverb) + … + Satzende (Infinitiv): Ich muss heute zum Arzt gehen.",
+        "können (Fähigkeit/Bitte), müssen (Pflicht), wollen/möchten (Wunsch), dürfen (Erlaubnis/Verbot), sollen (Rat/Auftrag)"
+      ],
+      "situations_bn": "ডাক্তার, অফিস নিয়মকানুন, খাবার অর্ডার, অনুমতি চাওয়া ও কর্মক্ষেত্রে নির্দেশনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M04", "A1 M10", "A1 M14", "A1 M15", "A2 M04"],
+      "recommended_target_module": "A1 M10",
+      "gap_notes_bn": "সব ৬টি Modalverb A1–A2-তে সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-06",
+      "goethe_level": "A1",
+      "domain": "Verben & Tempora",
+      "name_de": "Perfekt mit haben und sein (gesprochene Vergangenheit)",
+      "name_bn": "Perfekt — কথ্য অতীত কাল (haben ও sein সহ)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "haben/sein (Pos. 2) + … + Partizip II (Ende): Ich habe gearbeitet. / Ich bin nach Berlin gefahren.",
+        "Regelmäßig ge-…-t, unregelmäßig ge-…-en, trennbar eingekauft, untrennbar bezahlt, -ieren studiert"
+      ],
+      "situations_bn": "গতকাল/সপ্তাহান্তের ঘটনা বলা, কাজের অভিজ্ঞতা ও ভ্রমণের গল্প বলায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M12", "A2 M01"],
+      "recommended_target_module": "A1 M12",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-07",
+      "goethe_level": "A1",
+      "domain": "Verben & Tempora",
+      "name_de": "Präteritum von sein (war) und haben (hatte)",
+      "name_bn": "sein ও haben-এর সরল অতীত (war, hatte)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "ich war, du warst, er/sie/es war, wir waren, ihr wart, sie/Sie waren",
+        "ich hatte, du hattest, er/sie/es hatte, wir hatten, ihr hattet, sie/Sie hatten"
+      ],
+      "situations_bn": "অতীতের অবস্থান, অসুস্থতা, আবহাওয়া ও অভিজ্ঞতা বলতে কথ্য জার্মানেই সর্বদা ব্যবহৃত হয়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M14"],
+      "recommended_target_module": "A1 M14",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-08",
+      "goethe_level": "A1",
+      "domain": "Modus",
+      "name_de": "Imperativ (du, ihr, Sie)",
+      "name_bn": "অনুজ্ঞা বা নির্দেশসূচক রূপ (Imperativ)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Sie: Kommen Sie bitte! / Gehen Sie geradeaus!",
+        "du: Komm! / Lies! / Iss! / Sei ruhig! (ohne Pronomen, Vokalwechsel e→i/ie bleibt, kein Umlaut a→ä)",
+        "ihr: Kommt! / Wartet bitte!"
+      ],
+      "situations_bn": "পথনির্দেশ দেওয়া, ডাক্তারের পরামর্শ, অফিস ও প্রশিক্ষণস্থলের নির্দেশাবলিতে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M08", "A1 M09", "A1 M15"],
+      "recommended_target_module": "A1 M15",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-09",
+      "goethe_level": "A1",
+      "domain": "Nomen & Artikel",
+      "name_de": "Nomen: Genus (der/die/das), Großschreibung, Pluralbildung & weibliche Berufsform -in",
+      "name_bn": "বিশেষ্যের লিঙ্গ, বড় হাতের অক্ষর, বহুবচন ও স্ত্রীলিঙ্গ -in",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Alle Nomen groß; Pluralartikel immer die",
+        "5 Pluralmuster: -e, -er, -(e)n, -s, Nullendung (mit/ohne Umlaut)",
+        "Berufe weiblich: der Arzt → die Ärztin, der Lehrer → die Lehrerin"
+      ],
+      "situations_bn": "বাজার করা, পরিবার, পেশা, ফর্ম ও যেকোনো লিখিত-মৌখিক যোগাযোগে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M03", "A1 M05", "A1 M08"],
+      "recommended_target_module": "A1 M05",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-10",
+      "goethe_level": "A1",
+      "domain": "Nomen & Artikel",
+      "name_de": "Bestimmter, unbestimmter, Negativ- & Nullartikel (Nominativ)",
+      "name_bn": "নির্দিষ্ট, অনির্দিষ্ট, নেতিবাচক ও শূন্য আর্টিকেল",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "der/die/das/die · ein/eine/ein/– · kein/keine/kein/keine",
+        "Nullartikel: Berufe (Ich bin Pfleger), Nationalitäten (Ich bin Bangladescher), unzählbare Stoffe (Ich trinke Wasser), Plural unbestimmt (Ich habe Kinder)"
+      ],
+      "situations_bn": "বস্তু চিহ্নিত করা, পেশা ও জাতীয়তা বলা এবং খাবার-পানীয় অর্ডারে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M03", "A1 M04", "A1 M06", "A1 M08"],
+      "recommended_target_module": "A1 M03",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-11",
+      "goethe_level": "A1",
+      "domain": "Kasus",
+      "name_de": "Nominativ und Akkusativ + es gibt + Akkusativ",
+      "name_bn": "কর্তৃকারক (Nominativ), কর্মকারক (Akkusativ) ও es gibt",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Nur Maskulin ändert sich: der → den, ein → einen, kein → keinen, mein → meinen",
+        "Akkusativverben: haben, kaufen, suchen, brauchen, sehen, essen, trinken, nehmen, möchten",
+        "Es gibt einen Balkon / keine Küche."
+      ],
+      "situations_bn": "খাবার অর্ডার, কেনাকাটা, ফ্ল্যাট বর্ণনা ও দৈনন্দিন চাহিদা প্রকাশে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M03", "A1 M04", "A1 M06"],
+      "recommended_target_module": "A1 M04",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-12",
+      "goethe_level": "A1",
+      "domain": "Kasus",
+      "name_de": "Dativ (Grundlagen: Artikel & häufigste Dativverben)",
+      "name_bn": "সম্প্রদান কারক (Dativ) — আর্টিকেল ও প্রাথমিক Dativ ক্রিয়া",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "dem (m/n), der (f), den + -n (Pl.) · einem, einer, einem",
+        "Dativverben: helfen, danken, schmecken, gefallen, gehören, passen, fehlen, gehen (Wie geht es Ihnen?)"
+      ],
+      "situations_bn": "কুশল বিনিময়, ডাক্তারের কাছে অসুবিধা বলা, পোশাক মানানসই হওয়া ও সাহায্য চাওয়ায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M09", "A1 M10", "A1 M13", "A2 M09"],
+      "recommended_target_module": "A1 M09",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-13",
+      "goethe_level": "A1",
+      "domain": "Pronomen",
+      "name_de": "Personalpronomen im Nominativ, Akkusativ und Dativ",
+      "name_bn": "ব্যক্তিবাচক সর্বনাম — Nominativ, Akkusativ ও Dativ রূপ",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "ich/mich/mir, du/dich/dir, er/ihn/ihm, sie/sie/ihr, es/es/ihm, wir/uns/uns, ihr/euch/euch, sie/Sie → sie/Sie, ihnen/Ihnen"
+      ],
+      "situations_bn": "কেনাকাটা, পোশাক পছন্দ করা, সাহায্য করা, চিঠি/ইমেইলে ব্যক্তিকে নির্দেশ করায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M01", "A1 M13", "A2 M09"],
+      "recommended_target_module": "A1 M13",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-14",
+      "goethe_level": "A1",
+      "domain": "Pronomen",
+      "name_de": "Possessivartikel (mein, dein, sein, ihr, unser, euer, ihr/Ihr) in Nom./Akk./Dat.",
+      "name_bn": "অধিকারসূচক আর্টিকেল (Possessivartikel)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "mein Vater, meine Mutter, meinen Bruder, mit meiner Familie, eure Kinder (euer → eure)"
+      ],
+      "situations_bn": "পরিবার পরিচয়, নথিপত্র (mein Pass, Ihre Unterlagen), ইমেইল ও ইন্টারভিউয়ে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M03", "A1 M04", "A1 M09"],
+      "recommended_target_module": "A1 M03",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-15",
+      "goethe_level": "A1",
+      "domain": "Pronomen",
+      "name_de": "Demonstrativ- & Frageartikel: dieser / diese / dieses & welcher / welche / welches",
+      "name_bn": "নির্দেশক ও প্রশ্নবাচক আর্টিকেল (dies- এবং welch-)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Welche Größe haben Sie? — Ich nehme diese Jacke und diesen Pullover.",
+        "Endungen genau wie der / die / das / den / dem"
+      ],
+      "situations_bn": "দোকানে নির্দিষ্ট জিনিস বেছে নেওয়া, ফর্মের প্রশ্ন ও অফিসিয়াল বাছাইয়ে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M13"],
+      "recommended_target_module": "A1 M13",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-16",
+      "goethe_level": "A1",
+      "domain": "Pronomen",
+      "name_de": "Indefinitpronomen (Basis A1): man, etwas, nichts, alle, jeder & unpersönliches es",
+      "name_bn": "অনির্দিষ্ট সর্বনাম (man, etwas, nichts, alle, jeder) ও অকর্তৃবাচক es",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "man + 3. Person Sg.: Hier darf man nicht rauchen.",
+        "es regnet, es schneit, es gibt, es geht mir gut",
+        "etwas (কিছু), nichts (কিছুই না), alle (সবাই), jeder/jede/jedes (প্রতিটি)"
+      ],
+      "situations_bn": "সাধারণ নিয়মকানুন, আবহাওয়া, রেস্তোরাঁ (Möchten Sie noch etwas?) ও দৈনন্দিন কথায়।",
+      "ausbildung_priority": "hoch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A1 M06", "A1 M11", "A1 M15"],
+      "recommended_target_module": "A1 M15",
+      "gap_notes_bn": "man ও es শেখানো আছে; etwas, nichts, alle, jeder-এর সংক্ষিপ্ত তালিকা ও উদাহরণ A1 M15 বা A2 M05-এ যোগ করা উচিত।"
+    },
+    {
+      "id": "GA1-17",
+      "goethe_level": "A1",
+      "domain": "Präpositionen",
+      "name_de": "Präpositionen mit Akkusativ (für, ohne, gegen, um, durch, bis)",
+      "name_bn": "Akkusativ প্রিপজিশন (für, ohne, gegen, um, durch, bis)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "für den Bruder, ohne Zucker, gegen den Schmerz, um 8 Uhr, durch den Park, bis Montag"
+      ],
+      "situations_bn": "কেনাকাটা, সময়, উপহার, পথনির্দেশ ও কর্মক্ষেত্রে সময়সীমা বোঝাতে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M04"],
+      "recommended_target_module": "A1 M04",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-18",
+      "goethe_level": "A1",
+      "domain": "Präpositionen",
+      "name_de": "Präpositionen mit Dativ (aus, bei, mit, nach, seit, von, zu) & Verschmelzungen",
+      "name_bn": "Dativ প্রিপজিশন (aus, bei, mit, nach, seit, von, zu) ও সংযুক্ত রূপ",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "mit dem Bus, aus der Türkei, bei der Firma, nach dem Kurs, seit einem Jahr, von dem Bahnhof, zu dem Arzt",
+        "Verschmelzungen: zum, zur, beim, vom · zu Hause (Wo?) vs. nach Hause (Wohin?)"
+      ],
+      "situations_bn": "যাতায়াত, কর্মক্ষেত্র, ডাক্তার, সময়কাল ও বাড়ি ফেরা বোঝাতে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M08", "A1 M09"],
+      "recommended_target_module": "A1 M09",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-19",
+      "goethe_level": "A1",
+      "domain": "Präpositionen",
+      "name_de": "Lokale Präpositionen (Grundstufe Wo? / Wohin? / Woher?) & Länder mit Artikel",
+      "name_bn": "স্থানবাচক প্রিপজিশন (মৌলিক স্তর) ও আর্টিকেলযুক্ত দেশ",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Wo? in Deutschland, in der Schweiz, am Bahnhof · Wohin? nach Deutschland, in die Schweiz, zum Arzt · Woher? aus Bangladesch, aus der Türkei"
+      ],
+      "situations_bn": "ভ্রমণ, বসবাস, জন্মস্থান ও দিকনির্দেশনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M09", "A1 M14"],
+      "recommended_target_module": "A1 M14",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-20",
+      "goethe_level": "A1",
+      "domain": "Präpositionen",
+      "name_de": "Temporale Präpositionen (Basis A1): um, am, im, von … bis, ab, vor, nach, seit",
+      "name_bn": "সময়বাচক প্রিপজিশন (মৌলিক A1)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "um 8 Uhr · am Montag / am Morgen / am 1. Mai · im Januar / im Sommer · von 9 bis 17 Uhr · ab Montag · seit einem Jahr"
+      ],
+      "situations_bn": "অ্যাপয়েন্টমেন্ট নেওয়া, কাজের শিফট, খোলার সময় ও তারিখ বলায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M07", "A1 M09", "A1 M12", "A1 M16"],
+      "recommended_target_module": "A1 M07",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-21",
+      "goethe_level": "A1",
+      "domain": "Syntax & Topologie",
+      "name_de": "Aussagesatz (Verb Position 2) und Inversion (Vorfeld)",
+      "name_bn": "বিবৃতিমূলক বাক্যে ২য় স্থানে ক্রিয়া ও Vorfeld ইনভার্শন",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Ich lerne heute Deutsch. → Heute lerne ich Deutsch. (Verb bleibt streng an Position 2!)"
+      ],
+      "situations_bn": "সকল জার্মান বাক্য গঠনের মূল ভিত্তি—কথা বলা ও ইমেইল লেখায় অপরিহার্য।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M07"],
+      "recommended_target_module": "A1 M07",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-22",
+      "goethe_level": "A1",
+      "domain": "Syntax & Topologie",
+      "name_de": "W-Fragen (Position 2) und Ja/Nein-Fragen (Position 1)",
+      "name_bn": "W-প্রশ্ন ও হ্যাঁ/না প্রশ্ন গঠন",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Ja/Nein: Kommen Sie aus Bangladesch? (Verb Pos. 1)",
+        "W-Fragen: Wer, Was, Wo, Wohin, Woher, Wann, Wie, Warum, Wie viel, Wie alt, Wie lange?"
+      ],
+      "situations_bn": "দৈনন্দিন তথ্য জানা, Goethe Sprechen প্রশ্নোত্তর ও ইন্টারভিউয়ে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M01", "A1 M02"],
+      "recommended_target_module": "A1 M01",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-23",
+      "goethe_level": "A1",
+      "domain": "Syntax & Topologie",
+      "name_de": "Antwort auf negative Fragen: ja / nein / doch",
+      "name_bn": "নেতিবাচক প্রশ্নের উত্তর (ja / nein / doch)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1–A2",
+      "key_structures": [
+        "Kommst du nicht mit? — Doch! (Widerspruch = Ich komme mit) vs. Nein! (Zustimmung = Ich komme nicht)",
+        "Hast du kein Auto? — Doch, ich habe ein Auto."
+      ],
+      "situations_bn": "কথোপকথনে ভুল ধারণা ভাঙাতে, Hören পরীক্ষায় এবং কর্মক্ষেত্রে স্পষ্ট উত্তরে অত্যন্ত জরুরি।",
+      "ausbildung_priority": "hoch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A1 M06",
+      "gap_notes_bn": "A1 M06 (kein ও nicht)-এর সাথে ছোট নিয়ম ও কুইজ হিসেবে যুক্ত করতে হবে।"
+    },
+    {
+      "id": "GA1-24",
+      "goethe_level": "A1",
+      "domain": "Syntax & Topologie",
+      "name_de": "Negation: kein vs. nicht und Stellung von nicht im Satz",
+      "name_bn": "না-বোধক বাক্য (kein বনাম nicht) ও বাক্যে nicht-এর অবস্থান",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "kein vor Nomen mit ein-/Nullartikel: Ich habe kein Auto / keine Zeit.",
+        "nicht vor Adjektiv/Präposition/Satzende: Das ist nicht gut. / Ich komme heute nicht. / Ich wohne nicht in Berlin."
+      ],
+      "situations_bn": "অপছন্দ, অনুপলব্ধতা, না বলা ও ফর্ম/ইমেইলে বাতিল জানানোর সময়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A1 M06"],
+      "recommended_target_module": "A1 M06",
+      "gap_notes_bn": "kein বনাম nicht A1 M06-এ আছে, তবে বাক্যে nicht ঠিক কোথায় বসে (ক্রিয়ার শেষে, বিশেষণ/স্থান-প্রিপজিশনের আগে) সেই অবস্থান-নিয়মটি স্পষ্ট করে যোগ করা প্রয়োজন।"
+    },
+    {
+      "id": "GA1-25",
+      "goethe_level": "A1",
+      "domain": "Konnektoren",
+      "name_de": "Hauptsatz-Konjunktionen Position 0 (ADUSO: aber, denn, und, sondern, oder)",
+      "name_bn": "মূল বাক্যের সংযোজক (und, oder, aber, denn, sondern — Position 0)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Position 0 (keine Änderung der Wortstellung): Ich komme nicht, denn ich bin krank.",
+        "sondern nach Negation: Ich trinke keinen Kaffee, sondern Tee."
+      ],
+      "situations_bn": "ছোট দুটি বাক্য জোড়া দেওয়া, কারণ বলা, বিকল্প দেওয়া ও ভুল সংশোধনে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A1 M16"],
+      "recommended_target_module": "A1 M16",
+      "gap_notes_bn": "und, aber, oder, denn A1 M16-এ আছে; একক sondern (নেতিবাচকের পর বিপরীত সংশোধন) A1 M16-এ যোগ করা দরকার।"
+    },
+    {
+      "id": "GA1-26",
+      "goethe_level": "A1",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Prädikative Adjektive, gern/lieber/am liebsten & Gradpartikeln (sehr, zu, ganz)",
+      "name_bn": "বিধেয় বিশেষণ, পছন্দ প্রকাশ (gern/lieber/am liebsten) ও মাত্রা-অব্যয়",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Die Wohnung ist hell und groß. · Die Hose ist zu teuer.",
+        "Ich trinke gern Tee, lieber Kaffee, am liebsten Wasser."
+      ],
+      "situations_bn": "ফ্ল্যাট, পোশাক, খাবার, আবহাওয়া ও শখের বর্ণনায়।",
+      "ausbildung_priority": "hoch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M11", "A1 M16"],
+      "recommended_target_module": "A1 M11",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA1-27",
+      "goethe_level": "A1",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Temporal- und Häufigkeitsadverbien (immer, oft, manchmal, selten, nie, zuerst, dann)",
+      "name_bn": "সময় ও পৌনঃপুনিকতা নির্দেশক ক্রিয়াবিশেষণ",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Häufigkeit: immer (100%) → meistens → oft → manchmal → selten → nie (0%)",
+        "Reihenfolge: zuerst, dann, danach, später, endlich"
+      ],
+      "situations_bn": "দৈনন্দিন রুটিন, অবসর সময়, কাজের অভ্যাস ও গল্পের ধারাবাহিকতা বলায়।",
+      "ausbildung_priority": "hoch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A1 M07", "A1 M11"],
+      "recommended_target_module": "A1 M11",
+      "gap_notes_bn": "শব্দ হিসেবে ব্যবহৃত আছে, কিন্তু A1 M11-এ পৌনঃপুনিকতার স্কেল (immer → nie) ও ক্রিয়া-অবস্থানের একটি ছোট নোট যোগ করলে আরও স্পষ্ট হবে।"
+    },
+    {
+      "id": "GA1-28",
+      "goethe_level": "A1",
+      "domain": "Verben & Tempora",
+      "name_de": "Reflexive Verben (A1-Grundlagen: sich anmelden, sich vorstellen)",
+      "name_bn": "আত্মবাচক ক্রিয়া (মৌলিক A1 পরিচিতি)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Ich möchte mich anmelden. · Stellen Sie sich bitte vor!"
+      ],
+      "situations_bn": "অফিসে নিবন্ধন (Anmeldung), কোর্সে ভর্তি ও নিজের পরিচয় দেওয়া।",
+      "ausbildung_priority": "hoch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 M15", "A2 M04"],
+      "recommended_target_module": "A1 M15",
+      "gap_notes_bn": "A1 M15-এ পরিচিতি ও A2 M04-এ পূর্ণাঙ্গভাবে কভার আছে।"
+    },
+    {
+      "id": "GA1-29",
+      "goethe_level": "A1",
+      "domain": "Zahlen & Alltag",
+      "name_de": "Kardinal- & Ordinalzahlen, Preise, Uhrzeit, Datum & Maßangaben ohne Plural",
+      "name_bn": "সংখ্যা, ক্রমবাচক সংখ্যা, দাম, ঘড়ির সময়, তারিখ ও পরিমাপক শব্দ",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "21 einundzwanzig · 3,20 € · halb acht (7:30) · am ersten Mai (1.5.)",
+        "Maßangaben (mask./neut. kein Plural): zwei Glas Wasser, 200 Gramm Käse, drei Kilo Äpfel (aber: zwei Tassen Kaffee)"
+      ],
+      "situations_bn": "সুপারমার্কেট, ট্রেন/বাসের সময়সূচি, জন্মতারিখ, ফর্ম ও বেতন/দাম বোঝায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A1 M02", "A1 M05", "A1 M07", "A1 M16"],
+      "recommended_target_module": "A1 M05",
+      "gap_notes_bn": "সংখ্যা, দাম, সময় ও তারিখ সবই আছে; শুধু পরিমাপক বিশেষ্যে বহুবচন না হওয়ার নিয়ম (zwei Glas Wasser, 200 Gramm) A1 M05-এ এক লাইন টিপ হিসেবে যোগ করা উচিত।"
+    },
+    {
+      "id": "GA1-30",
+      "goethe_level": "A1",
+      "domain": "Wortbildung & Rechtschreibung",
+      "name_de": "Wortbildung (Basis A1): Nomen-Komposita (Grundwort bestimmt den Artikel)",
+      "name_bn": "যৌগিক বিশেষ্য গঠন (Komposita — শেষ শব্দটি আর্টিকেল নির্ধারণ করে)",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "das Haus + die Nummer = die Hausnummer · fahren + die Karte = die Fahrkarte · das Wort + das Buch = das Wörterbuch"
+      ],
+      "situations_bn": "জার্মান দীর্ঘ শব্দ ভেঙে অর্থ ও আর্টিকেল চেনার সবচেয়ে কার্যকর কৌশল (বিশেষত Lesen ও Ausbildung কারিগরি শব্দে)।",
+      "ausbildung_priority": "hoch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A1 M05",
+      "gap_notes_bn": "A1 M05 বা M06-এ ছোট গ্রামার টিপ + কুইজ প্রশ্ন হিসেবে যুক্ত করতে হবে।"
+    },
+    {
+      "id": "GA1-31",
+      "goethe_level": "A1",
+      "domain": "Kasus",
+      "name_de": "Besitz bei Eigennamen (-s) und von + Dativ (A1-Grundform)",
+      "name_bn": "ব্যক্তিনামের সাথে মালিকানা (-s) এবং von + Dativ",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "Annas Buch · Rahims Schwester (ohne Apostroph im Deutschen!; nach -s/-z/-x mit Apostroph: Lukas’ Auto)",
+        "das Auto von meinem Vater (Alltagsersatz für Genitiv)"
+      ],
+      "situations_bn": "পরিবার, বন্ধু ও সহকর্মীর জিনিসপত্র নির্দেশ করতে দৈনন্দিন কথায়।",
+      "ausbildung_priority": "mittel",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A1 M03",
+      "gap_notes_bn": "A1 M03 (পরিবার)-এ ছোট টিপ হিসেবে যোগ করা সহজ ও প্রাসঙ্গিক।"
+    },
+    {
+      "id": "GA1-32",
+      "goethe_level": "A1",
+      "domain": "Wortbildung & Rechtschreibung",
+      "name_de": "Aussprache, Umlaute (ä/ö/ü), ß, Auslautverhärtung & Groß-/Kleinschreibung",
+      "name_bn": "জার্মান উচ্চারণ, Umlaut (ä, ö, ü), ß ও বড় হাতের অক্ষরের নিয়ম",
+      "official_source": "Goethe-Zertifikat A1 (Start Deutsch 1) / Profile Deutsch A1",
+      "key_structures": [
+        "ei/ie/eu/ch/sch/sp/st/z/w/v/j/ß · Auslautverhärtung (Tag → Tak) · Alle Nomen & Satzanfang groß"
+      ],
+      "situations_bn": "নামের বানান বলা (Sprechen Teil 1), শোনা (Hören) ও নির্ভুল লেখা (Schreiben)-এ।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A1 Guide/Sounds", "A1 M02"],
+      "recommended_target_module": "A1 M02",
+      "gap_notes_bn": "A1 স্টাডি গাইডের উচ্চারণ টেবিল ও M02-এ সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-01",
+      "goethe_level": "A2",
+      "domain": "Verben & Tempora",
+      "name_de": "Modalverben im Präteritum",
+      "name_bn": "Modalverb-এর অতীত কাল (Präteritum)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "konnte, musste, wollte, durfte, sollte, mochte (kein Umlaut im Präteritum!)",
+        "Gestern musste ich Überstunden machen."
+      ],
+      "situations_bn": "অতীতের কাজের অভিজ্ঞতা, অনুপস্থিতির কারণ ও দৈনন্দিন ঘটনা বর্ণনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M03"],
+      "recommended_target_module": "A2 M03",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-02",
+      "goethe_level": "A2",
+      "domain": "Verben & Tempora",
+      "name_de": "Perfekt (Vertiefung: trennbare, untrennbare, unregelmäßige & reflexive Verben)",
+      "name_bn": "Perfekt-এর গভীর অনুশীলন (বিচ্ছিন্ন, অবিচ্ছিন্ন, অনিয়মিত ও আত্মবাচক)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "aufgewachsen, umgezogen, angefangen, entschieden, verstanden, sich gefreut"
+      ],
+      "situations_bn": "জীবনবৃত্তান্ত বলা (Lebenslauf), ভ্রমণ ও কর্মক্ষেত্রের ঘটনা বর্ণনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M01"],
+      "recommended_target_module": "A2 M01",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-03",
+      "goethe_level": "A2",
+      "domain": "Verben & Tempora",
+      "name_de": "Reflexive Verben im Akkusativ und Dativ",
+      "name_bn": "আত্মবাচক ক্রিয়া (Akkusativ ও Dativ রূপ)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Akkusativ: Ich fühle mich gut. / Du beeilst dich. / Er ärgert sich.",
+        "Dativ (mit Akk.-Objekt): Ich wasche mir die Hände. / Ich putze mir die Zähne. / Ich kaufe mir ein Buch."
+      ],
+      "situations_bn": "স্বাস্থ্য, দৈনন্দিন পরিচর্যা, অনুভূতি ও কর্মক্ষেত্রের প্রস্তুতিতে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M04"],
+      "recommended_target_module": "A2 M04",
+      "gap_notes_bn": "A2 M04-এ Akkusativ টেবিল ও Dativ টিপসহ কভার আছে।"
+    },
+    {
+      "id": "GA2-04",
+      "goethe_level": "A2",
+      "domain": "Präpositionen",
+      "name_de": "Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen)",
+      "name_bn": "দ্বৈত প্রিপজিশন (Wechselpräpositionen — Wo? Dativ বনাম Wohin? Akkusativ)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Wo? (Position/Zustand) → Dativ: Das Buch liegt auf dem Tisch.",
+        "Wohin? (Richtung/Bewegung) → Akkusativ: Ich lege das Buch auf den Tisch."
+      ],
+      "situations_bn": "বাসা সাজানো, কর্মস্থলে যন্ত্রপাতি রাখা, দিকনির্দেশনা ও অফিস/হাসপাতালের অবস্থান বোঝাতে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M02"],
+      "recommended_target_module": "A2 M02",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-05",
+      "goethe_level": "A2",
+      "domain": "Verben & Tempora",
+      "name_de": "Positions- vs. Richtungsverben (stehen/stellen, liegen/legen, sitzen/setzen, hängen, stecken)",
+      "name_bn": "অবস্থান ও দিকনির্দেশক ক্রিয়ার জোড়া (stehen/stellen, liegen/legen, sitzen/setzen, hängen)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2–B1",
+      "key_structures": [
+        "Position (Dativ, unregelmäßig): stehen (gestanden), liegen (gelegen), sitzen (gesessen), hängen (gehangen)",
+        "Richtung (Akkusativ, regelmäßig): stellen (gestellt), legen (gelegt), setzen (gesetzt), hängen (gehängt)"
+      ],
+      "situations_bn": "বাসা বদলানো, গুদাম/ওয়ার্কশপ/হাসপাতালে জিনিসপত্র কোথায় আছে ও কোথায় রাখতে হবে তা বলতে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A2 M02"],
+      "recommended_target_module": "A2 M02",
+      "gap_notes_bn": "A2 M02 টিপে সংক্ষেপে আছে, কিন্তু sitzen/setzen, stecken এবং নিয়মিত বনাম অনিয়মিত Perfekt পার্থক্য টেবিল যোগ করতে হবে।"
+    },
+    {
+      "id": "GA2-06",
+      "goethe_level": "A2",
+      "domain": "Kasus",
+      "name_de": "Verben mit Dativobjekt (erweitert) & Verben mit Dativ + Akkusativ",
+      "name_bn": "Dativ ক্রিয়া ও দ্বিকর্মক ক্রিয়া (Dativ + Akkusativ)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Dativverben: antworten, danken, helfen, gratulieren, gefallen, gehören, passen, fehlen, glauben, raten, zuhören",
+        "Dativ + Akkusativ: geben, schenken, zeigen, schicken, leihen, erklären, empfehlen, wünschen"
+      ],
+      "situations_bn": "ইমেইল পাঠানো, উপহার দেওয়া, সহকর্মীকে ব্যাখ্যা করা ও কাস্টমার সার্ভিসে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M09", "A2 M11"],
+      "recommended_target_module": "A2 M09",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-07",
+      "goethe_level": "A2",
+      "domain": "Syntax & Topologie",
+      "name_de": "Objektreihenfolge im Mittelfeld: Dativ vor Akkusativ & Pronomenregel",
+      "name_bn": "বাক্যে দুটি কর্মের ক্রম: Dativ আগে Akkusativ পরে, ও সর্বনামের ব্যতিক্রম",
+      "official_source": "Goethe-Zertifikat A2–B1 / Profile Deutsch A2",
+      "key_structures": [
+        "2 Nomen (Dativ vor Akkusativ): Ich gebe dem Chef den Bericht.",
+        "Pronomen vor Nomen: Ich gebe ihm den Bericht. / Ich gebe ihn dem Chef.",
+        "2 Pronomen (Akkusativ vor Dativ!): Ich gebe ihn ihm. / Ich schicke es dir."
+      ],
+      "situations_bn": "অফিসে ডকুমেন্ট পাঠানো, কাউকে কিছু দেওয়া বা ব্যাখ্যা করা—Goethe Schreiben ও Sprechen-এর অন্যতম সাধারণ ভুলের জায়গা।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A2 M09",
+      "gap_notes_bn": "A2 M09 (Dativ ক্রিয়া)-এর সাথে পরিষ্কার ৩-সারির টেবিল ও কুইজসহ যোগ করতে হবে।"
+    },
+    {
+      "id": "GA2-08",
+      "goethe_level": "A2",
+      "domain": "Konnektoren",
+      "name_de": "Kausale Nebensätze mit weil (Verbletztstellung & Verb-Komma-Verb)",
+      "name_bn": "weil দিয়ে কারণবাচক অধীন বাক্য (ক্রিয়া শেষে)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Ich lerne Deutsch, weil ich eine Ausbildung machen möchte.",
+        "Weil ich krank bin, bleibe ich zu Hause. (Verb–Komma–Verb)"
+      ],
+      "situations_bn": "যে কোনো কারণ ব্যাখ্যা, ইন্টারভিউ (Warum möchten Sie diese Ausbildung machen?) ও ছুটি নেওয়ায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M01"],
+      "recommended_target_module": "A2 M01",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-09",
+      "goethe_level": "A2",
+      "domain": "Konnektoren",
+      "name_de": "Objekt-/Inhaltssätze mit dass",
+      "name_bn": "dass দিয়ে অধীন বাক্য",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Ich weiß / glaube / hoffe / finde, dass die Ausbildung sehr interessant ist."
+      ],
+      "situations_bn": "মতামত দেওয়া, অন্যের কথা জানানো ও ইমেইলে তথ্য নিশ্চিত করায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M03"],
+      "recommended_target_module": "A2 M03",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-10",
+      "goethe_level": "A2",
+      "domain": "Konnektoren",
+      "name_de": "Konditionale & temporale Nebensätze mit wenn",
+      "name_bn": "wenn দিয়ে শর্তবাচক ও সময়বাচক অধীন বাক্য",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Wenn der Zug Verspätung hat, verpassen wir den Anschluss.",
+        "Separable Verben bleiben zusammen: wenn der Zug abfährt"
+      ],
+      "situations_bn": "শর্ত বলা, পরিকল্পনা, ভ্রমণ ও কর্মক্ষেত্রে জরুরি পরিস্থিতিতে করণীয় বলায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M06"],
+      "recommended_target_module": "A2 M06",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-11",
+      "goethe_level": "A2",
+      "domain": "Konnektoren",
+      "name_de": "Temporale Nebensätze: als (einmalig Vergangenheit) vs. wenn",
+      "name_bn": "অতীতে একবার ঘটা (als) বনাম বারবার বা বর্তমান/ভবিষ্যৎ (wenn)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Als ich zehn war, bekam ich mein erstes Fahrrad. (einmalig Vergangenheit)",
+        "Immer wenn ich Zeit habe, lerne ich Deutsch. (wiederholt / Gegenwart)"
+      ],
+      "situations_bn": "শৈশব, স্কুলজীবন, প্রথম চাকরি ও ব্যক্তিগত অভিজ্ঞতা বর্ণনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M11"],
+      "recommended_target_module": "A2 M11",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-12",
+      "goethe_level": "A2",
+      "domain": "Konnektoren",
+      "name_de": "Indirekte Fragen mit ob (Ja/Nein) und W-Wörtern",
+      "name_bn": "পরোক্ষ প্রশ্ন (ob এবং W-প্রশ্নশব্দ দিয়ে)",
+      "official_source": "Goethe-Zertifikat A2–B1 / Profile Deutsch A2",
+      "key_structures": [
+        "Können Sie mir sagen, wann der Zug abfährt?",
+        "Ich möchte wissen, ob die Stelle noch frei ist. (nie wenn!)"
+      ],
+      "situations_bn": "ভদ্রভাবে তথ্য জানতে চাওয়া, ফোন কল, অফিস ও ইন্টারভিউয়ের সবচেয়ে গুরুত্বপূর্ণ কাঠামো।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M09", "A2 M11"],
+      "recommended_target_module": "A2 M09",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-13",
+      "goethe_level": "A2",
+      "domain": "Konnektoren",
+      "name_de": "Konjunktionaladverb deshalb / deswegen (Position 1) vs. denn vs. weil",
+      "name_bn": "কারণ ও ফলাফলের সংযোজক: deshalb/deswegen (Position 1) বনাম denn বনাম weil",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Ich bin krank, deshalb bleibe ich zu Hause. (Verb direkt nach deshalb!)",
+        "Vergleich: weil (Verb Ende) · denn (Pos. 0) · deshalb (Pos. 1 → Verb + Subjekt)"
+      ],
+      "situations_bn": "ইমেইলে যুক্তি দেওয়া, সিদ্ধান্তের কারণ জানানো ও মতামত লেখায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M07"],
+      "recommended_target_module": "B1 M07",
+      "gap_notes_bn": "B1 M07-এ সুন্দরভাবে কভার আছে (A1–B1-এর ভেতরেই)।"
+    },
+    {
+      "id": "GA2-14",
+      "goethe_level": "A2",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Komparativ und Superlativ (prädikativ & adverbial + unregelmäßige Formen)",
+      "name_bn": "বিশেষণের তুলনামূলক (Komparativ) ও সর্বোচ্চ মাত্রা (Superlativ)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "günstiger als · (genau)so bequem wie · am günstigsten",
+        "Unregelmäßig: gut/besser/am besten, viel/mehr/am meisten, gern/lieber/am liebsten, hoch/höher, nah/näher",
+        "Verstärkung: immer besser (ক্রমশ আরও ভালো)"
+      ],
+      "situations_bn": "কেনাকাটা, বাসা/চাকরির অফার তুলনা ও প্রেজেন্টেশনে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M05"],
+      "recommended_target_module": "A2 M05",
+      "gap_notes_bn": "মূল রূপ A2 M05-এ কভার আছে (attributive তুলনা GB1-32-তে আলাদাভাবে ট্র্যাক করা হয়েছে)।"
+    },
+    {
+      "id": "GA2-15",
+      "goethe_level": "A2",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Adjektivdeklination nach bestimmtem Artikel (der/die/das)",
+      "name_bn": "নির্দিষ্ট আর্টিকেলের (der/die/das) পরে বিশেষণের বিভক্তি",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Nur 5 Stellen -e (Nom. m/f/n + Akk. f/n), sonst überall -en (inkl. Dativ & Plural)"
+      ],
+      "situations_bn": "বস্তু, খাবার, পোশাক, ফ্ল্যাট ও কাজের পরিবেশ বর্ণনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M07"],
+      "recommended_target_module": "A2 M07",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-16",
+      "goethe_level": "A2",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Adjektivdeklination nach unbestimmtem Artikel (ein/kein/mein)",
+      "name_bn": "অনির্দিষ্ট আর্টিকেলের (ein/kein/mein) পরে বিশেষণের বিভক্তি",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "ein leckerer Kuchen (m Nom.), eine scharfe Suppe (f), ein frisches Brot (n Nom./Akk.), einen frischen Salat (m Akk.), mit einem netten Gast (Dat.)"
+      ],
+      "situations_bn": "রেস্তোরাঁ, কেনাকাটা, বাসা খোঁজা ও আবেদনপত্রে বর্ণনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M07"],
+      "recommended_target_module": "A2 M07",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-17",
+      "goethe_level": "A2",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Adjektivdeklination ohne Artikel (Nullartikel / starke Deklination)",
+      "name_bn": "আর্টিকেল ছাড়া বিশেষণের বিভক্তি (Nullartikel / starke Deklination)",
+      "official_source": "Goethe-Zertifikat A2–B1 / Profile Deutsch A2–B1",
+      "key_structures": [
+        "Nom.: guter Kaffee, frische Milch, kaltes Wasser, gute Freunde",
+        "Akk.: guten Kaffee, frische Milch, kaltes Wasser, gute Freunde",
+        "Dat.: mit gutem Kaffee, mit frischer Milch, mit kaltem Wasser, mit guten Freunden"
+      ],
+      "situations_bn": "খাবার-পানীয়, আবহাওয়া (bei schönem Wetter), কাজের অভিজ্ঞতা (mit großer Motivation, nach langer Erfahrung) ও চিঠির সম্ভাষণে (Liebe Freunde, Sehr geehrter Herr…) অত্যন্ত জরুরি!",
+      "ausbildung_priority": "kritisch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A2 M07",
+      "gap_notes_bn": "Claude-এর ধরা বড় ফাঁক! A2 M07-এ পূর্ণ Nullartikel টেবিল ও কুইজ যুক্ত করতে হবে (মূল নিয়ম ১-এ আজ সতর্কতা যোগ করা হয়েছে)।"
+    },
+    {
+      "id": "GA2-18",
+      "goethe_level": "A2",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Besonderheiten der Adjektivdeklination (hoch, teuer, dunkel, Farben & Städtenamen)",
+      "name_bn": "বিশেষণ বিভক্তির ব্যতিক্রম (hoch → hoher, teuer → teurer, dunkel → dunkler, rosa/lila/Berliner)",
+      "official_source": "Goethe-Zertifikat A2–B1 / Profile Deutsch A2–B1",
+      "key_structures": [
+        "hoch → ein hoher Berg (c fällt weg) · teuer → ein teures Auto · dunkel → ein dunkler Raum",
+        "Indeklinabel: rosa, lila, prima, super, extra, Städtenamen auf -er (die Berliner U-Bahn)"
+      ],
+      "situations_bn": "বর্ণনা, পোশাক, বাসা ও শহরের জায়গার নাম বলার সময় সঠিক বানান ও উচ্চারণে।",
+      "ausbildung_priority": "mittel",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A2 M07",
+      "gap_notes_bn": "A2 M07-এ ছোট ব্যতিক্রম বক্স ও ১টি কুইজ প্রশ্ন হিসেবে যুক্ত করতে হবে।"
+    },
+    {
+      "id": "GA2-19",
+      "goethe_level": "A2",
+      "domain": "Verben & Tempora",
+      "name_de": "Finalsätze mit um … zu + Infinitiv & einfacher Infinitiv mit zu",
+      "name_bn": "উদ্দেশ্যবাচক um … zu এবং সরল zu + Infinitiv",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Ich lerne Deutsch, um eine Ausbildung zu machen. (gleiches Subjekt)",
+        "Es ist wichtig, pünktlich anzufangen. (trennbar: an-zu-fangen) · Kein zu bei Modalverben, gehen, fahren, bleiben, lernen"
+      ],
+      "situations_bn": "লক্ষ্য-উদ্দেশ্য বলা, আবেদনপত্র, ইন্টারভিউ ও পরামর্শ দেওয়া।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M08", "B1 M02", "B1 M08"],
+      "recommended_target_module": "A2 M08",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-20",
+      "goethe_level": "A2",
+      "domain": "Modus",
+      "name_de": "Konjunktiv II (Basis A2): höfliche Bitten, Wünsche & Ratschläge",
+      "name_bn": "ভদ্র অনুরোধ, ইচ্ছা ও পরামর্শে Konjunktiv II (könnte, sollte, hätte, wäre, würde)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Könnten Sie mir helfen? · Ich hätte gern einen Termin. · Wäre 15 Uhr gut? · Du solltest mehr schlafen. · Ich würde gern in München leben."
+      ],
+      "situations_bn": "অফিস, রেস্তোরাঁ, ডাক্তার, সহকর্মীকে ভদ্র অনুরোধ ও Goethe Sprechen যৌথ পরিকল্পনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M12", "B1 M02"],
+      "recommended_target_module": "A2 M12",
+      "gap_notes_bn": "ভদ্র অনুরোধ ও ইচ্ছা সম্পূর্ণ কভার আছে (অবাস্তব শর্তবাক্য `Wenn ich Zeit hätte, würde ich…` GB1-14-এ আলাদাভাবে ট্র্যাক করা হয়েছে)।"
+    },
+    {
+      "id": "GA2-21",
+      "goethe_level": "A2",
+      "domain": "Verben & Tempora",
+      "name_de": "Futur I (werden + Infinitiv) & Vollverb werden",
+      "name_bn": "ভবিষ্যৎ কাল (Futur I: werden + Infinitiv) ও মূল ক্রিয়া werden",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Nächstes Jahr werde ich die B1-Prüfung machen.",
+        "Vollverb werden: Ich werde Elektriker / Pflegefachkraft. / Es wird kalt."
+      ],
+      "situations_bn": "ভবিষ্যৎ পরিকল্পনা, লক্ষ্য, প্রতিশ্রুতি ও পেশা হওয়ার কথা বলায়।",
+      "ausbildung_priority": "hoch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M12", "B1 M08"],
+      "recommended_target_module": "A2 M12",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-22",
+      "goethe_level": "A2",
+      "domain": "Passiv",
+      "name_de": "Passiv Präsens (Grundform: werden + Partizip II)",
+      "name_bn": "বর্তমান কর্মবাচ্য (Passiv Präsens — প্রাথমিক রূপ)",
+      "official_source": "Goethe-Zertifikat A2–B1 / Profile Deutsch A2–B1",
+      "key_structures": [
+        "Das Formular wird geprüft. · Der Brief wird von der Bank geschickt."
+      ],
+      "situations_bn": "সরকারি অফিস, ব্যাংক, ওয়ার্কশপ ও হাসপাতালের প্রক্রিয়া বোঝায়।",
+      "ausbildung_priority": "hoch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M10", "B1 M03"],
+      "recommended_target_module": "A2 M10",
+      "gap_notes_bn": "A2 M10 ও B1 M03-এ ভালোভাবে কভার আছে।"
+    },
+    {
+      "id": "GA2-23",
+      "goethe_level": "A2",
+      "domain": "Konnektoren",
+      "name_de": "Relativsätze im Nominativ und Akkusativ (Basis)",
+      "name_bn": "সম্বন্ধবাচক বাক্য — Nominativ ও Akkusativ (মৌলিক স্তর)",
+      "official_source": "Goethe-Zertifikat A2–B1 / Profile Deutsch A2–B1",
+      "key_structures": [
+        "Das ist der Brief, den ich heute bekommen habe. · Die Frau, die hier arbeitet, ist nett."
+      ],
+      "situations_bn": "মানুষ, বস্তু ও নথিপত্র স্পষ্টভাবে চিহ্নিত করায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M10", "B1 M04"],
+      "recommended_target_module": "A2 M10",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GA2-24",
+      "goethe_level": "A2",
+      "domain": "Verben & Tempora",
+      "name_de": "Verben mit festen Präpositionen (A2-Kernliste) & erste da-/wo-Formen",
+      "name_bn": "নির্দিষ্ট প্রিপজিশনযুক্ত ক্রিয়া (প্রাথমিক A2 তালিকা)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "warten auf + Akk., sich freuen auf/über + Akk., denken an + Akk., sprechen mit + Dat. über + Akk., sich interessieren für + Akk., träumen von + Dat."
+      ],
+      "situations_bn": "ইমেইল লেখা (Ich freue mich auf Ihre Antwort!), ইন্টারভিউ (Ich interessiere mich für diese Ausbildung) ও কথোপকথনে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M01"],
+      "recommended_target_module": "A2 M12",
+      "gap_notes_bn": "বর্তমানে প্রথম শেখানো হয় B2 M01-এ! A2 M12-এ প্রাথমিক তালিকা ও B1 M06-এ পূর্ণ da-/wo- সিস্টেম আনতে হবে।"
+    },
+    {
+      "id": "GA2-25",
+      "goethe_level": "A2",
+      "domain": "Pronomen",
+      "name_de": "Indefinitpronomen als Stellvertreter (einer/keiner/welche, jemand, niemand)",
+      "name_bn": "বিশেষ্যের পরিবর্তে অনির্দিষ্ট সর্বনাম (einer, keiner, welche, jemand, niemand)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Hast du einen Kuli? — Ja, ich habe einen. / Nein, ich habe keinen.",
+        "Hast du Äpfel? — Ja, ich habe welche. / Nein, ich habe keine.",
+        "Ist jemand da? — Nein, niemand."
+      ],
+      "situations_bn": "স্বাভাবিক দৈনন্দিন কথোপকথন, দোকান, অফিস ও Hören পরীক্ষায় শব্দ পুনরাবৃত্তি এড়াতে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A2 M05",
+      "gap_notes_bn": "A2 M05 (কেনাকাটা)-এ টেবিল ও কুইজসহ যোগ করতে হবে।"
+    },
+    {
+      "id": "GA2-26",
+      "goethe_level": "A2",
+      "domain": "Pronomen",
+      "name_de": "Demonstrativpronomen & Frageartikel erweitert (was für ein, jener, betontes der/die/das)",
+      "name_bn": "প্রশ্নবাচক was für ein ও জোরালো নির্দেশক সর্বনাম",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Was für eine Wohnung suchen Sie? — Eine große mit Balkon. (Art/Qualität vs. welcher = Auswahl)",
+        "Kennst du den Mann? — Ja, den kenne ich! · jener / jene / jenes"
+      ],
+      "situations_bn": "বাসা খোঁজা, কেনাকাটা ও কোনো কিছুর ধরন/মান জিজ্ঞাসা করায়।",
+      "ausbildung_priority": "mittel",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A1 M13"],
+      "recommended_target_module": "A2 M05",
+      "gap_notes_bn": "dieser/welcher A1 M13-এ আছে; was für ein (বনাম welcher) ও betontes der/die/das A2 M05-এ যোগ করতে হবে।"
+    },
+    {
+      "id": "GA2-27",
+      "goethe_level": "A2",
+      "domain": "Präpositionen",
+      "name_de": "Erweiterte lokale & temporale Präpositionen (gegenüber, entlang, bis zu, in + Zukunft)",
+      "name_bn": "বিস্তৃত স্থান ও সময়বাচক প্রিপজিশন",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Lokal: gegenüber (+ Dat.), die Straße entlang (+ Akk. nachgestellt), bis zum Bahnhof, durch den Tunnel",
+        "Temporal: in zwei Wochen (Zukunft), vor einem Monat (Vergangenheit), ab nächster Woche, für drei Tage"
+      ],
+      "situations_bn": "পথনির্দেশ, ট্রেন ভ্রমণ, চুক্তির মেয়াদ ও কাজের সময়সূচিতে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A2 M02", "A2 M06"],
+      "recommended_target_module": "A2 M06",
+      "gap_notes_bn": "Wechselpräpositionen আছে, কিন্তু in (ভবিষ্যৎ), vor (অতীত), gegenüber ও entlang A2 M06-এ সংক্ষেপে টেবিল আকারে যোগ করা দরকার।"
+    },
+    {
+      "id": "GA2-28",
+      "goethe_level": "A2",
+      "domain": "Syntax & Topologie",
+      "name_de": "Mittelfeld-Grundregel TEKAMOLO & erweiterte Negation (nicht mehr, noch nicht, nie, nirgends)",
+      "name_bn": "বাক্যের মধ্যভাগে TEKAMOLO ক্রম এবং বিস্তৃত না-বোধক শব্দ",
+      "official_source": "Goethe-Zertifikat A2–B1 / Profile Deutsch A2",
+      "key_structures": [
+        "TE-KA-MO-LO: Ich fahre morgen (TE) wegen der Arbeit (KA) mit dem Zug (MO) nach Hamburg (LO).",
+        "nicht mehr (আর না), noch nicht (এখনো না), nie/niemals (কখনো না), nirgends/nirgendwo (কোথাও না)"
+      ],
+      "situations_bn": "স্বাভাবিক জার্মান বাক্য সাজানো ও Schreiben-এ বাক্যের শুদ্ধ ক্রম বজায় রাখতে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A2 M06",
+      "gap_notes_bn": "A2 M06 (ভ্রমণ)-এ TEKAMOLO + erweitere Negation যুক্ত করলে উদাহরণগুলো খুব বাস্তব হবে।"
+    },
+    {
+      "id": "GA2-29",
+      "goethe_level": "A2",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Lokale Richtungs- und Ortsadverbien (hin/her, hinein/heraus, oben/unten, drinnen/draußen)",
+      "name_bn": "স্থান ও দিকনির্দেশক ক্রিয়াবিশেষণ (hin/her, oben/unten, drinnen/draußen)",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "hin (vom Sprecher weg) vs. her (zum Sprecher hin): Komm herein! / Geh hinaus!",
+        "oben, unten, vorn, hinten, drinnen, draußen, rechts, links, geradeaus, dorthin, daher"
+      ],
+      "situations_bn": "ভবনের ভেতর ও কর্মক্ষেত্রে নির্দেশনা বোঝা (Hören ও Alltag)।",
+      "ausbildung_priority": "mittel",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A2 M02",
+      "gap_notes_bn": "A2 M02 (বাসস্থান)-এ সংক্ষিপ্ত নোট হিসেবে যোগ করা যায়।"
+    },
+    {
+      "id": "GA2-30",
+      "goethe_level": "A2",
+      "domain": "Wortbildung & Rechtschreibung",
+      "name_de": "Wortbildung A2: Verbpräfixe (trennbar, untrennbar & dual: durch-, über-, um-, unter-) & -ung/-heit/-keit",
+      "name_bn": "শব্দগঠন A2: ক্রিয়ার উপসর্গ (বিচ্ছিন্ন, অবিচ্ছিন্ন ও দ্বৈত) এবং বিশেষ্য প্রত্যয়",
+      "official_source": "Goethe-Zertifikat A2 / Profile Deutsch A2",
+      "key_structures": [
+        "Untrennbar (kein ge-): be-, emp-, ent-, er-, ge-, miss-, ver-, zer-",
+        "Dual (Betonung entscheidet): übersetzen (trennbar: Fähre) vs. übersetzen (untrennbar: Sprache); umsteigen vs. umarmen",
+        "Nomen-Suffixe (immer die!): -ung (Ausbildung), -heit (Gesundheit), -keit (Möglichkeit)"
+      ],
+      "situations_bn": "নতুন শব্দের আর্টিকেল অনুমান (৯৯% নির্ভুলতা!) ও পার্টিসিপল গঠনে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A1 M12", "B2 M11"],
+      "recommended_target_module": "A2 M08",
+      "gap_notes_bn": "A2 M08 (পড়াশোনা ও Ausbildung)-এ -ung/-heit/-keit ও উপসর্গ গাইড যোগ করলে শিক্ষার্থীরা হাজারো শব্দের আর্টিকেল নিজেই বুঝতে পারবে।"
+    },
+    {
+      "id": "GB1-01",
+      "goethe_level": "B1",
+      "domain": "Verben & Tempora",
+      "name_de": "Präteritum regelmäßiger, unregelmäßiger und gemischter Verben (Erzählvergangenheit)",
+      "name_bn": "বর্ণনামূলক অতীত কাল (Präteritum — নিয়মিত, অনিয়মিত ও মিশ্র ক্রিয়া)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Regelmäßig (-te): machte, arbeitete · Unregelmäßig (Vokalwechsel): ging, kam, sah, sprach, blieb",
+        "Gemischt: brachte, dachte, wusste, kannte, nannte"
+      ],
+      "situations_bn": "সংবাদপত্র, ব্লগ, গল্প (Lesen) এবং জীবনবৃত্তান্ত/রিপোর্ট লেখায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M01"],
+      "recommended_target_module": "B1 M01",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-02",
+      "goethe_level": "B1",
+      "domain": "Verben & Tempora",
+      "name_de": "Plusquamperfekt (hatte / war + Partizip II) & Vorzeitigkeit mit nachdem",
+      "name_bn": "পুরাঘটিত অতীত (Plusquamperfekt) এবং nachdem দিয়ে পূর্ববর্তিতা",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Nachdem ich die Schule beendet hatte (1. Aktion), begann ich eine Ausbildung (2. Aktion).",
+        "Nachdem er angekommen war, rief er an."
+      ],
+      "situations_bn": "জীবনের ধারাবাহিক ঘটনা বর্ণনা, রিপোর্ট লেখা ও B1 Lesen-এ ঘটনার সময়ক্রম বুঝতে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M01", "B1 M11"],
+      "recommended_target_module": "B1 M11",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-03",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Temporale Nebensätze vollständig: bevor/ehe, nachdem, während (Gleichzeitigkeit), bis, seit/seitdem, sobald, solange",
+      "name_bn": "সময়বাচক অধীন বাক্য (সম্পূর্ণ B1 তালিকা: bevor, nachdem, während, bis, seit/seitdem, sobald, solange)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "bis (Endpunkt): Warte hier, bis ich zurückkomme.",
+        "seit / seitdem (Beginn in Vergangenheit, dauert an): Seitdem ich in Deutschland wohne, spreche ich täglich Deutsch.",
+        "während (Gleichzeitigkeit): Während ich koche, höre ich Nachrichten.",
+        "sobald (sofort danach): Sobald ich Zeit habe, rufe ich dich an. · solange (Zeitdauer): Solange es regnet, bleiben wir drinnen."
+      ],
+      "situations_bn": "দৈনন্দিন পরিকল্পনা, কাজের সময়সীমা, প্রবাস জীবনের অভিজ্ঞতা ও B1 Schreiben/Sprechen-এ।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["B1 M01", "B1 M11"],
+      "recommended_target_module": "B1 M01",
+      "gap_notes_bn": "Claude ও আমার অডিটে ধরা বড় ফাঁক! বর্তমানে কেবল nachdem ও bevor আছে; bis, seit/seitdem, সময়বাচক während, sobald ও solange B1 M01-এ পূর্ণ টেবিল ও কুইজসহ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-04",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Kausale Nebensätze & Konnektoren: weil, da, denn, deshalb/deswegen/daher, wegen",
+      "name_bn": "কারণবাচক বাক্য: weil, da (Vorfeld), denn, deshalb ও wegen",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "da (oft am Satzanfang, bekannter Grund): Da ich heute krank bin, kann ich leider nicht kommen.",
+        "weil · denn · deshalb/deswegen/daher · wegen + Genitiv"
+      ],
+      "situations_bn": "আনুষ্ঠানিক ইমেইল (B1 Schreiben Teil 3: ছুটি/বাতিল), যুক্তি ও ব্যাখ্যায় `da` অত্যন্ত প্রচলিত।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A2 M01", "B1 M05", "B1 M07"],
+      "recommended_target_module": "B1 M05",
+      "gap_notes_bn": "weil, denn, deshalb, wegen আছে—কিন্তু কারণবাচক অধীন বাক্য `da` (Da ich krank bin, …) কোথাও শেখানো হয়নি! B1 M05-এ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-05",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Konzessive Strukturen: obwohl (Nebensatz), trotzdem (Position 1), trotz + Genitiv",
+      "name_bn": "বিপরীত কারণ বা ছাড় প্রকাশ (obwohl, trotzdem, trotz + Genitiv)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Obwohl es regnet, geht er spazieren. = Es regnet, trotzdem geht er spazieren. = Trotz des Regens geht er spazieren."
+      ],
+      "situations_bn": "মতামত লেখা (Schreiben Teil 2), চ্যালেঞ্জ জয় করার গল্প ও বিতর্কে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M05", "B1 M07"],
+      "recommended_target_module": "B1 M05",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-06",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Finale Sätze: damit (verschiedene Subjekte) vs. um … zu (gleiches Subjekt)",
+      "name_bn": "উদ্দেশ্যবাচক বাক্য: damit বনাম um … zu",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Ich lerne Deutsch, um die Prüfung zu bestehen. (gleiches Subjekt)",
+        "Der Lehrer erklärt langsam, damit alle Schüler es verstehen. (verschiedene Subjekte)"
+      ],
+      "situations_bn": "কাজের উদ্দেশ্য, সহায়তা ও পরিবেশ/ক্যারিয়ার পরিকল্পনা ব্যাখ্যায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M08", "B1 M08"],
+      "recommended_target_module": "B1 M08",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-07",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Konsekutive Nebensätze: sodass / so …, dass (Folge)",
+      "name_bn": "ফলাফলবাচক অধীন বাক্য (sodass / so …, dass)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Es hat stark geregnet, sodass die Straßen nass waren.",
+        "Der Kurs war so intensiv, dass ich schnell B1 bestanden habe."
+      ],
+      "situations_bn": "ঘটনার ফলাফল ব্যাখ্যা, অভিযোগের ইমেইল, ফোরাম পোস্ট (Schreiben Teil 1 ও 2) ও B1 Lesen-এ।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M07",
+      "gap_notes_bn": "Claude-এর ধরা বড় ফাঁক! B1 M07-এ sodass এবং so…, dass-এর ব্যাখ্যা, টেবিল ও কুইজ যুক্ত করতে হবে।"
+    },
+    {
+      "id": "GB1-08",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Modale Infinitiv- & Nebensätze: ohne … zu / ohne dass & (an)statt … zu / (an)statt dass",
+      "name_bn": "বিকল্প ও ব্যতিরেকমূলক বাক্য: ohne … zu / ohne dass এবং (an)statt … zu / (an)statt dass",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Gleiches Subjekt: Er ging weg, ohne ein Wort zu sagen. · Anstatt fernzusehen, lerne ich Deutsch.",
+        "Verschiedene Subjekte: Er ging weg, ohne dass ich es bemerkte. · Statt dass wir Auto fahren, nehmen wir den Zug."
+      ],
+      "situations_bn": "B1 Schreiben ও Sprechen-এ উচ্চ মানের বাক্য তৈরি (পরীক্ষায় ভালো স্কোরের অন্যতম চাবিকাঠি)।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M08",
+      "gap_notes_bn": "Claude-এর ধরা বড় ফাঁক! B1 M08-এ um…zu/damit-এর সাথে vollständige Infinitivgruppen হিসেবে যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-09",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Modale Instrumentalsätze: indem / dadurch, dass (Mittel / Methode)",
+      "name_bn": "পদ্ধতি বা উপায় প্রকাশক বাক্য (indem / dadurch, dass)",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Man lernt eine Sprache schnell, indem man jeden Tag laut spricht.",
+        "Er spart Geld, indem er selbst kocht."
+      ],
+      "situations_bn": "সমাধান প্রস্তাব করা, পরিবেশ/স্বাস্থ্য/পড়াশোনার পরামর্শ ও B1 Sprechen Teil 2 প্রেজেন্টেশনে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M08"],
+      "recommended_target_module": "B1 M07",
+      "gap_notes_bn": "বর্তমানে শুধু B2 M08-এ আছে; B1 M07 বা M08-এ নিয়ে আসতে হবে।"
+    },
+    {
+      "id": "GB1-10",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Konditionale Konnektoren erweitert: wenn, falls & sonst (andernfalls)",
+      "name_bn": "শর্তবাচক সংযোজক: wenn, falls এবং sonst (“নতুবা”)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Falls Sie noch Fragen haben, stehe ich Ihnen gern zur Verfügung.",
+        "Wir müssen uns beeilen, sonst verpassen wir den Zug. (Position 1 → Verb + Subjekt)"
+      ],
+      "situations_bn": "আনুষ্ঠানিক ইমেইল সমাপ্তি (Falls Sie Fragen haben…), কর্মক্ষেত্রের সতর্কতা ও পরিকল্পনায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A2 M06", "B2 M08"],
+      "recommended_target_module": "B1 M10",
+      "gap_notes_bn": "wenn আছে A2 M06-এ, falls আছে শুধু B2 M08-এ, আর sonst কোথাও নেই! falls ও sonst B1 M10 (আনুষ্ঠানিক চিঠি ও অধিকার)-এ যুক্ত করা অত্যন্ত প্রাসঙ্গিক।"
+    },
+    {
+      "id": "GB1-11",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Adversative Konnektoren (Gegensatz): während, aber, sondern, dagegen, jedoch, allerdings",
+      "name_bn": "বৈপরীত্যমূলক সংযোজক (während, dagegen, jedoch, allerdings)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Während es im Norden regnet, scheint im Süden die Sonne.",
+        "Die App ist praktisch; allerdings / jedoch kostet sie viel Geld."
+      ],
+      "situations_bn": "সুবিধা-অসুবিধা (Vor- und Nachteile) আলোচনা — Goethe B1 Schreiben Teil 2 ও Sprechen Teil 2-এর প্রাণ।",
+      "ausbildung_priority": "hoch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["B1 M07", "B2 M06", "B2 M09"],
+      "recommended_target_module": "B1 M07",
+      "gap_notes_bn": "allerdings আছে B1 M07-এ; বৈপরীত্যমূলক während ও dagegen/jedoch B2 থেকে B1 M07-এ যুক্ত করতে হবে।"
+    },
+    {
+      "id": "GB1-12",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Zweiteilige Konnektoren (Doppelkonjunktionen)",
+      "name_bn": "জোড়া সংযোজক (sowohl…als auch, nicht nur…sondern auch, weder…noch, entweder…oder, zwar…aber, einerseits…andererseits)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "sowohl … als auch · nicht nur … sondern auch · weder … noch (ohne nicht!) · entweder … oder · zwar … aber · einerseits … andererseits"
+      ],
+      "situations_bn": "B1 মতামত লেখা, প্রেজেন্টেশন ও বিতর্কে যুক্তি সুসংগঠিত করতে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M07", "B1 M09"],
+      "recommended_target_module": "B1 M09",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-13",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Proportionalsätze: je + Komparativ …, desto / umso + Komparativ …",
+      "name_bn": "আনুপাতিক বাক্য (je … desto / umso … — যত …, তত …)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Je mehr ich übe, desto sicherer spreche ich. (je-Satz: Verb Ende · desto-Satz: Komparativ + Verb!)"
+      ],
+      "situations_bn": "তুলনামূলক যুক্তি, অর্থনীতি/কেনাকাটা ও পরীক্ষার প্রস্তুতিতে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M06"],
+      "recommended_target_module": "B1 M06",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-14",
+      "goethe_level": "B1",
+      "domain": "Modus",
+      "name_de": "Konjunktiv II (Gegenwart vollständig): Irreale Bedingungssätze (Wenn ich Zeit hätte, würde ich …) & irreale Wünsche",
+      "name_bn": "অবাস্তব বর্তমান শর্তবাক্য (Wenn ich Zeit hätte, würde ich …) ও অবাস্তব ইচ্ছা",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Wenn ich mehr Zeit hätte, würde ich jeden Tag Sport machen / könnte ich dich besuchen.",
+        "Wenn das Wetter besser wäre, würden wir einen Ausflug machen.",
+        "Irrealer Wunsch: Wenn ich doch nur mehr Zeit hätte! / Hätte ich doch nur mehr Zeit!"
+      ],
+      "situations_bn": "Goethe B1 Sprechen ও Schreiben-এ কল্পনা, স্বপ্ন, পরামর্শ (An deiner Stelle würde ich…) এবং শর্তসাপেক্ষ প্রস্তাব দিতে সবচেয়ে গুরুত্বপূর্ণ কাঠামো!",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A2 M12", "B1 M02"],
+      "recommended_target_module": "B1 M02",
+      "gap_notes_bn": "Claude-এর ধরা ১ নম্বর ফাঁক! A2 M12 ও B1 M02-এ শুধু একক ভদ্র রূপ আছে; পূর্ণ `Wenn ich … hätte/wäre, würde/könnte ich …` শর্তবাক্য ও অবাস্তব ইচ্ছা B1 M02-এ টেবিল ও কুইজসহ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-15",
+      "goethe_level": "B1",
+      "domain": "Modus",
+      "name_de": "Konjunktiv II: Irreale Vergleichssätze mit als ob / als",
+      "name_bn": "অবাস্তব তুলনামূলক বাক্য (als ob / als + Konjunktiv II)",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Er tut so, als ob er alles wüsste. (Verb Ende im Konjunktiv II)",
+        "Es sieht so aus, als ob es gleich regnen würde. / als würde es gleich regnen."
+      ],
+      "situations_bn": "কারও আচরণ, অনুভূতি বা পরিস্থিতি বর্ণনা করতে কথ্য জার্মান ও B1 Lesen-এ।",
+      "ausbildung_priority": "mittel",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M07",
+      "gap_notes_bn": "Claude-এর ধরা ফাঁক! B1 M07-এ als ob + Konjunktiv II যুক্ত করতে হবে।"
+    },
+    {
+      "id": "GB1-16",
+      "goethe_level": "B1",
+      "domain": "Modus",
+      "name_de": "Konjunktiv II der Vergangenheit (hätte / wäre + Partizip II — Einführung B1+)",
+      "name_bn": "অতীতের অবাস্তব পরিস্থিতি বা আক্ষেপ (Konjunktiv II Vergangenheit — B1+ পরিচিতি)",
+      "official_source": "Profile Deutsch B1+ / Übergang B2",
+      "key_structures": [
+        "Wenn ich früher losgefahren wäre, hätte ich den Zug nicht verpasst.",
+        "Das hätte ich gern gewusst."
+      ],
+      "situations_bn": "অতীতের ভুল বা আক্ষেপ প্রকাশে এবং B1+ পাঠে বোঝার জন্য।",
+      "ausbildung_priority": "mittel",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M02"],
+      "recommended_target_module": "B1 M11",
+      "gap_notes_bn": "B2 M02-এ বিস্তারিত আছে; B1 M11-এ Plusquamperfekt-এর পাশাপাশি ২-৩ লাইনের পরিচিতি নোট দিলে B1→B2 সেতু সম্পূর্ণ হবে।"
+    },
+    {
+      "id": "GB1-17",
+      "goethe_level": "B1",
+      "domain": "Verben & Tempora",
+      "name_de": "Infinitiv mit zu (systematisch B1) vs. Verben ohne zu",
+      "name_bn": "zu + Infinitiv-এর পূর্ণ নিয়ম বনাম zu-ছাড়া ক্রিয়া",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Mit zu: vorhaben, versuchen, vergessen, hoffen, empfehlen, raten, versprechen, sich freuen, Lust/Zeit haben, es ist wichtig/schwer",
+        "Ohne zu: Modalverben, gehen, fahren, bleiben, lernen, sehen, hören, lassen, helfen"
+      ],
+      "situations_bn": "ইমেইল, পরিকল্পনা, ইন্টারভিউ ও পরামর্শ দেওয়া—B1 Schreiben-এ অপরিহার্য।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M08", "B1 M02"],
+      "recommended_target_module": "B1 M02",
+      "gap_notes_bn": "কভার আছে; শুধু sehen/hören/lassen-ও যে zu-ছাড়া বসে তা B1 M02-এ উল্লেখ করলে শতভাগ নিখুঁত হবে।"
+    },
+    {
+      "id": "GB1-18",
+      "goethe_level": "B1",
+      "domain": "Verben & Tempora",
+      "name_de": "Modalverb-Ersatz: nicht / kein / nur brauchen + zu + Infinitiv",
+      "name_bn": "বাধ্যবাধকতা না থাকা: nicht / kein / nur brauchen + zu (= nicht müssen)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Du brauchst heute nicht zu kommen. (= Du musst heute nicht kommen.)",
+        "Sie brauchen kein Geld mitzubringen. · Ich brauche nur noch zu unterschreiben."
+      ],
+      "situations_bn": "কর্মক্ষেত্র, অফিস ও দৈনন্দিন কথায় ভদ্রভাবে 'দরকার নেই' বোঝাতে জার্মানরা nicht müssen-এর বদলে এটাই বেশি বলে!",
+      "ausbildung_priority": "kritisch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M02",
+      "gap_notes_bn": "Claude-এর ধরা বড় ফাঁক! B1 M02 (Infinitiv mit zu)-এ টেবিল ও কুইজসহ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-19",
+      "goethe_level": "B1",
+      "domain": "Verben & Tempora",
+      "name_de": "Das Verb lassen (4 B1-Bedeutungen: zurücklassen, Lass uns…, Veranlassung, lässt sich…)",
+      "name_bn": "lassen ক্রিয়ার ৪টি B1 ব্যবহার (ফেলে আসা, প্রস্তাব, অন্যকে দিয়ে করানো, Passiv বিকল্প)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "1. Zurücklassen: Ich habe den Schlüssel zu Hause gelassen.",
+        "2. Aufforderung: Lass uns eine Pause machen!",
+        "3. Veranlassung: Ich lasse mir die Haare schneiden. / Ich lasse mein Auto reparieren.",
+        "4. Passivalternative: Das Problem lässt sich leicht lösen. (= kann gelöst werden)"
+      ],
+      "situations_bn": "গাড়ি/ফোন মেরামত, চুল কাটা, সহকর্মীকে প্রস্তাব দেওয়া ও অফিসের সমস্যা সমাধানে প্রচুর ব্যবহৃত হয়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M03"],
+      "recommended_target_module": "B1 M03",
+      "gap_notes_bn": "আমার অতিরিক্ত অডিটে ধরা বড় ফাঁক! B2 M03-এ শুধু ৪ নম্বর ব্যবহার (`sich lassen`) আছে; ১–৩ নম্বর মূল B1 ব্যবহার কোথাও নেই! চারটি রূপই B1 M03-এ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-20",
+      "goethe_level": "B1",
+      "domain": "Passiv",
+      "name_de": "Vorgangspassiv vollständig (Präsens, Präteritum, Perfekt, unpersönliches Passiv, von/durch)",
+      "name_bn": "ক্রিয়া-কর্মবাচ্য (Vorgangspassiv — বর্তমান, অতীত, Perfekt, অকর্তৃবাচক ও von/durch)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Präsens: Das Haus wird gebaut. · Präteritum: Das Haus wurde gebaut. · Perfekt: Das Haus ist gebaut worden.",
+        "Unpersönliches Passiv: Hier wird nicht geraucht. / Am Sonntag wird nicht gearbeitet.",
+        "Agens: von + Dativ (Person/Institution) vs. durch + Akkusativ (Mittel/Ursache)"
+      ],
+      "situations_bn": "কারখানা, হাসপাতাল, অফিসিয়াল বিজ্ঞপ্তি, চুক্তি ও সংবাদ প্রতিবেদনে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A2 M10", "B1 M03"],
+      "recommended_target_module": "B1 M03",
+      "gap_notes_bn": "Präsens, Präteritum ও von আছে; কিন্তু Perfekt Passiv (`ist … worden`), অকর্তৃবাচক Passiv (`Hier wird gearbeitet`) ও `durch` B1 M03-এ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-21",
+      "goethe_level": "B1",
+      "domain": "Passiv",
+      "name_de": "Passiv mit Modalverben (Präsens & Präteritum)",
+      "name_bn": "Modalverb-সহ কর্মবাচ্য (বর্তমান ও অতীত)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Das Formular muss bis Freitag abgegeben werden.",
+        "Der Antrag konnte gestern nicht bearbeitet werden.",
+        "Im Nebensatz: …, weil das Formular heute abgegeben werden muss."
+      ],
+      "situations_bn": "সরকারি অফিস, নিরাপত্তা বিধি, হাসপাতালের নিয়ম ও Ausbildungsvertrag বোঝায়।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M03", "B1 M10"],
+      "recommended_target_module": "B1 M10",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-22",
+      "goethe_level": "B1",
+      "domain": "Passiv",
+      "name_de": "Zustandspassiv (sein + Partizip II) vs. Vorgangspassiv",
+      "name_bn": "অবস্থা-কর্মবাচ্য (Zustandspassiv: sein + Partizip II) বনাম ক্রিয়া-কর্মবাচ্য",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Vorgang (Prozess): Das Geschäft wird um 20 Uhr geschlossen.",
+        "Zustand (Ergebnis): Das Geschäft ist geschlossen. / Der Tisch ist reserviert. / Der Termin ist vereinbart."
+      ],
+      "situations_bn": "দোকান খোলা/বন্ধ, সিট রিজার্ভ, যন্ত্রপাতি রেডি/নষ্ট, অফিসিয়াল সাইনবোর্ড ও Lesen-এ।",
+      "ausbildung_priority": "hoch",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M04"],
+      "recommended_target_module": "B1 M03",
+      "gap_notes_bn": "বর্তমানে শুধু B2 M04 টিপে আছে; B1 M03-এ Vorgangspassiv বনাম Zustandspassiv তুলনা টেবিল আনতে হবে।"
+    },
+    {
+      "id": "GB1-23",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Relativsätze in allen 4 Kasus (Nominativ, Akkusativ, Dativ & Genitiv dessen/deren)",
+      "name_bn": "চারটি কারকে সম্বন্ধবাচক বাক্য (Nom., Akk., Dat. denen, Gen. dessen/deren)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "der/die/das/die · den/die/das/die · dem/der/dem/denen · dessen (m/n) / deren (f/Pl.)"
+      ],
+      "situations_bn": "ব্যক্তি, কোম্পানি, বাসা ও নথিপত্রের বিস্তারিত বিবরণে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M10", "B1 M04"],
+      "recommended_target_module": "B1 M04",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-24",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Relativsätze mit Präpositionen",
+      "name_bn": "প্রিপজিশনসহ সম্বন্ধবাচক বাক্য (in der, mit dem, auf den, für die)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Die Firma, bei der ich arbeite, sucht Azubis.",
+        "Das Thema, über das wir diskutieren, ist wichtig."
+      ],
+      "situations_bn": "কর্মক্ষেত্র, বাসস্থান ও B1 Schreiben/Sprechen-এ উন্নত বাক্য গঠনে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M04"],
+      "recommended_target_module": "B1 M04",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-25",
+      "goethe_level": "B1",
+      "domain": "Konnektoren",
+      "name_de": "Relativsätze mit wo (Orte) und was (nach alles, etwas, nichts, Superlativ, ganzem Satz)",
+      "name_bn": "wo (স্থান) এবং was (alles/etwas/nichts/Superlativ/পুরো বাক্যের পর) দিয়ে সম্বন্ধবাচক বাক্য",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Alles, was ich brauche, ist Zeit. · Das ist das Beste, was mir passiert ist.",
+        "Er hat mir geholfen, was mich sehr gefreut hat. (Satzbezug)",
+        "Die Stadt, wo ich geboren bin, liegt am Fluss."
+      ],
+      "situations_bn": "মতামত প্রকাশ, অভিজ্ঞতা বলা ও B1 Sprechen/Schreiben-এ অত্যন্ত স্বাভাবিক জার্মান কাঠামো।",
+      "ausbildung_priority": "hoch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M04",
+      "gap_notes_bn": "Claude-এর ধরা ফাঁক! B1 M04 (Relativsätze)-এ wo ও was-এর নিয়ম ও কুইজ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-26",
+      "goethe_level": "B1",
+      "domain": "Verben & Tempora",
+      "name_de": "Verben mit festen Präpositionen (B1-Vollprogramm) & Pronominaladverbien (da(r)- / wo(r)-)",
+      "name_bn": "নির্দিষ্ট প্রিপজিশনসহ ক্রিয়া এবং da(r)- / wo(r)- যৌগ (বস্তু বনাম ব্যক্তি)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Sachen: warten auf → Worauf wartest du? — Ich warte darauf. (r vor Vokal: daran, darüber, worauf, womit, davon)",
+        "Personen: Auf wen wartest du? — Ich warte auf ihn.",
+        "Kernverben: achten auf, antworten auf, sich bedanken für, beginnen mit, sich beschweren über, bitten um, denken an, sich entschuldigen für, fragen nach, sich freuen auf/über, sich gewöhnen an, glauben an, hoffen auf, sich interessieren für, sich kümmern um, sich informieren über, teilnehmen an, träumen von, sich vorbereiten auf, warten auf"
+      ],
+      "situations_bn": "Goethe B1 Schreiben (আবেদন, অভিযোগ, ইমেইল) ও Sprechen-এ প্রতিদিন লাগে—সবচেয়ে বেশি নম্বর ওঠা/কাটার জায়গা!",
+      "ausbildung_priority": "kritisch",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M01"],
+      "recommended_target_module": "B1 M06",
+      "gap_notes_bn": "Claude-এর ধরা প্রধান ফাঁক! বর্তমানে প্রথম আসে B2 M01-এ। এটি অবশ্যই B1 M06-এ (বিস্তারিত B1 ক্রিয়া তালিকা ও da-/wo- কুইজসহ) নিয়ে আসতে হবে।"
+    },
+    {
+      "id": "GB1-27",
+      "goethe_level": "B1",
+      "domain": "Syntax & Topologie",
+      "name_de": "Korrelate im Satzgefüge (es / da(r)- + Präposition vor dass-Satz & zu-Infinitiv)",
+      "name_bn": "বাক্যের ধারক-শব্দ বা Korrelat (es, darauf, damit, daran — অধীন বাক্যের আগে)",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Ich freue mich darauf, dich bald zu sehen. / Ich freue mich darüber, dass du kommst.",
+        "Ich halte es für wichtig, täglich zu üben. · Es hängt davon ab, ob wir Zeit haben."
+      ],
+      "situations_bn": "ইমেইল, মতামত পোস্ট ও পেশাদার আলোচনায় দুটি বাক্যাংশ নিখুঁতভাবে যুক্ত করতে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M01"],
+      "recommended_target_module": "B1 M06",
+      "gap_notes_bn": "B1 M06-এ Pronominaladverbien-এর সাথেই Korrelat (`darauf, dass… / darauf, … zu`) যুক্ত করতে হবে।"
+    },
+    {
+      "id": "GB1-28",
+      "goethe_level": "B1",
+      "domain": "Kasus",
+      "name_de": "Genitiv (Kasus des Besitzes & Genitiv-Attribute)",
+      "name_bn": "সম্বন্ধ কারক (Genitiv — des/der এবং -s/-es প্রত্যয়)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "des Mannes / des Kindes (-es bei Einsilbern & -s/-ß/-z), des Lehrers (-s), der Frau, der Kinder"
+      ],
+      "situations_bn": "সংবাদ, আনুষ্ঠানিক ইমেইল, চুক্তিপত্র (die Dauer des Vertrags) ও B1 Lesen-এ।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M05"],
+      "recommended_target_module": "B1 M05",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-29",
+      "goethe_level": "B1",
+      "domain": "Präpositionen",
+      "name_de": "Präpositionen mit Genitiv (wegen, trotz, während, (an)statt, innerhalb, außerhalb)",
+      "name_bn": "Genitiv প্রিপজিশন (wegen, trotz, während, (an)statt, innerhalb, außerhalb)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "wegen des Staus · trotz der Kälte · während der Ausbildung · (an)statt eines Autos · innerhalb einer Woche · außerhalb der Öffnungszeiten"
+      ],
+      "situations_bn": "আনুষ্ঠানিক চিঠি, অফিসের সময়সূচি, চুক্তির সময়সীমা ও সংবাদ পাঠে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["B1 M05"],
+      "recommended_target_module": "B1 M05",
+      "gap_notes_bn": "wegen, trotz, während, statt আছে; innerhalb ও außerhalb (যা খোলার সময় ও অফিসে খুব আসে) B1 M05-এ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-30",
+      "goethe_level": "B1",
+      "domain": "Kasus",
+      "name_de": "n-Deklination (schwache Maskulina)",
+      "name_bn": "n-Deklination (বিশেষ পুংলিঙ্গ বিশেষ্যে -(e)n যুক্ত হওয়া)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "der Kunde/Kollege/Junge/Mensch/Student/Patient/Experte/Nachbar/Herr → Akk./Dat./Gen. -(e)n (den Kunden, dem Kollegen, des Herrn)",
+        "Ausnahme Genitiv -ns: der Name → des Namens, das Herz → des Herzens"
+      ],
+      "situations_bn": "হাসপাতাল (der Patient), কর্মক্ষেত্র (der Kollege, der Kunde), চিঠির সম্ভাষণ (Herrn Müller) ও B1 Schreiben-এ।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M05", "B1 M06", "B1 M12"],
+      "recommended_target_module": "B1 M06",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-31",
+      "goethe_level": "B1",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Adjektivdeklination vollständig (alle 3 Typen inkl. Nullartikel & Genitiv)",
+      "name_bn": "বিশেষণ বিভক্তির সম্পূর্ণ ৩টি ধারা (নির্দিষ্ট, অনির্দিষ্ট, শূন্য আর্টিকেল ও Genitiv)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Mit Artikel im Genitiv immer -en: wegen des schlechten Wetters / einer langen Reise",
+        "Ohne Artikel im Genitiv (m/n -en, f/Pl. -er): trotz schlechten Wetters / guter Ergebnisse"
+      ],
+      "situations_bn": "B1 Schreiben ও আনুষ্ঠানিক প্রকাশভঙ্গিতে নির্ভুল ব্যাকরণের জন্য।",
+      "ausbildung_priority": "hoch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["A2 M07"],
+      "recommended_target_module": "B1 M05",
+      "gap_notes_bn": "A2 M07-এ Nullartikel যোগ করার পাশাপাশি B1 M05 (Genitiv)-এ Genitiv-এ বিশেষণ বিভক্তি (`wegen des schlechten Wetters`) যুক্ত করতে হবে।"
+    },
+    {
+      "id": "GB1-32",
+      "goethe_level": "B1",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Attributiver Komparativ und Superlativ vor Nomen (dekliniert)",
+      "name_bn": "বিশেষ্যের আগে বিভক্তিসহ তুলনামূলক ও সর্বোচ্চ মাত্রা",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Wir suchen eine größere Wohnung. · Das ist das beste Angebot. · Ich nehme den schnelleren Zug."
+      ],
+      "situations_bn": "বাসা খোঁজা, কেনাকাটা, চাকরির অফার ও ভ্রমণের সিদ্ধান্তে প্রতিদিন ব্যবহৃত হয়।",
+      "ausbildung_priority": "hoch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "A2 M05",
+      "gap_notes_bn": "আমার অতিরিক্ত অডিটে ধরা ফাঁক! A2 M05 বা B1 M06-এ ছোট টেবিল ও কুইজসহ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-33",
+      "goethe_level": "B1",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Partizip I (-end) und Partizip II als Adjektiv vor Nomen",
+      "name_bn": "Partizip I (-end) ও Partizip II বিশেষণ হিসেবে (বিশেষ্যের আগে)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Partizip I (aktiv/gleichzeitig): das weinende Kind, der fahrende Zug, das kochende Wasser",
+        "Partizip II (passiv/abgeschlossen): das geöffnete Fenster, der geschlossene Laden, die unterschriebene Bewerbung"
+      ],
+      "situations_bn": "বিজ্ঞাপন, সংবাদ, পণ্যের বিবরণ, ফর্ম ও কর্মক্ষেত্রে (der ausgefüllte Antrag) প্রচুর আসে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M04"],
+      "recommended_target_module": "B1 M09",
+      "gap_notes_bn": "আমার অতিরিক্ত অডিটে ধরা ফাঁক! বর্তমানে প্রথম আসে B2 M04-এ (জটিল extended phrases সহ); সহজ B1 রূপটি B1 M09-এ আনা প্রয়োজন।"
+    },
+    {
+      "id": "GB1-34",
+      "goethe_level": "B1",
+      "domain": "Nomen & Artikel",
+      "name_de": "Substantivierte Adjektive und Partizipien",
+      "name_bn": "বিশেষ্যে রূপান্তরিত বিশেষণ ও পার্টিসিপল (etwas Neues, der/ein Bekannter, der Angestellte)",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Abstrakta (Neutrum nach etwas/nichts/alles/viel): etwas Neues, nichts Besonderes, alles Gute",
+        "Personen (wie Adjektive dekliniert!): der Bekannte / ein Bekannter · der Angestellte / ein Angestellter · die Auszubildende / der Auszubildende · der/ein Deutscher"
+      ],
+      "situations_bn": "Ausbildung-এর সবচেয়ে পরিচিত শব্দই হলো `der/die Auszubildende` ও `der/die Angestellte`! এছাড়া চিঠিতে `Alles Gute!` ও `etwas Wichtiges` নিত্যব্যবহার্য।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M09",
+      "gap_notes_bn": "B1 M09-এ `der/ein Auszubildende(r)` ও `etwas Neues`-এর স্পষ্ট নিয়ম ও কুইজ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-35",
+      "goethe_level": "B1",
+      "domain": "Pronomen",
+      "name_de": "Indefinitpronomen & Deklination (jemand/jemanden/jemandem, niemand, irgend-, man → einen/einem)",
+      "name_bn": "অনির্দিষ্ট সর্বনামের কারক রূপ (jemand, niemand, irgend- এবং man-এর Akk./Dat. রূপ)",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "jemand → Akk. jemand(en), Dat. jemand(em) · niemand → niemand(en)/niemand(em)",
+        "man → Akk. einen, Dat. einem: Das hilft einem sehr. / Das macht einen müde.",
+        "irgendjemand, irgendetwas, irgendwo, irgendwann, irgendein"
+      ],
+      "situations_bn": "স্বাভাবিক জার্মান কথোপকথন, রেডিও আলোচনা (Hören Teil 4) ও মতামত প্রকাশে।",
+      "ausbildung_priority": "mittel",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M10",
+      "gap_notes_bn": "আমার অতিরিক্ত অডিটে ধরা ফাঁক! B1 M10-এ সংক্ষিপ্ত টেবিল ও উদাহরণ যোগ করতে হবে।"
+    },
+    {
+      "id": "GB1-36",
+      "goethe_level": "B1",
+      "domain": "Pronomen",
+      "name_de": "Reziproke Pronomen (sich / einander / miteinander)",
+      "name_bn": "পারস্পরিক সর্বনাম (sich / einander / miteinander)",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Wir helfen uns gegenseitig / einander. · Sie sprechen miteinander. · Wir achten aufeinander."
+      ],
+      "situations_bn": "দলগত কাজ (Teamarbeit), প্রতিবেশী ও সামাজিক সম্পর্ক বর্ণনায়।",
+      "ausbildung_priority": "mittel",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M09",
+      "gap_notes_bn": "B1 M09 (সমাজ ও সহাবস্থান)-এ সংক্ষেপে যোগ করা খুব মানানসই হবে।"
+    },
+    {
+      "id": "GB1-37",
+      "goethe_level": "B1",
+      "domain": "Verben & Tempora",
+      "name_de": "Futur I für Vermutung, Prognose und Versprechen",
+      "name_bn": "অনুমান, পূর্বাভাস ও প্রতিশ্রুতিতে Futur I",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Vermutung: Er wird wohl noch im Stau stehen. · Versprechen: Ich werde mich bald melden."
+      ],
+      "situations_bn": "ভবিষ্যৎ পূর্বাভাস, পরিবেশ/সমাজ আলোচনা ও প্রতিশ্রুতি দেওয়ায়।",
+      "ausbildung_priority": "hoch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["A2 M12", "B1 M08"],
+      "recommended_target_module": "B1 M08",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-38",
+      "goethe_level": "B1",
+      "domain": "Modus",
+      "name_de": "Indirekte Rede (Basis B1: dass/indirekte Frage + rezeptives Konjunktiv I sei/habe)",
+      "name_bn": "পরোক্ষ উক্তি (B1 ভিত্তি ও সংবাদে Konjunktiv I চেনা)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung / Profile Deutsch B1",
+      "key_structures": [
+        "Die Zeitung berichtet, dass die Preise steigen. · Rezeptiv: Die Ministerin sagte, das Gesetz sei wichtig."
+      ],
+      "situations_bn": "সংবাদপত্র পড়া (Lesen Teil 2), রেডিও শোনা ও মতামত উদ্ধৃত করায়।",
+      "ausbildung_priority": "hoch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M07", "B2 M05"],
+      "recommended_target_module": "B1 M07",
+      "gap_notes_bn": "B1 M07-এ B1 স্তর অনুযায়ী কভার আছে।"
+    },
+    {
+      "id": "GB1-39",
+      "goethe_level": "B1",
+      "domain": "Adjektive & Adverbien",
+      "name_de": "Modalpartikeln / Abtönungspartikeln (doch, mal, ja, denn, eigentlich, schon, wohl, eben/halt)",
+      "name_bn": "কথ্য ভাবপ্রকাশক অব্যয় (Modalpartikeln: doch, mal, ja, denn, eigentlich, schon)",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Komm doch mal vorbei! (freundlich) · Was machst du denn hier? (Interesse) · Das ist ja super! (Überraschung) · Das stimmt schon, aber…"
+      ],
+      "situations_bn": "Hören Teil 1 ও Teil 3 (স্বাভাবিক কথোপকথন) এবং Sprechen-এ প্রাকৃতিক ও ভদ্র জার্মান বুঝতে ও বলতে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M02"],
+      "recommended_target_module": "B1 M10",
+      "gap_notes_bn": "বর্তমানে শুধু B2 M02-এ আছে; B1 M10 বা B1 M02-এ ব্যবহারিক ৬টি Modalpartikel যুক্ত করা দরকার।"
+    },
+    {
+      "id": "GB1-40",
+      "goethe_level": "B1",
+      "domain": "Text & Pragmatik",
+      "name_de": "Textkohäsion & Strukturierungsmittel für B1 Schreiben und Sprechen",
+      "name_bn": "রচনা ও প্রেজেন্টেশন সাজানোর সংযোজক ও কাঠামো (Redemittel)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung",
+      "key_structures": [
+        "zuerst, danach, außerdem, zusätzlich, einerseits … andererseits, allerdings, meiner Meinung nach, zusammenfassend, zum Schluss"
+      ],
+      "situations_bn": "Goethe B1 Schreiben (Teil 1–3) ও Sprechen (Teil 2 প্রেজেন্টেশন)-এ Kohärenz স্কোর বাড়াতে।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "COVERED_A1_B1",
+      "current_modules": ["B1 M07", "B1 M10", "B1 M11"],
+      "recommended_target_module": "B1 M11",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে।"
+    },
+    {
+      "id": "GB1-41",
+      "goethe_level": "B1",
+      "domain": "Verben & Tempora",
+      "name_de": "Doppelter Infinitiv (Modalverb im Perfekt — rezeptiv B1) vs. Präteritum",
+      "name_bn": "Perfekt-এ Modalverb-এর দ্বৈত Infinitiv (চেনা) বনাম Präteritum",
+      "official_source": "Profile Deutsch B1",
+      "key_structures": [
+        "Rezeptiv: Ich habe gestern nicht kommen können. (Im Alltag & Schreiben bevorzugt man Präteritum: Ich konnte nicht kommen.)"
+      ],
+      "situations_bn": "অতীতের কথা পড়তে ও শুনতে গিয়ে `habe … machen müssen / können` দেখে বিভ্রান্ত না হওয়ার জন্য।",
+      "ausbildung_priority": "mittel",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M10",
+      "gap_notes_bn": "B1 M10 বা M01-এ ২ লাইনের রিসেপ্টিভ নোট হিসেবে যোগ করলে যথেষ্ট।"
+    },
+    {
+      "id": "GB1-42",
+      "goethe_level": "B1",
+      "domain": "Wortbildung & Rechtschreibung",
+      "name_de": "Wortbildung B1: Adjektiv- & Nomen-Suffixe, Verb-Substantivierung & Fugenlaute",
+      "name_bn": "শব্দগঠন B1: বিশেষণ ও বিশেষ্যের প্রত্যয়, ক্রিয়ার বিশেষ্য রূপ ও সংযোগ-বর্ণ (Fugen-s)",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Adjektive: -bar (machbar), -los (arbeitslos), -ig (wichtig), -lich (freundlich), -isch (praktisch), un- (unmöglich)",
+        "Nomen: -ung, -heit, -keit, -schaft, -tion, -tät (alle die!) · Verb-Substantivierung: das Lernen, das Rauchen (immer das!)",
+        "Fugen-s: Arbeitsplatz, Ausbildungsstelle, Lebenslauf"
+      ],
+      "situations_bn": "অচেনা B1 Lesen শব্দ ভেঙে অর্থ অনুমান করতে ও Ausbildung নথিপত্র দ্রুত পড়তে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "IN_B2_ONLY",
+      "current_modules": ["B2 M03", "B2 M11"],
+      "recommended_target_module": "B1 M10",
+      "gap_notes_bn": "B2 M03 (`-bar/-lich`) ও B2 M11 (`-ung / das + Infinitiv`)-এ ছড়িয়ে আছে; B1 M10-এ সংক্ষিপ্ত B1 Wortbildung টেবিল আনা দরকার।"
+    },
+    {
+      "id": "GB1-43",
+      "goethe_level": "B1",
+      "domain": "Syntax & Topologie",
+      "name_de": "Topologie & Satzfeldermodell: Vorfeld, Mittelfeld (TEKAMOLO + Pronomen) & Nachfeld",
+      "name_bn": "জার্মান বাক্যের ৩ ক্ষেত্র: Vorfeld, Mittelfeld ও Nachfeld",
+      "official_source": "Zertifikat B1 / Profile Deutsch B1",
+      "key_structures": [
+        "Vorfeld (genau 1 Satzglied vor dem Verb) · Mittelfeld (Subjekt, Dativ/Akkusativ, TEKAMOLO, nicht) · Nachfeld (Nebensätze, Vergleiche mit als/wie)"
+      ],
+      "situations_bn": "দীর্ঘ ও সুন্দর B1 বাক্য গঠন ও Schreiben-এ বাক্যবিন্যাসের ভুল কমাতে।",
+      "ausbildung_priority": "hoch",
+      "project_status": "MISSING",
+      "current_modules": [],
+      "recommended_target_module": "B1 M11",
+      "gap_notes_bn": "B1 M11-এ সংক্ষিপ্ত ভিজ্যুয়াল কাঠামো টেবিল হিসেবে যুক্ত করতে হবে।"
+    },
+    {
+      "id": "GB1-44",
+      "goethe_level": "B1",
+      "domain": "Wortbildung & Rechtschreibung",
+      "name_de": "Zeichensetzung & Rechtschreibung für B1 Schreiben (Kommaregeln, dass vs. das, ß vs. ss, Anrede)",
+      "name_bn": "B1 লেখার বিরামচিহ্ন ও বানানবিধি (কমা, dass বনাম das, ß বনাম ss, আনুষ্ঠানিক সম্ভাষণ)",
+      "official_source": "Zertifikat B1: Prüfungsziele, Testbeschreibung",
+      "key_structures": [
+        "Komma Pflicht: vor Nebensätzen (weil, dass, obwohl…), vor/nach Relativsätzen, vor um/ohne/statt … zu, vor aber/sondern",
+        "dass (Konjunktion) vs. das (Artikel/Relativpronomen) · ß nach langem Vokal/Diphthong (Straße, heißen) vs. ss nach kurzem Vokal (müssen, dass)",
+        "Briefanrede: Sehr geehrte Frau X, (danach klein weiter!)"
+      ],
+      "situations_bn": "Goethe B1 Schreiben-এর ৩টি লেখাতেই অপ্রয়োজনীয় নম্বর কাটা এড়াতে অপরিহার্য।",
+      "ausbildung_priority": "kritisch",
+      "project_status": "PARTIAL_A1_B1",
+      "current_modules": ["B1 M04", "B1 M10", "B1 M12"],
+      "recommended_target_module": "B1 M12",
+      "gap_notes_bn": "বিচ্ছিন্ন টিপ হিসেবে আছে; B1 M12-এ `dass vs das`, `ß vs ss` ও কমার একত্রিত চেকলিস্ট যুক্ত করলে পরিপূর্ণ হবে।"
+    }
+  ]
+}

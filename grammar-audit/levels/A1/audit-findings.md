@@ -1,6 +1,6 @@
 # A1 — Automated Zero-Unexplained-Grammar Audit Findings
 
-> **Generated:** `2027-01-01 11:49:38` · **Engine:** `grammar-audit/engine/audit_grammar.py`  
+> **Generated:** `2027-01-01 16:02:03` · **Engine:** `grammar-audit/engine/audit_grammar.py`  
 > **Summary:** ✅ `29` PASS · ❌ `0` NEVER EXPLAINED · ⚠️ `0` EARLY LEAKS · 🟡 `0` NO QUIZ · 🧹 `0` Structural Notes · 📌 `0` Open Student Discoveries
 
 ---
