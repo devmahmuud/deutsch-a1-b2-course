@@ -1,5 +1,6 @@
 :root{
   --paper:#FBFBF8; --surface:#FFFFFF; --ink:#1F2A37; --muted:#5B6675;
+  --bar-bg:#1F2A37; --bar-border:transparent;
   --line:#D9DDE3; --signal:#FFD100; --route:#00754A; --route-soft:#E3F2EB;
   --wrong:#B3122B; --wrong-soft:#FBE7EA; --chip:#F1F3F6;
   --der:#1D5FB8; --die:#B3122B; --das:#1B7A3E;
@@ -11,6 +12,7 @@
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --paper:#12171E; --surface:#1A212B; --ink:#E9ECF0; --muted:#9AA5B3;
+    --bar-bg:#161E29; --bar-border:#2C3644;
     --line:#2C3644; --signal:#FFD100; --route:#3FBF85; --route-soft:#183428;
     --wrong:#FF6B7F; --wrong-soft:#3A1C22; --chip:#232C38;
     --der:#7FB2FF; --die:#FF8A9A; --das:#6FD89A;
@@ -19,6 +21,7 @@
 }
 :root[data-theme="dark"]{
   --paper:#12171E; --surface:#1A212B; --ink:#E9ECF0; --muted:#9AA5B3;
+  --bar-bg:#161E29; --bar-border:#2C3644;
   --line:#2C3644; --signal:#FFD100; --route:#3FBF85; --route-soft:#183428;
   --wrong:#FF6B7F; --wrong-soft:#3A1C22; --chip:#232C38;
   --der:#7FB2FF; --die:#FF8A9A; --das:#6FD89A;
@@ -27,14 +30,14 @@
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 Barlow,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bar-bg)}
 h1,h2,h3,.cond{font-family:"Barlow Semi Condensed",Barlow,"Arial Narrow",sans-serif;letter-spacing:.005em}
 a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--signal);outline-offset:2px}
 
 /* Header bar like a transit sign */
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ink);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 16px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bar-bg);border-bottom:1px solid var(--bar-border);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 16px}
 .bar a.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
 .hsign{width:34px;height:34px;border-radius:50%;background:var(--signal);display:grid;place-items:center;color:#1F2A37;font:700 20px/1 "Barlow Semi Condensed",sans-serif;flex:none}
 .bar .t{font:600 19px/1.1 "Barlow Semi Condensed",sans-serif}

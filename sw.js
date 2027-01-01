@@ -2,7 +2,7 @@
  * Online: always fetches newest build immediately & updates offline cache.
  * Offline / Airplane mode: serves full cached A1–B2 + Word Inspector + Anki FSRS-5 seamlessly.
  * Never intercepts cross-origin APIs (e.g. https://api.github.com for Private Gist sync). */
-const BUILD_ID = "20270101-025159";
+const BUILD_ID = "20270101-030949";
 const CACHE_NAME = "deutsch-course-offline-" + BUILD_ID;
 const ASSETS = [
   "./",

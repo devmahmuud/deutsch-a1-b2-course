@@ -130,12 +130,20 @@ function initialLevel(){
 activateLevel(initialLevel());
 
 /* ---------- theme + speed + mobile PWA install ---------- */
+function syncThemeMeta(){
+  const m=document.querySelector('meta[name="theme-color"]');
+  if(!m) return;
+  const isDark=document.documentElement.dataset.theme==="dark"||(!document.documentElement.dataset.theme&&matchMedia("(prefers-color-scheme: dark)").matches);
+  m.setAttribute("content",isDark?"#161E29":"#1F2A37");
+}
 try{const t=localStorage.getItem("esa-deutsch-theme"); if(t) document.documentElement.dataset.theme=t;}catch(e){}
+syncThemeMeta();
 if(themeBtn) themeBtn.onclick=()=>{
   const cur=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
   const next=cur==="dark"?"light":"dark";
   document.documentElement.dataset.theme=next;
   try{localStorage.setItem("esa-deutsch-theme",next);}catch(e){}
+  syncThemeMeta();
 };
 if(speedBtn) speedBtn.onclick=()=>{globalSlow=!globalSlow;S.slow=globalSlow;save();paintSpeed();};
 paintSpeed();

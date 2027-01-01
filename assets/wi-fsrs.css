@@ -2540,6 +2540,7 @@ html.dw-kbd-open body {
 .bar .dw-fsrs-pill {
   background: rgba(255, 255, 255, 0.12);
   border: 1px solid rgba(255, 255, 255, 0.34);
+  box-shadow: none;
   color: #FFFFFF;
   min-height: 34px;
   height: 34px;
@@ -2605,6 +2606,7 @@ html.dw-kbd-open body {
 .bar .dw-sync-pill {
   background: rgba(255, 255, 255, 0.1);
   border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: none;
   color: #FFFFFF;
   min-width: 34px;
   height: 34px;
