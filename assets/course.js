@@ -49,11 +49,17 @@ function syncCloudPill(){
   syncBtn.classList.remove("is-synced","is-syncing","is-pending","is-error");
   if(st.status==="syncing") syncBtn.classList.add("is-syncing");
   else if(st.status==="error") syncBtn.classList.add("is-error");
-  else if(st.connected&&st.pendingChanges) syncBtn.classList.add("is-pending");
+  else if(st.connected&&(st.pendingChanges||st.status==="offline")) syncBtn.classList.add("is-pending");
   else if(st.connected) syncBtn.classList.add("is-synced");
   const lbl=syncBtn.querySelector(".dw-sync-lbl");
-  if(lbl) lbl.textContent=st.connected?("@"+(st.user?.login||"Sync")):"Sync";
-  syncBtn.title=st.connected?("GitHub Cloud Sync (@"+(st.user?.login||"")+")"):"Connect GitHub Cloud Sync";
+  if(lbl) lbl.textContent=st.connected?(st.status==="offline"?"Offline":"@"+(st.user?.login||"Sync")):"Sync";
+  syncBtn.title=st.connected
+    ?(st.status==="offline"
+      ?"অফলাইনে সেভ আছে — নেট এলে অটো সিঙ্ক হবে"
+      :st.pendingChanges
+        ?"অটো-সিঙ্ক অপেক্ষমাণ…"
+        :"GitHub Cloud Sync (@"+(st.user?.login||"")+")")
+    :"Connect GitHub Cloud Sync";
 }
 
 function syncAnkiPill(){

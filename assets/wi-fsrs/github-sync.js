@@ -27,9 +27,15 @@ const COURSE_STORAGE_KEYS = [
 const listeners = new Set();
 let initialized = false;
 let applyingRemote = false;
+let persistingMeta = false;
+let dirtyWhileSyncing = false;
 let syncInFlight = null;
 let debounceTimer = null;
+let reconnectTimer = null;
+let retryTimer = null;
+let retryCount = 0;
 let lastPullAt = 0;
+const RETRY_DELAYS_MS = [5000, 15000, 30000];
 
 let auth = loadAuth();
 let syncState = {
@@ -222,21 +228,47 @@ async function collectLocalSnapshot() {
   };
 }
 
+function scheduleRetry() {
+  if (!syncState.connected || !syncState.pendingChanges || !isOnline()) return;
+  clearTimeout(retryTimer);
+  const delay = RETRY_DELAYS_MS[Math.min(retryCount, RETRY_DELAYS_MS.length - 1)];
+  retryCount += 1;
+  retryTimer = setTimeout(() => {
+    if (syncState.connected && syncState.pendingChanges && isOnline() && !syncInFlight) {
+      githubSync.syncNow({ silent: false, fromReconnect: true }).catch(() => {});
+    }
+  }, delay);
+}
+
 function markLocalDirty() {
-  if (applyingRemote) return;
+  if (applyingRemote || persistingMeta) return;
   const st = store.getState();
+  const now = Date.now();
   if (!st.cloudMeta || typeof st.cloudMeta !== 'object') {
-    st.cloudMeta = { deletedCards: {}, lastSyncedAt: 0, revision: 0, localUpdatedAt: Date.now(), pendingChanges: true };
+    st.cloudMeta = { deletedCards: {}, lastSyncedAt: 0, revision: 0, localUpdatedAt: now, pendingChanges: true };
   } else {
-    st.cloudMeta.localUpdatedAt = Date.now();
+    st.cloudMeta.localUpdatedAt = now;
     st.cloudMeta.pendingChanges = true;
   }
   syncState.pendingChanges = true;
+  if (syncInFlight) dirtyWhileSyncing = true;
+  if (syncState.connected && !isOnline()) {
+    syncState.status = 'offline';
+  }
+
+  // Persist pendingChanges + localUpdatedAt immediately so closing browser while offline NEVER loses the queue!
+  persistingMeta = true;
+  try {
+    store.updateProfile({});
+  } finally {
+    persistingMeta = false;
+  }
 
   if (!syncState.connected) return;
   emit();
 
   clearTimeout(debounceTimer);
+  if (!isOnline()) return;
   debounceTimer = setTimeout(() => {
     if (isOnline() && syncState.connected) {
       githubSync.syncNow({ silent: true }).catch(() => {});
@@ -270,34 +302,69 @@ export const githubSync = {
     if (initialized) return;
     initialized = true;
 
+    // Ask browser for Persistent Storage so Android Chrome won't evict offline practice/Anki data
+    try {
+      if (typeof navigator !== 'undefined' && navigator.storage && typeof navigator.storage.persist === 'function') {
+        navigator.storage.persist().catch(() => {});
+      }
+    } catch { /* ignore */ }
+
     store.subscribe(() => markLocalDirty());
     fsrs.subscribe(() => markLocalDirty());
+
+    const flushOnResume = (delayMs = 0) => {
+      if (!syncState.connected || !isOnline()) return;
+      const hadPending = Boolean(syncState.pendingChanges || syncState.status === 'offline' || syncState.status === 'error');
+      const stale = Date.now() - lastPullAt > 90000;
+      if (!hadPending && !stale) return;
+      clearTimeout(reconnectTimer);
+      reconnectTimer = setTimeout(() => {
+        if (syncState.connected && isOnline() && !syncInFlight) {
+          this.syncNow({ silent: !hadPending, fromReconnect: hadPending }).catch(() => {});
+        }
+      }, delayMs);
+    };
 
     if (typeof window !== 'undefined') {
       window.addEventListener('esa:course-progress-saved', () => markLocalDirty());
       window.addEventListener('online', () => {
+        retryCount = 0;
+        clearTimeout(retryTimer);
         if (syncState.connected) {
-          this.syncNow({ silent: true }).catch(() => {});
+          // Wait 1200ms so Android Wi-Fi/4G DNS & TLS stack finishes waking up cleanly
+          flushOnResume(1200);
         }
       });
       window.addEventListener('offline', () => {
+        clearTimeout(debounceTimer);
+        clearTimeout(reconnectTimer);
+        clearTimeout(retryTimer);
         if (syncState.connected) {
           syncState.status = 'offline';
           emit();
         }
       });
+      window.addEventListener('focus', () => flushOnResume(350));
     }
     if (typeof document !== 'undefined') {
       document.addEventListener('visibilitychange', () => {
-        if (!document.hidden && syncState.connected && isOnline() && Date.now() - lastPullAt > 90000) {
-          this.syncNow({ silent: true }).catch(() => {});
-        }
+        if (!document.hidden) flushOnResume(350);
       });
     }
 
+    // Lightweight 25s watchdog: auto-flushes queued offline edits if mobile network recovers silently
+    if (typeof setInterval === 'function') {
+      setInterval(() => {
+        if (syncState.connected && syncState.pendingChanges && isOnline() && !syncInFlight) {
+          this.syncNow({ silent: false, fromReconnect: true }).catch(() => {});
+        }
+      }, 25000);
+    }
+
     if (syncState.connected && isOnline()) {
+      const hadPendingAtBoot = Boolean(syncState.pendingChanges);
       setTimeout(() => {
-        this.syncNow({ silent: true }).catch(() => {});
+        this.syncNow({ silent: !hadPendingAtBoot, fromReconnect: hadPendingAtBoot }).catch(() => {});
       }, 1200);
     } else if (syncState.connected && !isOnline()) {
       syncState.status = 'offline';
@@ -357,17 +424,19 @@ export const githubSync = {
   },
 
   /** Full pull -> Zero-Data-Loss Smart Merge -> local apply -> Private Gist push */
-  async syncNow({ silent = false, forcePush = false } = {}) {
+  async syncNow({ silent = false, forcePush = false, fromReconnect = false } = {}) {
     if (!auth?.token || !syncState.connected) {
       return { ok: false, error: 'GitHub কানেক্ট করা নেই।' };
     }
     if (!isOnline()) {
       syncState.status = 'offline';
       emit();
-      return { ok: false, error: 'আপনি এখন অফলাইনে আছেন। অনলাইনে এলে অটো সিঙ্ক হবে।' };
+      return { ok: false, error: 'আপনি এখন অফলাইনে আছেন। সব অনুশীলন ফোনে সেভ আছে — নেট এলে অটো সিঙ্ক হবে।' };
     }
     if (syncInFlight) return syncInFlight;
 
+    const wasPending = Boolean(syncState.pendingChanges);
+    dirtyWhileSyncing = false;
     syncInFlight = (async () => {
       syncState.status = 'syncing';
       syncState.errorMsg = '';
@@ -474,27 +543,45 @@ export const githubSync = {
         }
 
         lastPullAt = now;
+        retryCount = 0;
+        clearTimeout(retryTimer);
         syncState.status = 'synced';
         syncState.lastSyncedAt = now;
         syncState.revision = nextRev;
-        syncState.pendingChanges = false;
+        syncState.pendingChanges = dirtyWhileSyncing;
         syncState.errorMsg = '';
         emit();
 
         if (!silent) {
-          ui.toast(`GitHub ক্লাউড সিঙ্ক সম্পন্ন! (${merged.cards.length}টি Anki কার্ড সুরক্ষিত)`, 'success', 2400);
+          const msg = fromReconnect && wasPending
+            ? `নেট ফিরে এসেছে — অফলাইনের সব অনুশীলন ও ${merged.cards.length}টি Anki কার্ড সিঙ্ক হয়েছে ✓`
+            : `GitHub ক্লাউড সিঙ্ক সম্পন্ন! (${merged.cards.length}টি Anki কার্ড সুরক্ষিত)`;
+          ui.toast(msg, 'success', 2600);
         }
         return { ok: true, cardsCount: merged.cards.length, revision: nextRev };
       } catch (err) {
-        syncState.status = isOnline() ? 'error' : 'offline';
+        const onlineNow = isOnline();
+        syncState.status = onlineNow ? 'error' : 'offline';
         syncState.errorMsg = err?.message || 'সিঙ্ক করা যায়নি।';
         emit();
-        if (!silent) {
+        if (onlineNow && syncState.pendingChanges) {
+          scheduleRetry();
+        }
+        if (!silent && !fromReconnect) {
           ui.toast(syncState.errorMsg, 'error', 3200);
         }
         return { ok: false, error: syncState.errorMsg };
       } finally {
         syncInFlight = null;
+        if (dirtyWhileSyncing && syncState.connected && isOnline()) {
+          dirtyWhileSyncing = false;
+          clearTimeout(debounceTimer);
+          debounceTimer = setTimeout(() => {
+            if (isOnline() && syncState.connected && !syncInFlight) {
+              githubSync.syncNow({ silent: true }).catch(() => {});
+            }
+          }, 1500);
+        }
       }
     })();
 
@@ -503,6 +590,10 @@ export const githubSync = {
 
   disconnect() {
     clearTimeout(debounceTimer);
+    clearTimeout(reconnectTimer);
+    clearTimeout(retryTimer);
+    retryCount = 0;
+    dirtyWhileSyncing = false;
     saveAuth(null);
     syncState = {
       connected: false,
@@ -533,12 +624,18 @@ export const githubSync = {
         const statusLabel = st.status === 'syncing'
           ? 'সিঙ্ক হচ্ছে…'
           : st.status === 'offline'
-            ? 'অফলাইন (অনলাইনে এলে অটো সিঙ্ক)'
+            ? (st.pendingChanges ? 'অফলাইনে সেভ আছে — নেট এলেই অটো সিঙ্ক হবে ✓' : 'অফলাইন মোড (নেট এলেই অটো সিঙ্ক)')
             : st.status === 'error'
-              ? `ত্রুটি: ${st.errorMsg}`
+              ? `পুনরায় চেষ্টা চলছে (${st.errorMsg})`
               : st.pendingChanges
-                ? 'অটো-সিঙ্ক অপেক্ষমাণ…'
+                ? 'অফলাইন পরিবর্তন সিঙ্কের অপেক্ষায়…'
                 : 'সব ডেটা সুরক্ষিত ও সিঙ্কড ✓';
+
+        const offlineBox = (st.status === 'offline' || st.pendingChanges)
+          ? `<div class="dw-bn" style="padding:10px 12px;border-radius:12px;background:var(--state-warning-bg);color:var(--state-warning);font-size:0.8rem;font-weight:700;line-height:1.55">
+              💾 আপনার অফলাইন অনুশীলন, কুইজ স্কোর ও Anki কার্ড এই ফোনে নিরাপদে সেভ আছে। ইন্টারনেট চালু হলেই অটোমেটিক GitHub-এ সিঙ্ক হয়ে যাবে।
+            </div>`
+          : '';
 
         wrap.innerHTML = `
           <div style="display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;background:var(--bg-elevated);border:1px solid var(--border-subtle)">
@@ -546,9 +643,10 @@ export const githubSync = {
             <div style="min-width:0;flex:1">
               <div style="font-weight:800;font-size:1rem;color:var(--text-primary)">${esc(st.user.name)}</div>
               <div style="font-size:0.82rem;color:var(--text-secondary)">@${esc(st.user.login)} · Private GitHub Gist</div>
-              <div class="dw-bn" style="font-size:0.78rem;margin-top:2px;color:${st.status === 'error' ? 'var(--state-error)' : 'var(--state-success)'};font-weight:700">${esc(statusLabel)}</div>
+              <div class="dw-bn" style="font-size:0.78rem;margin-top:2px;color:${st.status === 'error' ? 'var(--state-error)' : (st.status === 'offline' || st.pendingChanges) ? 'var(--state-warning)' : 'var(--state-success)'};font-weight:700">${esc(statusLabel)}</div>
             </div>
           </div>
+          ${offlineBox}
 
           <div class="dw-stat-grid" style="grid-template-columns:repeat(2,1fr)">
             <div class="dw-stat-box">
