@@ -1,6 +1,6 @@
 # A2 — Automated Zero-Unexplained-Grammar Audit Findings
 
-> **Generated:** `2027-01-01 10:42:04` · **Engine:** `grammar-audit/engine/audit_grammar.py`  
+> **Generated:** `2027-01-01 11:42:17` · **Engine:** `grammar-audit/engine/audit_grammar.py`  
 > **Summary:** ✅ `30` PASS · ❌ `1` NEVER EXPLAINED · ⚠️ `9` EARLY LEAKS · 🟡 `0` NO QUIZ · 🧹 `0` Structural Notes · 📌 `0` Open Student Discoveries
 
 ---
@@ -20,7 +20,7 @@
 | `G-A2-07` | Adjective endings after ein & der | `A2 M07` | `M04.dialogue[2]` | 7 | Tier 2 | `Guten Tag, Herr Doktor! Ich fühle mich seit zwei Tagen sehr schwach und habe starken Husten und Schnupfen.` |
 | `G-A2-11` | als (past 1x), wenn (past repeated), ob | `A2 M11` | `M03.quiz[3].q` | 1 | Tier 2 | `Als Kind ___ er gut schwimmen.` |
 | `G-A2-12` | Future (werden + Inf.) & Konjunktiv II (würde/hätte/wäre/könnte) | `A2 M12` | `M05.dialogue[6]` | 1 | Tier 2 | `Ich würde lieber ein anderes Modell nehmen. Welcher Kopfhörer hat die beste Qualität?` |
-| `G-B1-01` | Präteritum of regular & strong non-modal verbs & nachdem/bevor | `B1 M01` | `M11.grammar.row[1]` | 6 | Tier 4 | `als (1× past) \| One time / one period in the past \| Als ich Kind war, wohnten wir in Rajshahi.` |
+| `G-B1-01` | Präteritum of regular & strong non-modal verbs & nachdem/bevor | `B1 M01` | `M11.grammar.row[1]` | 6 | Tier 4 | `als (অতীতে ১ বার) \| অতীতে একবার বা একটি নির্দিষ্ট সময়ে \| Als ich Kind war, wohnten wir in Rajshahi.` |
 | `G-B1-05` | obwohl, trotzdem & Genitive case (des/eines + -(e)s, trotz/wegen/während) | `B1 M05` | `M07.quiz[6].q` | 1 | Tier 4 | `Am Ende des Essens sagt der Gast zum Kellner:` |
 | `G-B2-01` | Pronominaladverbien da(r)- / wo(r)- (dafür, darauf, daran, davon, wozu, worauf) | `B2 M01` | `M03.dialogue[5]` | 4 | Tier 3 | `Ich weiß. Dafür können Sie am Freitag früher Feierabend machen.` |
 | `G-B2-08` | Conditionals with falls/sofern/es sei denn, verb-first conditionals & indem | `B2 M08` | `M09.dialogue[9]` | 1 | Tier 4 | `Ja, natürlich. Falls Sie später noch Fragen haben, rufen Sie mich unter der Durchwahl 14 an oder schreiben Sie` |

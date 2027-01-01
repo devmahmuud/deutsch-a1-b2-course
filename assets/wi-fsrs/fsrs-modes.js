@@ -220,7 +220,7 @@ export function renderBuchstabierenFront(card, typedVal, revealed, esc, icon) {
         </div>
         <div style="margin-top:6px;display:flex;justify-content:center;gap:8px">
           <button type="button" class="dw-audio-pill" id="dw-fsrs-hear">${icon('volume', 15)}<span>শুনুন</span></button>
-          <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.72x</span></button>
+          <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.7x</span></button>
         </div>
       </div>
 
@@ -250,7 +250,7 @@ export function renderFlashcardFront(card, hideArticle, revealed, esc, ui, icon)
       <div class="dw-pron-bn" style="margin-top:4px"><span class="dw-pron-tag">উচ্চারণ</span>${esc(card.pronBn)}</div>
       <div style="margin-top:10px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap">
         <button type="button" class="dw-audio-pill" id="dw-fsrs-hear">${icon('volume', 15)}<span>শুনুন</span></button>
-        <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.72x</span></button>
+        <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.7x</span></button>
         ${card.article ? `
           <button type="button" class="dw-chip ${hideArticle ? 'is-active' : ''}" id="dw-fsrs-hide-art" style="min-height:34px;font-size:0.74rem;padding:4px 10px">
             ${hideArticle ? 'আর্টিকেল লুকানো' : 'আর্টিকেল দেখানো'}
@@ -597,7 +597,7 @@ export function renderSentenceFront(card, typedVal, revealed, esc, icon, toBnNum
         </div>
         <div style="margin-top:8px;display:flex;justify-content:center;gap:8px">
           <button type="button" class="dw-audio-pill" id="dw-fsrs-hear">${icon('volume', 15)}<span>শুনুন</span></button>
-          <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.72x</span></button>
+          <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.7x</span></button>
         </div>
       </div>
 
@@ -990,7 +990,7 @@ export function renderVerbChainCard(card, {
 
           <div style="margin-top:6px;display:flex;justify-content:center;gap:7px;flex-wrap:wrap">
             <button type="button" class="dw-audio-pill" id="dw-vchain-hear">${icon('volume', 14)}<span>${infDone ? 'এই ফর্ম শুনুন' : 'শুনুন'}</span></button>
-            <button type="button" class="dw-audio-pill" id="dw-vchain-hear-slow"><span>0.72x</span></button>
+            <button type="button" class="dw-audio-pill" id="dw-vchain-hear-slow"><span>0.7x</span></button>
           </div>
         </div>
 

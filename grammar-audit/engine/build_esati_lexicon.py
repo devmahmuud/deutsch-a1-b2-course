@@ -105,7 +105,7 @@ def parse_vocab_piece(raw_de, en, bn, level):
     if raw_de.endswith(".") and not raw_de.endswith("(Pl.)"):
         return []
 
-    meaning = f"{bn} ({en})" if (bn and en) else (bn or en)
+    meaning = bn or en
     if not meaning:
         return []
 

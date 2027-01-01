@@ -416,7 +416,7 @@ function renderSheetContent() {
 
     <div class="dw-wi-actions">
       <button type="button" class="dw-btn dw-btn-primary" id="dw-wi-say-1x" style="min-height:44px;font-size:0.82rem;padding:8px 12px">${icon('volume', 15)}<span>শুনুন</span></button>
-      <button type="button" class="dw-btn dw-btn-secondary" id="dw-wi-say-slow" style="min-height:44px;font-size:0.82rem;padding:8px 10px"><span>0.72x</span></button>
+      <button type="button" class="dw-btn dw-btn-secondary" id="dw-wi-say-slow" style="min-height:44px;font-size:0.82rem;padding:8px 10px"><span>0.7x</span></button>
       ${entry ? `
         <button type="button" class="dw-btn ${inFsrs ? 'dw-btn-success' : 'dw-btn-accent'}" id="dw-wi-fsrs" style="flex:1;min-height:44px;font-size:0.82rem;padding:8px 10px">
           ${icon(inFsrs ? 'check-circle' : 'layers', 15)}
@@ -486,10 +486,10 @@ function renderSheetContent() {
   closeBtn?.addEventListener('click', () => hideWordInspector());
   try { closeBtn?.focus({ preventScroll: true }); } catch { /* ignore */ }
 
-  sheet.querySelector('#dw-wi-say-1x')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.94 }));
-  sheet.querySelector('#dw-wi-say-slow')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.72 }));
-  sheet.querySelector('#dw-wi-ex-say')?.addEventListener('click', () => audio.speak(entry.ex, { rate: 0.9 }));
-  sheet.querySelector('#dw-wi-sent-say')?.addEventListener('click', () => audio.speak(capSentDe, { rate: 0.9 }));
+  sheet.querySelector('#dw-wi-say-1x')?.addEventListener('click', () => audio.speak(speakText));
+  sheet.querySelector('#dw-wi-say-slow')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.7 }));
+  sheet.querySelector('#dw-wi-ex-say')?.addEventListener('click', () => audio.speak(entry.ex));
+  sheet.querySelector('#dw-wi-sent-say')?.addEventListener('click', () => audio.speak(capSentDe));
 
   // 1-Tap Sentence Capture inside Word Inspector (independent from single-word enrollment!)
   sheet.querySelector('#dw-wi-sent-edit-bn')?.addEventListener('click', () => {
@@ -552,7 +552,7 @@ function renderSheetContent() {
 
   const bindSayCells = () => {
     sheet.querySelectorAll('[data-wi-say]').forEach((btn) => {
-      btn.addEventListener('click', () => audio.speak(btn.dataset.wiSay, { rate: 0.88 }));
+      btn.addEventListener('click', () => audio.speak(btn.dataset.wiSay));
     });
   };
   bindSayCells();

@@ -261,7 +261,7 @@ def main():
     )
 
     html = f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
@@ -271,8 +271,8 @@ def main():
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Deutsch A1–B2">
-<title>Deutsch A1: German A1 Course (English &amp; বাংলা)</title>
-<meta name="description" content="Complete self-contained offline German A1–B2 interactive coursebook from English and Bangla: 52 modules with audio, grammar, dialogues, quizzes, Word Inspector Bottom Sheet, and controllable Anki FSRS-5 Studio.">
+<title>Deutsch A1: জার্মান A1 কোর্স (বাংলা)</title>
+<meta name="description" content="সম্পূর্ণ অফলাইন জার্মান A1–B2 কোর্স (বাংলা): ৫২টি মডিউল, অডিও, ব্যাকরণ, সংলাপ, অনুশীলন, স্পিকিং মাইলস্টোন, Word Inspector ও Anki FSRS-5 স্টুডিও।">
 <link rel="icon" href="{icon_data_uri}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -287,31 +287,33 @@ def main():
 </head>
 <body>
 <header class="bar">
-  <a class="brand" href="#A1" aria-label="Course home">
+  <a class="brand" href="#A1" aria-label="হোম">
     <span class="hsign">A1</span>
-    <span class="t" id="brandTitle">Deutsch A1<small>Offline Course – বাংলা</small></span>
+    <span class="t" id="brandTitle">Deutsch A1<small>অফলাইন কোর্স · বাংলা</small></span>
   </a>
   <span class="sp"></span>
-  <button class="dw-icon-pill dw-fsrs-pill" id="dw-btn-fsrs" type="button" hidden aria-label="Anki FSRS Studio" title="Anki FSRS Spaced Repetition"></button>
-  <button class="dw-icon-pill dw-sync-pill" id="dw-btn-sync" type="button" hidden aria-label="GitHub Cloud Sync" title="GitHub Cloud Sync"></button>
-  <button class="themebtn installbtn" id="installBtn" type="button" aria-label="Install app on mobile" title="Install app on mobile">⬇ <span>Install</span></button>
-  <button class="themebtn" id="speedBtn" type="button" aria-label="Audio speed">🐇</button>
-  <button class="themebtn" id="themeBtn" type="button" aria-label="Switch colour theme">◐</button>
+  <button class="dw-icon-pill dw-fsrs-pill" id="dw-btn-fsrs" type="button" hidden aria-label="Anki FSRS স্টুডিও" title="Anki FSRS স্পেসড রিপিটেশন"></button>
+  <button class="dw-icon-pill dw-sync-pill" id="dw-btn-sync" type="button" hidden aria-label="GitHub ক্লাউড সিঙ্ক" title="GitHub ক্লাউড সিঙ্ক"></button>
+  <button class="themebtn installbtn" id="installBtn" type="button" aria-label="মোবাইলে ইনস্টল করুন" title="মোবাইলে ইনস্টল করুন">⬇ <span>ইনস্টল</span></button>
+  <button class="themebtn" id="settingsBtn" type="button" aria-label="সেটিংস" title="সেটিংস ও অডিও স্পিড">⚙</button>
+  <button class="themebtn" id="themeBtn" type="button" aria-label="থিম পরিবর্তন করুন" title="থিম পরিবর্তন করুন">◐</button>
 </header>
 
 <main id="app">
   <section class="hero">
-    <p class="inst">E-SA Training Institute · Local Offline Study</p>
+    <p class="inst">E-SA Training Institute · অফলাইন সেল্ফ-স্টাডি</p>
     <h1>Deutsch A1</h1>
-    <p>Loading course modules…</p>
     <p class="bn" lang="bn">কোর্স লোড হচ্ছে…</p>
   </section>
 </main>
 
 <footer class="app-footer">
-  <p id="footerLevels">Levels: <a href="#A1">Deutsch A1</a> · <a href="#A2">Deutsch A2</a> · <a href="#B1">Deutsch B1</a> · <a href="#B2">Deutsch B2</a></p>
-  <p>Self-contained offline personal study build (A1–B2) · Word Inspector &amp; Anki FSRS-5 · Progress saved in browser storage</p>
+  <p id="footerLevels">লেভেল: <a href="#A1">Deutsch A1</a> · <a href="#A2">Deutsch A2</a> · <a href="#B1">Deutsch B1</a> · <a href="#B2">Deutsch B2</a></p>
+  <p class="bn" lang="bn">অফলাইন ব্যক্তিগত অনুশীলন বিল্ড (A1–B2) · Word Inspector ও Anki FSRS-5 · অগ্রগতি ব্রাউজারে সেভ থাকে</p>
 </footer>
+
+<div id="settingsBackdrop" class="drawer-backdrop" hidden></div>
+<aside id="settingsDrawer" class="drawer-panel" hidden role="dialog" aria-modal="true" aria-label="সেটিংস"></aside>
 
 <div id="dw-toast-root" class="dw-toast-root" aria-live="polite" aria-atomic="true"></div>
 <div id="dw-modal-root" class="dw-modal-root" hidden></div>

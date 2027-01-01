@@ -1035,9 +1035,9 @@ export const fsrsView = {
 
       if (curCard) {
         const speakText = curCard.article ? `${curCard.article} ${curCard.word}` : curCard.word;
-        container.querySelector('#dw-fsrs-hear')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.92 }));
-        container.querySelector('#dw-fsrs-hear-slow')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.72 }));
-        container.querySelector('#dw-fsrs-hear-noun-only')?.addEventListener('click', () => audio.speak(curCard.word, { rate: 0.9 }));
+        container.querySelector('#dw-fsrs-hear')?.addEventListener('click', () => audio.speak(speakText));
+        container.querySelector('#dw-fsrs-hear-slow')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.7 }));
+        container.querySelector('#dw-fsrs-hear-noun-only')?.addEventListener('click', () => audio.speak(curCard.word));
 
         // 1-Tap Skip / উত্তর দেব না (Bury for today — zero FSRS penalty + Undoable!)
         container.querySelector('#dw-fsrs-skip')?.addEventListener('click', () => {
@@ -1129,16 +1129,16 @@ export const fsrsView = {
 
         if (activeChainStep) {
           container.querySelector('#dw-vchain-hear')?.addEventListener('click', () => {
-            audio.speak(activeChainStep.speakText, { rate: 0.9 });
+            audio.speak(activeChainStep.speakText);
           });
           container.querySelector('#dw-vchain-hear-slow')?.addEventListener('click', () => {
-            audio.speak(activeChainStep.speakText, { rate: 0.72 });
+            audio.speak(activeChainStep.speakText, { rate: 0.7 });
           });
         }
 
         const handleVerbChainAdvance = (res) => {
           if (res.finishedStep?.speakText) {
-            audio.speak(res.finishedStep.speakText, { rate: 0.92 });
+            audio.speak(res.finishedStep.speakText);
           }
           audio.sfx.ok();
           verbChainTyped = '';
@@ -1236,7 +1236,7 @@ export const fsrsView = {
           recommendedRating = g.suggestedRating;
           if (g.exactMatch || g.charAccuracyPct >= 90) audio.sfx.ok();
           else audio.sfx.bad();
-          audio.speak(targetSent, { rate: 0.9 });
+          audio.speak(targetSent);
           ui.preserveScroll(() => draw());
         };
 
@@ -1300,7 +1300,7 @@ export const fsrsView = {
           recommendedRating = res.recommendedRating;
           if (res.ok) audio.sfx.ok();
           else audio.sfx.bad();
-          audio.speak(speakText, { rate: 0.92 });
+          audio.speak(speakText);
           ui.preserveScroll(() => draw());
         };
 
@@ -1314,7 +1314,7 @@ export const fsrsView = {
           const liveCheck = gradeBuchstabierenAnswer(typedVal, curCard, { hintsUsed: hintCount });
           if (liveCheck.ok && !revealed) {
             audio.sfx.ok();
-            audio.speak(speakText, { rate: 0.92 });
+            audio.speak(speakText);
             revealed = true;
             resultOk = true;
             resultText = liveCheck.resultText;
@@ -1365,7 +1365,7 @@ export const fsrsView = {
             resultOk = true;
             resultText = 'ইঙ্গিতসহ সম্পূর্ণ হয়েছে!';
             recommendedRating = 2;
-            audio.speak(speakText, { rate: 0.92 });
+            audio.speak(speakText);
             ui.preserveScroll(() => draw());
           }
         });
@@ -1414,7 +1414,7 @@ export const fsrsView = {
           if (g.attemptedCount === 0 || g.allAttemptedOk) audio.sfx.ok();
           else audio.sfx.bad();
           const firstRow = g.rows.find((rw) => rw.status !== 'skipped') || g.rows[0];
-          if (firstRow?.speakText) audio.speak(firstRow.speakText, { rate: 0.9 });
+          if (firstRow?.speakText) audio.speak(firstRow.speakText);
           ui.preserveScroll(() => draw());
         };
 
@@ -1487,7 +1487,7 @@ export const fsrsView = {
           activeRevealTense = currentVerbPrompt.tense;
           if (chk.ok) audio.sfx.ok();
           else audio.sfx.bad();
-          audio.speak(currentVerbPrompt.speakAnswer, { rate: 0.9 });
+          audio.speak(currentVerbPrompt.speakAnswer);
           ui.preserveScroll(() => draw());
         };
         container.querySelector('#dw-vform-check')?.addEventListener('click', runVerbCheck);
@@ -1512,7 +1512,7 @@ export const fsrsView = {
             const fullSpeak = curCard.plural && !curCard.plural.startsWith('—')
               ? `${curCard.article} ${curCard.word}, ${curCard.plural}`
               : `${curCard.article} ${curCard.word}`;
-            audio.speak(fullSpeak, { rate: 0.9 });
+            audio.speak(fullSpeak);
             ui.preserveScroll(() => draw());
           });
         });
@@ -1521,7 +1521,7 @@ export const fsrsView = {
         container.querySelector('#dw-fsrs-reveal')?.addEventListener('click', () => {
           audio.sfx.flip();
           revealed = true;
-          audio.speak(currentVerbPrompt ? currentVerbPrompt.speakAnswer : speakText, { rate: 0.92 });
+          audio.speak(currentVerbPrompt ? currentVerbPrompt.speakAnswer : speakText);
           ui.preserveScroll(() => draw());
         });
 
@@ -1534,7 +1534,7 @@ export const fsrsView = {
           });
         });
         container.querySelectorAll('[data-fsrs-say]').forEach((b) => {
-          b.addEventListener('click', () => audio.speak(b.dataset.fsrsSay, { rate: 0.88 }));
+          b.addEventListener('click', () => audio.speak(b.dataset.fsrsSay));
         });
 
         // 4 FSRS-5 Rating Buttons (defense-in-depth lock: mandatory verb chain MUST be 100% complete first!)
@@ -1742,7 +1742,7 @@ export const fsrsView = {
       });
 
       container.querySelectorAll('[data-deck-say]').forEach((b) => {
-        b.addEventListener('click', () => audio.speak(b.dataset.deckSay, { rate: 0.9 }));
+        b.addEventListener('click', () => audio.speak(b.dataset.deckSay));
       });
 
       container.querySelectorAll('[data-deck-edit]').forEach((b) => {

@@ -22,7 +22,7 @@ const BN_INSTRUCTION_PREFIX_RE = /^(ইঙ্গিত|টিপস|উচ্চ
 
 const HARD_SKIP_SELECTOR = [
   'input', 'textarea', 'select', 'option', 'svg', 'canvas',
-  'header.bar', 'footer.app-footer', '.modal-backdrop', '.toast', '#installModal', '#installToast', '.keys',
+  'header.bar', 'footer.app-footer', '.modal-backdrop', '.toast', '#installModal', '#installToast', '.keys', '#settingsDrawer', '#settingsBackdrop', '.drawer-panel',
   '#dw-topbar', '#dw-bottomnav', '#dw-wi-sheet', '#dw-wi-backdrop',
   '#dw-pomo-sheet', '#dw-pomo-backdrop', '#dw-btn-pomo',
   '#dw-kbd-bar', '#dw-app-drawer', '#dw-drawer-backdrop', '#dw-ctrl-sheet', '#dw-ctrl-backdrop', '.dw-toast-root',

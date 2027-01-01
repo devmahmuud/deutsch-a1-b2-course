@@ -1,6 +1,6 @@
 # B1 — Automated Zero-Unexplained-Grammar Audit Findings
 
-> **Generated:** `2027-01-01 10:42:04` · **Engine:** `grammar-audit/engine/audit_grammar.py`  
+> **Generated:** `2027-01-01 11:42:17` · **Engine:** `grammar-audit/engine/audit_grammar.py`  
 > **Summary:** ✅ `43` PASS · ❌ `0` NEVER EXPLAINED · ⚠️ `8` EARLY LEAKS · 🟡 `0` NO QUIZ · 🧹 `0` Structural Notes · 📌 `0` Open Student Discoveries
 
 ---
@@ -16,7 +16,7 @@
 | `G-B1-05` | obwohl, trotzdem & Genitive case (des/eines + -(e)s, trotz/wegen/während) | `B1 M05` | `M04.grammar.tip[5]` | 1 | Tier 4 | `B1 exam Schreiben Teil 3 model (~42 words): Sehr geehrter Herr Krause, seit gestern Abend funktioniert die Hei` |
 | `G-B1-07` | Conjunctive adverbs (deshalb, außerdem, allerdings) | `B1 M07` | `M06.dialogue[2]` | 1 | Tier 4 | `Guten Tag! Ich möchte meinen alten Handyvertrag kündigen und außerdem eine Haftpflichtversicherung abschließen` |
 | `G-B1-08` | Purpose clause 'damit' (different subjects) | `B1 M08` | `M04.dialogue[8]` | 2 | Tier 4 | `Er meinte, dass wir einen Fachmann brauchen, damit kein größerer Wasserschaden oder Schimmel entsteht.` |
-| `G-B1-10` | Passive with modal verbs (muss/kann/darf + Part. II + werden) | `B1 M10` | `M03.grammar.row[4]` | 2 | Tier 2 | `With modal \| Die Regeln müssen beachtet werden.` |
+| `G-B1-10` | Passive with modal verbs (muss/kann/darf + Part. II + werden) | `B1 M10` | `M03.grammar.row[4]` | 2 | Tier 2 | `Modalverb-সহ \| Die Regeln müssen beachtet werden.` |
 | `G-B1-11` | Plusquamperfekt (hatte/war + Partizip II) | `B1 M11` | `M01.grammar.tip[1]` | 2 | Tier 2 | `Nachdem ich die Schule beendet hatte, begann ich eine Ausbildung.` |
 | `G-B2-01` | Pronominaladverbien da(r)- / wo(r)- (dafür, darauf, daran, davon, wozu, worauf) | `B2 M01` | `M01.dialogue[6]` | 5 | Tier 3 | `Die Sprache und das Heimweh. Aber ich habe mich daran gewöhnt.` |
 | `G-B2-05` | Konjunktiv I in reported speech (sei, seien, habe, könne, müsse, solle) | `B2 M05` | `M07.grammar.tip[4]` | 1 | Tier 4 | `In formal German news you will often read Konjunktiv I for neutral reporting (Die Ministerin sagte, das Gesetz` |

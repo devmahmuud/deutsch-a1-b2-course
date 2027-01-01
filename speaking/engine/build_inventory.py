@@ -23,7 +23,8 @@ WORD_RE = re.compile(r"[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*")
 
 # Table column headers that contain English explanations rather than German forms
 ENGLISH_COL_HINTS = (
-    "english", "meaning", "pattern", "ending", "gender", "number", "when", "use", "note"
+    "english", "meaning", "pattern", "ending", "gender", "number", "when", "use", "note",
+    "বাংলা", "অর্থ", "ধরন", "প্রত্যয়", "প্রত্যয়", "লিঙ্গ", "নিয়ম", "নিয়ম", "কখন", "ব্যবহার"
 )
 # Pure English words & grammar fragments that must NEVER enter the German speaking inventory
 ENGLISH_STOP = {

@@ -272,10 +272,14 @@ export const audio = {
     }
 
     const prof = store.getProfile();
-    let esaSlow = false;
-    try { esaSlow = localStorage.getItem('esa-deutsch-slow') === '1'; } catch { /* ignore */ }
-    const defaultRate = esaSlow ? 0.68 : (prof.ttsRate ?? 0.9);
-    const rate = Math.max(0.5, Math.min(1.3, Number(opts.rate ?? defaultRate)));
+    let esaRate = null;
+    try {
+      const rRaw = Number(localStorage.getItem('esa-deutsch-rate'));
+      if (rRaw === 0.7 || rRaw === 1 || rRaw === 1.3) esaRate = rRaw;
+      else if (localStorage.getItem('esa-deutsch-slow') === '1') esaRate = 0.7;
+    } catch { /* ignore */ }
+    const defaultRate = esaRate ?? (prof.ttsRate ?? 1.0);
+    const rate = Math.max(0.7, Math.min(1.3, Number(opts.rate ?? defaultRate)));
     const pitch = Math.max(0.6, Math.min(1.4, Number(opts.pitch ?? prof.ttsPitch ?? 1.0)));
 
     return new Promise((resolve) => {

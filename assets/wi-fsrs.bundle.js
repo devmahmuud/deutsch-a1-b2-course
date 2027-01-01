@@ -936,10 +936,14 @@ const audio = {
     }
 
     const prof = store.getProfile();
-    let esaSlow = false;
-    try { esaSlow = localStorage.getItem('esa-deutsch-slow') === '1'; } catch { /* ignore */ }
-    const defaultRate = esaSlow ? 0.68 : (prof.ttsRate ?? 0.9);
-    const rate = Math.max(0.5, Math.min(1.3, Number(opts.rate ?? defaultRate)));
+    let esaRate = null;
+    try {
+      const rRaw = Number(localStorage.getItem('esa-deutsch-rate'));
+      if (rRaw === 0.7 || rRaw === 1 || rRaw === 1.3) esaRate = rRaw;
+      else if (localStorage.getItem('esa-deutsch-slow') === '1') esaRate = 0.7;
+    } catch { /* ignore */ }
+    const defaultRate = esaRate ?? (prof.ttsRate ?? 1.0);
+    const rate = Math.max(0.7, Math.min(1.3, Number(opts.rate ?? defaultRate)));
     const pitch = Math.max(0.6, Math.min(1.4, Number(opts.pitch ?? prof.ttsPitch ?? 1.0)));
 
     return new Promise((resolve) => {
@@ -5774,7 +5778,7 @@ const BN_INSTRUCTION_PREFIX_RE = /^(ইঙ্গিত|টিপস|উচ্চ
 
 const HARD_SKIP_SELECTOR = [
   'input', 'textarea', 'select', 'option', 'svg', 'canvas',
-  'header.bar', 'footer.app-footer', '.modal-backdrop', '.toast', '#installModal', '#installToast', '.keys',
+  'header.bar', 'footer.app-footer', '.modal-backdrop', '.toast', '#installModal', '#installToast', '.keys', '#settingsDrawer', '#settingsBackdrop', '.drawer-panel',
   '#dw-topbar', '#dw-bottomnav', '#dw-wi-sheet', '#dw-wi-backdrop',
   '#dw-pomo-sheet', '#dw-pomo-backdrop', '#dw-btn-pomo',
   '#dw-kbd-bar', '#dw-app-drawer', '#dw-drawer-backdrop', '#dw-ctrl-sheet', '#dw-ctrl-backdrop', '.dw-toast-root',
@@ -8978,7 +8982,7 @@ function renderSheetContent() {
 
     <div class="dw-wi-actions">
       <button type="button" class="dw-btn dw-btn-primary" id="dw-wi-say-1x" style="min-height:44px;font-size:0.82rem;padding:8px 12px">${icon('volume', 15)}<span>শুনুন</span></button>
-      <button type="button" class="dw-btn dw-btn-secondary" id="dw-wi-say-slow" style="min-height:44px;font-size:0.82rem;padding:8px 10px"><span>0.72x</span></button>
+      <button type="button" class="dw-btn dw-btn-secondary" id="dw-wi-say-slow" style="min-height:44px;font-size:0.82rem;padding:8px 10px"><span>0.7x</span></button>
       ${entry ? `
         <button type="button" class="dw-btn ${inFsrs ? 'dw-btn-success' : 'dw-btn-accent'}" id="dw-wi-fsrs" style="flex:1;min-height:44px;font-size:0.82rem;padding:8px 10px">
           ${icon(inFsrs ? 'check-circle' : 'layers', 15)}
@@ -9048,10 +9052,10 @@ function renderSheetContent() {
   closeBtn?.addEventListener('click', () => hideWordInspector());
   try { closeBtn?.focus({ preventScroll: true }); } catch { /* ignore */ }
 
-  sheet.querySelector('#dw-wi-say-1x')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.94 }));
-  sheet.querySelector('#dw-wi-say-slow')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.72 }));
-  sheet.querySelector('#dw-wi-ex-say')?.addEventListener('click', () => audio.speak(entry.ex, { rate: 0.9 }));
-  sheet.querySelector('#dw-wi-sent-say')?.addEventListener('click', () => audio.speak(capSentDe, { rate: 0.9 }));
+  sheet.querySelector('#dw-wi-say-1x')?.addEventListener('click', () => audio.speak(speakText));
+  sheet.querySelector('#dw-wi-say-slow')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.7 }));
+  sheet.querySelector('#dw-wi-ex-say')?.addEventListener('click', () => audio.speak(entry.ex));
+  sheet.querySelector('#dw-wi-sent-say')?.addEventListener('click', () => audio.speak(capSentDe));
 
   // 1-Tap Sentence Capture inside Word Inspector (independent from single-word enrollment!)
   sheet.querySelector('#dw-wi-sent-edit-bn')?.addEventListener('click', () => {
@@ -9114,7 +9118,7 @@ function renderSheetContent() {
 
   const bindSayCells = () => {
     sheet.querySelectorAll('[data-wi-say]').forEach((btn) => {
-      btn.addEventListener('click', () => audio.speak(btn.dataset.wiSay, { rate: 0.88 }));
+      btn.addEventListener('click', () => audio.speak(btn.dataset.wiSay));
     });
   };
   bindSayCells();
@@ -10047,7 +10051,7 @@ function renderBuchstabierenFront(card, typedVal, revealed, esc, icon) {
         </div>
         <div style="margin-top:6px;display:flex;justify-content:center;gap:8px">
           <button type="button" class="dw-audio-pill" id="dw-fsrs-hear">${icon('volume', 15)}<span>শুনুন</span></button>
-          <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.72x</span></button>
+          <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.7x</span></button>
         </div>
       </div>
 
@@ -10077,7 +10081,7 @@ function renderFlashcardFront(card, hideArticle, revealed, esc, ui, icon) {
       <div class="dw-pron-bn" style="margin-top:4px"><span class="dw-pron-tag">উচ্চারণ</span>${esc(card.pronBn)}</div>
       <div style="margin-top:10px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap">
         <button type="button" class="dw-audio-pill" id="dw-fsrs-hear">${icon('volume', 15)}<span>শুনুন</span></button>
-        <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.72x</span></button>
+        <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.7x</span></button>
         ${card.article ? `
           <button type="button" class="dw-chip ${hideArticle ? 'is-active' : ''}" id="dw-fsrs-hide-art" style="min-height:34px;font-size:0.74rem;padding:4px 10px">
             ${hideArticle ? 'আর্টিকেল লুকানো' : 'আর্টিকেল দেখানো'}
@@ -10424,7 +10428,7 @@ function renderSentenceFront(card, typedVal, revealed, esc, icon, toBnNum) {
         </div>
         <div style="margin-top:8px;display:flex;justify-content:center;gap:8px">
           <button type="button" class="dw-audio-pill" id="dw-fsrs-hear">${icon('volume', 15)}<span>শুনুন</span></button>
-          <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.72x</span></button>
+          <button type="button" class="dw-audio-pill" id="dw-fsrs-hear-slow"><span>0.7x</span></button>
         </div>
       </div>
 
@@ -10817,7 +10821,7 @@ function renderVerbChainCard(card, {
 
           <div style="margin-top:6px;display:flex;justify-content:center;gap:7px;flex-wrap:wrap">
             <button type="button" class="dw-audio-pill" id="dw-vchain-hear">${icon('volume', 14)}<span>${infDone ? 'এই ফর্ম শুনুন' : 'শুনুন'}</span></button>
-            <button type="button" class="dw-audio-pill" id="dw-vchain-hear-slow"><span>0.72x</span></button>
+            <button type="button" class="dw-audio-pill" id="dw-vchain-hear-slow"><span>0.7x</span></button>
           </div>
         </div>
 
@@ -11944,9 +11948,9 @@ const fsrsView = {
 
       if (curCard) {
         const speakText = curCard.article ? `${curCard.article} ${curCard.word}` : curCard.word;
-        container.querySelector('#dw-fsrs-hear')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.92 }));
-        container.querySelector('#dw-fsrs-hear-slow')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.72 }));
-        container.querySelector('#dw-fsrs-hear-noun-only')?.addEventListener('click', () => audio.speak(curCard.word, { rate: 0.9 }));
+        container.querySelector('#dw-fsrs-hear')?.addEventListener('click', () => audio.speak(speakText));
+        container.querySelector('#dw-fsrs-hear-slow')?.addEventListener('click', () => audio.speak(speakText, { rate: 0.7 }));
+        container.querySelector('#dw-fsrs-hear-noun-only')?.addEventListener('click', () => audio.speak(curCard.word));
 
         // 1-Tap Skip / উত্তর দেব না (Bury for today — zero FSRS penalty + Undoable!)
         container.querySelector('#dw-fsrs-skip')?.addEventListener('click', () => {
@@ -12038,16 +12042,16 @@ const fsrsView = {
 
         if (activeChainStep) {
           container.querySelector('#dw-vchain-hear')?.addEventListener('click', () => {
-            audio.speak(activeChainStep.speakText, { rate: 0.9 });
+            audio.speak(activeChainStep.speakText);
           });
           container.querySelector('#dw-vchain-hear-slow')?.addEventListener('click', () => {
-            audio.speak(activeChainStep.speakText, { rate: 0.72 });
+            audio.speak(activeChainStep.speakText, { rate: 0.7 });
           });
         }
 
         const handleVerbChainAdvance = (res) => {
           if (res.finishedStep?.speakText) {
-            audio.speak(res.finishedStep.speakText, { rate: 0.92 });
+            audio.speak(res.finishedStep.speakText);
           }
           audio.sfx.ok();
           verbChainTyped = '';
@@ -12145,7 +12149,7 @@ const fsrsView = {
           recommendedRating = g.suggestedRating;
           if (g.exactMatch || g.charAccuracyPct >= 90) audio.sfx.ok();
           else audio.sfx.bad();
-          audio.speak(targetSent, { rate: 0.9 });
+          audio.speak(targetSent);
           ui.preserveScroll(() => draw());
         };
 
@@ -12209,7 +12213,7 @@ const fsrsView = {
           recommendedRating = res.recommendedRating;
           if (res.ok) audio.sfx.ok();
           else audio.sfx.bad();
-          audio.speak(speakText, { rate: 0.92 });
+          audio.speak(speakText);
           ui.preserveScroll(() => draw());
         };
 
@@ -12223,7 +12227,7 @@ const fsrsView = {
           const liveCheck = gradeBuchstabierenAnswer(typedVal, curCard, { hintsUsed: hintCount });
           if (liveCheck.ok && !revealed) {
             audio.sfx.ok();
-            audio.speak(speakText, { rate: 0.92 });
+            audio.speak(speakText);
             revealed = true;
             resultOk = true;
             resultText = liveCheck.resultText;
@@ -12274,7 +12278,7 @@ const fsrsView = {
             resultOk = true;
             resultText = 'ইঙ্গিতসহ সম্পূর্ণ হয়েছে!';
             recommendedRating = 2;
-            audio.speak(speakText, { rate: 0.92 });
+            audio.speak(speakText);
             ui.preserveScroll(() => draw());
           }
         });
@@ -12323,7 +12327,7 @@ const fsrsView = {
           if (g.attemptedCount === 0 || g.allAttemptedOk) audio.sfx.ok();
           else audio.sfx.bad();
           const firstRow = g.rows.find((rw) => rw.status !== 'skipped') || g.rows[0];
-          if (firstRow?.speakText) audio.speak(firstRow.speakText, { rate: 0.9 });
+          if (firstRow?.speakText) audio.speak(firstRow.speakText);
           ui.preserveScroll(() => draw());
         };
 
@@ -12396,7 +12400,7 @@ const fsrsView = {
           activeRevealTense = currentVerbPrompt.tense;
           if (chk.ok) audio.sfx.ok();
           else audio.sfx.bad();
-          audio.speak(currentVerbPrompt.speakAnswer, { rate: 0.9 });
+          audio.speak(currentVerbPrompt.speakAnswer);
           ui.preserveScroll(() => draw());
         };
         container.querySelector('#dw-vform-check')?.addEventListener('click', runVerbCheck);
@@ -12421,7 +12425,7 @@ const fsrsView = {
             const fullSpeak = curCard.plural && !curCard.plural.startsWith('—')
               ? `${curCard.article} ${curCard.word}, ${curCard.plural}`
               : `${curCard.article} ${curCard.word}`;
-            audio.speak(fullSpeak, { rate: 0.9 });
+            audio.speak(fullSpeak);
             ui.preserveScroll(() => draw());
           });
         });
@@ -12430,7 +12434,7 @@ const fsrsView = {
         container.querySelector('#dw-fsrs-reveal')?.addEventListener('click', () => {
           audio.sfx.flip();
           revealed = true;
-          audio.speak(currentVerbPrompt ? currentVerbPrompt.speakAnswer : speakText, { rate: 0.92 });
+          audio.speak(currentVerbPrompt ? currentVerbPrompt.speakAnswer : speakText);
           ui.preserveScroll(() => draw());
         });
 
@@ -12443,7 +12447,7 @@ const fsrsView = {
           });
         });
         container.querySelectorAll('[data-fsrs-say]').forEach((b) => {
-          b.addEventListener('click', () => audio.speak(b.dataset.fsrsSay, { rate: 0.88 }));
+          b.addEventListener('click', () => audio.speak(b.dataset.fsrsSay));
         });
 
         // 4 FSRS-5 Rating Buttons (defense-in-depth lock: mandatory verb chain MUST be 100% complete first!)
@@ -12651,7 +12655,7 @@ const fsrsView = {
       });
 
       container.querySelectorAll('[data-deck-say]').forEach((b) => {
-        b.addEventListener('click', () => audio.speak(b.dataset.deckSay, { rate: 0.9 }));
+        b.addEventListener('click', () => audio.speak(b.dataset.deckSay));
       });
 
       container.querySelectorAll('[data-deck-edit]').forEach((b) => {
