@@ -1,0 +1,337 @@
+{
+  "module": 4,
+  "roleplay_scenario_bn": "Goethe B1 Teil 1 · একসাথে পরিকল্পনা: আপনার ভবনে কয়েকজন নতুন প্রতিবেশী উঠেছেন (einziehen), কিন্তু সিঁড়িঘর, ময়লার পাত্র, রাতের নীরবতার সময় (Ruhezeit) ও বেসমেন্ট নিয়ে কিছু সমস্যা দেখা দিয়েছে। আপনি এবং আপনার প্রতিবেশী (AI) মিলে ভবনের সবার জন্য একটি “প্রতিবেশী পরিচিতি ও আলোচনা বৈঠক” আয়োজন করার পরিকল্পনা করছেন। তারিখ, স্থান, কোন কোন বিষয় আলোচনা হবে এবং চা-নাস্তার দায়িত্ব নিয়ে প্রস্তাব, আপত্তি, বিকল্প ও সমঝোতার মাধ্যমে পরিকল্পনা চূড়ান্ত করুন।",
+  "monologue_prompt_bn": "Goethe B1 Teil 2 · ৩ মিনিটের প্রেজেন্টেশন (৫ ধাপ): বিষয় — “ভালো প্রতিবেশী সম্পর্ক ও ভাড়া বাসায় বসবাস” (Gute Nachbarschaft und Wohnen zur Miete)। ধারাবাহিকভাবে ৫টি ধাপে বলুন: ১. সূচনা, ২. নিজের অভিজ্ঞতা, ৩. বাংলাদেশে পরিস্থিতি, ৪. সুবিধা-অসুবিধা, ৫. নিজের মত ও উপসংহার।",
+  "items": [
+    {
+      "id": "B1-M04-A1",
+      "sec": "A",
+      "de": "Die Wohnung, in der ich seit einem Jahr wohne, ist hell, aber leider funktioniert die Heizung nicht richtig.",
+      "bn": "যে ফ্ল্যাটে আমি এক বছর ধরে থাকি সেটি আলোকিত, কিন্তু দুঃখজনকভাবে হিটিং ব্যবস্থা ঠিকমতো কাজ করছে না।",
+      "grammar": "G-B1-04 · Relativsatz (Präp. + Dat.: in der) + die Heizung",
+      "alt": [
+        "Im Bad gibt es ein Rohr, aus dem seit gestern Wasser tropft.",
+        "Das Zimmer, in dem ich lerne, muss ich jeden Morgen kurz lüften."
+      ]
+    },
+    {
+      "id": "B1-M04-A2",
+      "sec": "A",
+      "de": "Der Handwerker, mit dem ich heute Morgen telefoniert habe, kommt um 15 Uhr zur Reparatur.",
+      "bn": "যে মিস্ত্রির সাথে আজ সকালে আমি ফোনে কথা বলেছি, তিনি বিকেল ৩টায় মেরামতের জন্য আসবেন।",
+      "grammar": "G-B1-04 · Relativsatz (mit dem) + der Handwerker / die Reparatur",
+      "alt": [
+        "Die Nachbarn, mit denen ich ein gutes Verhältnis habe, helfen mir oft.",
+        "Das ist der Mangel, über den ich mich beim Vermieter beschwert habe."
+      ]
+    },
+    {
+      "id": "B1-M04-A3",
+      "sec": "A",
+      "de": "Das sind die neuen Nachbarn, denen wir gestern beim Einziehen geholfen haben.",
+      "bn": "এরাই সেই নতুন প্রতিবেশী, যাঁদের আমরা গতকাল নতুন বাসায় ওঠার সময় সাহায্য করেছি।",
+      "grammar": "G-B1-04 · Relativsatz Dativ Plural (denen) + einziehen",
+      "alt": [
+        "Die Familie, die letzte Woche ausgezogen ist, war immer sehr freundlich.",
+        "Der Aufzug, den alle Mieter benutzen, wurde heute endlich repariert."
+      ]
+    },
+    {
+      "id": "B1-M04-A4",
+      "sec": "A",
+      "de": "Der Hausmeister, dessen Telefonnummer im Treppenhaus hängt, kümmert sich sofort um den Wasserschaden.",
+      "bn": "যাঁর ফোন নম্বর সিঁড়িঘরে টানানো আছে, সেই কেয়ারটেকার সাথে সাথেই পানির ক্ষতির বিষয়টি দেখাশোনা করছেন।",
+      "grammar": "G-B1-04 · Relativsatz Genitiv (dessen) + Hausmeister / Treppenhaus / Wasserschaden",
+      "alt": [
+        "Meine Nachbarin, deren Fahrrad im Keller steht, hat mir ihren Schlüssel geliehen.",
+        "Der Mieter, dessen alter Heizkörper tropft, hat eine Beschwerde geschickt."
+      ]
+    },
+    {
+      "id": "B1-M04-A5",
+      "sec": "A",
+      "de": "Alles, was ich nach der Arbeit brauche, ist eine ruhige Nachbarschaft ohne lauten Lärm.",
+      "bn": "কাজের পর আমার যা যা দরকার তা হলো উচ্চ কোলাহলহীন একটি শান্ত প্রতিবেশী পরিবেশ।",
+      "grammar": "GB1-25 · Relativsatz mit was (Alles, was …) + Nachbarschaft / Lärm",
+      "alt": [
+        "Das Beste, was mir passiert ist, ist unsere nette Hausgemeinschaft.",
+        "Der Hausmeister hat schnell geholfen, was mich sehr gefreut hat."
+      ]
+    },
+    {
+      "id": "B1-M04-A6",
+      "sec": "A",
+      "de": "Wer seine Wohnung regelmäßig lüftet, verhindert Schimmel, und in der Stadt, wo ich lebe, achten viele auf die Ruhezeit.",
+      "bn": "যে ব্যক্তি নিয়মিত নিজের ফ্ল্যাটে বাতাস চলাচল করায়, সে দেয়ালের ছত্রাক প্রতিরোধ করে, আর আমি যে শহরে থাকি সেখানে অনেকেই নীরবতার সময় মেনে চলে।",
+      "grammar": "GB1-25 · Relativsatz mit wer / wo + lüften / Schimmel / Ruhezeit",
+      "alt": [
+        "Das ist etwas, worüber wir ruhig mit dem Vermieter sprechen können.",
+        "Wer abends leise bleibt, stört niemanden."
+      ]
+    },
+    {
+      "id": "B1-M04-B1",
+      "sec": "B",
+      "q_de": "Vielen Dank für Ihren spannenden Vortrag! Was machen Sie, wenn in Ihrer Wohnung ein ernster Mangel wie ein Wasserschaden entsteht?",
+      "q_bn": "আপনার চমৎকার উপস্থাপনার জন্য অনেক ধন্যবাদ! আপনার ফ্ল্যাটে পানির ক্ষতির মতো কোনো গুরুতর ত্রুটি দেখা দিলে আপনি কী করেন?",
+      "de": "Vielen Dank für Ihre freundliche Rückmeldung! Ich mache sofort Fotos von dem Mangel und informiere den Hausmeister und den Vermieter schriftlich, um eine schnelle Reparatur zu bekommen.",
+      "bn": "আপনার আন্তরিক ফিডব্যাকের জন্য অনেক ধন্যবাদ! আমি সাথে সাথে ত্রুটিটির ছবি তুলি এবং দ্রুত মেরামত পাওয়ার জন্য কেয়ারটেকার ও বাড়িওয়ালাকে লিখিতভাবে জানাই।",
+      "grammar": "Teil 3 · der Mangel / Hausmeister / die Reparatur + um … zu",
+      "alt": [
+        "Danke schön! Zuerst rufe ich den Hausmeister an, dessen Nummer im Treppenhaus hängt."
+      ]
+    },
+    {
+      "id": "B1-M04-B2",
+      "sec": "B",
+      "q_de": "Wann darf ein Mieter in Deutschland eigentlich über eine Mietminderung sprechen?",
+      "q_bn": "জার্মানিতে একজন ভাড়াটিয়া আসলে কখন ভাড়া কমানোর কথা বলতে পারেন?",
+      "de": "Wenn ein großer Mangel wie eine kaputte Heizung oder starker Schimmel nicht rechtzeitig repariert wird, kann man den Vermieter informieren und nach einer Mietminderung fragen.",
+      "bn": "নষ্ট হিটিং বা বেশি ছত্রাকের মতো বড় কোনো ত্রুটি সময়মতো মেরামত করা না হলে বাড়িওয়ালাকে জানানো এবং ভাড়া কমানোর অনুরোধ করা যায়।",
+      "grammar": "Teil 3 · Passiv Präsens + Heizung / Schimmel / Mietminderung",
+      "alt": [
+        "Bevor man eine Mietminderung verlangt, muss man dem Vermieter den Mangel genau melden."
+      ]
+    },
+    {
+      "id": "B1-M04-B3",
+      "sec": "B",
+      "q_de": "Wie reagieren Sie, wenn Nachbarn nachts laute Musik hören und Sie stören?",
+      "q_bn": "প্রতিবেশীরা রাতে উচ্চস্বরে গান বাজিয়ে আপনাকে বিরক্ত করলে আপনি কীভাবে প্রতিক্রিয়া দেখান?",
+      "de": "Zuerst spreche ich freundlich mit den Nachbarn und erinnere höflich an die Ruhezeit ab 22 Uhr. Erst wenn der Lärm nicht aufhört, schreibe ich eine Beschwerde an die Hausverwaltung.",
+      "bn": "প্রথমে আমি প্রতিবেশীদের সাথে বন্ধুত্বপূর্ণভাবে কথা বলি এবং ভদ্রভাবে রাত ১০টা থেকে নীরবতার সময়ের কথা মনে করিয়ে দিই। কেবল কোলাহল বন্ধ না হলেই আমি বাড়ি ব্যবস্থাপনায় অভিযোগ লিখি।",
+      "grammar": "Teil 3 · die Ruhezeit / der Lärm / die Beschwerde / stören",
+      "alt": [
+        "Ich klingle ruhig bei den Nachbarn, mit denen ich normalerweise gut auskomme, und bitte sie um Ruhe."
+      ]
+    },
+    {
+      "id": "B1-M04-B4",
+      "sec": "B",
+      "q_de": "Worauf achten Sie besonders, wenn Sie in eine neue Wohnung einziehen?",
+      "q_bn": "নতুন কোনো ফ্ল্যাটে ওঠার সময় আপনি বিশেষভাবে কোন বিষয়গুলোতে খেয়াল রাখেন?",
+      "de": "Ich prüfe genau, ob die Heizung funktioniert, ob es im Keller genug Platz gibt und wo die Mülltonnen stehen. Wichtig ist für mich auch, dass die Fenster gut schließen.",
+      "bn": "আমি ভালোভাবে যাচাই করি হিটিং কাজ করছে কি না, বেসমেন্টে পর্যাপ্ত জায়গা আছে কি না এবং ময়লার পাত্রগুলো কোথায় আছে। জানালাগুলো ভালোমতো বন্ধ হয় কি না তাও আমার কাছে গুরুত্বপূর্ণ।",
+      "grammar": "Teil 3 · indirekte Fragen (ob/wo) + einziehen / Keller / Mülltonne",
+      "alt": [
+        "Ich achte besonders auf die Nachbarschaft, den Aufzug und darauf, ob die Wände trocken sind."
+      ]
+    },
+    {
+      "id": "B1-M04-B5",
+      "sec": "B",
+      "q_de": "Warum sind manche Mieter irgendwann unzufrieden und möchten ausziehen?",
+      "q_bn": "কিছু ভাড়াটিয়া কেন একসময় অসন্তুষ্ট হয়ে বাসা ছেড়ে চলে যেতে চান?",
+      "de": "Viele ziehen aus, wenn Reparaturen zu lange dauern, der Aufzug oft kaputt ist oder das Verhältnis zu den Nachbarn schlecht bleibt.",
+      "bn": "মেরামতে অনেক দেরি হলে, লিফট প্রায়ই নষ্ট থাকলে অথবা প্রতিবেশীদের সাথে সম্পর্ক খারাপ থাকলে অনেকেই বাসা ছেড়ে চলে যান।",
+      "grammar": "Teil 3 · ausziehen / der Aufzug / das Verhältnis + wenn",
+      "alt": [
+        "Oft ist dauerhafter Lärm oder Schimmel ein Grund, warum Menschen eine neue Wohnung suchen."
+      ]
+    },
+    {
+      "id": "B1-M04-B6",
+      "sec": "B",
+      "q_de": "Sie haben gerade den Vortrag Ihres Partners über das Wohnen in einer WG gehört. Welche Rückmeldung geben Sie ihm?",
+      "q_bn": "আপনি এইমাত্র শেয়ার্ড ফ্ল্যাটে বসবাস নিয়ে আপনার সঙ্গীর উপস্থাপনা শুনলেন। তাঁকে আপনি কী ফিডব্যাক দেবেন?",
+      "de": "Deine Präsentation hat mir sehr gut gefallen, besonders deine Tipps für ein gutes Verhältnis unter Mitbewohnern. Was stört dich am meisten, wenn jemand seine Pflichten im Haushalt vergisst?",
+      "bn": "তোমার প্রেজেন্টেশন আমার খুব ভালো লেগেছে, বিশেষ করে সহবাসীদের মধ্যে ভালো সম্পর্কের জন্য তোমার পরামর্শগুলো। কেউ ঘরের দায়িত্ব ভুলে গেলে কোন বিষয়টি তোমাকে সবচেয়ে বেশি বিরক্ত করে?",
+      "grammar": "Teil 3 · Partner-Feedback + das Verhältnis / stören",
+      "alt": [
+        "Du hast sehr lebendig gesprochen und gute Beispiele genannt. Würdest du lieber allein oder in einer WG wohnen?"
+      ]
+    },
+    {
+      "id": "B1-M04-C1",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! In unserem Haus sind neue Mieter eingezogen, und es gibt ein paar kleine Fragen zur Ruhezeit und zu den Mülltonnen. Wollen wir ein Nachbarschaftstreffen organisieren? Ich schlage Sonntagabend um 19 Uhr vor.",
+      "bn": "হ্যালো! আমাদের ভবনে নতুন ভাড়াটিয়ারা উঠেছেন, আর নীরবতার সময় ও ময়লার পাত্র নিয়ে কয়েকটি ছোট প্রশ্ন আছে। আমরা কি একটি প্রতিবেশী বৈঠক আয়োজন করব? আমি রোববার সন্ধ্যা ৭টার প্রস্তাব দিচ্ছি।",
+      "grammar": "Teil 1 · Vorschlag + einziehen / Ruhezeit / Mülltonne"
+    },
+    {
+      "id": "B1-M04-C2",
+      "sec": "C",
+      "who": "You",
+      "de": "Die Idee finde ich richtig gut, aber Sonntagabend um 19 Uhr ist für Familien mit Kindern etwas spät. Wie wäre es mit Samstagnachmittag um 15 Uhr?",
+      "bn": "ধারণাটা আমার খুব ভালো লেগেছে, কিন্তু বাচ্চাদের পরিবারের জন্য রোববার সন্ধ্যা ৭টা একটু বেশি রাত হয়ে যায়। শনিবার বিকেল ৩টা হলে কেমন হয়?",
+      "grammar": "Teil 1 · Einwand + Alternative (Wie wäre es mit …?)",
+      "alt": [
+        "Sonntagabend passt vielen nicht gut. Könnten wir das Treffen am Samstag um 15 Uhr machen?"
+      ]
+    },
+    {
+      "id": "B1-M04-C3",
+      "sec": "C",
+      "who": "AI",
+      "de": "Stimmt, Samstag um 15 Uhr ist viel besser! Wo sollen wir uns treffen? Vielleicht einfach im Treppenhaus vor den Briefkästen?",
+      "bn": "ঠিক বলেছ, শনিবার বিকেল ৩টা অনেক ভালো! আমরা কোথায় দেখা করব? হয়তো চিঠির বাক্সের সামনে সিঁড়িঘরেই?",
+      "grammar": "Teil 1 · Zustimmung + Orts-Vorschlag + das Treppenhaus"
+    },
+    {
+      "id": "B1-M04-C4",
+      "sec": "C",
+      "who": "You",
+      "de": "Im Treppenhaus ist es zu eng, und wir könnten andere Nachbarn stören. Der kleine Garten hinter dem Haus, in dem schon Bänke stehen, wäre viel gemütlicher.",
+      "bn": "সিঁড়িঘরে জায়গা খুব কম, আর আমরা অন্য প্রতিবেশীদের বিরক্ত করতে পারি। বাড়ির পেছনের ছোট বাগানটি, যেখানে ইতিমধ্যেই বেঞ্চ আছে, অনেক বেশি আরামদায়ক হবে।",
+      "grammar": "Teil 1 · Einwand + Relativsatz (in dem) + stören",
+      "alt": [
+        "Im Treppenhaus haben wir wenig Platz. Wenn das Wetter schön ist, wäre der Garten hinter dem Haus perfekt."
+      ]
+    },
+    {
+      "id": "B1-M04-C5",
+      "sec": "C",
+      "who": "AI",
+      "de": "Das ist eine super Idee! Und worüber sollten wir genau sprechen? Ich denke an die Mülltonnen, den Keller und die Ruhezeit am Wochenende.",
+      "bn": "দারুণ ধারণা! আর আমরা ঠিক কী কী বিষয়ে কথা বলব? আমি ময়লার পাত্র, বেসমেন্ট আর সপ্তাহান্তের নীরবতার সময়ের কথা ভাবছি।",
+      "grammar": "Teil 1 · Themen-Vorschlag + Mülltonne / Keller / Ruhezeit"
+    },
+    {
+      "id": "B1-M04-C6",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, und wir sollten auch den Hausmeister einladen, mit dem wir über den kaputten Aufzug sprechen können. Ich hänge gern einen freundlichen Zettel im Treppenhaus auf und bringe Tee und Gebäck mit.",
+      "bn": "হ্যাঁ, আর আমাদের কেয়ারটেকারকেও আমন্ত্রণ জানানো উচিত, যাঁর সাথে আমরা নষ্ট লিফটটি নিয়ে কথা বলতে পারব। আমি আনন্দের সাথে সিঁড়িঘরে একটি সুন্দর নোটিশ টানিয়ে দেব এবং চা ও বিস্কুট নিয়ে আসব।",
+      "grammar": "Teil 1 · Aufgabenverteilung + Relativsatz (mit dem) + Hausmeister / Aufzug",
+      "alt": [
+        "Gut! Ich schreibe die Einladung für alle Mieter, und du kannst kurz mit dem Hausmeister sprechen."
+      ]
+    },
+    {
+      "id": "B1-M04-C7",
+      "sec": "C",
+      "who": "AI",
+      "de": "Prima! Dann besorge ich Kaffee, Saft und Becher und spreche heute noch mit der Familie, die im Erdgeschoss neu eingezogen ist.",
+      "bn": "দারুণ! তাহলে আমি কফি, জুস আর কাপ জোগাড় করছি এবং আজই নিচতলায় নতুন ওঠা পরিবারটির সাথে কথা বলছি।",
+      "grammar": "Teil 1 · Zustimmung + Relativsatz (die) + einziehen"
+    },
+    {
+      "id": "B1-M04-C8",
+      "sec": "C",
+      "who": "You",
+      "de": "Abgemacht! Alles, was wir für ein gutes Verhältnis im Haus brauchen, ist ein offenes Gespräch. Wir treffen uns am Samstag um 14:45 Uhr im Garten!",
+      "bn": "পাকা কথা! ভবনে একটি ভালো সম্পর্কের জন্য আমাদের যা কিছু দরকার তা হলো খোলামেলা আলোচনা। শনিবার দুপুর ২টা ৪৫ মিনিটে বাগানে আমাদের দেখা হচ্ছে!",
+      "grammar": "Teil 1 · Einigung + Alles, was … + das Verhältnis",
+      "alt": [
+        "Perfekt, so machen wir es! Bis Samstag um 14:45 Uhr im Garten."
+      ]
+    },
+    {
+      "id": "B1-M04-D1",
+      "sec": "D",
+      "de": "Guten Tag! Mein Thema heute ist „Gute Nachbarschaft und Wohnen zur Miete“. Zuerst erzähle ich von meiner persönlichen Erfahrung, dann berichte ich über die Situation in Bangladesch, danach nenne ich Vor- und Nachteile und zum Schluss sage ich meine Meinung.",
+      "bn": "শুভ দিন! আজ আমার বিষয় হলো “ভালো প্রতিবেশী সম্পর্ক ও ভাড়া বাসায় বসবাস”। প্রথমে আমি আমার ব্যক্তিগত অভিজ্ঞতা বলব, তারপর বাংলাদেশের পরিস্থিতি জানাব, এরপর সুবিধা ও অসুবিধা বলব এবং শেষে আমার মতামত দেব।",
+      "grammar": "Teil 2 · Schritt 1: Einleitung & Aufbau",
+      "alt": [
+        "Hallo zusammen! Heute spreche ich über das Thema Nachbarschaft und Wohnen und beginne mit meiner eigenen Erfahrung."
+      ]
+    },
+    {
+      "id": "B1-M04-D2",
+      "sec": "D",
+      "de": "In der Wohnung, in der ich wohne, hatte ich am Anfang ein Problem mit einer tropfenden Heizung, aber meine Nachbarn, denen ich kurz davon erzählt habe, gaben mir sofort die Nummer vom Hausmeister. Seitdem haben wir ein sehr herzliches Verhältnis.",
+      "bn": "আমি যে ফ্ল্যাটে থাকি, শুরুতে সেখানে ফোঁটা ফোঁটা পানি পড়া একটি হিটিং নিয়ে সমস্যা হয়েছিল, কিন্তু আমার যে প্রতিবেশীদের আমি সংক্ষেপে কথাটা বলেছিলাম, তাঁরা সাথে সাথেই আমাকে কেয়ারটেকারের নম্বর দিয়েছিলেন। তখন থেকে আমাদের খুব আন্তরিক সম্পর্ক।",
+      "grammar": "Teil 2 · Schritt 2: Eigene Erfahrung (Relativsätze in der / denen + tropfen / Verhältnis)",
+      "alt": [
+        "Als ich in meine neue Wohnung eingezogen bin, haben mir meine Nachbarn geholfen, was mich sehr gefreut hat."
+      ]
+    },
+    {
+      "id": "B1-M04-D3",
+      "sec": "D",
+      "de": "In meinem Heimatland Bangladesch ist die Nachbarschaft sehr eng und lebendig. Nachbarn besuchen sich oft spontan, teilen Essen bei Festen und helfen einander schnell, wenn eine Reparatur nötig ist oder jemand neu einzieht.",
+      "bn": "আমার মাতৃভূমি বাংলাদেশে প্রতিবেশীদের সম্পর্ক খুব ঘনিষ্ঠ ও প্রাণবন্ত। প্রতিবেশীরা প্রায়ই হঠাৎ করেই একে অপরের বাসায় যান, উৎসবে খাবার ভাগাভাগি করেন এবং কোনো মেরামতের দরকার হলে বা কেউ নতুন বাসায় উঠলে দ্রুত সাহায্য করেন।",
+      "grammar": "Teil 2 · Schritt 3: Situation im Heimatland (Nachbarschaft / Reparatur / einziehen)",
+      "alt": [
+        "In Bangladesch kennen sich fast alle Familien im Haus persönlich und unterstützen sich im Alltag."
+      ]
+    },
+    {
+      "id": "B1-M04-D4",
+      "sec": "D",
+      "de": "Ein Vorteil von klaren Hausregeln in Deutschland ist, dass man abends in der Ruhezeit keinen Lärm hat und das Treppenhaus sauber bleibt. Ein Nachteil ist aber, dass die Nachbarschaft manchmal sehr anonym ist und man sich schnell über Kleinigkeiten beschwert.",
+      "bn": "জার্মানিতে স্পষ্ট বাসা-নিয়মের একটি সুবিধা হলো সন্ধ্যায় নীরবতার সময়ে কোনো কোলাহল থাকে না এবং সিঁড়িঘর পরিষ্কার থাকে। তবে একটি অসুবিধা হলো প্রতিবেশী পরিবেশ মাঝে মাঝে খুব অপরিচিত মনে হয় এবং ছোটখাটো বিষয়ে দ্রুত অভিযোগ করা হয়।",
+      "grammar": "Teil 2 · Schritt 4: Vor- und Nachteile (Ruhezeit / Lärm / Treppenhaus / sich beschweren)",
+      "alt": [
+        "Auf der einen Seite schützen klare Regeln die Ruhe, auf der anderen Seite fehlt manchmal der persönliche Kontakt zwischen Nachbarn."
+      ]
+    },
+    {
+      "id": "B1-M04-D5",
+      "sec": "D",
+      "de": "Meiner Meinung nach lebt man überall am glücklichsten, wo Menschen freundlich grüßen, regelmäßig lüften und Probleme direkt besprechen. Vielen Dank für Ihre Aufmerksamkeit! Haben Sie noch Fragen?",
+      "bn": "আমার মতে, যেখানে মানুষ বন্ধুত্বপূর্ণভাবে শুভেচ্ছা বিনিময় করে, নিয়মিত বাতাস চলাচল করায় এবং সমস্যাগুলো সরাসরি আলোচনা করে, সেখানেই মানুষ সবচেয়ে সুখে থাকে। মনোযোগ দিয়ে শোনার জন্য অনেক ধন্যবাদ! আপনাদের কি কোনো প্রশ্ন আছে?",
+      "grammar": "Teil 2 · Schritt 5: Meinung & Schluss (Relativsatz mit wo + lüften)",
+      "alt": [
+        "Ich finde, dass ein freundliches Wort im Treppenhaus die ganze Nachbarschaft besser macht. Danke fürs Zuhören! Gibt es noch Fragen?"
+      ]
+    },
+    {
+      "id": "B1-M04-E1",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Seitdem wir regelmäßig lüften, gibt es keinen Schimmel mehr im Bad, und sobald ein Rohr tropft, rufen wir sofort den Hausmeister an.",
+      "bn": "যখন থেকে আমরা নিয়মিত জানালা খুলে বাতাস চলাচল করাই, তখন থেকে বাথরুমে আর ছত্রাক হয় না, আর কোনো পাইপ থেকে ফোঁটা ফোঁটা পানি পড়ার সাথে সাথেই আমরা কেয়ারটেকারকে ফোন করি।",
+      "grammar": "Spiral B1 M01 + M04 · seitdem / sobald + lüften / Schimmel / tropfen",
+      "alt": [
+        "Bevor ich aus der alten Wohnung auszog, übergab ich alle Schlüssel sauber an den Vermieter."
+      ]
+    },
+    {
+      "id": "B1-M04-E2",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Könnten Sie bitte morgen einen Handwerker schicken? Ich brauche nur kurz zu wissen, um wie viel Uhr er kommt.",
+      "bn": "আপনি কি দয়া করে আগামীকাল একজন মিস্ত্রি পাঠাতে পারবেন? তিনি কয়টায় আসবেন, আমার শুধু এটুকু জানলেই চলবে।",
+      "grammar": "Spiral B1 M02 + M04 · Konjunktiv II + nur brauchen + zu + Handwerker",
+      "alt": [
+        "Wenn wir schon eine warme Heizung hätten, wäre die Wohnung viel gemütlicher."
+      ]
+    },
+    {
+      "id": "B1-M04-E3",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Der kaputte Aufzug ist heute Morgen endlich repariert worden, und die Heizung im Wohnzimmer wurde gestern geprüft.",
+      "bn": "নষ্ট লিফটটি আজ সকালে অবশেষে মেরামত করা হয়েছে এবং বসার ঘরের হিটিং গতকাল পরীক্ষা করা হয়েছে।",
+      "grammar": "Spiral B1 M03 + M04 · Passiv Perfekt + Passiv Präteritum + Aufzug / Heizung",
+      "alt": [
+        "Die Mülltonnen werden jeden Dienstag früh geleert."
+      ]
+    },
+    {
+      "id": "B1-M04-E4",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Unser Vermieter hat den Wasserschaden sofort von einer Fachfirma reparieren lassen, und jetzt ist die Wand wieder trocken.",
+      "bn": "আমাদের বাড়িওয়ালা সাথে সাথেই একটি বিশেষজ্ঞ প্রতিষ্ঠানকে দিয়ে পানির ক্ষতিটি মেরামত করিয়েছেন এবং এখন দেয়ালটি আবার শুকনো আছে।",
+      "grammar": "Spiral B1 M03 + M04 · lassen (Ersatzinfinitiv) + Wasserschaden / reparieren",
+      "alt": [
+        "Ein kleiner Mangel lässt sich mit einem kurzen Anruf beim Hausmeister schnell beheben."
+      ]
+    },
+    {
+      "id": "B1-M04-E5",
+      "sec": "E",
+      "from_m": "02 (A2)",
+      "de": "Mein Fahrrad steht sicher im Keller, und neben der Haustür stehen die Mülltonnen, die alle Bewohner richtig trennen müssen.",
+      "bn": "আমার সাইকেলটি নিরাপদে বেসমেন্টে থাকে এবং সদর দরজার পাশে ময়লার পাত্রগুলো থাকে, যেগুলোতে সব বাসিন্দাকে সঠিকভাবে ময়লা আলাদা করতে হয়।",
+      "grammar": "Spiral A2 M02 + B1 M04 · Wechselpräpositionen + Relativsatz (die) + Keller / Mülltonne",
+      "alt": [
+        "Im Treppenhaus darf man keine großen Kartons vor die Tür stellen."
+      ]
+    },
+    {
+      "id": "B1-M04-E6",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Für Azubis ist eine ruhige Wohnung wichtig, in der man nach der Schicht gut schlafen und für die Berufsschule lernen kann.",
+      "bn": "শিক্ষানবিশদের জন্য এমন একটি শান্ত ফ্ল্যাট গুরুত্বপূর্ণ, যেখানে শিফটের পর ভালোভাবে ঘুমানো এবং কারিগরি স্কুলের জন্য পড়াশোনা করা যায়।",
+      "grammar": "Ausbildung Bridge · Relativsatz (in der) + Wohnung / Berufsschule",
+      "alt": [
+        "Viele Azubis suchen ein Zimmer in einer Stadt, wo der Weg zum Betrieb nicht zu weit ist."
+      ]
+    }
+  ]
+}

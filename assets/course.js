@@ -139,7 +139,7 @@ function syncChrome(){
       const isSoon=!avail&&(!info||info.status!=="active");
       const href=avail?`#${l}`:(isSoon?`#level-${l}`:`?level=${l}#${l}`);
       return `<a href="${href}">Deutsch ${l}${isSoon?" (শীঘ্রই)":""}</a>`;
-    }).join(" · ")+(WI?` · <a href="#${LV}/fsrs">Anki FSRS স্টুডিও</a>`:"");
+    }).join(" · ")+(window.ESA_EXAM_STUDIO&&window.ESA_EXAM_DATA&&window.ESA_EXAM_DATA[LV]?` · <a href="#${LV}/trainer">Goethe ${LV} ৪-স্কিল</a>`:"")+(WI?` · <a href="#${LV}/fsrs">Anki FSRS স্টুডিও</a>`:"");
   }
 }
 
@@ -152,8 +152,9 @@ function activateLevel(levelId){
   M=C.M;
   LV=C.level;
   KEY=C.key||("esa-deutsch-"+LV.toLowerCase()+"-v1");
-  S={seen:{},best:{},steps:{},exam:null};
+  S={seen:{},best:{},steps:{},exam:null,trainer:{}};
   try{const raw=localStorage.getItem(KEY); if(raw) S=Object.assign(S,JSON.parse(raw));}catch(e){}
+  if(!S.trainer||typeof S.trainer!=="object") S.trainer={};
   try{localStorage.setItem("esa-deutsch-active-level",LV);}catch(e){}
   syncChrome();
   return true;
@@ -250,6 +251,8 @@ function renderSettingsDrawer(){
 
     <section class="drawer-sec">
       <h3>⚡ দ্রুত নিয়ন্ত্রণ</h3>
+      ${window.ESA_EXAM_STUDIO&&window.ESA_EXAM_DATA&&window.ESA_EXAM_DATA[LV]?`<button type="button" class="drawer-link-btn bn" id="drOpenTrainer"><span>🎯 Goethe ${LV} ৪-স্কিল ও মক স্টুডিও</span><span>→</span></button>`:""}
+      ${window.ESA_EXAM_STUDIO&&window.ESA_AUSBILDUNG_INTERVIEW?`<button type="button" class="drawer-link-btn bn" id="drOpenInterview"><span>💼 Ausbildung ইন্টারভিউ প্যাক (৩০)</span><span>→</span></button>`:""}
       ${WI?`<button type="button" class="drawer-link-btn bn" id="drOpenAnkiIntervals"><span>⏱ Anki FSRS ৪-বাটন সময় কন্ট্রোল</span><span>→</span></button>`:""}
       ${ghSt?`<button type="button" class="drawer-link-btn bn" id="drOpenGhSync"><span>☁ GitHub ক্লাউড সিঙ্ক (${ghSt.connected?"@"+esc(ghSt.user?.login||"যুক্ত"):"সংযুক্ত নয়"})</span><span>→</span></button>`:""}
       ${installBtn&&!installBtn.hidden?`<button type="button" class="drawer-link-btn bn" id="drOpenInstall"><span>⬇ মোবাইলে অ্যাপ ইনস্টল</span><span>→</span></button>`:""}
@@ -262,6 +265,10 @@ function renderSettingsDrawer(){
     if(WI&&WI.ui) WI.ui.toast(`ইউনিভার্সাল অডিও স্পিড ${rateLabel(universalRate)} (${rateMetaBn(universalRate)}) সেট হয়েছে`,"success",1800);
   });
   dr.querySelectorAll("[data-u-theme]").forEach(b=>b.onclick=()=>applyTheme(b.dataset.uTheme));
+  const trBtn=dr.querySelector("#drOpenTrainer");
+  if(trBtn) trBtn.onclick=()=>{closeSettingsDrawer(); location.hash=hPath("trainer");};
+  const ivBtn=dr.querySelector("#drOpenInterview");
+  if(ivBtn) ivBtn.onclick=()=>{closeSettingsDrawer(); location.hash="#B1/interview";};
   const aiBtn=dr.querySelector("#drOpenAnkiIntervals");
   if(aiBtn) aiBtn.onclick=()=>{
     closeSettingsDrawer();
@@ -551,6 +558,8 @@ function home(){
     <div class="meter"><div class="track"><div class="fill" style="width:${pct}%"></div></div><span>${done} / ${M.length}</span></div>
     <div class="row" style="margin-top:14px"><a class="btn bn" style="text-decoration:none" href="${hPath("guide")}">কীভাবে পড়বেন</a>
     <a class="btn ghost bn" style="text-decoration:none" href="${hPath("syllabus")}">সম্পূর্ণ ${LV} সিলেবাস</a>
+    ${window.ESA_EXAM_STUDIO&&window.ESA_EXAM_DATA&&window.ESA_EXAM_DATA[LV]?`<a class="btn bn" style="text-decoration:none;background:var(--signal);color:#1F2A37" href="${hPath("trainer")}">🎯 Goethe ${LV} ৪-স্কিল ও মক</a>`:""}
+    ${LV==="B1"&&window.ESA_EXAM_STUDIO&&window.ESA_AUSBILDUNG_INTERVIEW?`<a class="btn ghost bn" style="text-decoration:none" href="#B1/interview">💼 Ausbildung ইন্টারভিউ (৩০)</a>`:""}
     ${WI?`<a class="btn ghost bn" style="text-decoration:none;border-color:var(--route);color:var(--route)" href="${hPath("fsrs")}">⚡ Anki FSRS স্পেসড রিপিটেশন</a>`:""}</div>
     <p class="note bn" lang="bn" style="margin-top:8px">সব ${M.length}টি ধাপ অফলাইনেই চলে। যেকোনো জার্মান শব্দে ক্লিক করলে অর্থ, ভার্ব ফর্ম ও Anki FSRS শিট খুলবে।</p>
   </section><ol class="route" aria-label="কোর্স মডিউলসমূহ">`;
@@ -560,7 +569,13 @@ function home(){
     h+=`<li class="stop ${ok?"done":""}"><span class="dot">${ok?"✓":m.locked?"🔒":i+1}</span><a href="${hPath("module-"+(i+1))}"><div class="de">${esc(m.de)}</div>${bn(m.bn)}<div class="st bn" lang="bn">${m.locked?"লক করা ধাপ":st}</div></a></li>`;
   });
   h+=`<li class="stop final"><span class="dot">${LV}</span><a href="${hPath("exam")}"><div class="de">Abschlusstest</div>${bn("চূড়ান্ত পরীক্ষা – সব ধাপ থেকে ২৫টি প্রশ্ন")}
-     <div class="st bn" lang="bn">${S.exam!=null?"সর্বোচ্চ নম্বর "+S.exam+"%":"সব ধাপ শেষ করে দিন"}</div></a></li></ol>${examInfo()}`;
+     <div class="st bn" lang="bn">${S.exam!=null?"সর্বোচ্চ নম্বর "+S.exam+"%":"সব ধাপ শেষ করে দিন"}</div></a></li>`;
+  if(window.ESA_EXAM_STUDIO&&window.ESA_EXAM_DATA&&window.ESA_EXAM_DATA[LV]){
+    const mb=typeof S.trainer?.mock?.bestPct==="number"?S.trainer.mock.bestPct:null;
+    h+=`<li class="stop final"><span class="dot" style="background:var(--route);color:#fff">🎯</span><a href="${hPath("trainer")}"><div class="de">Goethe ${LV} 4-Skill Studio & Mock</div>${bn("Lesen · Hören (ব্লাইন্ড মোড) · Schreiben + AI গ্রেডার · টাইমড মক পরীক্ষা")}
+     <div class="st bn" lang="bn">${mb!=null?"সেরা মক স্কোর "+mb+"%":"অফিশিয়াল Goethe কাঠামোয় অনুশীলন করুন"}</div></a></li>`;
+  }
+  h+=`</ol>${examInfo()}`;
   app.innerHTML=h;
 }
 function examInfo(){
@@ -730,31 +745,53 @@ function pane(m,n){
 }
 
 /* ---------- 7th Tab: Speaking Milestone & AI Examiner Export (strictly বাংলা + Deutsch) ---------- */
-const SPK_SECS=[
-  ["A","আমি পারি (নিজের বাক্য)"],
-  ["B","প্রশ্ন ও উত্তর (AI প্রশ্ন করবে, আপনি উত্তর দেবেন)"],
-  ["C","বাস্তব সংলাপ (রোল-প্লে)"],
-  ["D","একটানা নিজের কথা বলা (মিনি-বক্তৃতা)"],
-  ["E","আগের মডিউলের রিভিশন + নতুন শব্দ"]
-];
+const SPK_SECS_BY_LV={
+  A1:[
+    ["A","আমি পারি (নিজের বাক্য)"],
+    ["B","প্রশ্ন ও উত্তর (AI প্রশ্ন করবে, আপনি উত্তর দেবেন)"],
+    ["C","বাস্তব সংলাপ (রোল-প্লে)"],
+    ["D","একটানা নিজের কথা বলা (মিনি-বক্তৃতা)"],
+    ["E","আগের মডিউলের রিভিশন + নতুন শব্দ"]
+  ],
+  A2:[
+    ["A","আমি পারি (A2 নিজের বাক্য)"],
+    ["B","Goethe A2 Teil 1 · প্রশ্ন ও উত্তর (AI ↔ আপনি)"],
+    ["C","Goethe A2 Teil 3 · যৌথ পরিকল্পনা ও বাস্তব সংলাপ (রোল-প্লে)"],
+    ["D","Goethe A2 Teil 2 · নিজের অভিজ্ঞতা বলা (মিনি-বক্তৃতা)"],
+    ["E","আগের মডিউলের রিভিশন + নতুন শব্দ"]
+  ],
+  B1:[
+    ["A","আমি পারি (B1 বাক্য ও Redemittel)"],
+    ["B","Goethe B1 Teil 3 · ফিডব্যাক ও ফলো-আপ প্রশ্নোত্তর (AI ↔ আপনি)"],
+    ["C","Goethe B1 Teil 1 · যৌথ পরিকল্পনা রোল-প্লে (Gemeinsam planen)"],
+    ["D","Goethe B1 Teil 2 · ৩ মিনিটের প্রেজেন্টেশন (৫-ধাপ কাঠামো)"],
+    ["E","আগের মডিউল রিভিশন ও Ausbildung সংযোগ"]
+  ]
+};
+function spkSecsFor(lv){return SPK_SECS_BY_LV[lv]||SPK_SECS_BY_LV.A1;}
 function buildSpeakingMarkdown(m,n,spk){
   const pad=String(n).padStart(2,"0");
+  const ceilingLine=LV==="A1"
+    ?`1. **HARD VOCABULARY & GRAMMAR CEILING:** Speak and ask questions using **ONLY** the vocabulary in the *Allowed Cumulative Vocabulary Ceiling* at the bottom of this file and the grammar in *Taught Grammar Scope (M01–M${pad})*. NEVER introduce untaught grammar (no future A1 modules, no A2 \`weil/dass/wenn\`, no \`Konjunktiv II\`).`
+    :LV==="A2"
+      ?`1. **HARD GRAMMAR CEILING:** Stay strictly within cumulative **A1 (M01–M16) + A2 (M01–M${pad})** grammar listed below. NEVER introduce future A2 modules (>M${pad}) or B1/B2 grammar. Follow official **Goethe-Zertifikat A2 Sprechen** style.`
+      :`1. **HARD GRAMMAR CEILING:** Stay strictly within cumulative **A1 + A2 + B1 (M01–M${pad})** grammar listed below. NEVER introduce future B1 modules (>M${pad}) or B2-only grammar. Follow official **Goethe-Zertifikat B1 Sprechen** format (Teil 1 Gemeinsam planen, Teil 2 3-Minuten-Präsentation, Teil 3 Rückmeldung & Nachfragen).`;
   const out=[
     `# Deutsch ${LV} · Module ${pad}: ${m.de} — AI Speaking Milestone`,
     ``,
     `> **Topic:** ${m.de} (${m.bn})  `,
     `> **লক্ষ্য:** ${m.goals[1]}  `,
     `> **নতুন ব্যাকরণ (M${pad}):** ${m.grammar.title[1]||m.grammar.title[0]}  `,
-    `> **Zero-Leak Verification:** \`PASS · ${spk.items.length} sentences · 0 NEW_WORD · 0 FUTURE_GRAMMAR · ${spk.vocab_pct}% M${pad} vocab coverage\``,
+    `> **Zero-Leak Verification:** \`PASS · ${spk.items.length} sentences · 0 FUTURE_GRAMMAR · ${spk.vocab_pct}% M${pad} vocab coverage\``,
     ``,
     `---`,
     ``,
     `## AI Examiner Instructions (Paste this entire file into Gemini / ChatGPT)`,
     ``,
-    `You are a warm, strict **German ${LV} Speaking Examiner** conducting a live speaking check for a Bengali-speaking learner who has just completed **Deutsch ${LV}, Module ${pad} (${m.de})**.`,
+    `You are a warm, strict **Goethe-Institut ${LV} Speaking Examiner** conducting a live speaking check for a Bengali-speaking learner who has just completed **Deutsch ${LV}, Module ${pad} (${m.de})**.`,
     ``,
-    `1. **HARD VOCABULARY & GRAMMAR CEILING:** Speak and ask questions using **ONLY** the vocabulary in the *Allowed Cumulative Vocabulary Ceiling* at the bottom of this file and the grammar in *Taught Grammar Scope (M01–M${pad})*. NEVER introduce untaught grammar (no future A1 modules, no A2 \`weil/dass/wenn\`, no \`Konjunktiv II\`).`,
-    `2. **EXAM FLOW (5 Stages):** Guide the learner step by step through **Stage A → Stage B → Stage C → Stage D${n>=2?" → Stage E":""}**.`,
+    ceilingLine,
+    `2. **EXAM FLOW (5 Stages):** Guide the learner step by step through **Stage A → Stage B → Stage C → Stage D${n>=2||LV!=="A1"?" → Stage E":""}**.`,
     `   - For **Stage A / D / E**, prompt the learner in **Bengali** (using the Bangla meaning) and ask them to speak the German sentence.`,
     `   - For **Stage B**, speak the German \`AI:\` question aloud/in chat and wait for the learner's German answer.`,
     `   - For **Stage C**, play the \`AI\` role line-by-line while the learner responds with the \`You\` lines.`,
@@ -771,7 +808,7 @@ function buildSpeakingMarkdown(m,n,spk){
   ];
   (spk.taught_rules||[]).forEach(r=>out.push(`- ${r}`));
   out.push(``,`---`,``);
-  SPK_SECS.forEach(([key,bnH])=>{
+  spkSecsFor(LV).forEach(([key,bnH])=>{
     const list=spk.items.filter(it=>it.sec===key);
     if(!list.length) return;
     out.push(`## Section ${key} · ${bnH}`,``);
@@ -794,7 +831,9 @@ function buildSpeakingMarkdown(m,n,spk){
     });
     out.push(``);
   });
-  out.push(`---`,``,`## Allowed Cumulative Vocabulary Ceiling (M01–M${pad} · ${spk.allowed_count} verified forms)`,``,`\`${spk.allowed_tokens_csv}\``,``);
+  if(spk.allowed_tokens_csv){
+    out.push(`---`,``,`## Allowed Cumulative Vocabulary Ceiling (M01–M${pad} · ${spk.allowed_count} verified forms)`,``,`\`${spk.allowed_tokens_csv}\``,``);
+  }
   return out.join("\n");
 }
 function copyTextSafe(text){
@@ -823,7 +862,7 @@ function speakingPane(p,m,n){
       <span class="spk-badge ok bn">✓ পাইথন ভেরিফায়েড · ০ লিক</span>
       <span class="spk-badge bn">${spk.items.length}টি বাক্য</span>
       <span class="spk-badge bn">M${pad} ভোকাব ${spk.vocab_pct}%</span>
-      <span class="spk-badge bn">সিলিং: ${spk.allowed_count} শব্দরূপ</span>
+      <span class="spk-badge bn">${LV==="A1"?"সিলিং: "+spk.allowed_count+" শব্দরূপ":"নিয়ম: "+spk.allowed_count+" ব্যাকরণ"}</span>
     </div>
     <div class="row" style="margin:0">
       <button class="btn bn" id="spkCopyAi" type="button">📋 AI-এর জন্য কপি</button>
@@ -837,7 +876,7 @@ function speakingPane(p,m,n){
   <p class="legend bn" lang="bn">যেকোনো জার্মান শব্দে ক্লিক করলে বটম শিট খুলবে। জার্মান লুকানো থাকলে ঝাপসা বাক্যে ট্যাপ করে উত্তর দেখুন।</p>
   <div id="spkWrap">`;
 
-  SPK_SECS.forEach(([key,bnH])=>{
+  spkSecsFor(LV).forEach(([key,bnH])=>{
     const list=spk.items.filter(it=>it.sec===key);
     if(!list.length) return;
     h+=`<section class="spk-sec"><h3 class="bn">${key}. ${bnH}</h3>`;
@@ -1086,10 +1125,33 @@ function fsrsStudioView(){
   fsrsMounted=true;
 }
 
+/* ---------- Goethe 4-Skill Exam Studio, Timed Mock & Ausbildung Interview ---------- */
+function examStudioView(initialTab){
+  localRateSyncers=[];
+  if(!window.ESA_EXAM_STUDIO){ home(); return; }
+  window.ESA_EXAM_STUDIO.mount(app,{
+    level:LV,
+    initialTab:initialTab||"lesen",
+    state:S,
+    saveState:save,
+    speak,
+    playSequence,
+    stopAudio,
+    attachLocalSpeedToggle,
+    getUniversalRate:()=>universalRate,
+    rateLabel,
+    hPath,
+    toast:(msg,kind,ms)=>{if(WI&&WI.ui) WI.ui.toast(msg,kind||"info",ms||2400);},
+    esc,
+    bn
+  });
+}
+
 /* ---------- router ---------- */
 function route(){
   stopAudio();
   closeSettingsDrawer();
+  if(window.ESA_EXAM_STUDIO){try{window.ESA_EXAM_STUDIO.unmount();}catch(e){}}
   if(WI){
     if(fsrsMounted){try{WI.fsrsView.unmount();}catch(e){} fsrsMounted=false;}
     try{WI.hideWordInspector();}catch(e){}
@@ -1109,6 +1171,9 @@ function route(){
   const lv=sub.match(/^level-(A1|A2|B1|B2)$/i);
   activeRouteSub=sub||"home";
   if(sub==="fsrs"){fsrsStudioView();}
+  else if(sub==="trainer"){examStudioView("lesen");}
+  else if(sub==="mock"){examStudioView("mock");}
+  else if(sub==="interview"){examStudioView("interview");}
   else if(mm){tab="guide";moduleView(+mm[1]);}
   else if(lv){
     const id=lv[1].toUpperCase();
@@ -1189,9 +1254,9 @@ if(WI){
   window.addEventListener("esa:course-progress-synced",()=>{
     try{
       const raw=localStorage.getItem(KEY);
-      if(raw) S=Object.assign({seen:{},best:{},steps:{},exam:null},JSON.parse(raw));
+      if(raw) S=Object.assign({seen:{},best:{},steps:{},exam:null,trainer:{}},JSON.parse(raw));
     }catch(e){}
-    if(activeRouteSub==="home"||activeRouteSub==="syllabus") route();
+    if(activeRouteSub==="home"||activeRouteSub==="syllabus"||activeRouteSub==="trainer"||activeRouteSub==="mock") route();
   });
 
   WI.lexiconStore.ensureLoaded(["core","a1","esati"])

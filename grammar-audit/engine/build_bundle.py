@@ -233,6 +233,7 @@ def main():
     build_id = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d-%H%M%S")
     stamp_service_worker(build_id)
     course_css = read_text("assets/course.css")
+    exam_css = read_text("assets/exam-studio.css") if os.path.exists(os.path.join(BASE, "assets/exam-studio.css")) else ""
     wi_fsrs_css = read_text("assets/wi-fsrs.css")
     config_js = safe_script(read_text("assets/config.js"))
     lexicon_js = safe_script(build_lexicon_bundle())
@@ -243,6 +244,17 @@ def main():
         if os.path.exists(os.path.join(BASE, sp_rel)):
             speaking_blocks.append(safe_script(read_text(sp_rel)))
     speaking_js = "\n".join(speaking_blocks)
+    exam_blocks = []
+    for ex_rel in (
+        "assets/exam-data-a1.js",
+        "assets/exam-data-a2.js",
+        "assets/exam-data-b1.js",
+        "assets/ausbildung-interview.js",
+        "assets/exam-studio.js",
+    ):
+        if os.path.exists(os.path.join(BASE, ex_rel)):
+            exam_blocks.append(safe_script(read_text(ex_rel)))
+    exam_js = "\n".join(exam_blocks)
     course_js = safe_script(read_text("assets/course.js"))
     icon_svg = read_text("assets/icon.svg")
     icon_data_uri = "data:image/svg+xml," + urllib.parse.quote(icon_svg, safe="")
@@ -281,6 +293,8 @@ def main():
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 {course_css}
+
+{exam_css}
 
 {wi_fsrs_css}
 </style>
@@ -345,6 +359,9 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
 </script>
 <script>
 {speaking_js}
+</script>
+<script>
+{exam_js}
 </script>
 <script>
 {course_js}

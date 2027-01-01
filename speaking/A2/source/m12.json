@@ -1,0 +1,358 @@
+{
+  "module": 12,
+  "roleplay_scenario_bn": "এটি আপনার A2 সমাপনী রোল-প্লে! আগামী সপ্তাহে আপনার গোয়েথে A2 পরীক্ষা। আপনি ও আপনার সহপাঠী একসাথে একটি মডেল পরীক্ষা (Modellprüfung) ও প্রস্তুতি সেশনের পরিকল্পনা করছেন। Konjunktiv II (würde, hätte, wäre, könnte) এবং vorschlagen ব্যবহার করে ভদ্র প্রস্তাব ও সমঝোতা করুন।",
+  "monologue_prompt_bn": "এটি আপনার A2 সমাপনী বক্তৃতা! আপনার ভবিষ্যৎ পরিকল্পনা, স্বপ্ন, জার্মানিতে প্রশিক্ষণ (Ausbildung) ও পরীক্ষার প্রস্তুতি নিয়ে একটানা ৫টি জার্মান বাক্য বলুন। (werden Futur, würde/hätte/wäre এবং Verb+Präposition ব্যবহার করুন।)",
+  "items": [
+    {
+      "id": "A2-M12-A01",
+      "sec": "A",
+      "de": "Ich werde nächstes Jahr meine Ausbildung in Deutschland beginnen und meinen großen Traum erreichen.",
+      "bn": "আমি আগামী বছর জার্মানিতে আমার প্রশিক্ষণ শুরু করব এবং আমার বড় স্বপ্ন অর্জন করব।",
+      "grammar": "Futur I: werden + Infinitiv (beginnen / erreichen) + Traum",
+      "alt": [
+        "Ich werde bald den B1-Kurs besuchen und mein Ziel erreichen.",
+        "Nächstes Jahr werde ich in Deutschland leben und arbeiten."
+      ]
+    },
+    {
+      "id": "A2-M12-A02",
+      "sec": "A",
+      "de": "Ich würde sehr gern bald die A2-Prüfung bestehen, denn diese Chance ist sehr wichtig für meine Zukunft.",
+      "bn": "আমি খুব শীঘ্রই A2 পরীক্ষায় উত্তীর্ণ হতে চাই, কারণ এই সুযোগটি আমার ভবিষ্যতের জন্য খুবই গুরুত্বপূর্ণ।",
+      "grammar": "Konjunktiv II (würde + Infinitiv) + denn + Chance / Zukunft",
+      "alt": [
+        "Ich würde gern in einer deutschen Stadt eine gute Ausbildung finden.",
+        "Ich würde später sehr gern in München oder Hamburg arbeiten."
+      ]
+    },
+    {
+      "id": "A2-M12-A03",
+      "sec": "A",
+      "de": "Ich hätte gern mehr Zeit für die Vorbereitung, aber ich bin sicher, dass ich gute Fortschritte mache.",
+      "bn": "প্রস্তুতির জন্য আমার আরও সময় থাকলে ভালো হতো, কিন্তু আমি নিশ্চিত যে আমি ভালো অগ্রগতি করছি।",
+      "grammar": "Konjunktiv II (hätte) + dass-Satz + Vorbereitung / Fortschritt",
+      "alt": [
+        "Ich hätte gern mehr Übung im Sprechen, aber mein Fortschritt ist schon gut.",
+        "Es wäre toll, noch mehr Zeit für die Vorbereitung zu haben."
+      ]
+    },
+    {
+      "id": "A2-M12-A04",
+      "sec": "A",
+      "de": "Ich interessiere mich sehr für eine Ausbildung in der Pflege und freue mich schon riesig darauf.",
+      "bn": "নার্সিং/কেয়ারগিভিং প্রশিক্ষণে আমার খুব আগ্রহ আছে এবং এর জন্য আমি এখন থেকেই ভীষণ আনন্দিত।",
+      "grammar": "Verb + Präposition (sich interessieren für / sich freuen auf) + darauf",
+      "alt": [
+        "Ich interessiere mich für Technik und freue mich sehr auf meinen neuen Kurs.",
+        "Ich warte schon auf die Antwort und freue mich sehr darauf."
+      ]
+    },
+    {
+      "id": "A2-M12-A05",
+      "sec": "A",
+      "de": "Ich träume schon lange davon, viel berufliche Erfahrung zu sammeln und beruflichen Erfolg zu haben.",
+      "bn": "আমি অনেক দিন ধরে স্বপ্ন দেখছি, প্রচুর পেশাগত অভিজ্ঞতা অর্জন করব এবং কর্মজীবনে সাফল্য পাব।",
+      "grammar": "träumen von + davon + Infinitiv mit zu + Erfahrung / Erfolg",
+      "alt": [
+        "Ich träume davon, bald sicher und frei Deutsch zu sprechen.",
+        "Ich möchte viel Erfahrung sammeln und großen Erfolg im Beruf haben."
+      ]
+    },
+    {
+      "id": "A2-M12-A06",
+      "sec": "A",
+      "de": "Niemand weiß alles über die Zukunft, aber jeder hat eine gute Möglichkeit, eine passende Lösung zu finden.",
+      "bn": "ভবিষ্যৎ সম্পর্কে কেউ সবকিছু জানে না, কিন্তু সবারই উপযুক্ত সমাধান খুঁজে পাওয়ার ভালো সুযোগ আছে।",
+      "grammar": "Indefinitpronomen (niemand / alles / jeder) + Möglichkeit / Lösung",
+      "alt": [
+        "Jeder lernt in seinem eigenen Tempo und findet eine gute Lösung.",
+        "Niemand ist perfekt, aber alle können gute Fortschritte machen."
+      ]
+    },
+    {
+      "id": "A2-M12-B01",
+      "sec": "B",
+      "q_de": "Was ist Ihr wichtigster Plan für die Zukunft?",
+      "q_bn": "ভবিষ্যতের জন্য আপনার সবচেয়ে গুরুত্বপূর্ণ পরিকল্পনা কী?",
+      "de": "Mein Plan ist klar: Ich werde bald den B1-Kurs besuchen und wahrscheinlich im Herbst nach Deutschland ziehen.",
+      "bn": "আমার পরিকল্পনা পরিষ্কার: আমি শীঘ্রই B1 কোর্স করব এবং সম্ভবত শরৎকালে জার্মানিতে চলে যাব।",
+      "grammar": "Futur I (werde + Inf.) + Plan / Zukunft / wahrscheinlich",
+      "alt": [
+        "Ich werde zuerst die A2-Prüfung bestehen und dann B1 lernen.",
+        "Mein Plan ist eine Ausbildung in Deutschland, hoffentlich schon nächstes Jahr."
+      ]
+    },
+    {
+      "id": "A2-M12-B02",
+      "sec": "B",
+      "q_de": "Worauf freuen Sie sich am meisten, wenn Sie in Deutschland sind?",
+      "q_bn": "জার্মানিতে গেলে কোন বিষয়টির জন্য আপনার সবচেয়ে বেশি আনন্দ হবে?",
+      "de": "Ich freue mich besonders darauf, neue Menschen kennenzulernen und praktische Erfahrung zu sammeln.",
+      "bn": "নতুন মানুষের সাথে পরিচিত হতে এবং বাস্তব অভিজ্ঞতা অর্জন করতে পারব ভেবে আমার সবচেয়ে বেশি আনন্দ লাগছে।",
+      "grammar": "Worauf / darauf + sich freuen auf + zu-Infinitiv + Erfahrung",
+      "alt": [
+        "Ich freue mich sehr darauf, jeden Tag Deutsch zu sprechen.",
+        "Am meisten freue ich mich auf meine Ausbildung und die neuen Kollegen."
+      ]
+    },
+    {
+      "id": "A2-M12-B03",
+      "sec": "B",
+      "q_de": "Was wünschen Sie sich für Ihre nächste Prüfung?",
+      "q_bn": "আপনার আগামী পরীক্ষার জন্য আপনি কী কামনা করেন?",
+      "de": "Ich wünsche mir eine freundliche Prüferin, und hoffentlich werde ich ein sehr gutes Ergebnis erreichen.",
+      "bn": "আমি একজন বন্ধুত্বপূর্ণ পরীক্ষক কামনা করি, এবং আশা করি আমি খুব ভালো ফলাফল অর্জন করব।",
+      "grammar": "sich wünschen (mir) + Futur I (werde … erreichen) + hoffentlich",
+      "alt": [
+        "Ich wünsche mir viel Erfolg und gute Nerven in der Prüfung.",
+        "Hoffentlich werde ich ruhig bleiben und alle Aufgaben gut lösen."
+      ]
+    },
+    {
+      "id": "A2-M12-B04",
+      "sec": "B",
+      "q_de": "Haben Sie schon über diese wichtige Entscheidung nachgedacht?",
+      "q_bn": "আপনি কি ইতিমধ্যে এই গুরুত্বপূর্ণ সিদ্ধান্ত নিয়ে ভেবে দেখেছেন?",
+      "de": "Ja, ich überlege schon lange und denke jeden Tag daran, weil diese Entscheidung mein ganzes Leben verändert.",
+      "bn": "হ্যাঁ, আমি অনেক দিন ধরে ভাবছি এবং প্রতিদিন এর কথা চিন্তা করি, কারণ এই সিদ্ধান্ত আমার পুরো জীবন বদলে দেবে।",
+      "grammar": "denken an + daran + weil-Satz + überlegen / Entscheidung",
+      "alt": [
+        "Ja, ich habe lange überlegt, und diese Entscheidung ist genau richtig für mich.",
+        "Ich denke oft daran, weil der Umzug nach Deutschland eine große Entscheidung ist."
+      ]
+    },
+    {
+      "id": "A2-M12-B05",
+      "sec": "B",
+      "q_de": "Haben Sie schon eine Modellprüfung gemacht?",
+      "q_bn": "আপনি কি ইতিমধ্যে একটি মডেল পরীক্ষা দিয়েছেন?",
+      "de": "Ja, ich habe schon eine gemacht, und der Prüfer hat mir eine hilfreiche Idee für die Vorbereitung gegeben.",
+      "bn": "হ্যাঁ, আমি ইতিমধ্যে একটি দিয়েছি, এবং পরীক্ষক প্রস্তুতির জন্য আমাকে একটি উপকারী ধারণা দিয়েছেন।",
+      "grammar": "Indefinitpronomen ohne Nomen (eine) + Modellprüfung / Prüfer / Idee",
+      "alt": [
+        "Ja, ich habe schon zwei Modellprüfungen gemacht und viel gelernt.",
+        "Noch nicht, aber morgen mache ich eine mit meinem Lernpartner."
+      ]
+    },
+    {
+      "id": "A2-M12-B06",
+      "sec": "B",
+      "q_de": "Hat Ihnen jemand einen guten Vorschlag für das Sprechen gemacht?",
+      "q_bn": "কথা বলার অনুশীলনের জন্য কেউ কি আপনাকে কোনো ভালো প্রস্তাব দিয়েছেন?",
+      "de": "Ja, meine Lehrerin hat vorgeschlagen, jeden Tag laut zu üben, und ich freue mich sehr über diesen großen Fortschritt.",
+      "bn": "হ্যাঁ, আমার শিক্ষিকা প্রতিদিন জোরে অনুশীলন করার প্রস্তাব দিয়েছেন, এবং এই বড় অগ্রগতিতে আমি খুব খুশি।",
+      "grammar": "Indefinitpronomen jemand + vorschlagen + sich freuen über + Fortschritt",
+      "alt": [
+        "Ja, mein Lernpartner hat vorgeschlagen, jeden Abend zusammen Dialoge zu sprechen.",
+        "Ich freue mich sehr darüber, dass ich jetzt viel sicherer spreche."
+      ]
+    },
+    {
+      "id": "A2-M12-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo [Name]! Nächste Woche schreiben wir unsere Goethe-A2-Prüfung. Könnten wir zusammen eine Modellprüfung üben?",
+      "bn": "হ্যালো [Name]! আগামী সপ্তাহে আমাদের গোয়েথে A2 পরীক্ষা। আমরা কি একসাথে একটি মডেল পরীক্ষা অনুশীলন করতে পারি?",
+      "grammar": "Konjunktiv II (könnten) + Modellprüfung"
+    },
+    {
+      "id": "A2-M12-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, das wäre eine fantastische Idee! Wann hättest du Zeit für unsere gemeinsame Vorbereitung?",
+      "bn": "হ্যাঁ, এটি দারুণ একটি ধারণা হবে! আমাদের যৌথ প্রস্তুতির জন্য তোমার কখন সময় হবে?",
+      "grammar": "Konjunktiv II (wäre / hättest) + Idee / Vorbereitung",
+      "alt": [
+        "Sehr gern, das wäre super! Wann könnten wir uns treffen?",
+        "Das ist eine tolle Idee! Ich hätte morgen Nachmittag Zeit."
+      ]
+    },
+    {
+      "id": "A2-M12-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Am Donnerstagabend hätte ich zwei Stunden Zeit. Würde dir achtzehn Uhr passen?",
+      "bn": "বৃহস্পতিবার সন্ধ্যায় আমার দুই ঘণ্টা সময় হবে। সন্ধ্যা ছয়টা কি তোমার সুবিধা হবে?",
+      "grammar": "Konjunktiv II (hätte / würde … passen)"
+    },
+    {
+      "id": "A2-M12-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Achtzehn Uhr wäre super! Ich schlage vor, dass wir zuerst das Sprechen üben und danach über unsere Fehler sprechen.",
+      "bn": "সন্ধ্যা ছয়টা দারুণ হবে! আমি প্রস্তাব করছি, আমরা প্রথমে কথা বলার অংশ অনুশীলন করি এবং পরে আমাদের ভুলগুলো নিয়ে কথা বলি।",
+      "grammar": "Konjunktiv II (wäre) + vorschlagen + dass + sprechen über",
+      "alt": [
+        "Ja, achtzehn Uhr passt mir sehr gut! Ich würde gern zuerst Teil drei üben.",
+        "Super! Wir könnten eine Stunde sprechen und danach die Lösungen prüfen."
+      ]
+    },
+    {
+      "id": "A2-M12-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ein guter Vorschlag! Ich könnte zuerst der Prüfer sein und dir danach ehrliche Tipps geben.",
+      "bn": "একটি ভালো প্রস্তাব! আমি প্রথমে পরীক্ষক হতে পারি এবং পরে তোমাকে সৎ পরামর্শ দিতে পারি।",
+      "grammar": "Konjunktiv II (könnte) + Vorschlag / Prüfer"
+    },
+    {
+      "id": "A2-M12-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Vielen Dank! Und danach wechseln wir, dann werde ich deine Prüferin sein und dir auch eine gute Lösung bei schwierigen Fragen zeigen.",
+      "bn": "অনেক ধন্যবাদ! আর এরপর আমরা ভূমিকা বদল করব, তখন আমি তোমার পরীক্ষক হব এবং কঠিন প্রশ্নের ভালো সমাধানও দেখাব।",
+      "grammar": "Futur I (werde … sein) + Prüferin / Lösung",
+      "alt": [
+        "Vielen Dank! Danach bin ich der Prüfer und wir vergleichen unsere Antworten.",
+        "Abgemacht! So können wir beide viel Erfahrung für die Prüfung sammeln."
+      ]
+    },
+    {
+      "id": "A2-M12-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Perfekt! Denkst du, dass wir noch jemanden aus dem Kurs einladen sollten?",
+      "bn": "দারুণ! তোমার কি মনে হয়, কোর্স থেকে আমাদের আরও কাউকে আমন্ত্রণ জানানো উচিত?",
+      "grammar": "Indefinitpronomen Akkusativ (jemanden) + dass + sollten"
+    },
+    {
+      "id": "A2-M12-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich überlege kurz: Zu zweit können wir mehr sprechen und schneller Fortschritte machen. Hoffentlich bestehen wir beide sicher!",
+      "bn": "আমি একটু ভেবে দেখি: দুজনে মিলে আমরা বেশি কথা বলতে পারব এবং দ্রুত অগ্রগতি করতে পারব। আশা করি আমরা দুজনেই নিশ্চিতভাবে উত্তীর্ণ হব!",
+      "grammar": "überlegen + Fortschritt + hoffentlich / sicher",
+      "alt": [
+        "Ja, zu zweit ist es am besten! Bis Donnerstag um achtzehn Uhr, ich freue mich darauf!",
+        "Gute Idee, bleiben wir zu zweit! Hoffentlich schaffen wir die A2-Prüfung mit viel Erfolg."
+      ]
+    },
+    {
+      "id": "A2-M12-D01",
+      "sec": "D",
+      "de": "Ich habe einen klaren Plan für meine Zukunft und möchte bald eine Ausbildung in Deutschland machen.",
+      "bn": "আমার ভবিষ্যতের জন্য একটি স্পষ্ট পরিকল্পনা আছে এবং আমি শীঘ্রই জার্মানিতে একটি প্রশিক্ষণ করতে চাই।",
+      "grammar": "Plan / Zukunft + möchten",
+      "alt": [
+        "Für meine Zukunft habe ich den festen Plan, in Deutschland zu lernen und zu arbeiten."
+      ]
+    },
+    {
+      "id": "A2-M12-D02",
+      "sec": "D",
+      "de": "Schon seit langer Zeit träume ich davon, dort neue Erfahrungen zu sammeln und beruflichen Erfolg zu erreichen.",
+      "bn": "অনেক দিন ধরেই আমি স্বপ্ন দেখছি সেখানে নতুন অভিজ্ঞতা অর্জন করব এবং কর্মজীবনে সাফল্য লাভ করব।",
+      "grammar": "träumen von + davon + zu-Infinitiv + Erfahrung / Erfolg / erreichen",
+      "alt": [
+        "Ich träume schon lange davon, in Deutschland wertvolle Erfahrung zu sammeln."
+      ]
+    },
+    {
+      "id": "A2-M12-D03",
+      "sec": "D",
+      "de": "Nächsten Monat werde ich die A2-Prüfung ablegen, und ich bin sicher, dass meine gute Vorbereitung hilft.",
+      "bn": "আগামী মাসে আমি A2 পরীক্ষা দেব, এবং আমি নিশ্চিত যে আমার ভালো প্রস্তুতি কাজে আসবে।",
+      "grammar": "Futur I (werde … ablegen) + dass + sicher / Vorbereitung",
+      "alt": [
+        "Bald werde ich die Prüfung machen, und meine Vorbereitung war sehr gründlich."
+      ]
+    },
+    {
+      "id": "A2-M12-D04",
+      "sec": "D",
+      "de": "Ich würde mich sehr über eine gute Note freuen, denn sie gibt mir eine tolle Chance für den nächsten Schritt.",
+      "bn": "ভালো ফলাফল পেলে আমি খুব খুশি হব, কারণ এটি আমাকে পরবর্তী ধাপের জন্য একটি দারুণ সুযোগ দেবে।",
+      "grammar": "Konjunktiv II (würde … freuen) + sich freuen über + denn + Chance",
+      "alt": [
+        "Ich würde mich sehr darüber freuen, wenn ich mit einem guten Ergebnis bestehe."
+      ]
+    },
+    {
+      "id": "A2-M12-D05",
+      "sec": "D",
+      "de": "Mein größter Wunsch ist es, bald fließend Deutsch zu sprechen, und ich warte schon voller Freude auf diesen neuen Anfang.",
+      "bn": "আমার সবচেয়ে বড় ইচ্ছা হলো শীঘ্রই সাবলীল জার্মান বলা, এবং আমি আনন্দের সাথে এই নতুন শুরুর অপেক্ষা করছি।",
+      "grammar": "Superlativ + Wunsch + zu-Infinitiv + warten auf",
+      "alt": [
+        "Mein größter Wunsch ist ein guter Start in Deutschland, und ich freue mich sehr darauf."
+      ]
+    },
+    {
+      "id": "A2-M12-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Ich lerne jeden Tag intensiv Deutsch, weil ich alle meine Pläne für die Zukunft erreichen will.",
+      "bn": "আমি প্রতিদিন মনোযোগ দিয়ে জার্মান শিখছি, কারণ আমি ভবিষ্যতের জন্য আমার সব পরিকল্পনা অর্জন করতে চাই।",
+      "grammar": "M01 Review: weil-Satz + wollen + Plan / Zukunft / erreichen",
+      "alt": [
+        "Ich übe jeden Abend Deutsch, weil mein Traum eine Ausbildung in Deutschland ist."
+      ]
+    },
+    {
+      "id": "A2-M12-E02",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Meine Lehrerin hat gesagt, dass ich früher sehr nervös war, aber heute viel sicherer sprechen kann.",
+      "bn": "আমার শিক্ষিকা বলেছেন যে, আগে আমি খুব নার্ভাস থাকতাম, কিন্তু আজ অনেক বেশি আত্মবিশ্বাসের সাথে কথা বলতে পারি।",
+      "grammar": "M03 Review: dass-Satz + Präteritum war + Komparativ sicherer",
+      "alt": [
+        "Sie hat gesagt, dass mein Deutsch schon viel besser geworden ist."
+      ]
+    },
+    {
+      "id": "A2-M12-E03",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Wenn man jeden Tag übt, findet man sicher für jedes kleine Problem eine gute Lösung.",
+      "bn": "প্রতিদিন অনুশীলন করলে নিশ্চিতভাবেই প্রতিটি ছোট সমস্যার ভালো সমাধান খুঁজে পাওয়া যায়।",
+      "grammar": "M06 Review: wenn-Satz + man + Indefinitpronomen jedes + Lösung",
+      "alt": [
+        "Wenn man regelmäßig lernt, sieht man bald große Fortschritte."
+      ]
+    },
+    {
+      "id": "A2-M12-E04",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Ich mache regelmäßig eine Modellprüfung, um meine Vorbereitung zu prüfen und meine Schwächen zu verbessern.",
+      "bn": "আমার প্রস্তুতি যাচাই করতে এবং দুর্বলতাগুলো কাটিয়ে উঠতে আমি নিয়মিত মডেল পরীক্ষা দিই।",
+      "grammar": "M08 Review: um … zu + Modellprüfung / Vorbereitung",
+      "alt": [
+        "Ich wiederhole alle Module, um sicher in die Prüfung zu gehen."
+      ]
+    },
+    {
+      "id": "A2-M12-E05",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Können Sie mir sagen, welche Möglichkeiten es nach der A2-Prüfung für mich gibt?",
+      "bn": "আপনি কি আমাকে বলতে পারেন, A2 পরীক্ষার পর আমার জন্য কী কী সুযোগ-সুবিধা আছে?",
+      "grammar": "M09 Review: Indirekte W-Frage + es gibt + Möglichkeit",
+      "alt": [
+        "Wissen Sie, wann der nächste B1-Kurs beginnt?"
+      ]
+    },
+    {
+      "id": "A2-M12-E06",
+      "sec": "E",
+      "from_m": "10",
+      "de": "Alle wichtigen Vorschläge werden genau geprüft, und der Plan, den wir heute gemacht haben, gefällt mir sehr.",
+      "bn": "সব গুরুত্বপূর্ণ প্রস্তাব ভালোভাবে যাচাই করা হচ্ছে, এবং আজ আমরা যে পরিকল্পনা করেছি তা আমার খুব পছন্দ হয়েছে।",
+      "grammar": "M10 Review: Passiv Präsens + Relativsatz Akkusativ (den) + Vorschlag / Plan",
+      "alt": [
+        "Die Modellprüfung wird nächste Woche geschrieben, und das Ergebnis, das wir brauchen, schaffen wir sicher."
+      ]
+    },
+    {
+      "id": "A2-M12-E07",
+      "sec": "E",
+      "from_m": "11",
+      "de": "Als ich mit Deutsch angefangen habe, war ich nicht sicher, ob ich diesen großen Erfolg wirklich erreichen werde.",
+      "bn": "আমি যখন জার্মান শেখা শুরু করেছিলাম, তখন নিশ্চিত ছিলাম না যে এই বড় সাফল্য সত্যিই অর্জন করতে পারব কি না।",
+      "grammar": "M11 Review: als (Vergangenheit) + ob + Futur I (erreichen werde) + Erfolg",
+      "alt": [
+        "Als ich mit A1 angefangen habe, habe ich noch nicht gewusst, ob ich A2 so schnell schaffe."
+      ]
+    }
+  ]
+}

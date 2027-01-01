@@ -1,0 +1,320 @@
+{
+  "module": 10,
+  "roleplay_scenario_bn": "আপনার এবং আপনার কোর্সসঙ্গীর আবাসিক অনুমতিপত্রের (Aufenthaltstitel) মেয়াদ দুই মাস পর শেষ হচ্ছে। আপনারা দুজন মিলে ইমিগ্রেশন অফিসে (Ausländerbehörde) নবায়নের আবেদন জমা দেওয়ার প্রস্তুতি, প্রয়োজনীয় নথি সত্যায়ন (Beglaubigung), পরামর্শ কেন্দ্রে (Beratung) যাওয়া এবং অনলাইনে সময় নেওয়ার পরিকল্পনা করছেন। প্রস্তাব, আপত্তি, বিকল্প ও সমঝোতায় পৌঁছান।",
+  "monologue_prompt_bn": "Goethe-Zertifikat B1 Sprechen Teil 2-এর ৫ ধাপ মেনে 'ডিজিটাল সরকারি অফিস নাকি সরাসরি পরামর্শ সেবা?' (Digitale Behörden oder persönliche Beratung vor Ort?) বিষয়ে ৩ মিনিটের উপস্থাপনা দিন: ১) সূচনা ও কাঠামো, ২) নিজের অভিজ্ঞতা, ৩) বাংলাদেশের পরিস্থিতি, ৪) সুবিধা ও অসুবিধা, ৫) উপসংহার, নিজস্ব মতামত ও ধন্যবাদ।",
+  "items": [
+    {
+      "id": "B1-M10-A01",
+      "sec": "A",
+      "de": "Der Antrag auf Verlängerung muss fristgerecht bei der Ausländerbehörde eingereicht werden.",
+      "bn": "মেয়াদ বাড়ানোর আবেদন নির্ধারিত সময়ের মধ্যে ইমিগ্রেশন অফিসে জমা দিতে হবে।",
+      "grammar": "Passiv mit Modalverb (muss + Partizip II + werden) + Antrag / Verlängerung / fristgerecht / einreichen",
+      "alt": [
+        "Alle erforderlichen Formulare müssen rechtzeitig bei der Behörde eingereicht werden."
+      ]
+    },
+    {
+      "id": "B1-M10-A02",
+      "sec": "A",
+      "de": "Die erforderlichen Dokumente können auch als digitale Kopie hochgeladen werden, aber die Frist darf nicht überschritten werden.",
+      "bn": "প্রয়োজনীয় নথিগুলো ডিজিটাল কপি হিসেবেও আপলোড করা যেতে পারে, তবে নির্ধারিত সময়সীমা অতিক্রম করা যাবে না।",
+      "grammar": "Passiv mit Modalverb (können / darf nicht + Partizip II + werden) + Dokument / Kopie / Frist",
+      "alt": [
+        "Der Antrag kann schriftlich gestellt werden, aber die Frist muss beachtet werden."
+      ]
+    },
+    {
+      "id": "B1-M10-A03",
+      "sec": "A",
+      "de": "Mein Zeugnis musste amtlich beglaubigt werden, weil sonst meine Arbeitserlaubnis nicht verlängert werden konnte.",
+      "bn": "আমার সনদটি সরকারিভাবে সত্যায়িত করতে হয়েছিল, কারণ তা না হলে আমার কাজের অনুমতিপত্রের মেয়াদ বাড়ানো যেত না।",
+      "grammar": "Passiv mit Modalverb im Präteritum & Nebensatz + Beglaubigung / Arbeitserlaubnis / verlängern",
+      "alt": [
+        "Ich bringe alle Nachweise mit, weil mein Visum nächsten Monat verlängert werden muss."
+      ]
+    },
+    {
+      "id": "B1-M10-A04",
+      "sec": "A",
+      "de": "Falls Sie mit dem Bescheid nicht einverstanden sind, legen Sie schriftlich Widerspruch ein, sonst wird die Entscheidung verbindlich.",
+      "bn": "সরকারি সিদ্ধান্তপত্রের সাথে আপনি একমত না হলে লিখিতভাবে আপত্তি জানান, নতুবা সিদ্ধান্তটি চূড়ান্ত ও বাধ্যতামূলক হয়ে যাবে।",
+      "grammar": "Konditional falls & sonst + Bescheid / Widerspruch / schriftlich / verbindlich",
+      "alt": [
+        "Falls ein Nachweis fehlt, schicken Sie ihn bald nach, sonst verzögert sich der Bescheid."
+      ]
+    },
+    {
+      "id": "B1-M10-A05",
+      "sec": "A",
+      "de": "Wenn man ein kompliziertes Anliegen hat, hilft einem eine gute Beratung sehr, und ich kann am Schalter jemanden fragen.",
+      "bn": "কারও কোনো জটিল বিষয় থাকলে ভালো পরামর্শ সেবা তাকে খুব সাহায্য করে, এবং আমি কাউন্টারে কাউকে জিজ্ঞাসা করতে পারি।",
+      "grammar": "Indefinitpronomen (man → einem / jemanden) + Anliegen / Beratung",
+      "alt": [
+        "Falls niemand am Telefon erreichbar ist, frage ich einfach jemanden in der Beratung."
+      ]
+    },
+    {
+      "id": "B1-M10-A06",
+      "sec": "A",
+      "de": "Können Sie mir mal kurz Auskunft geben, ob diese vorläufige Bescheinigung eigentlich problemlos für das Visum gilt?",
+      "bn": "আপনি কি আমাকে একটু তথ্য দিতে পারবেন, এই সাময়িক প্রত্যয়নপত্রটি আসলে ভিসার জন্য ঝামেলা ছাড়াই কার্যকর কি না?",
+      "grammar": "Modalpartikeln (mal / eigentlich) + Wortbildung (-los) + Auskunft / Bescheinigung / Visum",
+      "alt": [
+        "Wie lange dauert die Bearbeitung denn ungefähr? Das ist doch sicher online machbar, oder?"
+      ]
+    },
+    {
+      "id": "B1-M10-B01",
+      "sec": "B",
+      "q_de": "Danke für deinen interessanten Vortrag! Wann sollte man den Antrag auf Verlängerung bei der Ausländerbehörde stellen?",
+      "q_bn": "তোমার চমৎকার উপস্থাপনার জন্য ধন্যবাদ! ইমিগ্রেশন অফিসে মেয়াদ বাড়ানোর আবেদন কখন করা উচিত?",
+      "de": "Der Antrag sollte acht bis zehn Wochen vor dem Ablauf eingereicht werden, sonst verpasst man vielleicht die Frist.",
+      "bn": "মেয়াদ শেষ হওয়ার আট থেকে দশ সপ্তাহ আগেই আবেদন জমা দেওয়া উচিত, নতুবা নির্ধারিত সময়সীমা পার হয়ে যেতে পারে।",
+      "grammar": "Passiv mit Modalverb (sollte … eingereicht werden) + sonst + Frist",
+      "alt": [
+        "Man muss den Antrag fristgerecht stellen, damit die Verlängerung rechtzeitig geprüft werden kann."
+      ]
+    },
+    {
+      "id": "B1-M10-B02",
+      "sec": "B",
+      "q_de": "Welche Nachweise müssen in Deutschland oft beglaubigt werden?",
+      "q_bn": "জার্মানিতে কোন কোন প্রমাণপত্র প্রায়ই সত্যায়িত করতে হয়?",
+      "de": "Vor allem wichtige Dokumente wie Schulzeugnisse oder Geburtsurkunden brauchen eine Beglaubigung, weil einfache Kopien nicht immer akzeptiert werden können.",
+      "bn": "বিশেষ করে স্কুলের সনদ বা জন্মনিবন্ধনের মতো গুরুত্বপূর্ণ নথিগুলোর সত্যায়ন লাগে, কারণ সাধারণ ফটোকপি সবসময় গ্রহণ করা যায় না।",
+      "grammar": "Passiv mit Modalverb im Nebensatz + Dokument / Nachweis / Beglaubigung / Kopie",
+      "alt": [
+        "Ausländische Zeugnisse müssen oft übersetzt und amtlich beglaubigt werden."
+      ]
+    },
+    {
+      "id": "B1-M10-B03",
+      "sec": "B",
+      "q_de": "Was kann man tun, wenn ein schriftlicher Bescheid von einer Behörde falsch ist?",
+      "q_bn": "কোনো সরকারি অফিসের লিখিত সিদ্ধান্তপত্রে ভুল থাকলে কী করা যায়?",
+      "de": "Falls ein Bescheid einen Fehler enthält, kann innerhalb von einem Monat schriftlich Widerspruch eingelegt werden.",
+      "bn": "কোনো সিদ্ধান্তপত্রে ভুল থাকলে এক মাসের মধ্যে লিখিতভাবে আনুষ্ঠানিক আপত্তি জানানো যায়।",
+      "grammar": "falls + Passiv mit Modalverb + Bescheid / schriftlich / Widerspruch",
+      "alt": [
+        "Man muss den Widerspruch fristgerecht schicken und sich den Eingang bestätigen lassen."
+      ]
+    },
+    {
+      "id": "B1-M10-B04",
+      "sec": "B",
+      "q_de": "Wo findet man eigentlich Hilfe, wenn man ein schwieriges Behördenformular nicht versteht?",
+      "q_bn": "কোনো জটিল সরকারি ফর্ম না বুঝলে আসলে কোথায় সাহায্য পাওয়া যায়?",
+      "de": "Eine kostenlose Beratung hilft einem dabei sehr, denn dort kann man immer jemanden fragen, der die Gesetze genau kennt.",
+      "bn": "একটি বিনামূল্যের পরামর্শ সেবা এক্ষেত্রে মানুষকে খুব সাহায্য করে, কারণ সেখানে সবসময় এমন কাউকে জিজ্ঞাসা করা যায় যিনি নিয়মকানুন ভালো জানেন।",
+      "grammar": "Indefinitpronomen (einem / jemanden) + Beratung",
+      "alt": [
+        "Man kann sich doch an eine Beratungsstelle wenden oder beim Sachbearbeiter nachfragen."
+      ]
+    },
+    {
+      "id": "B1-M10-B05",
+      "sec": "B",
+      "q_de": "Darf man während der Wartezeit auf den neuen Titel weiterarbeiten?",
+      "q_bn": "নতুন অনুমতিপত্রের অপেক্ষায় থাকার সময় কি কাজ চালিয়ে যাওয়া যায়?",
+      "de": "Ja, wenn man fristgerecht beantragt hat, bekommt man eine vorläufige Bescheinigung, mit der die Arbeitserlaubnis weiterhin gültig bleibt.",
+      "bn": "হ্যাঁ, নির্ধারিত সময়ের মধ্যে আবেদন করলে একটি সাময়িক প্রত্যয়নপত্র পাওয়া যায়, যার মাধ্যমে কাজের অনুমতিপত্র কার্যকর থাকে।",
+      "grammar": "fristgerecht + Bescheinigung + Arbeitserlaubnis + Relativsatz (mit der)",
+      "alt": [
+        "Der Sachbearbeiter kann das schriftlich bestätigen, damit man ohne Pause weiterarbeiten darf."
+      ]
+    },
+    {
+      "id": "B1-M10-B06",
+      "sec": "B",
+      "q_de": "Wie gut klappt deiner Erfahrung nach die digitale Antragstellung bei Ämtern?",
+      "q_bn": "তোমার অভিজ্ঞতায় সরকারি অফিসে ডিজিটাল আবেদন প্রক্রিয়া কতটা ভালো কাজ করে?",
+      "de": "Vieles ist heute schon problemlos online machbar, aber bei einem dringenden Anliegen braucht man wohl doch noch eine persönliche Auskunft.",
+      "bn": "অনেক কাজই এখন ঝামেলা ছাড়াই অনলাইনে করা সম্ভব, তবে জরুরি কোনো বিষয়ে সম্ভবত এখনো সরাসরি তথ্যের প্রয়োজন হয়।",
+      "grammar": "Wortbildung (-los / -bar / -ung) + Modalpartikeln (schon / wohl / doch) + Anliegen / Auskunft",
+      "alt": [
+        "Online spart man zwar Zeit, aber ein Gespräch mit dem Sachbearbeiter klärt Fragen oft schneller."
+      ]
+    },
+    {
+      "id": "B1-M10-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Unser Aufenthaltstitel läuft bald ab. Sollen wir diese Woche gemeinsam alle Dokumente für die Verlängerung bei der Ausländerbehörde vorbereiten?",
+      "bn": "হ্যালো! আমাদের আবাসিক অনুমতিপত্রের মেয়াদ শীঘ্রই শেষ হচ্ছে। আমরা কি এই সপ্তাহে একসাথে ইমিগ্রেশন অফিসে নবায়নের সব নথি গুছিয়ে নেব?",
+      "grammar": "Gemeinsam planen + Dokument / Verlängerung / Ausländerbehörde"
+    },
+    {
+      "id": "B1-M10-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Gute Idee! Komm doch morgen Nachmittag vorbei, dann prüfen wir mal zusammen, welche Nachweise für den Antrag erforderlich sind.",
+      "bn": "দারুণ ভাবনা! আগামীকাল বিকেলে চলে এসো, তাহলে আমরা একসাথে একটু যাচাই করব আবেদনের জন্য কোন কোন প্রমাণপত্র প্রয়োজন।",
+      "grammar": "Modalpartikeln (doch / mal) + Nachweis / Antrag / erforderlich",
+      "alt": [
+        "Sehr gern! Lass uns morgen die Checkliste durchgehen, damit alle erforderlichen Nachweise bereitliegen."
+      ]
+    },
+    {
+      "id": "B1-M10-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Morgen Nachmittag arbeite ich leider bis achtzehn Uhr. Könnten wir uns stattdessen am Donnerstagmorgen treffen und vorher noch bei der Beratung nachfragen?",
+      "bn": "দুঃখিত, আগামীকাল বিকেলে আমার সন্ধ্যা ছয়টা পর্যন্ত কাজ আছে। এর বদলে আমরা কি বৃহস্পতিবার সকালে দেখা করে তার আগে পরামর্শ কেন্দ্রে খোঁজ নিতে পারি?",
+      "grammar": "Einwand & Gegenvorschlag + Konjunktiv II + Beratung"
+    },
+    {
+      "id": "B1-M10-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Donnerstagmorgen passt mir super! Weißt du denn, ob unsere Kopien noch amtlich beglaubigt werden müssen?",
+      "bn": "বৃহস্পতিবার সকাল আমার জন্য দারুণ সুবিধাজনক! তুমি কি জানো, আমাদের ফটোকপিগুলো কি এখনো সরকারিভাবে সত্যায়িত করতে হবে?",
+      "grammar": "Modalpartikel (denn) + Passiv mit Modalverb im Nebensatz + Kopie",
+      "alt": [
+        "Einverstanden! Müssen wir eigentlich für die Kopien noch eine Beglaubigung beim Bürgeramt holen?"
+      ]
+    },
+    {
+      "id": "B1-M10-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Für den Arbeitsvertrag reicht eine normale Kopie, aber mein Diplom aus der Heimat braucht eine Beglaubigung. Sollen wir den Antrag online oder schriftlich per Post einreichen?",
+      "bn": "কর্মচুক্তির জন্য সাধারণ ফটোকপিই যথেষ্ট, তবে দেশের সনদটির সত্যায়ন লাগবে। আমরা কি আবেদনটি অনলাইনে নাকি ডাকযোগে লিখিতভাবে জমা দেব?",
+      "grammar": "Kopie / Beglaubigung / schriftlich / einreichen"
+    },
+    {
+      "id": "B1-M10-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Online geht es viel schneller, und der Eingang kann sofort bestätigt werden. Falls irgendetwas fehlt, schreiben wir direkt dem Sachbearbeiter.",
+      "bn": "অনলাইনে অনেক দ্রুত কাজ হয় এবং জমা দেওয়ার বিষয়টি সাথে সাথেই নিশ্চিত করা যায়। কোনো কিছু বাদ পড়লে আমরা সরাসরি দায়িত্বপ্রাপ্ত কর্মকর্তাকে লিখব।",
+      "grammar": "Passiv mit Modalverb + falls + Indefinitpronomen (irgendetwas) + bestätigen / Sachbearbeiter",
+      "alt": [
+        "Ich bin für das Online-Portal, weil wir dort direkt eine verbindliche Bestätigung erhalten."
+      ]
+    },
+    {
+      "id": "B1-M10-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Perfekt! Und wenn wir länger auf den Bescheid warten müssen, bitten wir um eine vorläufige Bescheinigung für die Arbeitserlaubnis, oder?",
+      "bn": "চমৎকার! আর সিদ্ধান্তপত্রের জন্য যদি আমাদের বেশি সময় অপেক্ষা করতে হয়, তাহলে আমরা কাজের অনুমতিপত্রের জন্য একটি সাময়িক প্রত্যয়নপত্র চাইব, তাই না?",
+      "grammar": "Bescheid / Bescheinigung / Arbeitserlaubnis"
+    },
+    {
+      "id": "B1-M10-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Genau, sonst könnten wir im Betrieb Probleme bekommen. Ich drucke die Formulare aus und du buchst den Termin — abgemacht!",
+      "bn": "একদম ঠিক, নতুবা কর্মক্ষেত্রে আমরা সমস্যায় পড়তে পারি। আমি ফর্মগুলো প্রিন্ট করছি আর তুমি অ্যাপয়েন্টমেন্ট বুক করো—কথা চূড়ান্ত!",
+      "grammar": "sonst + Konjunktiv II + Einigung",
+      "alt": [
+        "Absolut richtig! Dann treffen wir uns am Donnerstag um neun Uhr mit allen Dokumenten."
+      ]
+    },
+    {
+      "id": "B1-M10-D01",
+      "sec": "D",
+      "de": "Mein Vortrag handelt heute vom Thema „Digitale Behörden oder persönliche Beratung vor Ort?“. Zuerst schildere ich meine Erfahrung, danach die Situation in Bangladesch und zuletzt Vor- und Nachteile.",
+      "bn": "আমার আজকের উপস্থাপনার বিষয় 'ডিজিটাল সরকারি অফিস নাকি সরাসরি পরামর্শ সেবা?'। প্রথমে আমি আমার অভিজ্ঞতা, এরপর বাংলাদেশের পরিস্থিতি এবং শেষে সুবিধা-অসুবিধা বলব।",
+      "grammar": "Präsentation Schritt 1 (Einleitung & Gliederung) + Behörden / Beratung",
+      "alt": [
+        "Ich spreche heute über digitale Behörden im Vergleich zur persönlichen Beratung und beginne mit meinen Erfahrungen."
+      ]
+    },
+    {
+      "id": "B1-M10-D02",
+      "sec": "D",
+      "de": "Als ich mein Visum und meine Arbeitserlaubnis verlängern ließ, musste zuerst ein Dokument beglaubigt werden, aber danach konnte mein Antrag problemlos online eingereicht werden.",
+      "bn": "যখন আমি আমার ভিসা ও কাজের অনুমতিপত্রের মেয়াদ বাড়িয়েছিলাম, তখন প্রথমে একটি নথি সত্যায়িত করতে হয়েছিল, তবে এরপর আমার আবেদন ঝামেলা ছাড়াই অনলাইনে জমা দেওয়া গিয়েছিল।",
+      "grammar": "Präsentation Schritt 2 (Eigene Erfahrung) + Passiv mit Modalverb Präteritum + Visum / Arbeitserlaubnis / Dokument",
+      "alt": [
+        "Bei meinem letzten Besuch in der Ausländerbehörde erhielt ich eine klare Auskunft und eine schnelle Bescheinigung."
+      ]
+    },
+    {
+      "id": "B1-M10-D03",
+      "sec": "D",
+      "de": "In meinem Heimatland Bangladesch werden viele Anträge inzwischen digital bearbeitet, aber für manche verbindliche Bescheinigungen und Nachweise muss man noch persönlich erscheinen.",
+      "bn": "আমার নিজ দেশ বাংলাদেশে এখন অনেক আবেদন ডিজিটালভাবে প্রক্রিয়াজাত করা হয়, তবে কিছু বাধ্যতামূলক প্রত্যয়নপত্র ও প্রমাণপত্রের জন্য এখনো সরাসরি উপস্থিত হতে হয়।",
+      "grammar": "Präsentation Schritt 3 (Heimatland) + Passiv Präsens + Antrag / verbindlich / Bescheinigung / Nachweis",
+      "alt": [
+        "In Bangladesch nutzt man heute zwar oft Online-Portale, aber viele Menschen bevorzugen bei wichtigen Dokumenten den direkten Kontakt."
+      ]
+    },
+    {
+      "id": "B1-M10-D04",
+      "sec": "D",
+      "de": "Einerseits sparen digitale Portale einem viel Zeit und die Frist kann leichter eingehalten werden, andererseits fehlt bei schwierigen Fragen oft ein persönlicher Sachbearbeiter für eine direkte Auskunft.",
+      "bn": "একদিকে ডিজিটাল পোর্টাল মানুষের অনেক সময় বাঁচায় এবং সময়সীমা সহজে মানা যায়, অন্যদিকে জটিল প্রশ্নে সরাসরি তথ্যের জন্য প্রায়ই দায়িত্বপ্রাপ্ত কর্মকর্তার অভাব বোধ হয়।",
+      "grammar": "Präsentation Schritt 4 (Vor- und Nachteile) + einem + Passiv mit Modalverb + Frist / Sachbearbeiter / Auskunft",
+      "alt": [
+        "Online ist zwar bequem, aber bei einem Widerspruch oder einem komplizierten Anliegen hilft ein persönliches Gespräch viel besser."
+      ]
+    },
+    {
+      "id": "B1-M10-D05",
+      "sec": "D",
+      "de": "Abschließend bin ich der Meinung, dass einfache Anträge digital erledigt werden sollten, während bei einem Bescheid oder Widerspruch persönliche Beratung erreichbar bleiben muss. Vielen Dank für Ihre Aufmerksamkeit!",
+      "bn": "পরিশেষে আমার মত হলো, সহজ আবেদনগুলো ডিজিটালভাবে সম্পন্ন হওয়া উচিত, আর কোনো সিদ্ধান্তপত্র বা আপত্তির ক্ষেত্রে সরাসরি পরামর্শ সেবা সহজলভ্য থাকা দরকার। আপনার মনোযোগের জন্য অনেক ধন্যবাদ!",
+      "grammar": "Präsentation Schritt 5 (Meinung & Dank) + Passiv mit Modalverb im Nebensatz + Bescheid / Widerspruch / Beratung",
+      "alt": [
+        "Eine Mischung aus digitalem Service und persönlicher Beratung ist für alle Bürger am besten. Vielen Dank!"
+      ]
+    },
+    {
+      "id": "B1-M10-E01",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Könnten Sie mir bitte schriftlich bestätigen, welche Unterlagen für meine Bewerbung und die Arbeitserlaubnis erforderlich sind?",
+      "bn": "আপনি কি দয়া করে আমাকে লিখিতভাবে নিশ্চিত করতে পারবেন, আমার আবেদন এবং কাজের অনুমতিপত্রের জন্য কোন কোন কাগজপত্র আবশ্যক?",
+      "grammar": "Spiral M02 (Konjunktiv II + Bewerbung) + schriftlich / bestätigen / Arbeitserlaubnis / erforderlich",
+      "alt": [
+        "Hätten Sie Zeit, kurz zu prüfen, ob meine Unterlagen für den Arbeitsvertrag vollständig sind?"
+      ]
+    },
+    {
+      "id": "B1-M10-E02",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Ein Ausbildungsvertrag muss immer schriftlich abgeschlossen werden, damit alle Rechte und Pflichten verbindlich festgehalten sind.",
+      "bn": "একটি প্রশিক্ষণ চুক্তি সবসময় লিখিতভাবে সম্পাদন করতে হয়, যাতে সব অধিকার ও কর্তব্য বাধ্যতামূলকভাবে লিপিবদ্ধ থাকে।",
+      "grammar": "Spiral M03 (Ausbildungsvertrag / Rechte & Pflichten) + Passiv mit Modalverb + verbindlich",
+      "alt": [
+        "Das Berichtsheft muss während der dualen Ausbildung regelmäßig kontrolliert werden."
+      ]
+    },
+    {
+      "id": "B1-M10-E03",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Ich frage den Experten nach der Kündigungsfrist, denn sonst wird mein Vertrag automatisch verlängert.",
+      "bn": "আমি বিশেষজ্ঞকে চুক্তি বাতিলের সময়সীমা সম্পর্কে জিজ্ঞাসা করছি, কারণ নতুবা আমার চুক্তির মেয়াদ স্বয়ংক্রিয়ভাবে বেড়ে যাবে।",
+      "grammar": "Spiral M06 (n-Deklination: den Experten + Vertrag) + sonst + verlängern",
+      "alt": [
+        "Falls man die Frist verpasst, kann der Tarif leider nicht mehr sofort gekündigt werden."
+      ]
+    },
+    {
+      "id": "B1-M10-E04",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Anstatt hundert Papierkopien zu drucken, sollten viele Dokumente digital eingereicht werden, damit wir die Umwelt schützen.",
+      "bn": "শত শত কাগজের ফটোকপি ছাপানোর বদলে অনেক নথি ডিজিটালভাবে জমা দেওয়া উচিত, যাতে আমরা পরিবেশ রক্ষা করতে পারি।",
+      "grammar": "Spiral M08 (anstatt … zu + damit + Umwelt) + Kopie / Dokument / Passiv mit Modalverb",
+      "alt": [
+        "Durch digitale Anträge wird viel Papier gespart, was sehr umweltfreundlich ist."
+      ]
+    },
+    {
+      "id": "B1-M10-E05",
+      "sec": "E",
+      "from_m": "09",
+      "de": "In unserem Verein helfen ehrenamtliche Mitglieder jemandem gern bei einem schwierigen Anliegen für die Ausländerbehörde.",
+      "bn": "আমাদের সংগঠনে স্বেচ্ছাসেবী সদস্যরা ইমিগ্রেশন অফিসের কোনো জটিল বিষয়ে কাউকে আনন্দের সাথে সাহায্য করেন।",
+      "grammar": "Spiral M09 (Verein / ehrenamtlich) + Indefinitpronomen (jemandem) + Anliegen / Ausländerbehörde",
+      "alt": [
+        "Sowohl die Beratung im Verein als auch die Auskunft beim Amt geben neuen Mitbürgern Sicherheit."
+      ]
+    }
+  ]
+}

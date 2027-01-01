@@ -1,0 +1,331 @@
+{
+  "module": 6,
+  "roleplay_scenario_bn": "Goethe B1 Teil 1 (যৌথ পরিকল্পনা): আপনি এবং আপনার ফ্ল্যাট-সঙ্গী নতুন বাসার জন্য একটি ইন্টারনেট ট্যারিফ (Tarif) এবং একটি দায়বদ্ধতা বিমা (Haftpflichtversicherung) একসাথে ঠিক করতে চান। পাশাপাশি অনলাইনে অর্ডার করা একটি টেবিল ক্ষতিগ্রস্ত অবস্থায় আসায় সেটির বিনামূল্যে ফেরত (Rücksendung) নিয়েও পরিকল্পনা করতে হবে। প্রস্তাব, আপত্তি, বিকল্প ও সমঝোতা করুন।",
+  "monologue_prompt_bn": "Goethe B1 Teil 2 (৩ মিনিটের প্রেজেন্টেশন — ৫ ধাপ): বিষয় — “Einkaufen im Internet: praktisch oder riskant?” (ইন্টারনেটে কেনাকাটা: সুবিধাজনক নাকি ঝুঁকিপূর্ণ?)। ঠিক ৫টি ধাপে (১. সূচনা, ২. ব্যক্তিগত অভিজ্ঞতা, ৩. বাংলাদেশে পরিস্থিতি, ৪. সুবিধা-অসুবিধা ও মতামত, ৫. উপসংহার ও ধন্যবাদ) je … desto, n-Deklination এবং প্রিপজিশনযুক্ত ক্রিয়া ও da(r)- ব্যবহার করে আপনার বক্তব্য দিন।",
+  "items": [
+    {
+      "id": "B1-M06-A01",
+      "sec": "A",
+      "de": "Je länger die Laufzeit eines Vertrags ist, desto günstiger wird oft der monatliche Beitrag für den Tarif.",
+      "bn": "কোনো চুক্তির মেয়াদ যত দীর্ঘ হয়, ট্যারিফের মাসিক চাঁদা প্রায়ই তত সস্তা হয়।",
+      "grammar": "je … desto (Verb am Ende / Verb nach Komparativ) + Laufzeit / Tarif / Beitrag",
+      "alt": [
+        "Je genauer man verschiedene Tarife vergleicht, desto mehr Geld spart man monatlich."
+      ]
+    },
+    {
+      "id": "B1-M06-A02",
+      "sec": "A",
+      "de": "Je sorgfältiger man das Kleingedruckte vor dem Abschließen einer Versicherung liest, umso sicherer vermeidet man unnötige Schulden.",
+      "bn": "কোনো বিমা করার আগে চুক্তির সূক্ষ্ম শর্তাবলি যত মনোযোগ দিয়ে পড়া হয়, অপ্রয়োজনীয় ঋণ তত নিশ্চিতভাবে এড়ানো যায়।",
+      "grammar": "je … umso + Kleingedruckte / Versicherung / abschließen / Schulden",
+      "alt": [
+        "Je früher man die Kündigungsfrist prüft, desto ruhiger bleibt man am Jahresende."
+      ]
+    },
+    {
+      "id": "B1-M06-A03",
+      "sec": "A",
+      "de": "Vor dem Abschluss einer Haftpflichtversicherung oder Krankenversicherung frage ich einen Experten und achte auf die Rechte des Kunden.",
+      "bn": "দায়বদ্ধতা বিমা বা স্বাস্থ্যবিমা করার আগে আমি একজন বিশেষজ্ঞকে জিজ্ঞাসা করি এবং গ্রাহকের অধিকারগুলোর দিকে খেয়াল রাখি।",
+      "grammar": "n-Deklination (einen Experten / des Kunden) + Haftpflicht- & Krankenversicherung",
+      "alt": [
+        "Der Berater erklärt dem Kunden die Vorteile einer privaten Haftpflichtversicherung."
+      ]
+    },
+    {
+      "id": "B1-M06-A04",
+      "sec": "A",
+      "de": "Bei meiner letzten Bestellung war der Versand kostenlos, aber ich musste dem Lieferanten schreiben und die Rücksendung direkt am Automaten abgeben.",
+      "bn": "আমার শেষ অর্ডারে পণ্য পাঠানো বিনামূল্যে ছিল, কিন্তু আমাকে সরবরাহকারীকে চিঠি লিখতে হয়েছিল এবং ফেরত পাঠানো পার্সেলটি সরাসরি অটোমেটিক মেশিনে জমা দিতে হয়েছিল।",
+      "grammar": "n-Deklination (dem Lieferanten / am Automaten) + Bestellung / Versand / Rücksendung / kostenlos",
+      "alt": [
+        "Nach der verspäteten Lieferung habe ich den Lieferanten sofort kontaktiert."
+      ]
+    },
+    {
+      "id": "B1-M06-A05",
+      "sec": "A",
+      "de": "Ich informiere mich rechtzeitig über die Kündigungsfrist und achte darauf, dass meine schriftliche Kündigung beim Kundenservice rechtzeitig gültig ist.",
+      "bn": "আমি সময়মতো চুক্তি বাতিলের নোটিশ সময়সীমা সম্পর্কে জেনে নিই এবং খেয়াল রাখি যে গ্রাহকসেবা বিভাগে আমার লিখিত বাতিলপত্র যেন সময়মতো বৈধ হয়।",
+      "grammar": "Verb + Präposition + Korrelat (darauf, dass) + Kündigungsfrist / Kundenservice / gültig",
+      "alt": [
+        "Ich bedanke mich beim Kundenservice dafür, dass er meine Frage schnell beantwortet hat."
+      ]
+    },
+    {
+      "id": "B1-M06-A06",
+      "sec": "A",
+      "de": "Ich bin mit meinem neuen Tarif sehr zufrieden, habe aber großes Interesse an einem Vergleich, denn ich habe Angst vor hohen Raten und Schulden.",
+      "bn": "আমি আমার নতুন ট্যারিফ নিয়ে খুব সন্তুষ্ট, তবে তুলনা করে দেখার ব্যাপারে আমার বড় আগ্রহ আছে, কারণ উচ্চ কিস্তি ও ঋণ নিয়ে আমার ভয় আছে।",
+      "grammar": "Adjektiv/Nomen + Präposition (zufrieden mit / Interesse an / Angst vor) + Rate / Schulden",
+      "alt": [
+        "Vielen Dank für Ihre schnelle Antwort auf meine Frage nach dem monatlichen Beitrag!"
+      ]
+    },
+    {
+      "id": "B1-M06-B01",
+      "sec": "B",
+      "q_de": "Wie fanden Sie meinen Vortrag über Online-Bestellungen und Verträge? Worüber würden Sie gern noch mehr erfahren?",
+      "q_bn": "অনলাইন অর্ডার ও চুক্তি নিয়ে আমার বক্তব্য আপনার কেমন লেগেছে? আর কোন বিষয়ে আপনি আরও জানতে চান?",
+      "de": "Mir hat Ihr Vortrag sehr gut gefallen, besonders Ihr Beispiel zur Rücksendung und zum kostenlosen Versand. Ich würde mich noch über einen Tipp freuen, worauf man beim Kleingedruckten genau achten muss.",
+      "bn": "আপনার বক্তব্য আমার খুব ভালো লেগেছে, বিশেষ করে পণ্য ফেরত পাঠানো ও বিনামূল্যে শিপিংয়ের উদাহরণটি। চুক্তির সূক্ষ্ম শর্তাবলিতে ঠিক কোন বিষয়গুলোতে খেয়াল রাখতে হয়, সে বিষয়ে একটি পরামর্শ পেলে আমি আরও খুশি হতাম।",
+      "grammar": "Teil 3 Rückmeldung + wo(r)- (worauf) + Rücksendung / Versand / Kleingedruckte",
+      "alt": [
+        "Ihre Präsentation war sehr verständlich! Ich bin mit den praktischen Beispielen wirklich zufrieden."
+      ]
+    },
+    {
+      "id": "B1-M06-B02",
+      "sec": "B",
+      "q_de": "Worauf achten Sie persönlich am meisten, bevor Sie einen neuen Vertrag abschließen oder einen alten Vertrag kündigen?",
+      "q_bn": "নতুন কোনো চুক্তি করার বা পুরোনো চুক্তি বাতিল করার আগে আপনি ব্যক্তিগতভাবে কোন বিষয়ে সবচেয়ে বেশি খেয়াল রাখেন?",
+      "de": "Ich achte vor allem auf die Laufzeit und die Kündigungsfrist, denn viele Verträge verlängern sich automatisch. Bevor ich etwas abschließe, informiere ich mich bei einem Experten darüber, wie lange das Angebot gültig ist.",
+      "bn": "আমি সবার আগে চুক্তির মেয়াদ এবং বাতিলের নোটিশ সময়সীমার দিকে খেয়াল রাখি, কারণ অনেক চুক্তি স্বয়ংক্রিয়ভাবে নবায়ন হয়ে যায়। কিছু স্বাক্ষর করার আগে আমি একজন বিশেষজ্ঞের কাছ থেকে জেনে নিই প্রস্তাবটি কত দিন বৈধ।",
+      "grammar": "achten auf / sich informieren über + darüber + n-Deklination (Experten) + Laufzeit / Kündigungsfrist / gültig",
+      "alt": [
+        "Vor dem Kündigen prüfe ich die Kündigungsfrist, um keinen zusätzlichen Monat zu bezahlen."
+      ]
+    },
+    {
+      "id": "B1-M06-B03",
+      "sec": "B",
+      "q_de": "Welche Versicherung halten Sie für Auszubildende in Deutschland neben der Krankenversicherung für besonders wichtig?",
+      "q_bn": "জার্মানিতে প্রশিক্ষণার্থীদের জন্য স্বাস্থ্যবিমার পাশাপাশি কোন বিমাটিকে আপনি বিশেষভাবে গুরুত্বপূর্ণ মনে করেন?",
+      "de": "Meiner Ansicht nach ist eine private Haftpflichtversicherung unverzichtbar. Der monatliche Beitrag ist niedrig, und wenn ein Schaden passiert, kümmert sich die Versicherung darum und schützt den Kunden vor hohen Kosten.",
+      "bn": "আমার মতে একটি ব্যক্তিগত দায়বদ্ধতা বিমা অপরিহার্য। এর মাসিক চাঁদা কম, এবং কোনো ক্ষতি হলে বিমা প্রতিষ্ঠান তার দায়িত্ব নেয় ও গ্রাহককে বড় খরচ থেকে সুরক্ষা দেয়।",
+      "grammar": "sich kümmern um + darum + n-Deklination (den Kunden) + Haftpflichtversicherung / Beitrag",
+      "alt": [
+        "Neben der Krankenversicherung sollte jeder sofort eine günstige Haftpflichtversicherung abschließen."
+      ]
+    },
+    {
+      "id": "B1-M06-B04",
+      "sec": "B",
+      "q_de": "Was denken Sie über das Bezahlen in monatlichen Raten beim Online-Shopping?",
+      "q_bn": "অনলাইন কেনাকাটায় মাসিক কিস্তিতে টাকা পরিশোধ করার বিষয়টি সম্পর্কে আপনি কী মনে করেন?",
+      "de": "Ich bin bei Raten sehr vorsichtig, denn je mehr Produkte man auf Rate kauft, desto schneller gerät man in Schulden. Wenn ich etwas nicht sofort bezahlen kann, warte ich lieber und spare zuerst.",
+      "bn": "কিস্তির ব্যাপারে আমি খুব সতর্ক, কারণ মানুষ যত বেশি পণ্য কিস্তিতে কেনে, তত দ্রুত ঋণে জড়িয়ে পড়ে। কোনো জিনিসের দাম সঙ্গে সঙ্গে দিতে না পারলে আমি বরং অপেক্ষা করি এবং আগে টাকা জমাই।",
+      "grammar": "je … desto + Rate / Schulden + wenn",
+      "alt": [
+        "Wegen der Angst vor Schulden bezahle ich meine Bestellung lieber sofort statt in Raten."
+      ]
+    },
+    {
+      "id": "B1-M06-B05",
+      "sec": "B",
+      "q_de": "Was machen Sie, wenn eine Online-Lieferung beschädigt ankommt oder der Versand viel zu lange dauert?",
+      "q_bn": "অনলাইন ডেলিভারি যদি ক্ষতিগ্রস্ত অবস্থায় আসে বা পণ্য পাঠাতে অনেক দেরি হয়, তখন আপনি কী করেন?",
+      "de": "Zuerst mache ich ein Foto und beschwere mich schriftlich beim Kundenservice über die beschädigte Lieferung. Ich bitte den Lieferanten darum, mir ein kostenloses Etikett für die Rücksendung zu schicken.",
+      "bn": "প্রথমে আমি একটি ছবি তুলি এবং ক্ষতিগ্রস্ত ডেলিভারির বিষয়ে গ্রাহকসেবা বিভাগে লিখিত অভিযোগ করি। আমি সরবরাহকারীকে অনুরোধ করি যেন পণ্য ফেরত পাঠানোর জন্য আমাকে একটি বিনামূল্যের লেবেল পাঠান।",
+      "grammar": "sich beschweren bei + über / bitten um + darum + n-Deklination (den Lieferanten)",
+      "alt": [
+        "Ich rufe den Kundenservice an und frage nach dem Grund für die verspätete Lieferung."
+      ]
+    },
+    {
+      "id": "B1-M06-B06",
+      "sec": "B",
+      "q_de": "Kaufen Sie Fahrkarten lieber am Automaten oder im Internet, und warum?",
+      "q_bn": "আপনি টিকিট অটোমেটিক মেশিন থেকে কিনতে বেশি পছন্দ করেন নাকি ইন্টারনেটে, এবং কেন?",
+      "de": "Auf Reisen kaufe ich meine Fahrkarte gern digital, weil sie sofort auf dem Handy gültig ist. Wenn ich aber Barzahlung brauche, gehe ich zum Automaten, obwohl manchmal eine lange Schlange davor steht.",
+      "bn": "ভ্রমণের সময় আমি ডিজিটালভাবে টিকিট কিনতে পছন্দ করি, কারণ এটি সঙ্গে সঙ্গে ফোনে বৈধ হয়ে যায়। তবে নগদ টাকা দিতে হলে আমি অটোমেটিক মেশিনে যাই, যদিও কখনো কখনো এর সামনে লম্বা লাইন থাকে।",
+      "grammar": "n-Deklination (zum Automaten) + gültig + weil / obwohl",
+      "alt": [
+        "Am Automaten kann ich sofort sehen, welcher Tarif für meine Strecke am günstigsten ist."
+      ]
+    },
+    {
+      "id": "B1-M06-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Für unsere neue Wohnung brauchen wir dringend Internet. Ich habe einen Tarif für fünfundzwanzig Euro monatlich gefunden, aber die Laufzeit beträgt vierundzwanzig Monate. Sollen wir ihn heute noch abschließen?",
+      "bn": "হ্যালো! আমাদের নতুন ফ্ল্যাটের জন্য জরুরিভাবে ইন্টারনেট দরকার। আমি মাসে পঁচিশ ইউরোর একটি ট্যারিফ পেয়েছি, কিন্তু এর মেয়াদ চব্বিশ মাস। আমরা কি আজই এটি করে ফেলব?",
+      "grammar": "Teil 1 Vorschlag + Tarif / monatlich / Laufzeit / abschließen"
+    },
+    {
+      "id": "B1-M06-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Warte bitte kurz! Je länger die Laufzeit ist, desto schwieriger wird es, wenn wir früher umziehen wollen. Lass uns zuerst das Kleingedruckte und die Kündigungsfrist lesen oder einen monatlich kündbaren Tarif suchen.",
+      "bn": "দয়া করে একটু থামো! মেয়াদ যত দীর্ঘ হয়, আমরা আগে বাসা বদলাতে চাইলে তত কঠিন হয়ে পড়ে। চলো আগে চুক্তির সূক্ষ্ম শর্তাবলি ও বাতিলের নোটিশ সময়সীমা পড়ি অথবা মাসে মাসে বাতিলযোগ্য একটি ট্যারিফ খুঁজি।",
+      "grammar": "Einwand + je … desto + Kleingedruckte / Kündigungsfrist / Tarif",
+      "alt": [
+        "Mir ist die lange Laufzeit zu riskant. Wie wäre es mit einem Tarif ohne lange Bindung?"
+      ]
+    },
+    {
+      "id": "B1-M06-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Du hast recht, ich habe gar nicht auf die Kündigungsfrist geachtet. Und was ist mit einer Haftpflichtversicherung? Kennst du einen Experten, der uns dazu beraten kann?",
+      "bn": "তুমি ঠিক বলেছ, আমি বাতিলের সময়সীমার দিকে খেয়ালই করিনি। আর দায়বদ্ধতা বিমার কী হবে? তুমি কি এমন কোনো বিশেষজ্ঞকে চেনো, যিনি আমাদের এ বিষয়ে পরামর্শ দিতে পারেন?",
+      "grammar": "achten auf + Haftpflichtversicherung + n-Deklination (einen Experten)"
+    },
+    {
+      "id": "B1-M06-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, der Berater meiner Krankenversicherung kennt sich gut aus, und die Beratung für Studenten ist kostenlos. Wir können uns morgen bei ihm über den monatlichen Beitrag informieren und dann entscheiden.",
+      "bn": "হ্যাঁ, আমার স্বাস্থ্যবিমার পরামর্শক এ বিষয়ে ভালো জানেন, এবং শিক্ষার্থীদের জন্য পরামর্শ বিনামূল্যে। আমরা আগামীকাল তাঁর কাছ থেকে মাসিক চাঁদা সম্পর্কে জেনে নিতে পারি এবং তারপর সিদ্ধান্ত নেব।",
+      "grammar": "sich informieren über + Krankenversicherung / kostenlos / Beitrag",
+      "alt": [
+        "Ich frage morgen einen Experten, welcher Tarif für unsere WG am besten passt."
+      ]
+    },
+    {
+      "id": "B1-M06-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Super! Jetzt noch ein anderes Problem: Unsere neue Tisch-Bestellung kam heute an, aber die Lieferung hat einen tiefen Kratzer. Sollen wir den Tisch behalten oder einfach einen neuen Tisch in Raten kaufen?",
+      "bn": "দারুণ! এখন আরেকটি সমস্যা: আমাদের নতুন টেবিলের অর্ডারটি আজ এসেছে, কিন্তু ডেলিভারি করা টেবিলটিতে একটি গভীর দাগ আছে। আমরা কি টেবিলটি রেখে দেব, নাকি শুধু কিস্তিতে আরেকটি নতুন টেবিল কিনব?",
+      "grammar": "Problem + Bestellung / Lieferung / Rate"
+    },
+    {
+      "id": "B1-M06-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Auf keinen Fall in Raten, denn ich möchte keine Schulden machen! Ich rufe sofort den Kundenservice an, beschwere mich über die beschädigte Lieferung und bitte den Lieferanten um eine kostenlose Rücksendung.",
+      "bn": "কিস্তিতে একেবারেই নয়, কারণ আমি কোনো ঋণ করতে চাই না! আমি এক্ষুনি গ্রাহকসেবা বিভাগে ফোন করছি, ক্ষতিগ্রস্ত ডেলিভারির অভিযোগ জানাব এবং সরবরাহকারীকে বিনামূল্যে পণ্য ফেরত পাঠানোর অনুরোধ করব।",
+      "grammar": "Einwand + sich beschweren über / bitten um + n-Deklination (den Lieferanten) + Rücksendung / Schulden",
+      "alt": [
+        "Da der Versand versichert war, schicken wir den Tisch kostenlos zurück."
+      ]
+    },
+    {
+      "id": "B1-M06-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Das klingt viel besser! Wann bringen wir das Paket weg? Der Rücksendeschein ist bestimmt nur vierzehn Tage gültig, und wir können das Paket abends am Automaten abgeben.",
+      "bn": "এটি অনেক ভালো শোনাচ্ছে! আমরা পার্সেলটি কবে জমা দেব? ফেরত পাঠানোর স্লিপটি নিশ্চয়ই মাত্র চৌদ্দ দিন বৈধ, আর আমরা সন্ধ্যায় অটোমেটিক মেশিনে পার্সেলটি জমা দিতে পারি।",
+      "grammar": "gültig + n-Deklination (am Automaten)"
+    },
+    {
+      "id": "B1-M06-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Einverstanden! Ich kümmere mich heute Nachmittag um die E-Mail an den Kundenservice und drucke das Etikett für den Versand aus. Wenn du morgen die Tarife für die Haftpflichtversicherung vergleichst, bringen wir das Paket danach zusammen zum Automaten!",
+      "bn": "রাজি! আমি আজ বিকেলে গ্রাহকসেবা বিভাগে ইমেইল পাঠানোর দায়িত্ব নিচ্ছি এবং শিপিংয়ের লেবেলটি প্রিন্ট করে রাখব। তুমি আগামীকাল দায়বদ্ধতা বিমার ট্যারিফগুলো তুলনা করলে তারপর আমরা একসাথে পার্সেলটি অটোমেটিক মেশিনে দিয়ে আসব!",
+      "grammar": "Einigung & Aufgabenverteilung + sich kümmern um + Versand / Automat",
+      "alt": [
+        "Perfekt, so machen wir es! Ich schreibe dem Lieferanten und du prüfst den Internet-Tarif."
+      ]
+    },
+    {
+      "id": "B1-M06-D01",
+      "sec": "D",
+      "de": "Guten Tag! Mein heutiges Thema lautet „Einkaufen im Internet: praktisch oder riskant?“. Zuerst berichte ich über meine eigenen Erfahrungen mit Bestellungen, dann beschreibe ich die Situation in Bangladesch, danach vergleiche ich Vor- und Nachteile und zum Schluss fasse ich meine Meinung zusammen.",
+      "bn": "শুভ দিন! আমার আজকের বিষয় হলো “ইন্টারনেটে কেনাকাটা: সুবিধাজনক নাকি ঝুঁকিপূর্ণ?”। প্রথমে আমি অর্ডার করা নিয়ে আমার নিজের অভিজ্ঞতা বলব, তারপর বাংলাদেশের পরিস্থিতি বর্ণনা করব, এরপর সুবিধা ও অসুবিধা তুলনা করব এবং শেষে আমার মতামত সংক্ষেপে বলব।",
+      "grammar": "Teil 2 · Schritt 1: Einleitung & Gliederung + Bestellung",
+      "alt": [
+        "Hallo zusammen! Heute präsentiere ich das Thema Einkaufen im Internet und wie Kunden sicher bestellen."
+      ]
+    },
+    {
+      "id": "B1-M06-D02",
+      "sec": "D",
+      "de": "Ich bestelle regelmäßig Bücher und Kleidung im Internet, weil ich dort Preise schnell vergleichen kann. Einmal war eine Lieferung beschädigt, aber ich war mit dem Kundenservice sehr zufrieden, denn die Rücksendung am Paket-Automaten war kostenlos und der Lieferant schickte sofort Ersatz.",
+      "bn": "আমি নিয়মিত ইন্টারনেটে বই ও পোশাক অর্ডার করি, কারণ সেখানে দ্রুত দাম তুলনা করা যায়। একবার একটি ডেলিভারি ক্ষতিগ্রস্ত ছিল, তবে আমি গ্রাহকসেবার ওপর খুব সন্তুষ্ট ছিলাম, কারণ পার্সেল অটোমেটিক মেশিনে ফেরত পাঠানো বিনামূল্যে ছিল এবং সরবরাহকারী সঙ্গে সঙ্গে নতুন পণ্য পাঠিয়েছিলেন।",
+      "grammar": "Teil 2 · Schritt 2: Persönliche Erfahrung + zufrieden mit + Lieferung / Kundenservice / Rücksendung / Automat / Lieferant",
+      "alt": [
+        "Letzten Monat habe ich Kopfhörer bestellt und mich über die schnelle Lieferung sehr gefreut."
+      ]
+    },
+    {
+      "id": "B1-M06-D03",
+      "sec": "D",
+      "de": "In meinem Heimatland Bangladesch wächst der Online-Handel besonders in großen Städten wie Dhaka sehr schnell. Viele Kunden bezahlen dort noch bar bei der Lieferung; in Deutschland bezahlt man aber oft per Rechnung und hat gesetzlich ein vierzehntägiges Recht auf Rücksendung.",
+      "bn": "আমার মাতৃভূমি বাংলাদেশে বিশেষ করে ঢাকার মতো বড় শহরে অনলাইন ব্যবসা খুব দ্রুত বাড়ছে। সেখানকার অনেক গ্রাহক এখনো ডেলিভারির সময় নগদ টাকা দেন, অথচ জার্মানিতে প্রায়ই বিলের মাধ্যমে পরিশোধ করা হয় এবং আইনগতভাবে চৌদ্দ দিনের পণ্য ফেরতের অধিকার থাকে।",
+      "grammar": "Teil 2 · Schritt 3: Situation im Heimatland + Kunde / Lieferung / Rücksendung",
+      "alt": [
+        "In Bangladesch bestellen junge Menschen viel online, prüfen aber die Ware gern direkt bei der Lieferung."
+      ]
+    },
+    {
+      "id": "B1-M06-D04",
+      "sec": "D",
+      "de": "Ein klarer Vorteil ist, dass man rund um die Uhr bequem bestellen und bei vielen Shops kostenlosen Versand nutzen kann. Ein Nachteil ist aber das Risiko von Fehlkäufen und Raten: Je öfter man spontan auf Rate bestellt, desto schneller entstehen hohe Schulden, wenn man nicht auf das Kleingedruckte achtet.",
+      "bn": "একটি স্পষ্ট সুবিধা হলো মানুষ চব্বিশ ঘণ্টা আরামে অর্ডার করতে পারে এবং অনেক দোকানে বিনামূল্যে শিপিং সুবিধা পায়। তবে একটি অসুবিধা হলো ভুল কেনাকাটা ও কিস্তির ঝুঁকি: মানুষ যত বেশি হঠাৎ করে কিস্তিতে অর্ডার করে, চুক্তির সূক্ষ্ম শর্তাবলিতে খেয়াল না রাখলে তত দ্রুত বড় ঋণ তৈরি হয়।",
+      "grammar": "Teil 2 · Schritt 4: Vor- und Nachteile + je … desto + achten auf + Versand / Rate / Schulden / Kleingedruckte",
+      "alt": [
+        "Je besser man Angebote prüft, desto zufriedener ist man mit dem Kauf."
+      ]
+    },
+    {
+      "id": "B1-M06-D05",
+      "sec": "D",
+      "de": "Zusammenfassend finde ich Online-Shopping sehr hilfreich, solange man Preise vergleicht, die Kündigungsfrist bei Abos prüft und nur gültige, seriöse Angebote nutzt. Vielen Dank für Ihre Aufmerksamkeit! Haben Sie noch Fragen an mich?",
+      "bn": "সংক্ষেপে বললে, দাম তুলনা করা, সাবস্ক্রিপশনের বাতিলের সময়সীমা যাচাই করা এবং কেবল বৈধ ও নির্ভরযোগ্য প্রস্তাব ব্যবহার করলে অনলাইন কেনাকাটাকে আমি খুব উপকারী মনে করি। আপনাদের মনোযোগের জন্য অনেক ধন্যবাদ! আমার প্রতি আপনাদের কি কোনো প্রশ্ন আছে?",
+      "grammar": "Teil 2 · Schritt 5: Abschluss & Dank + Kündigungsfrist / gültig",
+      "alt": [
+        "Das war meine Präsentation zum Thema Online-Shopping. Ich danke Ihnen herzlich fürs Zuhören!"
+      ]
+    },
+    {
+      "id": "B1-M06-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Am Anfang in Deutschland fiel es mir schwer, mich an die vielen Verträge zu gewöhnen, aber heute weiß ich genau, wie man eine Krankenversicherung und eine Haftpflichtversicherung abschließt.",
+      "bn": "জার্মানিতে শুরুতে এত চুক্তির সাথে মানিয়ে নেওয়া আমার জন্য কঠিন ছিল, কিন্তু আজ আমি ঠিক জানি কীভাবে স্বাস্থ্যবিমা ও দায়বদ্ধতা বিমা করতে হয়।",
+      "grammar": "Spiral M01 (Präteritum + sich gewöhnen an + Anfang) + M06 (Krankenversicherung / Haftpflichtversicherung / abschließen)",
+      "alt": [
+        "Bevor ich nach Deutschland kam, habe ich mich online über die deutsche Krankenversicherung informiert."
+      ]
+    },
+    {
+      "id": "B1-M06-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Ich habe großes Interesse an dieser Stelle, und ich würde im Gespräch gern fragen, wie hoch der monatliche Beitrag für die Versicherung neben dem Gehalt ist.",
+      "bn": "এই পদটির প্রতি আমার বড় আগ্রহ আছে, এবং সাক্ষাৎকারে আমি জানতে চাইব বেতনের পাশাপাশি বিমার মাসিক চাঁদা কত।",
+      "grammar": "Ausbildung Bridge · Spiral M02 (Konjunktiv II + Gehalt) + M06 (Interesse an + Beitrag / Versicherung / monatlich)",
+      "alt": [
+        "Ich bin mit dem Gehalt im Arbeitsvertrag zufrieden und bedanke mich für das faire Angebot."
+      ]
+    },
+    {
+      "id": "B1-M06-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Letzte Woche wurde mein Ausbildungsvertrag unterschrieben, und ich habe sofort darauf geachtet, welche Kündigungsfrist nach der Probezeit gültig ist.",
+      "bn": "গত সপ্তাহে আমার প্রশিক্ষণ চুক্তি স্বাক্ষরিত হয়েছে, এবং আমি সঙ্গে সঙ্গে খেয়াল করেছি শিক্ষানবিশ কাল শেষে কোন বাতিলের নোটিশ সময়সীমা কার্যকর হবে।",
+      "grammar": "Ausbildung Bridge · Spiral M03 (Passiv Präteritum + Ausbildungsvertrag / Probezeit) + M06 (achten auf + darauf + Kündigungsfrist / gültig)",
+      "alt": [
+        "In der dualen Ausbildung wird der Beitrag für die Krankenversicherung direkt vom Lohn abgezogen."
+      ]
+    },
+    {
+      "id": "B1-M06-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Der Nachbar, mit dem ich über unsere Beschwerde sprach, hat sich gestern auch beim Kundenservice über den lauten Automaten im Erdgeschoss beschwert.",
+      "bn": "যে প্রতিবেশীর সাথে আমি আমাদের অভিযোগ নিয়ে কথা বলেছিলাম, তিনিও গতকাল নিচতলার শব্দ করা অটোমেটিক মেশিনটি নিয়ে গ্রাহকসেবা বিভাগে অভিযোগ করেছেন।",
+      "grammar": "Spiral M04 (Relativsatz mit Präposition + Beschwerde) + M06 (n-Deklination Automaten + sich beschweren bei/über + Kundenservice)",
+      "alt": [
+        "Ich habe dem Nachbarn für seine Hilfe bei der Rücksendung meines Pakets gedankt."
+      ]
+    },
+    {
+      "id": "B1-M06-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Obwohl der Tarif wegen des schnellen Versands etwas teurer war, folgte ich dem Rat des Experten; trotzdem kündige ich den Vertrag vor dem Ende der Laufzeit.",
+      "bn": "যদিও দ্রুত শিপিংয়ের কারণে ট্যারিফটি একটু দামি ছিল, আমি বিশেষজ্ঞের পরামর্শ মেনেছিলাম; তবুও মেয়াদ শেষ হওয়ার আগেই আমি চুক্তিটি বাতিল করব।",
+      "grammar": "Spiral M05 (obwohl / trotzdem / wegen + Genitiv) + M06 (n-Deklination des Experten + Tarif / Versand / kündigen / Laufzeit)",
+      "alt": [
+        "Trotz der Beschwerde des Kunden blieb der Mitarbeiter im Kundenservice sehr höflich."
+      ]
+    },
+    {
+      "id": "B1-M06-E06",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Je besser Auszubildende ihre Rechte und Pflichten kennen, desto sicherer sprechen sie mit ihrem Ausbilder oder einem Experten über Verträge und Finanzen.",
+      "bn": "প্রশিক্ষণার্থীরা তাঁদের অধিকার ও কর্তব্য যত ভালোভাবে জানেন, তত আত্মবিশ্বাসের সাথে তাঁরা তাঁদের প্রশিক্ষক বা কোনো বিশেষজ্ঞের সাথে চুক্তি ও আর্থিক বিষয়ে কথা বলতে পারেন।",
+      "grammar": "Ausbildung Bridge · Spiral M03 (Ausbilder / Recht / Pflicht) + M06 (je … desto + n-Deklination Experten)",
+      "alt": [
+        "Mit der Ausbildungsvergütung kann ich meine monatlichen Kosten ohne Schulden decken."
+      ]
+    }
+  ]
+}

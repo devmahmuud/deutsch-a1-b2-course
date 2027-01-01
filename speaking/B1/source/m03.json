@@ -1,0 +1,337 @@
+{
+  "module": 3,
+  "roleplay_scenario_bn": "Goethe B1 Teil 1 · একসাথে পরিকল্পনা: আপনি এবং আপনার একজন সহকর্মী শিক্ষানবিশ (AI) প্রতিষ্ঠানে নতুন আসা শিক্ষানবিশদের (Azubis) জন্য একটি “প্রশিক্ষণ ও কর্মক্ষেত্র পরিচিতি দিন” আয়োজন করার পরিকল্পনা করছেন। তারিখ, কর্মক্ষেত্রের নিরাপত্তা (Arbeitsschutz) ও প্রশিক্ষণ খাতা (Berichtsheft) ব্যাখ্যা করার দায়িত্ব, কর্মী পরিষদের (Betriebsrat) সাথে আলাপ এবং দুপুরের খাবার নিয়ে প্রস্তাব, আপত্তি, বিকল্প ও সমঝোতার মাধ্যমে পরিকল্পনা চূড়ান্ত করুন।",
+  "monologue_prompt_bn": "Goethe B1 Teil 2 · ৩ মিনিটের প্রেজেন্টেশন (৫ ধাপ): বিষয় — “জার্মানিতে দ্বৈত কারিগরি প্রশিক্ষণ” (Duale Ausbildung in Deutschland)। ধারাবাহিকভাবে ৫টি ধাপে বলুন: ১. সূচনা, ২. নিজের অভিজ্ঞতা, ৩. বাংলাদেশে পরিস্থিতি, ৪. সুবিধা-অসুবিধা, ৫. নিজের মত ও উপসংহার।",
+  "items": [
+    {
+      "id": "B1-M03-A1",
+      "sec": "A",
+      "de": "In der dualen Ausbildung werden die Azubis drei Tage im Betrieb und zwei Tage in der Berufsschule ausgebildet.",
+      "bn": "দ্বৈত কারিগরি প্রশিক্ষণে শিক্ষানবিশদের তিন দিন প্রতিষ্ঠানে এবং দুই দিন কারিগরি স্কুলে প্রশিক্ষণ দেওয়া হয়।",
+      "grammar": "G-A2-10 / B1 M03 · Passiv Präsens + die duale Ausbildung",
+      "alt": [
+        "Die Ausbildungsvergütung wird jedes Jahr erhöht.",
+        "Nach der Abschlussprüfung werden viele Azubis vom Betrieb übernommen."
+      ]
+    },
+    {
+      "id": "B1-M03-A2",
+      "sec": "A",
+      "de": "Mein Ausbildungsvertrag wurde gestern vom Chef unterschrieben, und ich wurde von meinem Ausbilder herzlich begrüßt.",
+      "bn": "আমার প্রশিক্ষণ চুক্তিটি গতকাল প্রধান কর্মকর্তার দ্বারা স্বাক্ষরিত হয়েছে এবং আমার প্রশিক্ষক আমাকে আন্তরিকভাবে স্বাগত জানিয়েছেন।",
+      "grammar": "G-B1-03 · Passiv Präteritum + von (+ Dat.) + Ausbildungsvertrag / Ausbilder",
+      "alt": [
+        "Letzte Woche wurde unser Berichtsheft vom Ausbilder geprüft.",
+        "Nach dem Praktikum wurde mein Kollege sofort von der Firma übernommen."
+      ]
+    },
+    {
+      "id": "B1-M03-A3",
+      "sec": "A",
+      "de": "Die Regeln für den Arbeitsschutz müssen immer beachtet werden, und die Arbeitszeit darf nicht überschritten werden.",
+      "bn": "কর্মক্ষেত্রে নিরাপত্তার নিয়মগুলো সবসময় মানতে হবে এবং কর্মঘণ্টা অতিক্রম করা যাবে না।",
+      "grammar": "G-B1-10 · Passiv mit Modalverben + Arbeitsschutz / Arbeitszeit",
+      "alt": [
+        "In der Probezeit kann eine Kündigung ohne lange Frist ausgesprochen werden.",
+        "Das Berichtsheft muss jede Woche ordentlich geführt werden."
+      ]
+    },
+    {
+      "id": "B1-M03-A4",
+      "sec": "A",
+      "de": "Mein Berichtsheft ist schon geprüft worden, und mir wird im Betrieb von allen Kollegen gut geholfen.",
+      "bn": "আমার প্রশিক্ষণ খাতাটি ইতিমধ্যেই যাচাই করা হয়েছে এবং প্রতিষ্ঠানে সব সহকর্মী আমাকে ভালোভাবে সাহায্য করেন।",
+      "grammar": "GB1-20 · Passiv Perfekt (ist … worden) + Dativ-Passiv (Mir wird geholfen)",
+      "alt": [
+        "Der Termin für die Zwischenprüfung ist schon festgelegt worden.",
+        "Hier wird sehr konzentriert und sicher gearbeitet."
+      ]
+    },
+    {
+      "id": "B1-M03-A5",
+      "sec": "A",
+      "de": "Das Büro vom Betriebsrat ist ab acht Uhr geöffnet, und alle Rechte und Pflichten sind im Vertrag klar geregelt.",
+      "bn": "কর্মী পরিষদের অফিস সকাল আটটা থেকে খোলা থাকে এবং সব অধিকার ও দায়িত্ব চুক্তিতে স্পষ্টভাবে নির্ধারিত আছে।",
+      "grammar": "GB1-22 · Zustandspassiv (sein + Part. II) + Recht / Pflicht / Betriebsrat",
+      "alt": [
+        "Der Ausbildungsvertrag ist schon unterschrieben und liegt im Büro.",
+        "Die Werkstatt war gestern leider geschlossen."
+      ]
+    },
+    {
+      "id": "B1-M03-A6",
+      "sec": "A",
+      "de": "Ich habe meine Zeugnisse amtlich übersetzen lassen, und kleine Fragen lassen sich schnell mit dem Ausbilder klären.",
+      "bn": "আমি আমার সনদপত্রগুলো সরকারিভাবে অনুবাদ করিয়েছি এবং ছোট প্রশ্নগুলো প্রশিক্ষকের সাথে দ্রুত মিটিয়ে ফেলা যায়।",
+      "grammar": "G-M-07 · lassen (Perfekt Ersatzinfinitiv + sich lassen)",
+      "alt": [
+        "Lass uns nach der Arbeit kurz über die Zwischenprüfung sprechen!",
+        "Ich habe mein Berichtsheft heute leider zu Hause gelassen."
+      ]
+    },
+    {
+      "id": "B1-M03-B1",
+      "sec": "B",
+      "q_de": "Vielen Dank für Ihre informative Präsentation! Wie genau werden Azubis in der dualen Ausbildung betreut?",
+      "q_bn": "আপনার তথ্যবহুল প্রেজেন্টেশনের জন্য অনেক ধন্যবাদ! দ্বৈত প্রশিক্ষণ চলাকালীন শিক্ষানবিশদের ঠিক কীভাবে তত্ত্বাবধান করা হয়?",
+      "de": "Vielen Dank für Ihre nette Rückmeldung! Im Betrieb werden die Azubis von einem festen Ausbilder begleitet, und jede Woche wird das Berichtsheft zusammen kontrolliert.",
+      "bn": "আপনার আন্তরিক ফিডব্যাকের জন্য অনেক ধন্যবাদ! প্রতিষ্ঠানে একজন নির্দিষ্ট প্রশিক্ষক শিক্ষানবিশদের তত্ত্বাবধান করেন এবং প্রতি সপ্তাহে একসাথে প্রশিক্ষণ খাতা যাচাই করা হয়।",
+      "grammar": "Teil 3 · Passiv Präsens + von + der Ausbilder / das Berichtsheft",
+      "alt": [
+        "Danke schön! Mir wird im Betrieb immer geholfen, wenn eine Aufgabe neu für mich ist."
+      ]
+    },
+    {
+      "id": "B1-M03-B2",
+      "sec": "B",
+      "q_de": "Sie haben die Zwischenprüfung und die Abschlussprüfung erwähnt. Wann finden diese Prüfungen statt?",
+      "q_bn": "আপনি মধ্যবর্তী পরীক্ষা ও চূড়ান্ত পরীক্ষার কথা উল্লেখ করেছেন। এই পরীক্ষাগুলো কখন অনুষ্ঠিত হয়?",
+      "de": "Die Zwischenprüfung wird ungefähr nach achtzehn Monaten geschrieben, und am Ende vom dritten Jahr wird die Abschlussprüfung abgelegt.",
+      "bn": "প্রশিক্ষণের প্রায় আঠারো মাস পর মধ্যবর্তী পরীক্ষা নেওয়া হয় এবং তৃতীয় বছরের শেষে চূড়ান্ত পরীক্ষা দেওয়া হয়।",
+      "grammar": "Teil 3 · Passiv Präsens + Zwischenprüfung / Abschlussprüfung",
+      "alt": [
+        "Zuerst wird die Zwischenprüfung gemacht, und nach drei Jahren folgt die Abschlussprüfung."
+      ]
+    },
+    {
+      "id": "B1-M03-B3",
+      "sec": "B",
+      "q_de": "Welche Rolle spielt der Betriebsrat, wenn ein Azubi ein Problem mit der Arbeitszeit oder einer Kündigung hat?",
+      "q_bn": "কর্মঘণ্টা বা চাকরি ছাঁটাই নিয়ে কোনো শিক্ষানবিশের সমস্যা হলে কর্মী পরিষদ কী ভূমিকা পালন করে?",
+      "de": "Der Betriebsrat schützt die Rechte von den Mitarbeitern und hilft bei Konflikten. Viele Probleme lassen sich im Gespräch mit dem Betriebsrat fair lösen.",
+      "bn": "কর্মী পরিষদ কর্মীদের অধিকার রক্ষা করে এবং বিরোধে সাহায্য করে। অনেক সমস্যাই কর্মী পরিষদের সাথে আলোচনার মাধ্যমে ন্যায্যভাবে সমাধান করা যায়।",
+      "grammar": "Teil 3 · sich lassen + der Betriebsrat / das Recht / die Kündigung",
+      "alt": [
+        "Wenn es ein Problem mit der Arbeitszeit gibt, wird man vom Betriebsrat kostenlos beraten."
+      ]
+    },
+    {
+      "id": "B1-M03-B4",
+      "sec": "B",
+      "q_de": "Reicht die Ausbildungsvergütung in Deutschland für das tägliche Leben aus?",
+      "q_bn": "জার্মানিতে প্রশিক্ষণ ভাতা কি দৈনন্দিন জীবনযাপনের জন্য যথেষ্ট?",
+      "de": "Das hängt vom Beruf und von der Stadt ab. Wenn man sparsam lebt und ein günstiges Zimmer findet, kann der Alltag gut bezahlt werden, und jedes Jahr wird die Ausbildungsvergütung erhöht.",
+      "bn": "এটি পেশা ও শহরের ওপর নির্ভর করে। মিতব্যয়ীভাবে চললে এবং সাশ্রয়ী একটি কক্ষ পেলে দৈনন্দিন খরচ ভালোভাবে চালানো যায়, আর প্রতি বছর প্রশিক্ষণ ভাতা বাড়ানো হয়।",
+      "grammar": "Teil 3 · Passiv mit Modalverb + Passiv Präsens + die Ausbildungsvergütung",
+      "alt": [
+        "In vielen Berufen reicht die Ausbildungsvergütung für Miete und Essen, besonders ab dem zweiten Lehrjahr."
+      ]
+    },
+    {
+      "id": "B1-M03-B5",
+      "sec": "B",
+      "q_de": "Wann wird ein Auszubildender nach der Ausbildung normalerweise übernommen?",
+      "q_bn": "প্রশিক্ষণ শেষে একজন শিক্ষানবিশকে সাধারণত কখন স্থায়ী নিয়োগ দেওয়া হয়?",
+      "de": "Wenn man seine Pflichten zuverlässig erfüllt und die Abschlussprüfung gut besteht, wird man von den meisten Firmen gern übernommen.",
+      "bn": "কেউ নিজের দায়িত্বগুলো নির্ভরযোগ্যভাবে পালন করলে এবং চূড়ান্ত পরীক্ষায় ভালোভাবে উত্তীর্ণ হলে বেশিরভাগ প্রতিষ্ঠানই তাকে আনন্দের সাথে নিয়োগ দেয়।",
+      "grammar": "Teil 3 · Passiv Präsens + die Pflicht / übernehmen",
+      "alt": [
+        "Viele Betriebe suchen dringend Fachkräfte und übernehmen gute Azubis direkt nach der Prüfung."
+      ]
+    },
+    {
+      "id": "B1-M03-B6",
+      "sec": "B",
+      "q_de": "Sie haben gerade den Vortrag Ihres Partners über Arbeitssicherheit gehört. Welche Rückmeldung geben Sie ihm?",
+      "q_bn": "আপনি এইমাত্র কর্মক্ষেত্রের নিরাপত্তা নিয়ে আপনার সঙ্গীর উপস্থাপনা শুনলেন। তাঁকে আপনি কী ফিডব্যাক দেবেন?",
+      "de": "Dein Vortrag hat mir gut gefallen, weil du wichtige Beispiele für den Arbeitsschutz genannt hast. Wie oft werden die Sicherheitsregeln in deinem Betrieb erklärt?",
+      "bn": "তোমার উপস্থাপনা আমার ভালো লেগেছে, কারণ তুমি কর্মক্ষেত্রে নিরাপত্তার গুরুত্বপূর্ণ উদাহরণ দিয়েছ। তোমার প্রতিষ্ঠানে নিরাপত্তার নিয়মগুলো কত ঘন ঘন ব্যাখ্যা করা হয়?",
+      "grammar": "Teil 3 · Partner-Feedback + Passiv Präsens + der Arbeitsschutz",
+      "alt": [
+        "Du hast sehr ruhig und verständlich präsentiert. Wurde in deinem Kurs auch schon über Rechte und Pflichten gesprochen?"
+      ]
+    },
+    {
+      "id": "B1-M03-C1",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Unser Ausbilder hat uns gebeten, einen Einführungstag für die neuen Azubis zu planen. Ich schlage vor, dass der Tag am Montagmorgen um acht Uhr beginnt. Passt dir das?",
+      "bn": "হ্যালো! আমাদের প্রশিক্ষক আমাদের অনুরোধ করেছেন নতুন শিক্ষানবিশদের জন্য একটি পরিচিতি দিন পরিকল্পনা করতে। আমি প্রস্তাব করছি অনুষ্ঠানটি সোমবার সকাল আটটায় শুরু হোক। এটি কি তোমার জন্য মানানসই?",
+      "grammar": "Teil 1 · Vorschlag + der Ausbilder"
+    },
+    {
+      "id": "B1-M03-C2",
+      "sec": "C",
+      "who": "You",
+      "de": "Montag um acht Uhr finde ich etwas zu früh, weil am Montagmorgen zuerst die Arbeitskleidung ausgegeben wird. Lass uns lieber um neun Uhr anfangen!",
+      "bn": "সোমবার সকাল আটটা আমার কাছে একটু বেশি সকাল মনে হচ্ছে, কারণ সোমবার সকালে প্রথমে কাজের পোশাক বিতরণ করা হয়। চলো বরং নয়টায় শুরু করি!",
+      "grammar": "Teil 1 · Einwand + Passiv Präsens + Lass uns …!",
+      "alt": [
+        "Acht Uhr ist sehr früh für neue Azubis. Könnten wir um neun Uhr beginnen?"
+      ]
+    },
+    {
+      "id": "B1-M03-C3",
+      "sec": "C",
+      "who": "AI",
+      "de": "Gute Idee, um neun Uhr sind alle fertig vorbereitet! Zuerst soll der Arbeitsschutz erklärt werden, und danach könnten wir eine Führung durch die Werkstatt machen. Was meinst du?",
+      "bn": "ভালো ধারণা, নয়টার মধ্যে সবাই পুরোপুরি প্রস্তুত থাকবে! প্রথমে কর্মক্ষেত্রে নিরাপত্তা ব্যাখ্যা করা উচিত এবং তারপর আমরা ওয়ার্কশপ ঘুরিয়ে দেখাতে পারি। তুমি কী বলো?",
+      "grammar": "Teil 1 · Zustimmung + Passiv mit Modalverb + der Arbeitsschutz"
+    },
+    {
+      "id": "B1-M03-C4",
+      "sec": "C",
+      "who": "You",
+      "de": "Die Reihenfolge gefällt mir gut, aber wir sollten das Berichtsheft und den Betriebsrat nicht vergessen. Wie wäre es, wenn nach der Pause ein Mitglied vom Betriebsrat kurz über Rechte und Pflichten spricht?",
+      "bn": "ধারাবাহিকতাটা আমার খুব ভালো লেগেছে, তবে আমাদের প্রশিক্ষণ খাতা আর কর্মী পরিষদের কথা ভুলে যাওয়া উচিত নয়। বিরতির পর কর্মী পরিষদের একজন সদস্য যদি সংক্ষেপে অধিকার ও দায়িত্ব নিয়ে বলেন, তাহলে কেমন হয়?",
+      "grammar": "Teil 1 · Einwand + Alternative + Berichtsheft / Betriebsrat / Recht / Pflicht",
+      "alt": [
+        "Sehr gut! Nach der Führung könnten wir noch das Berichtsheft zeigen und den Betriebsrat vorstellen."
+      ]
+    },
+    {
+      "id": "B1-M03-C5",
+      "sec": "C",
+      "who": "AI",
+      "de": "Das ist eine wichtige Ergänzung! Ich rufe heute den Betriebsrat an und frage, ob jemand Zeit hat. Und was machen wir zum Mittagessen? Sollen wir Pizza bestellen?",
+      "bn": "এটি একটি গুরুত্বপূর্ণ সংযোজন! আমি আজই কর্মী পরিষদে ফোন করে জিজ্ঞাসা করছি কারও সময় আছে কি না। আর দুপুরের খাবারের জন্য কী করব? আমরা কি পিৎজা অর্ডার করব?",
+      "grammar": "Teil 1 · Aufgabenverteilung + Vorschlag"
+    },
+    {
+      "id": "B1-M03-C6",
+      "sec": "C",
+      "who": "You",
+      "de": "Pizza ist okay, aber in unserer Kantine wird jeden Tag warm und günstig gekocht, und es gibt auch vegetarisches Essen. Ich kann den großen Tisch in der Kantine reservieren lassen.",
+      "bn": "পিৎজা ঠিক আছে, কিন্তু আমাদের ক্যান্টিনে প্রতিদিন গরম ও সাশ্রয়ী খাবার রান্না করা হয়, আর নিরামিষ খাবারও থাকে। আমি ক্যান্টিনে বড় টেবিলটি রিজার্ভ করিয়ে রাখতে পারি।",
+      "grammar": "Teil 1 · Einwand + Passiv Präsens + lassen",
+      "alt": [
+        "In der Kantine gibt es mehr Auswahl für alle. Ich reserviere gern Plätze für unsere Gruppe."
+      ]
+    },
+    {
+      "id": "B1-M03-C7",
+      "sec": "C",
+      "who": "AI",
+      "de": "Super, dann essen wir gemeinsam in der Kantine! Sind die Informationsblätter zum Ausbildungsvertrag schon gedruckt?",
+      "bn": "দারুণ, তাহলে আমরা একসাথে ক্যান্টিনে খাব! প্রশিক্ষণ চুক্তির তথ্যপত্রগুলো কি ইতিমধ্যেই ছাপানো আছে?",
+      "grammar": "Teil 1 · Zustimmung + Zustandspassiv (sind … gedruckt)"
+    },
+    {
+      "id": "B1-M03-C8",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, die Blätter wurden gestern schon gedruckt und sind komplett fertig. Perfekt, dann sehen wir uns am Montag um 8:45 Uhr im Besprechungsraum!",
+      "bn": "হ্যাঁ, কাগজগুলো গতকালই ছাপানো হয়ে গেছে এবং সম্পূর্ণ প্রস্তুত আছে। দারুণ, তাহলে সোমবার সকাল ৮টা ৪৫ মিনিটে মিটিং রুমে আমাদের দেখা হচ্ছে!",
+      "grammar": "Teil 1 · Einigung + Passiv Präteritum + Abschluss",
+      "alt": [
+        "Ja, alles ist schon vorbereitet! Bis Montag um 8:45 Uhr."
+      ]
+    },
+    {
+      "id": "B1-M03-D1",
+      "sec": "D",
+      "de": "Guten Tag! Heute möchte ich über das Thema „Duale Ausbildung in Deutschland“ sprechen. Zuerst erzähle ich von meiner Erfahrung, dann beschreibe ich die Situation in Bangladesch, danach nenne ich Vor- und Nachteile und am Schluss fasse ich meine Meinung zusammen.",
+      "bn": "শুভ দিন! আজ আমি “জার্মানিতে দ্বৈত কারিগরি প্রশিক্ষণ” বিষয়ে কথা বলতে চাই। প্রথমে আমি আমার অভিজ্ঞতা বলব, তারপর বাংলাদেশের পরিস্থিতি বর্ণনা করব, এরপর সুবিধা-অসুবিধা জানাব এবং শেষে আমার মতামত সংক্ষেপে তুলে ধরব।",
+      "grammar": "Teil 2 · Schritt 1: Einleitung & Gliederung",
+      "alt": [
+        "Hallo zusammen! Mein Präsentationsthema ist heute die duale Ausbildung. Ich beginne mit meiner eigenen Erfahrung."
+      ]
+    },
+    {
+      "id": "B1-M03-D2",
+      "sec": "D",
+      "de": "Vor meiner Entscheidung habe ich viele Informationen über den Ausbildungsvertrag gelesen und meine Zeugnisse übersetzen lassen. Bei einem Schnuppertag in einer Werkstatt wurde mir sofort klar, wie gut Theorie und Praxis verbunden werden.",
+      "bn": "সিদ্ধান্ত নেওয়ার আগে আমি প্রশিক্ষণ চুক্তি সম্পর্কে অনেক তথ্য পড়েছি এবং আমার সনদপত্রগুলো অনুবাদ করিয়েছি। একটি ওয়ার্কশপে পরীক্ষামূলক দিনে আমার কাছে সাথে সাথেই স্পষ্ট হয়ে গিয়েছিল তত্ত্ব ও ব্যবহারিক কাজ কত ভালোভাবে যুক্ত করা হয়।",
+      "grammar": "Teil 2 · Schritt 2: Eigene Erfahrung (lassen + Passiv Präsens)",
+      "alt": [
+        "Ich habe mich lange über die duale Ausbildung informiert und schon mit einem Auszubildenden über seinen Alltag gesprochen."
+      ]
+    },
+    {
+      "id": "B1-M03-D3",
+      "sec": "D",
+      "de": "In meinem Heimatland Bangladesch besuchen die meisten jungen Leute zuerst eine Fachschule oder Universität und lernen vor allem Theorie. Ein System wie die deutsche duale Ausbildung mit fester Ausbildungsvergütung und festem Ausbilder im Betrieb gibt es dort nur selten.",
+      "bn": "আমার মাতৃভূমি বাংলাদেশে বেশিরভাগ তরুণ-তরুণী প্রথমে কোনো কারিগরি প্রতিষ্ঠান বা বিশ্ববিদ্যালয়ে পড়ে এবং মূলত তত্ত্ব শেখে। প্রতিষ্ঠানে নির্দিষ্ট প্রশিক্ষক ও নির্ধারিত প্রশিক্ষণ ভাতাসহ জার্মানির দ্বৈত প্রশিক্ষণের মতো ব্যবস্থা সেখানে খুব কমই আছে।",
+      "grammar": "Teil 2 · Schritt 3: Situation im Heimatland (Ausbildungsvergütung / Ausbilder)",
+      "alt": [
+        "In Bangladesch sammeln viele Absolventen erst nach dem Studium oder Diplom richtige Berufserfahrung."
+      ]
+    },
+    {
+      "id": "B1-M03-D4",
+      "sec": "D",
+      "de": "Ein großer Vorteil bei der dualen Ausbildung ist, dass man praktisch lernt, ein Gehalt bekommt und nach der Abschlussprüfung oft direkt übernommen wird. Ein Nachteil ist aber, dass die Arbeitszeit lang sein kann und man gleichzeitig für die Zwischenprüfung und das Berichtsheft lernen muss.",
+      "bn": "দ্বৈত প্রশিক্ষণের একটি বড় সুবিধা হলো হাতে-কলমে শেখা যায়, ভাতা পাওয়া যায় এবং চূড়ান্ত পরীক্ষার পর প্রায়ই সরাসরি নিয়োগ দেওয়া হয়। তবে একটি অসুবিধা হলো কর্মঘণ্টা দীর্ঘ হতে পারে এবং একই সাথে মধ্যবর্তী পরীক্ষা ও প্রশিক্ষণ খাতার জন্য পড়াশোনা করতে হয়।",
+      "grammar": "Teil 2 · Schritt 4: Vor- und Nachteile (Passiv Präsens + übernehmen / Arbeitszeit)",
+      "alt": [
+        "Auf der einen Seite hat man sehr gute Jobchancen, auf der anderen Seite sind Arbeit und Berufsschule am Anfang anstrengend."
+      ]
+    },
+    {
+      "id": "B1-M03-D5",
+      "sec": "D",
+      "de": "Meiner Meinung nach ist die duale Ausbildung ein ausgezeichneter Weg für internationale Fachkräfte, weil alle Rechte und Pflichten klar geregelt sind. Vielen Dank für Ihre Aufmerksamkeit! Haben Sie noch Fragen?",
+      "bn": "আমার মতে, আন্তর্জাতিক দক্ষ কর্মীদের জন্য দ্বৈত প্রশিক্ষণ একটি চমৎকার পথ, কারণ এখানে সব অধিকার ও দায়িত্ব স্পষ্টভাবে নির্ধারিত থাকে। মনোযোগ দিয়ে শোনার জন্য অনেক ধন্যবাদ! আপনাদের কি কোনো প্রশ্ন আছে?",
+      "grammar": "Teil 2 · Schritt 5: Meinung & Schluss (Zustandspassiv + Recht / Pflicht)",
+      "alt": [
+        "Ich finde, dass die duale Ausbildung eine tolle Zukunft bietet. Danke fürs Zuhören! Gibt es noch Fragen?"
+      ]
+    },
+    {
+      "id": "B1-M03-E1",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Nachdem der Ausbildungsvertrag unterschrieben worden ist, beginnt die Probezeit im neuen Betrieb.",
+      "bn": "প্রশিক্ষণ চুক্তিটি স্বাক্ষরিত হওয়ার পরে নতুন প্রতিষ্ঠানে শিক্ষানবিশকাল শুরু হয়।",
+      "grammar": "Spiral B1 M01 + M03 · nachdem + Passiv Perfekt (worden ist)",
+      "alt": [
+        "Bevor ich meinen Ausbildungsvertrag unterschrieb, las ich alle Seiten genau."
+      ]
+    },
+    {
+      "id": "B1-M03-E2",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Wenn ich eine Frage zur Arbeitszeit hätte, würde ich zuerst mit meinem Ausbilder sprechen und nicht lange warten.",
+      "bn": "কর্মঘণ্টা নিয়ে আমার কোনো প্রশ্ন থাকলে আমি প্রথমেই আমার প্রশিক্ষকের সাথে কথা বলতাম এবং বেশিক্ষণ অপেক্ষা করতাম না।",
+      "grammar": "Spiral B1 M02 · Irrealer Bedingungssatz + Arbeitszeit / Ausbilder",
+      "alt": [
+        "Könnten Sie mir bitte erklären, wie das Berichtsheft ausgefüllt wird?"
+      ]
+    },
+    {
+      "id": "B1-M03-E3",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Du brauchst vor der Zwischenprüfung keine Angst zu haben, weil alles im Unterricht gründlich wiederholt wird.",
+      "bn": "মধ্যবর্তী পরীক্ষার আগে তোমার কোনো ভয় পাওয়ার দরকার নেই, কারণ ক্লাসে সবকিছু ভালোভাবে পুনরালোচনা করা হয়।",
+      "grammar": "Spiral B1 M02 + M03 · kein brauchen + zu + Passiv Präsens",
+      "alt": [
+        "Sie brauchen Ihre Unterlagen nicht heute abzugeben."
+      ]
+    },
+    {
+      "id": "B1-M03-E4",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Seitdem ich mein Berichtsheft jede Woche regelmäßig schreibe, brauche ich vor den Prüfungen keinen Stress zu haben.",
+      "bn": "যখন থেকে আমি প্রতি সপ্তাহে নিয়মিত আমার প্রশিক্ষণ খাতা লিখি, তখন থেকে পরীক্ষার আগে আমার কোনো মানসিক চাপ নেওয়ার দরকার হয় না।",
+      "grammar": "Spiral B1 M01 + M02 · seitdem + kein brauchen + zu + das Berichtsheft",
+      "alt": [
+        "Solange alle Regeln beachtet werden, läuft die Arbeit sicher und ruhig."
+      ]
+    },
+    {
+      "id": "B1-M03-E5",
+      "sec": "E",
+      "from_m": "10 (A2)",
+      "de": "In unserer Firma werden neue Sicherheitsregeln am ersten Tag erklärt und alle Unfälle durch guten Arbeitsschutz verhindert.",
+      "bn": "আমাদের প্রতিষ্ঠানে প্রথম দিনেই নতুন নিরাপত্তার নিয়মগুলো ব্যাখ্যা করা হয় এবং ভালো কর্মক্ষেত্র নিরাপত্তার মাধ্যমে সব দুর্ঘটনা প্রতিরোধ করা হয়।",
+      "grammar": "Spiral A2 M10 + B1 M03 · Passiv Präsens + durch (+ Akk.)",
+      "alt": [
+        "Die Maschinen werden jeden Monat von einem Techniker geprüft."
+      ]
+    },
+    {
+      "id": "B1-M03-E6",
+      "sec": "E",
+      "from_m": "04 (A2)",
+      "de": "Alle Azubis sollen pünktlich zur Schicht erscheinen und sich bei Fragen direkt an den Ausbilder oder den Betriebsrat wenden.",
+      "bn": "সব শিক্ষানবিশের সময়মতো শিফটে উপস্থিত হওয়া উচিত এবং কোনো প্রশ্ন থাকলে সরাসরি প্রশিক্ষক বা কর্মী পরিষদের কাছে যাওয়া উচিত।",
+      "grammar": "Spiral A2 M04 · sollen + reflexives Verb + Betriebsrat",
+      "alt": [
+        "Nach einer langen Schicht sollte man sich gut ausruhen, um gesund zu bleiben."
+      ]
+    }
+  ]
+}

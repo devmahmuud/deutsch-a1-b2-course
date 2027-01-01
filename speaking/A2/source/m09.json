@@ -1,0 +1,347 @@
+{
+  "module": 9,
+  "roleplay_scenario_bn": "আপনি ও আপনার সহকর্মী অফিসের নতুন প্রিন্টার ও ওয়াই-ফাই (WLAN) ঠিক করার এবং ফাইল পাঠানোর জন্য একসাথে একটি সময় ও কাজের পরিকল্পনা করছেন। আপনি ভদ্র পরোক্ষ প্রশ্ন (Indirekte Fragen), Dativ-ক্রিয়া এবং সর্বনামের সঠিক ক্রম ব্যবহার করে একসাথে সিদ্ধান্ত নেবেন।",
+  "monologue_prompt_bn": "আপনি দৈনন্দিন জীবনে ও অফিসে কীভাবে মোবাইল ফোন, ওয়াই-ফাই, অ্যাপ, স্ক্রিন, কিবোর্ড ও ইমেইল ব্যবহার করেন তা নিয়ে একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A2-M09-A01",
+      "sec": "A",
+      "de": "Können Sie mir sagen, wie das Passwort für das WLAN heißt?",
+      "bn": "আপনি কি আমাকে বলতে পারেন, ওয়াই-ফাইয়ের পাসওয়ার্ড কী?",
+      "grammar": "Indirekte W-Frage (wie … Verb am Ende) + Dativ (mir)",
+      "alt": [
+        "Wissen Sie, wo das Passwort für das WLAN steht?",
+        "Können Sie mir sagen, wann das WLAN wieder funktioniert?"
+      ]
+    },
+    {
+      "id": "A2-M09-A02",
+      "sec": "A",
+      "de": "Wissen Sie, welche Durchwahl mein Kollege im Büro hat?",
+      "bn": "আপনি কি জানেন, অফিসে আমার সহকর্মীর এক্সটেনশন নম্বর কত?",
+      "grammar": "Indirekte W-Frage (welche … Verb am Ende)",
+      "alt": [
+        "Können Sie mir sagen, wie die Durchwahl von Frau Weber ist?",
+        "Ich weiß nicht, wann mein Kollege heute im Büro ist."
+      ]
+    },
+    {
+      "id": "A2-M09-A03",
+      "sec": "A",
+      "de": "Ich schicke dem Chef heute schnell im Büro die Datei mit dem Anhang.",
+      "bn": "আমি আজ অফিসে দ্রুত বসকে সংযুক্তিসহ ফাইলটি পাঠাচ্ছি।",
+      "grammar": "Dativ vor Akkusativ (Nomen) + TEKAMOLO (heute · schnell · im Büro)",
+      "alt": [
+        "Ich schicke meiner Chefin heute sofort eine wichtige Datei.",
+        "Ich schicke dem Kollegen heute am Computer die Nachricht."
+      ]
+    },
+    {
+      "id": "A2-M09-A04",
+      "sec": "A",
+      "de": "Ich leite sie ihm sofort weiter, denn der Drucker funktioniert noch nicht.",
+      "bn": "আমি সেটি এখনই তাঁকে ফরোয়ার্ড করে দিচ্ছি, কারণ প্রিন্টারটি এখনো কাজ করছে না।",
+      "grammar": "Zwei Pronomen (Akk. sie vor Dat. ihm) + weiterleiten + noch nicht",
+      "alt": [
+        "Ich schicke es ihm gleich, denn der Drucker ist kaputt.",
+        "Ich leite dem Kollegen die Datei sofort weiter."
+      ]
+    },
+    {
+      "id": "A2-M09-A05",
+      "sec": "A",
+      "de": "Die neue App gefällt mir sehr gut und ich antworte meiner Chefin immer schnell auf jede Nachricht.",
+      "bn": "নতুন অ্যাপটি আমার খুব পছন্দ হয়েছে এবং আমি সবসময় আমার বসকে প্রতিটি বার্তার দ্রুত উত্তর দিই।",
+      "grammar": "Dativ-Verben: gefallen (mir) + antworten (meiner Chefin)",
+      "alt": [
+        "Diese App gefällt uns gut und wir antworten den Kollegen schnell.",
+        "Ich antworte dir heute Abend auf deine Nachricht."
+      ]
+    },
+    {
+      "id": "A2-M09-A06",
+      "sec": "A",
+      "de": "Bitte helfen Sie mir kurz, denn mein Bildschirm und meine Tastatur funktionieren nicht.",
+      "bn": "অনুগ্রহ করে আমাকে একটু সাহায্য করুন, কারণ আমার স্ক্রিন আর কিবোর্ড কাজ করছে না।",
+      "grammar": "Dativ-Verb helfen (mir) + Sie-Imperativ + denn",
+      "alt": [
+        "Können Sie mir bitte kurz mit dem Bildschirm helfen?",
+        "Ich helfe dir gern mit der neuen Tastatur."
+      ]
+    },
+    {
+      "id": "A2-M09-B01",
+      "sec": "B",
+      "q_de": "Wann sind Sie heute auf dem Handy erreichbar?",
+      "q_bn": "আজ কখন আপনাকে মোবাইল ফোনে পাওয়া যাবে?",
+      "de": "Ich bin heute nach vierzehn Uhr auf dem Handy erreichbar.",
+      "bn": "আজ দুপুর দুইটার পর আমাকে মোবাইল ফোনে পাওয়া যাবে।",
+      "grammar": "erreichbar + auf dem Handy (Dativ)",
+      "alt": [
+        "Heute Vormittag bin ich immer auf dem Handy erreichbar.",
+        "Am Abend bin ich leider nicht mehr erreichbar."
+      ]
+    },
+    {
+      "id": "A2-M09-B02",
+      "sec": "B",
+      "q_de": "Warum haben Sie den Anruf nicht angenommen?",
+      "q_bn": "আপনি ফোন কলটি ধরেননি কেন?",
+      "de": "Die Leitung war besetzt und ich hatte hier keinen guten Empfang.",
+      "bn": "লাইন ব্যস্ত ছিল এবং এখানে আমার ভালো নেটওয়ার্ক সিগন্যাল ছিল না।",
+      "grammar": "Präteritum (war / hatte) + besetzt + Empfang",
+      "alt": [
+        "Ich hatte im Zug leider keinen guten Empfang.",
+        "Die Leitung war den ganzen Morgen besetzt."
+      ]
+    },
+    {
+      "id": "A2-M09-B03",
+      "sec": "B",
+      "q_de": "Haben Sie auf den Anrufbeantworter gesprochen?",
+      "q_bn": "আপনি কি অ্যান্সারিং মেশিনে বার্তা রেখেছেন?",
+      "de": "Ja, ich habe auf den Anrufbeantworter gesprochen, weil niemand geantwortet hat.",
+      "bn": "হ্যাঁ, আমি অ্যান্সারিং মেশিনে কথা বলেছি, কারণ কেউ উত্তর দেয়নি।",
+      "grammar": "Perfekt + auf den Anrufbeantworter + weil",
+      "alt": [
+        "Ja, ich habe eine kurze Nachricht auf den Anrufbeantworter gesprochen.",
+        "Nein, ich rufe später noch einmal an."
+      ]
+    },
+    {
+      "id": "A2-M09-B04",
+      "sec": "B",
+      "q_de": "Können Sie mir sagen, wo ich die Datei auf der Webseite finde?",
+      "q_bn": "আপনি কি আমাকে বলতে পারেন, ওয়েবসাইটে আমি ফাইলটি কোথায় পাব?",
+      "de": "Sie finden die Datei ganz oben auf unserer Webseite, und ich schicke Ihnen gern den Link.",
+      "bn": "আপনি আমাদের ওয়েবসাইটের একদম ওপরে ফাইলটি পাবেন, এবং আমি আনন্দের সাথে আপনাকে লিংকটি পাঠিয়ে দিচ্ছি।",
+      "grammar": "Dativ-Pronomen vor Akkusativ-Nomen (Ihnen den Link) + Webseite",
+      "alt": [
+        "Die Datei steht auf der Startseite unserer Webseite.",
+        "Ich schicke Ihnen die Datei gleich per E-Mail."
+      ]
+    },
+    {
+      "id": "A2-M09-B05",
+      "sec": "B",
+      "q_de": "Wem gehört dieses neue Handy auf dem Tisch?",
+      "q_bn": "টেবিলের ওপরের এই নতুন মোবাইল ফোনটি কার?",
+      "de": "Das Handy gehört mir, vielen Dank für Ihre Hilfe!",
+      "bn": "মোবাইল ফোনটি আমার, আপনার সাহায্যের জন্য অনেক ধন্যবাদ!",
+      "grammar": "Dativ-Verb gehören (mir) + für + Akkusativ",
+      "alt": [
+        "Es gehört meiner Kollegin, ich gebe es ihr gleich.",
+        "Das gehört mir, ich danke Ihnen sehr!"
+      ]
+    },
+    {
+      "id": "A2-M09-B06",
+      "sec": "B",
+      "q_de": "Wann rufen Sie mich nach der Pause zurück?",
+      "q_bn": "বিরতির পর আপনি আমাকে কখন পাল্টা ফোন করবেন?",
+      "de": "Ich rufe Sie heute Nachmittag um drei Uhr im Büro zurück.",
+      "bn": "আমি আজ বিকেল তিনটায় অফিসে আপনাকে পাল্টা ফোন করব।",
+      "grammar": "TEKAMOLO (heute Nachmittag um drei Uhr · im Büro) + zurückrufen",
+      "alt": [
+        "Ich rufe Sie heute um fünfzehn Uhr sofort zurück.",
+        "Ich kann Sie heute Nachmittag um fünfzehn Uhr gern zurückrufen."
+      ]
+    },
+    {
+      "id": "A2-M09-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo [Name]! Unser neuer Drucker und das WLAN machen heute Probleme. Wann hast du Zeit für einen Termin im Büro?",
+      "bn": "হ্যালো [Name]! আমাদের নতুন প্রিন্টার আর ওয়াই-ফাই আজ সমস্যা করছে। অফিসে দেখা করার জন্য তোমার কখন সময় আছে?",
+      "grammar": "W-Frage + für + Akkusativ + WLAN / Drucker"
+    },
+    {
+      "id": "A2-M09-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Hallo! Heute Vormittag habe ich leider keine Zeit, aber heute Nachmittag um fünfzehn Uhr passt es mir sehr gut.",
+      "bn": "হ্যালো! আজ সকালে দুঃখিত আমার সময় নেই, তবে আজ বিকেল তিনটায় আমার জন্য খুব ভালো সময় হবে।",
+      "grammar": "Dativ-Verb passen (mir) + aber + Zeitangabe",
+      "alt": [
+        "Heute um vierzehn Uhr passt es mir sehr gut.",
+        "Morgen Vormittag um zehn Uhr passt es mir am besten."
+      ]
+    },
+    {
+      "id": "A2-M09-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Fünfzehn Uhr passt mir auch! Kannst du mir sagen, wo das neue Passwort für das WLAN steht?",
+      "bn": "তিনটা আমারও সুবিধা হবে! তুমি কি আমাকে বলতে পারো, ওয়াই-ফাইয়ের নতুন পাসওয়ার্ডটি কোথায় লেখা আছে?",
+      "grammar": "Indirekte W-Frage (wo … steht) + Dativ (mir)"
+    },
+    {
+      "id": "A2-M09-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich habe das Passwort auf meinem Handy. Ich schicke es dir gleich per Nachricht.",
+      "bn": "পাসওয়ার্ডটি আমার মোবাইলে আছে। আমি এটি এখনই বার্তার মাধ্যমে তোমাকে পাঠাচ্ছি।",
+      "grammar": "Zwei Pronomen: Akkusativ (es) vor Dativ (dir) + schicken",
+      "alt": [
+        "Ich schicke dir das Passwort sofort auf dein Handy.",
+        "Ich schreibe es dir gleich in einer kurzen Nachricht."
+      ]
+    },
+    {
+      "id": "A2-M09-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Super, ich danke dir! Wer bringt die neue Tastatur und prüft den Bildschirm am Arbeitsplatz?",
+      "bn": "দারুণ, তোমাকে ধন্যবাদ! নতুন কিবোর্ডটি কে আনবে এবং কাজের জায়গায় স্ক্রিনটি কে পরীক্ষা করবে?",
+      "grammar": "Dativ-Verb danken (dir) + Tastatur / Bildschirm"
+    },
+    {
+      "id": "A2-M09-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich kann dir mit dem Bildschirm helfen und unserem Techniker vorher die Datei mit dem Anhang weiterleiten.",
+      "bn": "আমি স্ক্রিনটি নিয়ে তোমাকে সাহায্য করতে পারি এবং আগে আমাদের টেকনিশিয়ানকে সংযুক্তিসহ ফাইলটি ফরোয়ার্ড করে দিতে পারি।",
+      "grammar": "Dativ-Verb helfen (dir) + Dativ vor Akkusativ (unserem Techniker die Datei) + weiterleiten",
+      "alt": [
+        "Ich helfe dir mit dem Bildschirm und schicke dem Techniker die Datei.",
+        "Ich bringe die Tastatur mit und leite dem Techniker den Anhang weiter."
+      ]
+    },
+    {
+      "id": "A2-M09-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Prima! Ich rufe dich um vierzehn Uhr dreißig noch einmal an, wenn ich auf dem Weg ins Büro bin.",
+      "bn": "চমৎকার! অফিসে যাওয়ার পথে আড়াইটায় আমি তোমাকে আরেকবার ফোন করব।",
+      "grammar": "trennbares Verb anrufen + wenn-Satz"
+    },
+    {
+      "id": "A2-M09-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Abgemacht! Wenn mein Handy besetzt ist, sprich bitte auf den Anrufbeantworter, und ich rufe dich sofort zurück.",
+      "bn": "ঠিক আছে! আমার মোবাইল ব্যস্ত থাকলে অনুগ্রহ করে অ্যান্সারিং মেশিনে বার্তা রেখো, আমি সাথে সাথে তোমাকে পাল্টা ফোন করব।",
+      "grammar": "wenn-Satz + du-Imperativ (sprich) + zurückrufen",
+      "alt": [
+        "Einverstanden! Wenn ich nicht erreichbar bin, schick mir bitte eine Nachricht.",
+        "Alles klar! Ich rufe dich sofort nach deinem Anruf zurück."
+      ]
+    },
+    {
+      "id": "A2-M09-D01",
+      "sec": "D",
+      "de": "Im Alltag benutze ich mein Handy sehr oft, um schnell Nachrichten zu lesen und Freunde anzurufen.",
+      "bn": "দৈনন্দিন জীবনে আমি খুব বেশি মোবাইল ফোন ব্যবহার করি দ্রুত বার্তা পড়তে এবং বন্ধুদের ফোন করতে।",
+      "grammar": "um … zu + trennbares Verb (anzurufen) + Handy / Nachricht",
+      "alt": [
+        "Jeden Tag nutze ich mein Handy, um mit meiner Familie zu telefonieren."
+      ]
+    },
+    {
+      "id": "A2-M09-D02",
+      "sec": "D",
+      "de": "Zu Hause habe ich schnelles WLAN und guten Empfang, und ich nutze jeden Tag eine App zum Deutschlernen.",
+      "bn": "বাসায় আমার দ্রুত ওয়াই-ফাই ও ভালো নেটওয়ার্ক সিগন্যাল আছে, এবং জার্মান শেখার জন্য আমি প্রতিদিন একটি অ্যাপ ব্যবহার করি।",
+      "grammar": "Nullartikel-Adjektive (schnelles WLAN / guten Empfang) + App",
+      "alt": [
+        "Zu Hause habe ich gutes WLAN und lerne gern mit einer Sprach-App."
+      ]
+    },
+    {
+      "id": "A2-M09-D03",
+      "sec": "D",
+      "de": "Bei der Arbeit sitze ich oft vor dem Bildschirm, schreibe an der Tastatur und drucke wichtige Dokumente am Drucker aus.",
+      "bn": "কাজের সময় আমি প্রায়ই স্ক্রিনের সামনে বসি, কিবোর্ডে লিখি এবং প্রিন্টারে গুরুত্বপূর্ণ কাগজপত্র প্রিন্ট করি।",
+      "grammar": "Wechselpräpositionen Dativ (vor dem / an der / am) + Bildschirm / Tastatur / Drucker",
+      "alt": [
+        "Im Büro arbeite ich viel am Bildschirm und brauche oft den Drucker."
+      ]
+    },
+    {
+      "id": "A2-M09-D04",
+      "sec": "D",
+      "de": "Wenn ich ein Problem mit einer Webseite oder einer Datei habe, frage ich meine Kollegin höflich, wie ich es lösen kann.",
+      "bn": "কোনো ওয়েবসাইট বা ফাইল নিয়ে সমস্যা হলে আমি ভদ্রভাবে আমার সহকর্মীকে জিজ্ঞেস করি, কীভাবে এটি সমাধান করতে পারি।",
+      "grammar": "wenn-Satz + Indirekte W-Frage (wie … lösen kann)",
+      "alt": [
+        "Wenn eine Webseite nicht funktioniert, frage ich meinen Kollegen, was ich machen soll."
+      ]
+    },
+    {
+      "id": "A2-M09-D05",
+      "sec": "D",
+      "de": "Sie hilft mir immer gern, und ich danke ihr danach mit einer freundlichen Nachricht.",
+      "bn": "তিনি সবসময় আনন্দের সাথে আমাকে সাহায্য করেন, এবং পরে আমি একটি বন্ধুত্বপূর্ণ বার্তা দিয়ে তাঁকে ধন্যবাদ জানাই।",
+      "grammar": "Dativ-Verben (helfen mir / danken ihr) + Adjektivdeklination",
+      "alt": [
+        "Meine Kollegen helfen mir oft, und ich antworte ihnen immer freundlich."
+      ]
+    },
+    {
+      "id": "A2-M09-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Ich habe gestern meinen Chef angerufen, weil ich eine wichtige Frage zum Anhang hatte.",
+      "bn": "গতকাল আমি আমার বসকে ফোন করেছিলাম, কারণ সংযুক্তিটি নিয়ে আমার একটি গুরুত্বপূর্ণ প্রশ্ন ছিল।",
+      "grammar": "M01 Review: Perfekt (angerufen) + weil + Anhang",
+      "alt": [
+        "Ich habe gestern meine Chefin angerufen, weil der Anhang gefehlt hat."
+      ]
+    },
+    {
+      "id": "A2-M09-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Mein Handy liegt auf dem Tisch neben der Tastatur, und ich stelle den neuen Drucker unter den Schreibtisch.",
+      "bn": "আমার মোবাইল ফোনটি কিবোর্ডের পাশে টেবিলের ওপর আছে, এবং আমি নতুন প্রিন্টারটি ডেস্কের নিচে রাখছি।",
+      "grammar": "M02 Review: Wechselpräpositionen Wo (Dat.) vs. Wohin (Akk.)",
+      "alt": [
+        "Der Bildschirm steht auf dem Tisch und das Handy liegt neben mir."
+      ]
+    },
+    {
+      "id": "A2-M09-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Mein Kollege hat gesagt, dass die Durchwahl gestern den ganzen Tag besetzt war und er nicht anrufen konnte.",
+      "bn": "আমার সহকর্মী বলেছেন যে, গতকাল সারা দিন এক্সটেনশন নম্বরটি ব্যস্ত ছিল এবং তিনি ফোন করতে পারেননি।",
+      "grammar": "M03 Review: dass-Satz + Präteritum Modalverb (konnte) + Durchwahl / besetzt",
+      "alt": [
+        "Er hat gesagt, dass er mich gestern nicht erreichen konnte."
+      ]
+    },
+    {
+      "id": "A2-M09-E04",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Dieser große Bildschirm ist viel besser als mein alter Bildschirm, aber am wichtigsten ist eine gute Tastatur.",
+      "bn": "এই বড় স্ক্রিনটি আমার পুরোনো স্ক্রিনের চেয়ে অনেক ভালো, কিন্তু সবচেয়ে গুরুত্বপূর্ণ হলো একটি ভালো কিবোর্ড।",
+      "grammar": "M05 Review: Komparativ (viel besser als) + Superlativ (am wichtigsten)",
+      "alt": [
+        "Das neue WLAN ist schneller als früher und der Empfang ist besser."
+      ]
+    },
+    {
+      "id": "A2-M09-E05",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Ich benutze eine kostenlose App und ein sicheres Passwort für mein neues Handy.",
+      "bn": "আমি আমার নতুন মোবাইল ফোনের জন্য একটি বিনামূল্যের অ্যাপ এবং একটি নিরাপদ পাসওয়ার্ড ব্যবহার করি।",
+      "grammar": "M07 Review: Adjektivdeklination nach ein / mein",
+      "alt": [
+        "Ich habe ein starkes Passwort für diese wichtige Webseite."
+      ]
+    },
+    {
+      "id": "A2-M09-E06",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Ich schicke heute pünktlich im Büro eine E-Mail, um meiner Chefin schnell zu antworten.",
+      "bn": "আমি আজ অফিসে সময়মতো একটি ইমেইল পাঠাচ্ছি আমার বসকে দ্রুত উত্তর দেওয়ার জন্য।",
+      "grammar": "M08 Review: um … zu + TEKAMOLO + Dativ-Verb antworten",
+      "alt": [
+        "Ich rufe heute im Büro an, um meinem Kollegen sofort zu helfen."
+      ]
+    }
+  ]
+}

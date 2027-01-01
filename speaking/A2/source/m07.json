@@ -1,0 +1,341 @@
+{
+  "module": 7,
+  "roleplay_scenario_bn": "Goethe A2 Teil 3 (যৌথ পরিকল্পনা): আপনি ও আপনার বন্ধু (AI) আগামী শনিবার কয়েকজন ভালো বন্ধুকে বাসায় রাতের খাবারের দাওয়াত দেওয়ার পরিকল্পনা করছেন। শুরুর পদ, মূল খাবার, সহযোগী পদ, মিষ্টান্ন ও পানীয় হিসেবে কী রান্না বা অর্ডার করবেন এবং কে কী নিয়ে আসবে—তা বিশেষণের সঠিক বিভক্তিসহ একসাথে ঠিক করুন।",
+  "monologue_prompt_bn": "Goethe A2 Teil 2 (মিনি-বক্তৃতা): আপনার খাওয়া-দাওয়া ও রান্নার অভ্যাস, রেস্তোরাঁয় খাবারের তালিকা দেখে অর্ডার দেওয়া, বিল ও বকশিশ এবং বন্ধুদের দাওয়াত নিয়ে বিশেষণের বিভক্তিসহ একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A2-M07-A01",
+      "sec": "A",
+      "de": "Ich bestelle eine scharfe Suppe als Vorspeise und einen frischen Salat als Beilage.",
+      "bn": "আমি শুরুর পদ হিসেবে একটি ঝাল স্যুপ এবং সহযোগী পদ হিসেবে একটি তাজা সালাদ অর্ডার করছি।",
+      "grammar": "Adjektivdeklination nach ein (Akkusativ: eine scharfe / einen frischen)",
+      "alt": [
+        "Ich nehme die scharfe Suppe und das vegetarische Hauptgericht.",
+        "Als Vorspeise bestelle ich eine warme Suppe."
+      ]
+    },
+    {
+      "id": "A2-M07-A02",
+      "sec": "A",
+      "de": "Der leckere Kuchen schmeckt sehr süß, aber die Suppe ist ein bisschen zu salzig.",
+      "bn": "সুস্বাদু কেকটি খেতে খুব মিষ্টি, কিন্তু স্যুপটি একটু বেশি লবণাক্ত।",
+      "grammar": "Adjektivdeklination nach der (Nominativ: der leckere) + süß / salzig",
+      "alt": [
+        "Das ist ein leckerer Kuchen und eine frische Nachspeise.",
+        "Die scharfe Suppe schmeckt sehr gut."
+      ]
+    },
+    {
+      "id": "A2-M07-A03",
+      "sec": "A",
+      "de": "Ich trinke gern kaltes Wasser oder schwarzen Tee mit frischer Milch.",
+      "bn": "আমি ঠান্ডা পানি অথবা তাজা দুধ দিয়ে কালো চা পান করতে পছন্দ করি।",
+      "grammar": "Nullartikel (Akkusativ: kaltes / schwarzen; Dativ: mit frischer)",
+      "alt": [
+        "Zum Frühstück trinke ich guten Kaffee und esse frisches Brot.",
+        "Guter Kaffee und kaltes Wasser stehen schon auf dem Tisch."
+      ]
+    },
+    {
+      "id": "A2-M07-A04",
+      "sec": "A",
+      "de": "Jeden Freitag essen wir in dem neuen Restaurant neben dem Park mit guten Freunden.",
+      "bn": "প্রতি শুক্রবার আমরা পার্কের পাশের নতুন রেস্তোরাঁটিতে ভালো বন্ধুদের সাথে খাই।",
+      "grammar": "Temporaler Akkusativ (jeden Freitag) + Dativ (in dem neuen / mit guten)",
+      "alt": [
+        "Nächsten Samstag gehen wir in ein kleines Restaurant.",
+        "Diesen Sonntag koche ich mit einem netten Gastgeber."
+      ]
+    },
+    {
+      "id": "A2-M07-A05",
+      "sec": "A",
+      "de": "Das ist das beste Restaurant in der Stadt, und der Kellner empfiehlt immer ein frisches Hauptgericht.",
+      "bn": "এটি শহরের সবচেয়ে ভালো রেস্তোরাঁ, আর ওয়েটার সবসময় একটি তাজা মূল খাবার সুপারিশ করেন।",
+      "grammar": "Attributiver Superlativ (das beste) + empfehlen + ein frisches",
+      "alt": [
+        "Das ist der leckerste Kuchen in unserer Stadt.",
+        "Die Kellnerin empfiehlt heute das vegetarische Hauptgericht."
+      ]
+    },
+    {
+      "id": "A2-M07-A06",
+      "sec": "A",
+      "de": "Können wir bitte die Rechnung bekommen? Machen Sie zwanzig Euro — stimmt so, der Rest ist Trinkgeld!",
+      "bn": "আমরা কি দয়া করে বিলটা পেতে পারি? বিশ ইউরো রাখুন—বাকিটা রেখে দিন, ওটা বকশিশ!",
+      "grammar": "Bezahlen im Restaurant (Rechnung / Trinkgeld / stimmt so)",
+      "alt": [
+        "Die Rechnung, bitte! Wir zahlen zusammen.",
+        "Wir möchten bitte getrennt zahlen."
+      ]
+    },
+    {
+      "id": "A2-M07-B01",
+      "sec": "B",
+      "q_de": "Hier ist die Speisekarte. Was möchten Sie als Vorspeise und Hauptgericht bestellen?",
+      "q_bn": "এই নিন খাবারের তালিকা। শুরুর পদ ও মূল খাবার হিসেবে আপনি কী অর্ডার করতে চান?",
+      "de": "Ich bestelle eine scharfe Tomatensuppe und das vegetarische Hauptgericht mit einem kleinen Salat.",
+      "bn": "আমি একটি ঝাল টমেটো স্যুপ এবং ছোট একটি সালাদসহ মূল নিরামিষ খাবারটি অর্ডার করছি।",
+      "grammar": "Adjektivdeklination (Akk. ein/der + Dat. einem kleinen)",
+      "alt": [
+        "Ich nehme die frische Suppe und ein teures Hauptgericht mit Reis.",
+        "Ich möchte das vegetarische Hauptgericht ohne scharfe Soße."
+      ]
+    },
+    {
+      "id": "A2-M07-B02",
+      "sec": "B",
+      "q_de": "Was können Sie heute als süße Nachspeise empfehlen?",
+      "q_bn": "আজ মিষ্টি মিষ্টান্ন হিসেবে আপনি কী সুপারিশ করতে পারেন?",
+      "de": "Ich empfehle den warmen Apfelkuchen oder ein frisches Eis mit süßen Früchten.",
+      "bn": "আমি গরম আপেল কেক অথবা মিষ্টি ফলসহ তাজা আইসক্রিম সুপারিশ করছি।",
+      "grammar": "empfehlen + Adjektivdeklination (den warmen / ein frisches / mit süßen)",
+      "alt": [
+        "Der frische Kuchen ist heute unsere beste Nachspeise.",
+        "Ein warmer Kuchen mit gutem Kaffee schmeckt wunderbar."
+      ]
+    },
+    {
+      "id": "A2-M07-B03",
+      "sec": "B",
+      "q_de": "Möchten Sie noch ein kaltes Getränk oder einen heißen Tee?",
+      "q_bn": "আপনি কি আরও একটি ঠান্ডা পানীয় নাকি এক কাপ গরম চা নেবেন?",
+      "de": "Gern! Ich nehme ein großes stilles Wasser und danach einen starken Kaffee.",
+      "bn": "অবশ্যই! আমি এক গ্লাস বড় সাধারণ পানি এবং তার পরে এক কাপ কড়া কফি নেব।",
+      "grammar": "Adjektivdeklination nach ein (ein großes stilles / einen starken)",
+      "alt": [
+        "Ich trinke lieber warmen Tee mit frischer Zitrone.",
+        "Ein kaltes Wasser reicht, vielen Dank!"
+      ]
+    },
+    {
+      "id": "A2-M07-B04",
+      "sec": "B",
+      "q_de": "Wann haben Sie die Einladung bekommen, und was bringen Sie dem Gastgeber mit?",
+      "q_bn": "আপনি দাওয়াতটি কবে পেয়েছেন, এবং আয়োজকের জন্য কী নিয়ে যাচ্ছেন?",
+      "de": "Ich habe die Einladung am Montag bekommen und bringe der freundlichen Gastgeberin einen leckeren Kuchen mit.",
+      "bn": "আমি সোমবার দাওয়াতটি পেয়েছি এবং আন্তরিক আয়োজক মহিলার জন্য একটি সুস্বাদু কেক নিয়ে যাচ্ছি।",
+      "grammar": "Adjektivdeklination Dativ (der freundlichen) & Akkusativ (einen leckeren)",
+      "alt": [
+        "Ich bringe dem netten Gastgeber frische Blumen und süße Schokolade mit.",
+        "Als Gast bringe ich immer ein kleines Geschenk mit."
+      ]
+    },
+    {
+      "id": "A2-M07-B05",
+      "sec": "B",
+      "q_de": "Was fehlt noch auf dem großen Tisch für die Gäste?",
+      "q_bn": "অতিথিদের জন্য বড় টেবিলটিতে আর কী বাকি আছে?",
+      "de": "Auf dem Tisch fehlen noch das saubere Besteck und die weißen Servietten.",
+      "bn": "টেবিলে এখনো পরিষ্কার ছুরি-কাঁটাচামচ এবং সাদা ন্যাপকিনগুলো দেওয়া বাকি।",
+      "grammar": "Adjektivdeklination nach der (das saubere / die weißen Plural)",
+      "alt": [
+        "Wir brauchen noch frisches Besteck und bunte Servietten für jeden Gast."
+      ]
+    },
+    {
+      "id": "A2-M07-B06",
+      "sec": "B",
+      "q_de": "Zahlen Sie zusammen oder getrennt, und war das Essen lecker?",
+      "q_bn": "আপনারা একসাথে বিল দেবেন নাকি আলাদা, আর খাবার কি সুস্বাদু ছিল?",
+      "de": "Wir zahlen zusammen. Das vegetarische Essen war sehr lecker, hier ist auch ein kleines Trinkgeld.",
+      "bn": "আমরা একসাথে দেব। নিরামিষ খাবারটি খুব সুস্বাদু ছিল, এই নিন সামান্য বকশিশ।",
+      "grammar": "Adjektivdeklination (das vegetarische / ein kleines) + Trinkgeld",
+      "alt": [
+        "Getrennt, bitte! Alles war frisch und lecker."
+      ]
+    },
+    {
+      "id": "A2-M07-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Sollen wir nächsten Samstag gute Freunde zum Abendessen einladen? Was kochen wir als Vorspeise und Hauptgericht?",
+      "bn": "হ্যালো! আমরা কি আগামী শনিবার ভালো বন্ধুদের রাতের খাবারে দাওয়াত দেব? শুরুর পদ ও মূল খাবার হিসেবে আমরা কী রান্না করব?",
+      "grammar": "Temporaler Akkusativ (nächsten Samstag) + Nullartikel Plural (gute Freunde)"
+    },
+    {
+      "id": "A2-M07-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Tolle Idee! Als Gastgeber koche ich eine scharfe Suppe als Vorspeise und ein vegetarisches Hauptgericht mit frischem Gemüse.",
+      "bn": "দারুণ বুদ্ধি! আয়োজক হিসেবে আমি শুরুর পদ হিসেবে একটি ঝাল স্যুপ এবং তাজা সবজি দিয়ে একটি নিরামিষ মূল খাবার রান্না করব।",
+      "grammar": "Adjektivdeklination (eine scharfe / ein vegetarisches / mit frischem)",
+      "alt": [
+        "Gern! Ich mache eine leckere Suppe und ein frisches Hauptgericht mit Reis."
+      ]
+    },
+    {
+      "id": "A2-M07-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Super, denn zwei Gäste essen vegetarisch! Was brauchen wir als Beilage und als süße Nachspeise?",
+      "bn": "চমৎকার, কারণ দুজন অতিথি নিরামিষ খান! সহযোগী পদ এবং মিষ্টি মিষ্টান্ন হিসেবে আমাদের কী লাগবে?",
+      "grammar": "denn + vegetarisch + Adjektivdeklination (als süße)"
+    },
+    {
+      "id": "A2-M07-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Als Beilage mache ich einen frischen Salat ohne salzige Soße. Kannst du für die Nachspeise einen leckeren Kuchen mitbringen?",
+      "bn": "সহযোগী পদ হিসেবে আমি লবণাক্ত সস ছাড়া একটি তাজা সালাদ বানাব। মিষ্টান্নের জন্য তুমি কি একটি সুস্বাদু কেক নিয়ে আসতে পারবে?",
+      "grammar": "Adjektivdeklination (einen frischen / salzige / einen leckeren)",
+      "alt": [
+        "Ich mache frischen Salat als Beilage, und du kannst einen süßen Kuchen kaufen."
+      ]
+    },
+    {
+      "id": "A2-M07-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, ich kaufe den besten Apfelkuchen in der Bäckerei! Welche Getränke kaufen wir ein?",
+      "bn": "হ্যাঁ, আমি বেকারি থেকে সবচেয়ে ভালো আপেল কেকটি কিনব! আমরা কোন পানীয়গুলো কিনব?",
+      "grammar": "Attributiver Superlativ (den besten) + welche"
+    },
+    {
+      "id": "A2-M07-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Kaltes Wasser und guter Kaffee sind wichtig, und ich mache auch warmen Tee mit frischer Milch.",
+      "bn": "ঠান্ডা পানি এবং ভালো কফি জরুরি, আর আমি তাজা দুধ দিয়ে গরম চা-ও বানাব।",
+      "grammar": "Nullartikel (kaltes / guter / warmen / mit frischer)",
+      "alt": [
+        "Wir kaufen kaltes Wasser, frischen Saft und guten Kaffee."
+      ]
+    },
+    {
+      "id": "A2-M07-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Wunderbar! Um wie viel Uhr beginnt unsere Einladung, und brauchst du noch Hilfe beim Tisch?",
+      "bn": "চমৎকার! আমাদের দাওয়াত কয়টায় শুরু হবে, আর টেবিল গোছাতে তোমার কি আরও সাহায্য লাগবে?",
+      "grammar": "Einladung + W-Frage"
+    },
+    {
+      "id": "A2-M07-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Die Einladung beginnt um neunzehn Uhr. Wenn du um achtzehn Uhr kommst, legen wir zusammen das saubere Besteck und die schönen Servietten auf den großen Tisch!",
+      "bn": "দাওয়াত সন্ধ্যা সাতটায় শুরু হবে। তুমি ছয়টায় এলে আমরা একসাথে পরিষ্কার ছুরি-কাঁটাচামচ ও সুন্দর ন্যাপকিনগুলো বড় টেবিলে সাজিয়ে রাখব!",
+      "grammar": "wenn-Satz + Adjektivdeklination (das saubere / die schönen / auf den großen)",
+      "alt": [
+        "Die Gäste kommen um neunzehn Uhr. Komm bitte um achtzehn Uhr, dann decken wir den großen Tisch."
+      ]
+    },
+    {
+      "id": "A2-M07-D01",
+      "sec": "D",
+      "de": "Ich koche jeden Tag gern zu Hause, weil ich frisches Gemüse und scharfes Essen sehr mag.",
+      "bn": "আমি প্রতিদিন বাসায় রান্না করতে পছন্দ করি, কারণ আমি তাজা সবজি ও ঝাল খাবার খুব ভালোবাসি।",
+      "grammar": "Temporaler Akkusativ (jeden Tag) + Nullartikel (frisches / scharfes)",
+      "alt": [
+        "Zu Hause koche ich oft frisches Gemüse mit scharfen Gewürzen."
+      ]
+    },
+    {
+      "id": "A2-M07-D02",
+      "sec": "D",
+      "de": "Wenn ich am Wochenende in ein gutes Restaurant gehe, lese ich zuerst die Speisekarte und frage den freundlichen Kellner.",
+      "bn": "সপ্তাহান্তে কোনো ভালো রেস্তোরাঁয় গেলে আমি প্রথমে খাবারের তালিকা পড়ি এবং আন্তরিক ওয়েটারকে জিজ্ঞেস করি।",
+      "grammar": "wenn-Satz + Adjektivdeklination (in ein gutes / den freundlichen)",
+      "alt": [
+        "Im Restaurant schaue ich immer zuerst in die lange Speisekarte."
+      ]
+    },
+    {
+      "id": "A2-M07-D03",
+      "sec": "D",
+      "de": "Meistens bestelle ich eine scharfe Suppe als Vorspeise und ein vegetarisches Hauptgericht mit einem kleinen Salat als Beilage.",
+      "bn": "অধিকাংশ সময় আমি শুরুর পদ হিসেবে একটি ঝাল স্যুপ এবং সহযোগী পদ হিসেবে ছোট সালাদসহ একটি নিরামিষ মূল খাবার অর্ডার করি।",
+      "grammar": "Adjektivdeklination nach ein (Akk. & Dat.)",
+      "alt": [
+        "Ich bestelle oft das beste Hauptgericht mit frischem Reis als Beilage."
+      ]
+    },
+    {
+      "id": "A2-M07-D04",
+      "sec": "D",
+      "de": "Danach esse ich manchmal einen süßen Kuchen als Nachspeise, bezahle die Rechnung und gebe immer ein kleines Trinkgeld.",
+      "bn": "তারপর মাঝে মাঝে আমি মিষ্টান্ন হিসেবে একটি মিষ্টি কেক খাই, বিল পরিশোধ করি এবং সবসময় সামান্য বকশিশ দিই।",
+      "grammar": "Adjektivdeklination (einen süßen / ein kleines) + Rechnung / Trinkgeld",
+      "alt": [
+        "Zum Schluss nehme ich eine süße Nachspeise und zahle die Rechnung mit Trinkgeld."
+      ]
+    },
+    {
+      "id": "A2-M07-D05",
+      "sec": "D",
+      "de": "Am liebsten bin ich aber Gastgeber für gute Freunde und lade sie zu einem leckeren Abendessen ein.",
+      "bn": "তবে সবচেয়ে বেশি আমি ভালো বন্ধুদের আয়োজক হতে ভালোবাসি এবং তাদের একটি সুস্বাদু রাতের খাবারে দাওয়াত দিই।",
+      "grammar": "Superlativ (am liebsten) + Nullartikel Plural (gute) + Dativ (einem leckeren)",
+      "alt": [
+        "Ich freue mich immer über eine nette Einladung bei guten Freunden."
+      ]
+    },
+    {
+      "id": "A2-M07-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Ich habe das kleine Restaurant empfohlen, weil der frische Fisch dort sehr lecker war.",
+      "bn": "আমি ছোট রেস্তোরাঁটির সুপারিশ করেছি, কারণ ওখানের তাজা মাছটি খুব সুস্বাদু ছিল।",
+      "grammar": "Perfekt + weil (M01) + Adjektivdeklination (das kleine / der frische)",
+      "alt": [
+        "Wir haben in dem neuen Café gegessen, weil der warme Kuchen dort toll war."
+      ]
+    },
+    {
+      "id": "A2-M07-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Die weißen Servietten liegen schon auf dem großen Tisch und das frische Brot liegt neben der scharfen Suppe.",
+      "bn": "সাদা ন্যাপকিনগুলো ইতিমধ্যেই বড় টেবিলের ওপর আছে এবং তাজা রুটিটি ঝাল স্যুপের পাশে রাখা আছে।",
+      "grammar": "Wechselpräpositionen Dativ (M02) + Adjektivdeklination",
+      "alt": [
+        "Ich stelle das kalte Wasser auf den kleinen Tisch."
+      ]
+    },
+    {
+      "id": "A2-M07-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Die nette Gastgeberin hat gesagt, dass wir kein teures Geschenk mitbringen mussten.",
+      "bn": "আন্তরিক আয়োজক মহিলা বলেছেন যে আমাদের কোনো দামি উপহার নিয়ে আসতে হয়নি।",
+      "grammar": "dass-Satz + Präteritum musste (M03) + Spezialform (teures)",
+      "alt": [
+        "Der freundliche Kellner hat gesagt, dass die heiße Suppe gleich kommt."
+      ]
+    },
+    {
+      "id": "A2-M07-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Nach dem großen Abendessen sollen wir uns kurz ausruhen und warmen Tee trinken.",
+      "bn": "বড় রাতের খাবারের পর আমাদের একটু বিশ্রাম নেওয়া এবং গরম চা পান করা উচিত।",
+      "grammar": "sollen + Reflexivverb (M04) + Adjektivdeklination (dem großen / warmen)",
+      "alt": [
+        "Wenn ich mich schwach fühle, esse ich eine warme Suppe."
+      ]
+    },
+    {
+      "id": "A2-M07-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Die scharfe Suppe ist günstiger als das teure Hauptgericht, aber der frische Kuchen schmeckt am besten.",
+      "bn": "দামি মূল খাবারের চেয়ে ঝাল স্যুপটি বেশি সাশ্রয়ী, কিন্তু তাজা কেকটি খেতে সবচেয়ে ভালো।",
+      "grammar": "Komparativ & Superlativ (M05) + Adjektivdeklination",
+      "alt": [
+        "Ein vegetarisches Gericht ist oft günstiger als ein großes Menü."
+      ]
+    },
+    {
+      "id": "A2-M07-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Wenn der schnelle Zug pünktlich ankommt, schaffen wir die Einladung in dem neuen Restaurant rechtzeitig.",
+      "bn": "দ্রুতগামী ট্রেনটি সময়মতো পৌঁছালে আমরা নতুন রেস্তোরাঁর দাওয়াতে ঠিক সময়ে পৌঁছাতে পারব।",
+      "grammar": "wenn-Satz (M06) + Adjektivdeklination (der schnelle / dem neuen)",
+      "alt": [
+        "Wenn wir keinen Stau haben, sind wir pünktlich beim netten Gastgeber."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "module": 8,
+  "roleplay_scenario_bn": "Goethe B1 Teil 1 (যৌথ পরিকল্পনা): আপনি এবং আপনার সহপাঠী আপনাদের প্রশিক্ষণ কেন্দ্রে একটি “পরিবেশবান্ধব দিন” (Umwelttag) আয়োজন করছেন। আপনাদের একসাথে পরিকল্পনা করতে হবে: কীভাবে যাতায়াত করবেন (গাড়ি নাকি Deutschlandticket ও সাইকেল), খাবারের মোড়ক (Verpackung) ও Pfand বোতল কীভাবে ব্যবস্থাপনা করবেন, বর্জ্য আলাদা (Mülltrennung) কীভাবে করবেন এবং কে কোন দায়িত্ব নেবেন।",
+  "monologue_prompt_bn": "Goethe B1 Teil 2 (৩ মিনিটের প্রেজেন্টেশন — ৫ ধাপ): বিষয় — “Nachhaltig unterwegs: Auto oder öffentliche Verkehrsmittel?” (টেকসই যাতায়াত: গাড়ি নাকি গণপরিবহন?)। ঠিক ৫টি ধাপে (১. সূচনা, ২. ব্যক্তিগত অভিজ্ঞতা, ৩. বাংলাদেশে পরিস্থিতি, ৪. সুবিধা-অসুবিধা ও মতামত, ৫. উপসংহার ও ধন্যবাদ) Futur I, damit, um … zu, ohne … zu এবং (an)statt … zu ব্যবহার করে আপনার ৩ মিনিটের প্রেজেন্টেশন দিন।",
+  "items": [
+    {
+      "id": "B1-M08-A01",
+      "sec": "A",
+      "de": "Ich nutze jeden Tag öffentliche Verkehrsmittel mit dem Deutschlandticket, um Abgase zu vermeiden und die Umwelt aktiv zu schützen.",
+      "bn": "যানবাহনের ধোঁয়া এড়াতে এবং সক্রিয়ভাবে পরিবেশ রক্ষা করতে আমি প্রতিদিন Deutschlandticket নিয়ে গণপরিবহন ব্যবহার করি।",
+      "grammar": "um … zu (gleiches Subjekt) + öffentliche Verkehrsmittel / Deutschlandticket / Abgase / vermeiden / Umwelt / schützen",
+      "alt": [
+        "Ich fahre mit der Bahn zur Arbeit, um im Alltag umweltfreundlich unterwegs zu sein."
+      ]
+    },
+    {
+      "id": "B1-M08-A02",
+      "sec": "A",
+      "de": "Unsere Stadt baut neue, sichere Radwege, damit mehr Bürger umweltfreundlich zur Arbeit fahren und wir gemeinsam den Klimawandel bremsen.",
+      "bn": "আমাদের শহর নতুন ও নিরাপদ সাইকেল লেন তৈরি করছে, যাতে করে আরও বেশি নাগরিক পরিবেশবান্ধব উপায়ে কাজে যেতে পারেন এবং আমরা একসাথে জলবায়ু পরিবর্তন রোধ করতে পারি।",
+      "grammar": "damit (verschiedene Subjekte) + Radweg / umweltfreundlich / Klimawandel",
+      "alt": [
+        "Die Regierung fördert Elektroautos, damit die Luft in den Städten sauberer wird."
+      ]
+    },
+    {
+      "id": "B1-M08-A03",
+      "sec": "A",
+      "de": "In den nächsten Jahren werden wir unseren Verbrauch von Strom und Energie deutlich senken und nachhaltiger für den Umweltschutz leben.",
+      "bn": "আগামী বছরগুলোতে আমরা আমাদের বিদ্যুৎ ও শক্তির ব্যবহার উল্লেখযোগ্যভাবে কমাব এবং পরিবেশ রক্ষার জন্য আরও টেকসই জীবনযাপন করব।",
+      "grammar": "Futur I (werden + Infinitiv: Absicht/Prognose) + Verbrauch / Strom / Energie / nachhaltig / Umweltschutz",
+      "alt": [
+        "Ab nächstem Monat werde ich das Licht konsequent ausschalten und weniger Strom verbrauchen."
+      ]
+    },
+    {
+      "id": "B1-M08-A04",
+      "sec": "A",
+      "de": "Ich kaufe Obst auf dem Markt, ohne unnötige Verpackungen mitzunehmen, und bringe jede Flasche mit Pfand zum Recycling zurück.",
+      "bn": "অপ্রয়োজনীয় মোড়ক না নিয়েই আমি বাজার থেকে ফল কিনি এবং জামানতযুক্ত প্রতিটি বোতল পুনর্ব্যবহারের জন্য ফেরত দিয়ে আসি।",
+      "grammar": "ohne … zu (gleiches Subjekt) + Verpackung / Pfand / Recycling",
+      "alt": [
+        "Viele Menschen gehen einkaufen, ohne an ihre eigene Stofftasche zu denken."
+      ]
+    },
+    {
+      "id": "B1-M08-A05",
+      "sec": "A",
+      "de": "Anstatt alles zusammen in den Restmüll zu werfen, trenne ich Biomüll und Altpapier sorgfältig; die Mülltrennung funktioniert dadurch perfekt.",
+      "bn": "সবকিছু একসাথে সাধারণ বর্জ্যে ফেলার বদলে আমি জৈব বর্জ্য ও পুরোনো কাগজ যত্নসহকারে আলাদা করি; এর ফলে বর্জ্য আলাদা করার প্রক্রিয়া দারুণভাবে কাজ করে।",
+      "grammar": "anstatt … zu (gleiches Subjekt) + Mülltrennung / trennen / Biomüll / Altpapier / Restmüll",
+      "alt": [
+        "Ich werfe alte Zeitungen nicht in den Restmüll; stattdessen lege ich sie ins Altpapier."
+      ]
+    },
+    {
+      "id": "B1-M08-A06",
+      "sec": "A",
+      "de": "Ein neues Elektroauto ist für viele Auszubildende noch zu teuer, um es allein zu kaufen; der Bus wird wohl noch lange die beste Lösung bleiben.",
+      "bn": "একটি নতুন বৈদ্যুতিক গাড়ি অনেক প্রশিক্ষণার্থীর জন্য একা কেনার পক্ষে এখনো অনেক দামি; বাসই সম্ভবত আরও দীর্ঘ সময় সবচেয়ে ভালো সমাধান হয়ে থাকবে।",
+      "grammar": "zu + Adjektiv, um … zu + Futur I mit wohl (Vermutung) + Elektroauto",
+      "alt": [
+        "Die Strecke ist nicht weit genug, um dafür ein Auto zu nehmen; ich nehme lieber das Rad."
+      ]
+    },
+    {
+      "id": "B1-M08-B01",
+      "sec": "B",
+      "q_de": "Wie hat Ihnen meine Präsentation über Umweltschutz und nachhaltige Mobilität gefallen?",
+      "q_bn": "পরিবেশ রক্ষা এবং টেকসই যাতায়াত নিয়ে আমার প্রেজেন্টেশন আপনার কেমন লেগেছে?",
+      "de": "Ihr Vortrag war sehr überzeugend und gut aufgebaut! Besonders beeindruckend fand ich Ihre Tipps gegen den Klimawandel, damit jeder schon im Kleinen etwas für die Umwelt tun kann.",
+      "bn": "আপনার বক্তব্যটি খুব যুক্তিপূর্ণ ও সুগঠিত ছিল! জলবায়ু পরিবর্তনের বিরুদ্ধে আপনার পরামর্শগুলো আমার বিশেষভাবে চমৎকার লেগেছে, যাতে করে প্রত্যেকে ছোট পরিসর থেকেই পরিবেশের জন্য কিছু করতে পারে।",
+      "grammar": "Teil 3 Rückmeldung + damit + Umweltschutz / Klimawandel / Umwelt",
+      "alt": [
+        "Danke für den interessanten Vortrag! Ihre Beispiele zur Mülltrennung waren sehr verständlich."
+      ]
+    },
+    {
+      "id": "B1-M08-B02",
+      "sec": "B",
+      "q_de": "Können Sie noch einmal kurz erklären, wie die Mülltrennung in einem deutschen Haushalt genau funktioniert?",
+      "q_bn": "একটি জার্মান পরিবারে বর্জ্য আলাদা করার প্রক্রিয়াটি ঠিক কীভাবে কাজ করে, তা কি আরেকবার সংক্ষেপে ব্যাখ্যা করতে পারবেন?",
+      "de": "Sehr gern! Man trennt den Abfall in verschiedene Tonnen: Altpapier kommt in die blaue Tonne, Biomüll in die braune, Verpackungen kommen in den gelben Sack und nur der Restmüll in die schwarze Tonne, damit das Recycling gut klappt.",
+      "bn": "অবশ্যই! বর্জ্যকে বিভিন্ন ডাস্টবিনে আলাদা করা হয়: পুরোনো কাগজ নীল বাক্সে, জৈব বর্জ্য বাদামি বাক্সে, মোড়ক হলুদ ব্যাগে এবং কেবল অবশিষ্ট সাধারণ বর্জ্য কালো বাক্সে ফেলা হয়, যাতে করে পুনর্ব্যবহার ভালোভাবে সম্পন্ন হয়।",
+      "grammar": "damit + Mülltrennung / trennen / Altpapier / Biomüll / Verpackung / Restmüll / Recycling",
+      "alt": [
+        "Durch saubere Mülltrennung sparen wir Rohstoffe, ohne mehr Energie zu verbrauchen."
+      ]
+    },
+    {
+      "id": "B1-M08-B03",
+      "sec": "B",
+      "q_de": "Was halten Sie vom deutschen Pfand-System für Flaschen und Dosen?",
+      "q_bn": "বোতল ও ক্যানের জন্য জার্মানির Pfand ব্যবস্থা সম্পর্কে আপনার মতামত কী?",
+      "de": "Ich finde das Pfand-System großartig, weil fast niemand eine Flasche einfach wegwirft, ohne das Pfand am Automaten zurückzuholen. So vermeiden wir viel Plastikmüll in Parks und auf Straßen.",
+      "bn": "আমার কাছে Pfand ব্যবস্থাটি দারুণ মনে হয়, কারণ মেশিন থেকে জামানত ফেরত না নিয়ে প্রায় কেউই একটি বোতল এমনিতে ফেলে দেয় না। এভাবে আমরা পার্ক ও রাস্তায় অনেক প্লাস্টিক বর্জ্য এড়াতে পারি।",
+      "grammar": "ohne … zu + Pfand / vermeiden + weil",
+      "alt": [
+        "Wegen des Pfands bringen die Kunden fast alle leeren Flaschen zum Recycling zurück."
+      ]
+    },
+    {
+      "id": "B1-M08-B04",
+      "sec": "B",
+      "q_de": "Fahren Sie in Ihrer Stadt lieber mit dem Fahrrad oder mit öffentlichen Verkehrsmitteln?",
+      "q_bn": "আপনার শহরে আপনি সাইকেল চালাতে বেশি পছন্দ করেন, নাকি গণপরিবহনে চড়তে?",
+      "de": "Bei gutem Wetter fahre ich auf dem Radweg zur Arbeit, um fit zu bleiben und Abgase zu vermeiden. Anstatt bei Regen ein Auto zu mieten, nutze ich dann einfach mein Deutschlandticket für Bus und Bahn.",
+      "bn": "আবহাওয়া ভালো থাকলে সুস্থ থাকতে এবং ধোঁয়া এড়াতে আমি সাইকেল লেন দিয়ে কাজে যাই। বৃষ্টির সময় গাড়ি ভাড়া করার বদলে তখন আমি শুধু বাস ও ট্রেনের জন্য আমার Deutschlandticket ব্যবহার করি।",
+      "grammar": "um … zu + anstatt … zu + Radweg / Abgase / vermeiden / Deutschlandticket",
+      "alt": [
+        "Ich nutze das Deutschlandticket, weil öffentliche Verkehrsmittel umweltfreundlich und günstig sind."
+      ]
+    },
+    {
+      "id": "B1-M08-B05",
+      "sec": "B",
+      "q_de": "Wie können Familien zu Hause ganz praktisch Energie und Strom sparen?",
+      "q_bn": "পরিবারগুলো বাসায় বাস্তবে কীভাবে শক্তি ও বিদ্যুৎ সাশ্রয় করতে পারে?",
+      "de": "Man kann Geräte ganz ausschalten, anstatt sie stundenlang laufen zu lassen, und beim Kochen immer einen Deckel benutzen. Außerdem stelle ich die Heizung nachts herunter, damit unser Verbrauch im Winter niedrig bleibt.",
+      "bn": "যন্ত্রপাতি ঘণ্টার পর ঘণ্টা চালু রাখার বদলে পুরোপুরি বন্ধ রাখা যায় এবং রান্নার সময় সবসময় ঢাকনা ব্যবহার করা যায়। তা ছাড়া রাতে আমি হিটার কমিয়ে রাখি, যাতে করে শীতে আমাদের বিদ্যুৎ ও শক্তির খরচ কম থাকে।",
+      "grammar": "anstatt … zu + damit + Energie / Strom / Verbrauch",
+      "alt": [
+        "Wir nutzen LED-Lampen, um unseren Verbrauch von Strom ohne Komfortverlust zu reduzieren."
+      ]
+    },
+    {
+      "id": "B1-M08-B06",
+      "sec": "B",
+      "q_de": "Wie wird sich Ihrer Meinung nach der Verkehr in Deutschland in den nächsten zwanzig Jahren verändern?",
+      "q_bn": "আপনার মতে আগামী বিশ বছরে জার্মানির পরিবহন ব্যবস্থা কীভাবে পরিবর্তিত হবে?",
+      "de": "Ich bin sicher, dass in Zukunft viel mehr Elektroautos und leise Elektrobusse auf den Straßen fahren werden. Gleichzeitig werden die Städte mehr Radwege bauen, damit das Leben in der Innenstadt nachhaltig und gesund bleibt.",
+      "bn": "আমি নিশ্চিত যে ভবিষ্যতে রাস্তায় আরও অনেক বৈদ্যুতিক গাড়ি ও নিঃশব্দ বৈদ্যুতিক বাস চলবে। একই সাথে শহরগুলো আরও বেশি সাইকেল লেন তৈরি করবে, যাতে করে শহরের কেন্দ্রের জীবন টেকসই ও স্বাস্থ্যকর থাকে।",
+      "grammar": "Futur I (werden … fahren / bauen) + damit + Elektroauto / Radweg / nachhaltig",
+      "alt": [
+        "In zwanzig Jahren werden öffentliche Verkehrsmittel wahrscheinlich noch schneller und beliebter sein."
+      ]
+    },
+    {
+      "id": "B1-M08-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Nächste Woche organisieren wir den Umwelttag an unserer Schule. Ich schlage vor, dass wir alle Materialien morgens mit zwei Autos zum Veranstaltungsort bringen. Was meinst du?",
+      "bn": "হ্যালো! আগামী সপ্তাহে আমরা আমাদের স্কুলে পরিবেশ দিবস আয়োজন করছি। আমি প্রস্তাব করছি যে আমরা সকালে দুটি গাড়িতে করে সব উপকরণ অনুষ্ঠানস্থলে নিয়ে যাই। তোমার কী মনে হয়?",
+      "grammar": "Teil 1 Vorschlag + dass + Umwelt"
+    },
+    {
+      "id": "B1-M08-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Anstatt am Umwelttag mit zwei Autos zu fahren, sollten wir ein gutes Vorbild sein! Wir können die öffentlichen Verkehrsmittel mit dem Deutschlandticket nutzen oder mit dem Fahrrad auf dem neuen Radweg fahren, um Abgase zu vermeiden.",
+      "bn": "পরিবেশ দিবসে দুটি গাড়ি চালানোর বদলে আমাদের একটি ভালো দৃষ্টান্ত হওয়া উচিত! ধোঁয়া এড়াতে আমরা Deutschlandticket নিয়ে গণপরিবহন ব্যবহার করতে পারি অথবা নতুন সাইকেল লেন দিয়ে সাইকেলে যেতে পারি।",
+      "grammar": "Einwand + anstatt … zu + um … zu + Deutschlandticket / Radweg / Abgase / vermeiden",
+      "alt": [
+        "Für die schweren Kisten leihen wir lieber ein Lastenrad, statt mit dem Auto zu fahren."
+      ]
+    },
+    {
+      "id": "B1-M08-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Da hast du völlig recht, ein Auto passt wirklich nicht zum Umweltschutz! Für die Pause wollte ich belegte Brötchen in Plastikverpackungen und kleine Einwegflaschen kaufen.",
+      "bn": "তুমি একদম ঠিক বলেছ, গাড়ি সত্যিই পরিবেশ রক্ষার সাথে মানায় না! বিরতির জন্য আমি প্লাস্টিকের মোড়কে স্যান্ডউইচ আর ছোট একবার ব্যবহারযোগ্য বোতল কিনতে চেয়েছিলাম।",
+      "grammar": "Zustimmung + Umweltschutz / Verpackung"
+    },
+    {
+      "id": "B1-M08-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Das macht leider sehr viel Müll! Lass uns frisches Obst und Brötchen vom Bäcker kaufen, ohne Plastikverpackungen zu verwenden. Für Getränke holen wir Glasflaschen mit Pfand, damit die Flaschen danach ins Recycling kommen.",
+      "bn": "এতে দুঃখজনকভাবে অনেক ময়লা জমবে! চলো প্লাস্টিকের মোড়ক ব্যবহার না করেই বেকারি থেকে তাজা ফল আর রুটি কিনি। পানীয়ের জন্য আমরা জামানতযুক্ত কাচের বোতল আনব, যাতে করে পরে বোতলগুলো পুনর্ব্যবহারে যায়।",
+      "grammar": "Einwand + ohne … zu + damit + Verpackung / Pfand / Recycling",
+      "alt": [
+        "Statt Einwegflaschen zu kaufen, nehmen wir große Glasflaschen mit Pfand."
+      ]
+    },
+    {
+      "id": "B1-M08-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Super Vorschlag, das ist viel nachhaltiger! Aber wie organisieren wir die Mülltrennung im Saal, wenn hundert Gäste kommen?",
+      "bn": "দারুণ প্রস্তাব, এটি অনেক বেশি টেকসই! কিন্তু একশ অতিথি এলে হলরুমে আমরা বর্জ্য আলাদা করার কাজটি কীভাবে পরিচালনা করব?",
+      "grammar": "nachhaltig + Mülltrennung + wenn"
+    },
+    {
+      "id": "B1-M08-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Wir stellen vier große Behälter mit klaren Schildern für Biomüll, Altpapier, Verpackungen und Restmüll auf, damit alle Gäste ihren Abfall richtig trennen. Außerdem achten wir auf den Verbrauch von Strom und schalten ungenutzte Lichter aus.",
+      "bn": "আমরা জৈব বর্জ্য, পুরোনো কাগজ, মোড়ক এবং সাধারণ বর্জ্যের জন্য স্পষ্ট চিহ্নসহ চারটি বড় পাত্র রাখব, যাতে করে সব অতিথি সঠিকভাবে তাঁদের বর্জ্য আলাদা করেন। তা ছাড়া আমরা বিদ্যুৎ খরচের দিকেও খেয়াল রাখব এবং অপ্রয়োজনীয় বাতি নিভিয়ে রাখব।",
+      "grammar": "damit + Biomüll / Altpapier / Verpackung / Restmüll / trennen / Verbrauch / Strom",
+      "alt": [
+        "Mit bunten Schildern über jeder Tonne klappt die Mülltrennung ohne Probleme."
+      ]
+    },
+    {
+      "id": "B1-M08-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Klasse! Es werden wohl viele Schüler und Lehrer kommen, weil das Thema Klimawandel alle interessiert. Wie teilen wir die Vorbereitung gerecht auf?",
+      "bn": "চমৎকার! সম্ভবত অনেক শিক্ষার্থী ও শিক্ষক আসবেন, কারণ জলবায়ু পরিবর্তন বিষয়টি সবার কাছেই আগ্রহের। আমরা প্রস্তুতির কাজ কীভাবে ন্যায্যভাবে ভাগ করব?",
+      "grammar": "Futur I + wohl (Vermutung) + Klimawandel + weil"
+    },
+    {
+      "id": "B1-M08-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich werde die Schilder für die Mülltrennung gestalten und die Getränke mit Pfand bestellen. Wir drucken keine hundert Flugblätter aus Papier; stattdessen verschickst du eine digitale Einladung, um Altpapier und Energie zu sparen. Einverstanden?",
+      "bn": "আমি বর্জ্য আলাদা করার চিহ্নগুলো তৈরি করব এবং জামানতযুক্ত পানীয় অর্ডার করব। আমরা কাগজের একশ লিফলেট প্রিন্ট করব না; বরং পুরোনো কাগজ ও শক্তি সাশ্রয় করতে তুমি একটি ডিজিটাল আমন্ত্রণপত্র পাঠাবে। রাজি তো?",
+      "grammar": "Einigung + Futur I + stattdessen (Pos. 1) + um … zu + Pfand / Altpapier / Energie",
+      "alt": [
+        "Einverstanden! Ich werde mich um die Mülltrennung kümmern, und du organisierst die umweltfreundliche Verpflegung."
+      ]
+    },
+    {
+      "id": "B1-M08-D01",
+      "sec": "D",
+      "de": "Guten Tag zusammen! Heute spreche ich über das Thema „Nachhaltig unterwegs: Auto oder öffentliche Verkehrsmittel?“. Zuerst erzähle ich von meinen eigenen Erfahrungen, dann beschreibe ich die Situation in Bangladesch, danach diskutiere ich Vor- und Nachteile und am Schluss gebe ich einen Ausblick in die Zukunft.",
+      "bn": "সবাইকে শুভ দিন! আজ আমি “টেকসই যাতায়াত: গাড়ি নাকি গণপরিবহন?” বিষয়টি নিয়ে বলব। প্রথমে আমি আমার নিজের অভিজ্ঞতার কথা বলব, তারপর বাংলাদেশের পরিস্থিতি বর্ণনা করব, এরপর সুবিধা ও অসুবিধা নিয়ে আলোচনা করব এবং শেষে ভবিষ্যতের একটি চিত্র তুলে ধরব।",
+      "grammar": "Teil 2 · Schritt 1: Einleitung & Gliederung + nachhaltig / öffentliche Verkehrsmittel",
+      "alt": [
+        "Hallo zusammen! In meinem Vortrag geht es heute um umweltfreundliche Mobilität und Klimaschutz."
+      ]
+    },
+    {
+      "id": "B1-M08-D02",
+      "sec": "D",
+      "de": "Ich selbst besitze kein Auto, sondern nutze jeden Tag Bus und Bahn mit dem Deutschlandticket. Anstatt morgens im Stau zu stehen, fahre ich bei schönem Wetter oft auf dem Radweg zur Arbeit, um Abgase zu vermeiden und gleichzeitig Sport zu machen.",
+      "bn": "আমার নিজের কোনো গাড়ি নেই, বরং আমি প্রতিদিন Deutschlandticket নিয়ে বাস ও ট্রেন ব্যবহার করি। সকালে যানজটে আটকে থাকার বদলে আবহাওয়া ভালো থাকলে আমি প্রায়ই ধোঁয়া এড়াতে এবং একই সাথে ব্যায়াম করতে সাইকেল লেন দিয়ে কাজে যাই।",
+      "grammar": "Teil 2 · Schritt 2: Persönliche Erfahrung + anstatt … zu + um … zu + Deutschlandticket / Radweg / Abgase / vermeiden",
+      "alt": [
+        "Seit ich das Deutschlandticket habe, erreiche ich fast jedes Ziel entspannt und umweltfreundlich."
+      ]
+    },
+    {
+      "id": "B1-M08-D03",
+      "sec": "D",
+      "de": "In meinem Heimatland Bangladesch sind die Folgen des Klimawandels schon heute deutlich spürbar, und in großen Städten wie Dhaka verursachen viele Autos starke Abgase. Deshalb baut das Land neue Metrolinien, damit mehr Menschen auf öffentliche Verkehrsmittel umsteigen und Energie sparen.",
+      "bn": "আমার মাতৃভূমি বাংলাদেশে জলবায়ু পরিবর্তনের প্রভাব আজই স্পষ্টভাবে অনুভূত হচ্ছে, এবং ঢাকার মতো বড় শহরে অসংখ্য গাড়ি প্রচুর ধোঁয়া সৃষ্টি করে। তাই দেশ নতুন মেট্রোলাইন তৈরি করছে, যাতে করে আরও বেশি মানুষ গণপরিবহনে যাতায়াত করে এবং শক্তি সাশ্রয় হয়।",
+      "grammar": "Teil 2 · Schritt 3: Situation im Heimatland + damit + Klimawandel / Abgase / öffentliche Verkehrsmittel / Energie",
+      "alt": [
+        "In Bangladesch nutzen sehr viele Menschen Busse und Züge, aber moderne Radwege fehlen noch oft."
+      ]
+    },
+    {
+      "id": "B1-M08-D04",
+      "sec": "D",
+      "de": "Ein Vorteil des eigenen Autos ist große Flexibilität auf dem Land, doch ein Elektroauto ist für viele Menschen noch zu teuer, um es ohne Hilfe zu finanzieren. Öffentliche Verkehrsmittel sind dagegen günstiger und viel umweltfreundlicher, und man reist entspannt, ohne selbst im Verkehr konzentriert bleiben zu müssen.",
+      "bn": "নিজস্ব গাড়ির একটি সুবিধা হলো গ্রামাঞ্চলে বড় ধরনের স্বাধীনতা, কিন্তু একটি বৈদ্যুতিক গাড়ি অনেক মানুষের জন্য সহায়তা ছাড়া কেনার পক্ষে এখনো অনেক দামি। পক্ষান্তরে গণপরিবহন বেশি সাশ্রয়ী ও অনেক বেশি পরিবেশবান্ধব, এবং যানজটে নিজে মনোযোগ ধরে রাখার চাপ ছাড়াই আরামে ভ্রমণ করা যায়।",
+      "grammar": "Teil 2 · Schritt 4: Vor- und Nachteile + zu + Adj., um … zu + ohne … zu + Elektroauto / umweltfreundlich",
+      "alt": [
+        "Auch beim Elektroauto muss man darauf achten, dass der Strom aus nachhaltiger Energie kommt."
+      ]
+    },
+    {
+      "id": "B1-M08-D05",
+      "sec": "D",
+      "de": "Zusammenfassend glaube ich, dass in Zukunft immer mehr Menschen nachhaltig reisen und gemeinsam die Umwelt schützen werden. Vielen Dank für Ihre Aufmerksamkeit! Wenn Sie noch Fragen zum Umweltschutz haben, antworte ich sehr gern.",
+      "bn": "সংক্ষেপে আমি বিশ্বাস করি যে ভবিষ্যতে আরও বেশি মানুষ টেকসইভাবে যাতায়াত করবে এবং একসাথে পরিবেশ রক্ষা করবে। আপনাদের মনোযোগের জন্য অনেক ধন্যবাদ! পরিবেশ রক্ষা নিয়ে আপনাদের কোনো প্রশ্ন থাকলে আমি খুব আনন্দের সাথে উত্তর দেব।",
+      "grammar": "Teil 2 · Schritt 5: Abschluss & Dank + Futur I (werden … schützen) + nachhaltig / Umwelt / Umweltschutz",
+      "alt": [
+        "Jeder kleine Schritt zählt für den Umweltschutz. Ich danke Ihnen herzlich fürs Zuhören!"
+      ]
+    },
+    {
+      "id": "B1-M08-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Als ich nach Deutschland kam, war die strenge Mülltrennung eine ganz neue Erfahrung für mich, aber heute trenne ich Biomüll, Altpapier und Restmüll ganz selbstverständlich.",
+      "bn": "আমি যখন জার্মানিতে এলাম, তখন কঠোরভাবে বর্জ্য আলাদা করার নিয়ম আমার জন্য সম্পূর্ণ নতুন একটি অভিজ্ঞতা ছিল, কিন্তু আজ আমি জৈব বর্জ্য, পুরোনো কাগজ ও সাধারণ বর্জ্য একদম স্বাভাবিকভাবে আলাদা করি।",
+      "grammar": "Spiral M01 (Präteritum kam/war + Erfahrung) + M08 (Mülltrennung / trennen / Biomüll / Altpapier / Restmüll)",
+      "alt": [
+        "Am Anfang war die Mülltrennung schwierig, aber ich habe mich schnell daran gewöhnt."
+      ]
+    },
+    {
+      "id": "B1-M08-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Im Vorstellungsgespräch würde ich betonen, dass ich nachhaltig arbeite und mich für Umweltschutz engagiere, um Materialien im Betrieb sinnvoll einzusetzen.",
+      "bn": "চাকরির ইন্টারভিউয়ে আমি জোর দিয়ে বলব যে আমি টেকসইভাবে কাজ করি এবং প্রতিষ্ঠানে উপকরণগুলো সঠিকভাবে ব্যবহার করতে পরিবেশ রক্ষায় সক্রিয় থাকি।",
+      "grammar": "Ausbildung Bridge · Spiral M02 (Konjunktiv II + Vorstellungsgespräch) + M08 (um … zu + nachhaltig / Umweltschutz)",
+      "alt": [
+        "Viele Betriebe suchen Bewerber, die zuverlässig und umweltfreundlich arbeiten."
+      ]
+    },
+    {
+      "id": "B1-M08-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "In unserer dualen Ausbildung wird im Betrieb genau erklärt, wie wir Strom und Energie sparen, damit der Verbrauch sinkt und wir unnötige Kosten vermeiden.",
+      "bn": "আমাদের দ্বৈত প্রশিক্ষণে কর্মস্থলে ঠিকভাবে ব্যাখ্যা করা হয় কীভাবে আমরা বিদ্যুৎ ও শক্তি সাশ্রয় করব, যাতে করে খরচ কমে এবং আমরা অপ্রয়োজনীয় ব্যয় এড়াতে পারি।",
+      "grammar": "Ausbildung Bridge · Spiral M03 (duale Ausbildung + Passiv Präsens) + M08 (damit + Strom / Energie / Verbrauch / vermeiden)",
+      "alt": [
+        "Der Ausbilder achtet darauf, dass alle Abfälle in der Werkstatt richtig getrennt werden."
+      ]
+    },
+    {
+      "id": "B1-M08-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Die gelbe Mülltonne, in die wir leere Verpackungen werfen, steht neben dem Keller, und unser Hausmeister erklärt neuen Mietern das Recycling, ohne ungeduldig zu werden.",
+      "bn": "যে হলুদ ময়লার বাক্সে আমরা খালি মোড়ক ফেলি, সেটি বেসমেন্টের পাশে থাকে, এবং আমাদের কেয়ারটেকার অধৈর্য না হয়েই নতুন ভাড়াটেদের পুনর্ব্যবহার প্রক্রিয়া বুঝিয়ে দেন।",
+      "grammar": "Spiral M04 (Relativsatz mit Präposition + Mülltonne / Keller / Hausmeister) + M08 (ohne … zu + Verpackung / Recycling)",
+      "alt": [
+        "In unserer Nachbarschaft achten alle Mieter sorgfältig auf die richtige Mülltrennung."
+      ]
+    },
+    {
+      "id": "B1-M08-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Obwohl meine Schicht als Pflegekraft auf der Station früh beginnt, nehme ich wegen der guten Verbindung kein Taxi; stattdessen fahre ich mit dem Deutschlandticket oder auf dem Radweg zur Klinik.",
+      "bn": "যদিও ওয়ার্ডে সেবাকর্মী হিসেবে আমার শিফট খুব ভোরে শুরু হয়, ভালো যাতায়াত সংযোগের কারণে আমি ট্যাক্সি নিই না; বরং আমি Deutschlandticket নিয়ে অথবা সাইকেল লেন দিয়ে ক্লিনিকে যাই।",
+      "grammar": "Ausbildung Bridge · Spiral M05 (obwohl + wegen + Genitiv + Pflegekraft / Station) + M08 (stattdessen + Deutschlandticket / Radweg)",
+      "alt": [
+        "Trotz des Regens fahre ich mit öffentlichen Verkehrsmitteln pünktlich zur Schichtübergabe."
+      ]
+    },
+    {
+      "id": "B1-M08-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Je mehr Kunden ihre leeren Flaschen am Automaten abgeben, desto besser funktioniert das Pfand-System, und in Zukunft werden noch mehr Geschäfte umweltfreundliche Mehrwegflaschen anbieten.",
+      "bn": "গ্রাহকেরা যত বেশি খালি বোতল অটোমেটিক মেশিনে জমা দেবে, Pfand ব্যবস্থাটি তত ভালো কাজ করবে, এবং ভবিষ্যতে আরও বেশি দোকান পরিবেশবান্ধব পুনর্ব্যবহারযোগ্য বোতল রাখবে।",
+      "grammar": "Spiral M06 (je … desto + n-Deklination Kunde / Automaten) + M08 (Pfand / umweltfreundlich + Futur I)",
+      "alt": [
+        "Beim Online-Versand achte ich darauf, dass der Lieferant wenig Verpackung benutzt."
+      ]
+    },
+    {
+      "id": "B1-M08-E07",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Meiner Meinung nach verlangsamt jeder den Klimawandel, indem er Abgase reduziert; deshalb werden bald mehr Menschen ein Elektroauto teilen oder Bus fahren, um unsere Umwelt zu schützen.",
+      "bn": "আমার মতে যানবাহনের ধোঁয়া কমানোর মাধ্যমে প্রত্যেকে জলবায়ু পরিবর্তনের গতি কমাতে পারে; তাই আমাদের পরিবেশ রক্ষা করতে শিগগিরই আরও বেশি মানুষ বৈদ্যুতিক গাড়ি ভাগাভাগি করে চালাবে অথবা বাসে চড়বে।",
+      "grammar": "Spiral M07 (Meiner Meinung nach + indem + deshalb) + M08 (Futur I + um … zu + Klimawandel / Abgase / Elektroauto / Umwelt / schützen)",
+      "alt": [
+        "In der Diskussion waren sich alle einig, dass wir die Umwelt gemeinsam schützen müssen."
+      ]
+    }
+  ]
+}

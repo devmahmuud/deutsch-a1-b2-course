@@ -1,0 +1,348 @@
+{
+  "module": 8,
+  "roleplay_scenario_bn": "Goethe A2 Teil 3 (যৌথ পরিকল্পনা): আপনি ও আপনার ক্লাসমেট (AI) আগামী মাসের জার্মান ভাষার পরীক্ষা এবং Ausbildung-এর আবেদনের জন্য একসাথে পড়াশোনার পরিকল্পনা করছেন। কবে ও কোথায় পড়বেন, কোন বিষয়গুলো পুনরাবৃত্তি করবেন, Volkshochschule-এর কোর্সে অংশ নেবেন কি না এবং কে কী নিয়ে আসবে—তা um … zu ও zu + Infinitiv ব্যবহার করে একসাথে ঠিক করুন।",
+  "monologue_prompt_bn": "Goethe A2 Teil 2 (মিনি-বক্তৃতা): আপনার স্কুলের পড়াশোনা, বর্তমান ভাষা কোর্স, সনদের স্বীকৃতি, ইন্টার্নশিপ ও Ausbildung পরিকল্পনা এবং আপনার লক্ষ্য নিয়ে um … zu ও zu + Infinitiv ব্যবহার করে একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A2-M08-A01",
+      "sec": "A",
+      "de": "Ich besuche jeden Tag einen Sprachkurs an der Volkshochschule, um bald die A2-Prüfung zu bestehen.",
+      "bn": "শিগগিরই A2 পরীক্ষায় পাস করার জন্য আমি প্রতিদিন Volkshochschule-এ একটি ভাষা কোর্স করছি।",
+      "grammar": "um … zu + Infinitiv (Zweck)",
+      "alt": [
+        "Ich lerne fleißig Deutsch, um im Juni die Prüfung zu bestehen.",
+        "Ich gehe in den Unterricht, um besser Deutsch zu sprechen."
+      ]
+    },
+    {
+      "id": "A2-M08-A02",
+      "sec": "A",
+      "de": "Ich stehe morgens früh auf, um pünktlich am Unterricht teilzunehmen.",
+      "bn": "সময়মতো ক্লাসে অংশগ্রহণ করার জন্য আমি সকালে তাড়াতাড়ি ঘুম থেকে উঠি।",
+      "grammar": "um … zu + trennbares Verb (teilzunehmen)",
+      "alt": [
+        "Sie steht um sechs Uhr auf, um pünktlich anzufangen.",
+        "Ich komme immer früh, um keinen Unterricht zu verpassen."
+      ]
+    },
+    {
+      "id": "A2-M08-A03",
+      "sec": "A",
+      "de": "Ich plane, im Herbst eine Ausbildung an der Berufsschule anzufangen.",
+      "bn": "আমি শরৎকালে কারিগরি স্কুলে একটি Ausbildung শুরু করার পরিকল্পনা করছি।",
+      "grammar": "planen + zu + Infinitiv (trennbar: anzufangen)",
+      "alt": [
+        "Ich plane, im Sommer ein Praktikum zu machen.",
+        "Ich hoffe, bald eine gute Ausbildung zu finden."
+      ]
+    },
+    {
+      "id": "A2-M08-A04",
+      "sec": "A",
+      "de": "Es ist sehr wichtig, jeden Abend neue Wörter zu wiederholen, um in der Prüfung nicht durchzufallen.",
+      "bn": "পরীক্ষায় ফেল না করার জন্য প্রতিদিন সন্ধ্যায় নতুন শব্দগুলো পুনরাবৃত্তি করা খুবই জরুরি।",
+      "grammar": "es ist wichtig + zu + Infinitiv & um … zu (durchzufallen)",
+      "alt": [
+        "Es ist sinnvoll, alle Texte zweimal zu wiederholen.",
+        "Ich möchte bei der Prüfung nicht durchfallen."
+      ]
+    },
+    {
+      "id": "A2-M08-A05",
+      "sec": "A",
+      "de": "Ich versuche, eine offizielle Anerkennung für mein Zeugnis zu bekommen und drei Bewerbungen zu schreiben.",
+      "bn": "আমি আমার সনদপত্রের জন্য আনুষ্ঠানিক স্বীকৃতি পাওয়ার এবং তিনটি আবেদনপত্র লেখার চেষ্টা করছি।",
+      "grammar": "versuchen + zu + Infinitiv + Anerkennung / Zeugnis / Bewerbung",
+      "alt": [
+        "Ich schicke mein Zeugnis an das Büro, um die Anerkennung zu bekommen.",
+        "Ich habe angefangen, meine Bewerbung zu schreiben."
+      ]
+    },
+    {
+      "id": "A2-M08-A06",
+      "sec": "A",
+      "de": "Ich möchte einen guten Beruf lernen und später vielleicht ein Stipendium für eine Weiterbildung bekommen.",
+      "bn": "আমি একটি ভালো পেশা শিখতে চাই এবং পরে হয়তো উচ্চতর প্রশিক্ষণের জন্য একটি বৃত্তি পেতে চাই।",
+      "grammar": "Modalverb ohne zu (möchte … lernen / bekommen) + Stipendium / Weiterbildung",
+      "alt": [
+        "Ich will in Deutschland arbeiten und eine Weiterbildung machen.",
+        "Mein Ziel ist ein sicherer Beruf mit Weiterbildung."
+      ]
+    },
+    {
+      "id": "A2-M08-B01",
+      "sec": "B",
+      "q_de": "Warum besuchst du den Sprachkurs an der Volkshochschule?",
+      "q_bn": "তুমি Volkshochschule-এ ভাষা কোর্স করছ কেন?",
+      "de": "Ich besuche den Sprachkurs, um die Prüfung zu bestehen und bald eine Ausbildung anzufangen.",
+      "bn": "পরীক্ষায় পাস করার এবং শিগগিরই একটি Ausbildung শুরু করার জন্য আমি ভাষা কোর্স করছি।",
+      "grammar": "um … zu + Infinitiv (bestehen / anzufangen)",
+      "alt": [
+        "Um schnell Deutsch zu lernen und mein Ziel zu erreichen."
+      ]
+    },
+    {
+      "id": "A2-M08-B02",
+      "sec": "B",
+      "q_de": "Welche Schulen hast du in deinem Heimatland besucht?",
+      "q_bn": "তোমার নিজ দেশে তুমি কোন কোন স্কুলে পড়েছ?",
+      "de": "Ich habe zuerst die Grundschule und danach das Gymnasium besucht und hatte meistens gute Noten in meinem Lieblingsfach.",
+      "bn": "আমি প্রথমে প্রাথমিক বিদ্যালয়ে এবং পরে উচ্চমাধ্যমিক স্কুলে পড়েছি এবং আমার প্রিয় পাঠ্যবিষয়ে অধিকাংশ সময় ভালো নম্বর পেয়েছি।",
+      "grammar": "Perfekt + Präteritum hatte + Grundschule / Gymnasium / Note / Fach",
+      "alt": [
+        "Nach der Grundschule war ich auf dem Gymnasium und mein Lieblingsfach war Mathematik."
+      ]
+    },
+    {
+      "id": "A2-M08-B03",
+      "sec": "B",
+      "q_de": "Was planst du nach dem A2-Unterricht?",
+      "q_bn": "A2 ক্লাস শেষ করার পর তোমার পরিকল্পনা কী?",
+      "de": "Ich plane, ein kurzes Praktikum zu machen und danach an einem B1-Kurs teilzunehmen.",
+      "bn": "আমি একটি ছোট ইন্টার্নশিপ করার এবং তারপরে একটি B1 কোর্সে অংশগ্রহণ করার পরিকল্পনা করছি।",
+      "grammar": "planen + zu + Infinitiv (zu machen / teilzunehmen)",
+      "alt": [
+        "Ich plane, sofort eine Bewerbung für die Berufsschule zu schreiben."
+      ]
+    },
+    {
+      "id": "A2-M08-B04",
+      "sec": "B",
+      "q_de": "Was machst du, um in der Prüfung nicht durchzufallen?",
+      "q_bn": "পরীক্ষায় ফেল না করার জন্য তুমি কী করো?",
+      "de": "Es ist wichtig, jeden Tag eine Stunde zu lernen und die schweren Wörter regelmäßig zu wiederholen.",
+      "bn": "প্রতিদিন এক ঘণ্টা পড়াশোনা করা এবং কঠিন শব্দগুলো নিয়মিত ঝালাই করা জরুরি।",
+      "grammar": "es ist wichtig + zu + Infinitiv + wiederholen",
+      "alt": [
+        "Ich wiederhole den ganzen Unterricht am Abend, um die Prüfung sicher zu bestehen."
+      ]
+    },
+    {
+      "id": "A2-M08-B05",
+      "sec": "B",
+      "q_de": "Was brauchst du für deine Bewerbung in Deutschland?",
+      "q_bn": "জার্মানিতে তোমার আবেদনপত্রের জন্য কী কী লাগবে?",
+      "de": "Ich habe mein Zeugnis schon übersetzt und versuche jetzt, die Anerkennung und eine gute Note in Deutsch zu bekommen.",
+      "bn": "আমি আমার সনদপত্রটি ইতিমধ্যেই অনুবাদ করেছি এবং এখন স্বীকৃতি ও জার্মান ভাষায় একটি ভালো নম্বর পাওয়ার চেষ্টা করছি।",
+      "grammar": "untrennbares Perfekt (übersetzt) + versuchen + zu + Infinitiv",
+      "alt": [
+        "Für die Bewerbung brauche ich mein Zeugnis, die Anerkennung und gute Noten."
+      ]
+    },
+    {
+      "id": "A2-M08-B06",
+      "sec": "B",
+      "q_de": "Welchen Beruf möchtest du lernen, und hast du Lust auf eine Weiterbildung?",
+      "q_bn": "তুমি কোন পেশা শিখতে চাও, এবং উচ্চতর প্রশিক্ষণের প্রতি কি তোমার আগ্রহ আছে?",
+      "de": "Ich möchte eine Ausbildung in der Pflege machen und habe große Lust, später eine Weiterbildung mit Stipendium zu besuchen.",
+      "bn": "আমি নার্সিংয়ে Ausbildung করতে চাই এবং পরে বৃত্তিসহ উচ্চতর প্রশিক্ষণে অংশ নেওয়ার প্রবল আগ্রহ আছে।",
+      "grammar": "Modalverb (ohne zu) + Lust haben + zu + Infinitiv",
+      "alt": [
+        "Mein Ziel ist ein technischer Beruf an der Berufsschule."
+      ]
+    },
+    {
+      "id": "A2-M08-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Unsere Prüfung ist bald. Hast du Lust, am Wochenende zusammen zu lernen, um die Prüfung sicher zu bestehen?",
+      "bn": "হ্যালো! আমাদের পরীক্ষা খুব কাছেই। পরীক্ষায় নিশ্চিত পাস করার জন্য সপ্তাহান্তে একসাথে পড়তে তোমার কি আগ্রহ আছে?",
+      "grammar": "Lust haben + zu + Infinitiv & um … zu"
+    },
+    {
+      "id": "A2-M08-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, sehr gern! Am Samstag habe ich Zeit, um den ganzen Unterricht zu wiederholen. Sollen wir uns um zehn Uhr in der Bibliothek treffen?",
+      "bn": "হ্যাঁ, অবশ্যই! শনিবার পুরো ক্লাসের পড়া পুনরাবৃত্তি করার মতো আমার সময় আছে। আমরা কি সকাল দশটায় লাইব্রেরিতে দেখা করব?",
+      "grammar": "um … zu + wiederholen + Vorschlag",
+      "alt": [
+        "Gute Idee! Am Samstag um zehn Uhr habe ich Zeit, um zusammen zu üben."
+      ]
+    },
+    {
+      "id": "A2-M08-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Zehn Uhr in der Bibliothek ist super! Was sollen wir zuerst machen: die Grammatik wiederholen oder unsere Bewerbung für ein Praktikum schreiben?",
+      "bn": "সকাল দশটায় লাইব্রেরিতে দারুণ হবে! আমাদের প্রথমে কী করা উচিত: ব্যাকরণ পুনরাবৃত্তি করা নাকি ইন্টার্নশিপের জন্য আমাদের আবেদনপত্র লেখা?",
+      "grammar": "Vorschlag + Alternative (wiederholen / Bewerbung / Praktikum)"
+    },
+    {
+      "id": "A2-M08-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich plane, zuerst die schwere Grammatik zu wiederholen, um in der Prüfung nicht durchzufallen. Danach können wir die Bewerbung prüfen.",
+      "bn": "পরীক্ষায় ফেল না করার জন্য আমি প্রথমে কঠিন ব্যাকরণটি পুনরাবৃত্তি করার পরিকল্পনা করছি। এরপর আমরা আবেদনপত্রটি যাচাই করতে পারি।",
+      "grammar": "planen + zu + Infinitiv & um … zu (durchzufallen)",
+      "alt": [
+        "Zuerst üben wir das Sprechen, um die Prüfung mit einer guten Note zu bestehen."
+      ]
+    },
+    {
+      "id": "A2-M08-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Perfekt! Am Montag gibt es an der Volkshochschule auch einen Kurs über Ausbildung, Berufsschule und Anerkennung. Möchtest du dort teilnehmen?",
+      "bn": "একদম ঠিক! সোমবার Volkshochschule-এ Ausbildung, কারিগরি স্কুল ও সনদের স্বীকৃতি নিয়ে একটি কোর্সও আছে। তুমি কি সেখানে অংশগ্রহণ করতে চাও?",
+      "grammar": "Volkshochschule / Berufsschule / Anerkennung + teilnehmen"
+    },
+    {
+      "id": "A2-M08-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, ich versuche unbedingt, am Montag an diesem Kurs teilzunehmen, um mein berufliches Ziel schneller zu erreichen.",
+      "bn": "হ্যাঁ, আমার পেশাগত লক্ষ্য আরও দ্রুত অর্জনের জন্য সোমবার এই কোর্সটিতে অবশ্যই অংশগ্রহণ করার চেষ্টা করব।",
+      "grammar": "versuchen + zu + Infinitiv (teilzunehmen) & um … zu",
+      "alt": [
+        "Ja, ich habe große Lust, am Montag teilzunehmen und mich sofort anzumelden."
+      ]
+    },
+    {
+      "id": "A2-M08-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Toll, dann melden wir uns heute an! Was sollen wir am Samstag in die Bibliothek mitbringen?",
+      "bn": "দারুণ, তাহলে আমরা আজই নিবন্ধন করছি! শনিবার লাইব্রেরিতে আমাদের কী কী নিয়ে যাওয়া উচিত?",
+      "grammar": "sich anmelden + mitbringen"
+    },
+    {
+      "id": "A2-M08-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich bringe das Kursbuch, mein Zeugnis und meine Bewerbung mit. Vergiss bitte nicht, deine Liste für das schwierige Fach mitzunehmen!",
+      "bn": "আমি কোর্সবুক, আমার সনদপত্র এবং আমার আবেদনপত্র নিয়ে আসব। দয়া করে কঠিন বিষয়টির জন্য তোমার তালিকাটি নিয়ে আসতে ভুলো না!",
+      "grammar": "Imperativ (vergiss nicht) + zu + Infinitiv (trennbar: mitzunehmen)",
+      "alt": [
+        "Ich nehme mein Kursbuch und meine Bewerbung mit. Bis Samstag um zehn Uhr!"
+      ]
+    },
+    {
+      "id": "A2-M08-D01",
+      "sec": "D",
+      "de": "In Bangladesch habe ich zuerst die Grundschule und danach das Gymnasium besucht, und Mathematik war mein bestes Fach mit einer guten Note.",
+      "bn": "বাংলাদেশে আমি প্রথমে প্রাথমিক বিদ্যালয়ে এবং পরে উচ্চমাধ্যমিক স্কুলে পড়েছি, আর গণিত ছিল ভালো নম্বরসহ আমার সবচেয়ে ভালো পাঠ্যবিষয়।",
+      "grammar": "Perfekt + Präteritum war + Grundschule / Gymnasium / Fach / Note",
+      "alt": [
+        "In meiner Heimat habe ich die Grundschule und das Gymnasium mit guten Noten abgeschlossen."
+      ]
+    },
+    {
+      "id": "A2-M08-D02",
+      "sec": "D",
+      "de": "Jetzt besuche ich jeden Vormittag den Sprachkurs an der Volkshochschule, um die wichtige A2-Prüfung erfolgreich zu bestehen.",
+      "bn": "গুরুত্বপূর্ণ A2 পরীক্ষায় সফলভাবে পাস করার জন্য এখন আমি প্রতিদিন সকালে Volkshochschule-এ ভাষা কোর্স করছি।",
+      "grammar": "Temporaler Akkusativ + um … zu + bestehen",
+      "alt": [
+        "Ich wiederhole jeden Abend den Unterricht, um gut Deutsch zu sprechen."
+      ]
+    },
+    {
+      "id": "A2-M08-D03",
+      "sec": "D",
+      "de": "Ich habe mein Zeugnis schon übersetzt, um in Deutschland eine schnelle Anerkennung zu bekommen.",
+      "bn": "জার্মানিতে দ্রুত স্বীকৃতি পাওয়ার জন্য আমি আমার সনদপত্রটি ইতিমধ্যেই অনুবাদ করেছি।",
+      "grammar": "untrennbares Perfekt (übersetzt) + um … zu + Anerkennung",
+      "alt": [
+        "Ich sammle alle Zeugnisse, um meine Bewerbung fertig zu machen."
+      ]
+    },
+    {
+      "id": "A2-M08-D04",
+      "sec": "D",
+      "de": "Ich plane, im Sommer ein kurzes Praktikum zu machen und danach eine Ausbildung an der Berufsschule anzufangen.",
+      "bn": "আমি গ্রীষ্মকালে একটি ছোট ইন্টার্নশিপ করার এবং তারপরে কারিগরি স্কুলে একটি Ausbildung শুরু করার পরিকল্পনা করছি।",
+      "grammar": "planen + zu + Infinitiv (zu machen / anzufangen)",
+      "alt": [
+        "Ich versuche, bald ein gutes Praktikum in einem Krankenhaus zu finden."
+      ]
+    },
+    {
+      "id": "A2-M08-D05",
+      "sec": "D",
+      "de": "Es ist mein großes Ziel, einen sicheren Beruf zu lernen und später ein Stipendium für eine Weiterbildung zu bekommen.",
+      "bn": "একটি নিরাপদ পেশা শেখা এবং পরে উচ্চতর প্রশিক্ষণের জন্য একটি বৃত্তি পাওয়া আমার বড় লক্ষ্য।",
+      "grammar": "es ist mein Ziel + zu + Infinitiv + Beruf / Stipendium / Weiterbildung",
+      "alt": [
+        "Ich hoffe, in Deutschland meinen Traumberuf zu lernen und an einer Weiterbildung teilzunehmen."
+      ]
+    },
+    {
+      "id": "A2-M08-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Ich bin nach Deutschland umgezogen, weil ich hier eine Ausbildung machen und mein berufliches Ziel erreichen möchte.",
+      "bn": "আমি জার্মানিতে চলে এসেছি, কারণ আমি এখানে একটি Ausbildung করতে এবং আমার পেশাগত লক্ষ্য অর্জন করতে চাই।",
+      "grammar": "Perfekt mit sein + weil (M01) + Modalverb ohne zu",
+      "alt": [
+        "Ich habe nach der Schule studiert, weil ich einen guten Beruf lernen wollte."
+      ]
+    },
+    {
+      "id": "A2-M08-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Mein wichtiges Zeugnis liegt auf dem Schreibtisch und ich lege die fertige Bewerbung in die blaue Mappe.",
+      "bn": "আমার গুরুত্বপূর্ণ সনদপত্রটি লেখার টেবিলের ওপর আছে এবং আমি প্রস্তুত আবেদনপত্রটি নীল ফাইলের ভেতর রাখছি।",
+      "grammar": "Wechselpräpositionen (M02) + Adjektivdeklination + Zeugnis / Bewerbung",
+      "alt": [
+        "Das Kursbuch steht im Regal und das Heft liegt neben dem Laptop."
+      ]
+    },
+    {
+      "id": "A2-M08-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Unsere Lehrerin hat gesagt, dass wir vor der Prüfung alle Aufgaben aus dem Unterricht wiederholen mussten.",
+      "bn": "আমাদের শিক্ষিকা বলেছেন যে পরীক্ষার আগে আমাদের ক্লাসের সব অনুশীলনী পুনরাবৃত্তি করতে হয়েছিল।",
+      "grammar": "dass-Satz + Präteritum musste (M03) + Prüfung / Unterricht / wiederholen",
+      "alt": [
+        "Mein Chef hat gesagt, dass ich pünktlich zur Berufsschule gehen konnte."
+      ]
+    },
+    {
+      "id": "A2-M08-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Vor einer schweren Prüfung sollst du dich gut ausruhen, um dich am nächsten Morgen fit zu fühlen.",
+      "bn": "কঠিন পরীক্ষার আগে তোমার ভালো করে বিশ্রাম নেওয়া উচিত, যাতে পরদিন সকালে নিজেকে সুস্থ ও সতেজ অনুভব করো।",
+      "grammar": "sollen + Reflexivverb (M04) + um … zu",
+      "alt": [
+        "Ich ruhe mich nach dem langen Unterricht aus, um mich wieder fit zu fühlen."
+      ]
+    },
+    {
+      "id": "A2-M08-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Der Sprachkurs an der Volkshochschule ist viel günstiger als ein privater Kurs und gefällt mir am besten.",
+      "bn": "একটি বেসরকারি কোর্সের চেয়ে Volkshochschule-এর ভাষা কোর্সটি অনেক বেশি সাশ্রয়ী এবং আমার সবচেয়ে বেশি পছন্দ।",
+      "grammar": "Komparativ & Superlativ (M05) + Volkshochschule",
+      "alt": [
+        "Die Berufsschule ist praktischer als nur Theorie im Unterricht."
+      ]
+    },
+    {
+      "id": "A2-M08-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Wenn der Zug pünktlich ankommt, bin ich früh an der Berufsschule, um rechtzeitig mit dem Unterricht anzufangen.",
+      "bn": "ট্রেন সময়মতো পৌঁছালে আমি তাড়াতাড়ি কারিগরি স্কুলে থাকব, যাতে ঠিক সময়ে ক্লাস শুরু করতে পারি।",
+      "grammar": "wenn-Satz (M06) + um … zu (anzufangen)",
+      "alt": [
+        "Wenn ich den Bus nicht verpasse, komme ich pünktlich zum Sprachkurs."
+      ]
+    },
+    {
+      "id": "A2-M08-E07",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Mit großer Motivation und gutem Kaffee versuche ich jeden Abend, die neuen Wörter für meinen Beruf zu wiederholen.",
+      "bn": "প্রবল অনুপ্রেরণা ও ভালো কফি নিয়ে আমি প্রতিদিন সন্ধ্যায় আমার পেশার জন্য নতুন শব্দগুলো পুনরাবৃত্তি করার চেষ্টা করি।",
+      "grammar": "Nullartikel Dativ (M07: mit großer / gutem) + versuchen + zu + Infinitiv",
+      "alt": [
+        "Mit frischem Tee und guter Konzentration plane ich, eine tolle Note zu bekommen."
+      ]
+    }
+  ]
+}

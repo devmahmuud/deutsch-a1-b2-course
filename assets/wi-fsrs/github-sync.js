@@ -104,7 +104,8 @@ function readAllCourseProgress() {
             seen: parsed.seen || {},
             best: parsed.best || {},
             steps: parsed.steps || {},
-            exam: typeof parsed.exam === 'number' ? parsed.exam : null
+            exam: typeof parsed.exam === 'number' ? parsed.exam : null,
+            trainer: (parsed.trainer && typeof parsed.trainer === 'object') ? parsed.trainer : {}
           };
         }
       }

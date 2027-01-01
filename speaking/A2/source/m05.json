@@ -1,0 +1,335 @@
+{
+  "module": 5,
+  "roleplay_scenario_bn": "Goethe A2 Teil 3 (যৌথ পরিকল্পনা): আপনি ও আপনার বন্ধু (AI) একসাথে দোকানে গিয়ে একটি হেডফোন ও চার্জার কেনার পরিকল্পনা করছেন। কোন বিভাগে যাবেন, কোন মডেলটি বেশি সাশ্রয়ী ও মানসম্মত, ছাড় ও ওয়ারেন্টি যাচাই করে কবে ও কোথায় দেখা করবেন—তা একসাথে ঠিক করুন।",
+  "monologue_prompt_bn": "Goethe A2 Teil 2 (মিনি-বক্তৃতা): কেনাকাটার অভ্যাস, দাম ও মানের তুলনা (Komparativ ও Superlativ), ত্রুটিপূর্ণ পণ্য বদলানো এবং কেনার সময় আপনার কাছে সবচেয়ে গুরুত্বপূর্ণ বিষয় নিয়ে একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A2-M05-A01",
+      "sec": "A",
+      "de": "Dieses Gerät ist günstiger als das Modell dort, und die Qualität ist auch besser.",
+      "bn": "এই যন্ত্রটি ওখানের মডেলটির চেয়ে বেশি সাশ্রয়ী, আর মানও বেশি ভালো।",
+      "grammar": "Komparativ (günstiger als / besser)",
+      "alt": [
+        "Dieses Modell ist viel günstiger als das Modell dort.",
+        "Die Qualität hier ist besser als im Internet."
+      ]
+    },
+    {
+      "id": "A2-M05-A02",
+      "sec": "A",
+      "de": "Dieser Kopfhörer ist genauso bequem wie mein Kopfhörer zu Hause.",
+      "bn": "এই হেডফোনটি আমার বাসার হেডফোনটির মতোই আরামদায়ক।",
+      "grammar": "Gleichheit (genauso … wie)",
+      "alt": [
+        "Dieser Kopfhörer ist so bequem wie der Kopfhörer dort.",
+        "Das Ladegerät ist so praktisch wie mein Ladegerät."
+      ]
+    },
+    {
+      "id": "A2-M05-A03",
+      "sec": "A",
+      "de": "Am liebsten kaufe ich im Sonderangebot ein, weil der Rabatt dort am höchsten ist.",
+      "bn": "আমি সবচেয়ে বেশি বিশেষ অফারে কেনাকাটা করতে পছন্দ করি, কারণ সেখানে ছাড় সবচেয়ে বেশি।",
+      "grammar": "Superlativ (am liebsten / am höchsten) + weil",
+      "alt": [
+        "Im Sonderangebot sind die Preise am günstigsten.",
+        "Hier ist der Rabatt am besten."
+      ]
+    },
+    {
+      "id": "A2-M05-A04",
+      "sec": "A",
+      "de": "Entschuldigung, dieses Ladegerät ist leider defekt und ich möchte es gern umtauschen.",
+      "bn": "মাফ করবেন, এই চার্জারটি দুঃখজনকভাবে ত্রুটিপূর্ণ এবং আমি এটি বদলে নিতে চাই।",
+      "grammar": "Reklamation + umtauschen (trennbar)",
+      "alt": [
+        "Entschuldigung, mein Gerät ist kaputt. Ich möchte es zurückgeben.",
+        "Ich möchte diesen Kopfhörer reklamieren."
+      ]
+    },
+    {
+      "id": "A2-M05-A05",
+      "sec": "A",
+      "de": "Ich habe den Kassenbon und die Quittung dabei, denn auf das Gerät gibt es zwei Jahre Garantie.",
+      "bn": "আমার সাথে ক্যাশমেমো ও রসিদ আছে, কারণ যন্ত্রটির ওপর দুই বছরের ওয়ারেন্টি রয়েছে।",
+      "grammar": "denn + es gibt + Kassenbon / Garantie",
+      "alt": [
+        "Hier ist mein Kassenbon für den Umtausch.",
+        "Das Gerät hat zwei Jahre Garantie."
+      ]
+    },
+    {
+      "id": "A2-M05-A06",
+      "sec": "A",
+      "de": "Der Mantel ist wärmer als die Jacke, aber diese Größe passt leider nicht.",
+      "bn": "কোটটি জ্যাকেটের চেয়ে বেশি উষ্ণ, কিন্তু এই সাইজটি দুঃখজনকভাবে ঠিকঠাক ফিট হচ্ছে না।",
+      "grammar": "Komparativ mit Umlaut (wärmer als) + passen",
+      "alt": [
+        "Die Jacke ist günstiger als der Mantel, aber der Mantel ist am wärmsten.",
+        "Diese Größe passt am besten."
+      ]
+    },
+    {
+      "id": "A2-M05-B01",
+      "sec": "B",
+      "q_de": "Was für ein Gerät möchtest du heute kaufen?",
+      "q_bn": "আজ তুমি কী ধরনের যন্ত্র কিনতে চাও?",
+      "de": "Ich möchte einen Kopfhörer kaufen, denn mein Kopfhörer ist kaputt.",
+      "bn": "আমি একটি হেডফোন কিনতে চাই, কারণ আমার হেডফোনটি নষ্ট হয়ে গেছে।",
+      "grammar": "was für ein + möchten + denn",
+      "alt": [
+        "Ich brauche ein Ladegerät mit Garantie.",
+        "Ich suche einen Kopfhörer für die Arbeit."
+      ]
+    },
+    {
+      "id": "A2-M05-B02",
+      "sec": "B",
+      "q_de": "Kaufst du lieber im Geschäft oder im Internet ein?",
+      "q_bn": "তুমি দোকানে কেনাকাটা করতে বেশি পছন্দ করো, নাকি ইন্টারনেটে?",
+      "de": "Ich kaufe lieber im Geschäft ein, weil ich dort die Qualität besser vergleichen kann.",
+      "bn": "আমি দোকানে কেনাকাটা করতে বেশি পছন্দ করি, কারণ সেখানে আমি মান বেশি ভালো তুলনা করতে পারি।",
+      "grammar": "lieber + weil + Komparativ (besser) + vergleichen",
+      "alt": [
+        "Im Geschäft kann ich die Größe sofort testen.",
+        "Im Internet sind die Preise oft günstiger, aber im Geschäft ist der Service besser."
+      ]
+    },
+    {
+      "id": "A2-M05-B03",
+      "sec": "B",
+      "q_de": "Ist dieses Ladegerät teurer als das Modell in der Abteilung dort?",
+      "q_bn": "এই চার্জারটি কি ওখানের বিভাগের মডেলটির চেয়ে বেশি দামি?",
+      "de": "Nein, es ist viel günstiger und genauso praktisch wie das Modell dort.",
+      "bn": "না, এটি অনেক বেশি সাশ্রয়ী এবং ওখানের মডেলটির মতোই ব্যবহারোপযোগী।",
+      "grammar": "viel + Komparativ (günstiger) + genauso … wie",
+      "alt": [
+        "Ja, es ist etwas teurer, aber die Qualität ist viel besser.",
+        "Nein, dieses Modell ist am günstigsten."
+      ]
+    },
+    {
+      "id": "A2-M05-B04",
+      "sec": "B",
+      "q_de": "Hast du noch den Kassenbon für den Umtausch?",
+      "q_bn": "পণ্য বদলানোর জন্য তোমার কাছে কি এখনো ক্যাশমেমোটা আছে?",
+      "de": "Ja, ich habe einen! Ich bezahle immer an der Kasse und behalte die Quittung.",
+      "bn": "হ্যাঁ, আমার কাছে একটি আছে! আমি সবসময় ক্যাশ কাউন্টারে টাকা দিই এবং রসিদটা রেখে দিই।",
+      "grammar": "Indefinitpronomen ohne Nomen (einen) + Kassenbon / Quittung",
+      "alt": [
+        "Ja, hier ist meiner!",
+        "Nein, ich habe leider keinen, aber ich habe die Quittung."
+      ]
+    },
+    {
+      "id": "A2-M05-B05",
+      "sec": "B",
+      "q_de": "Welcher Mantel gefällt dir am besten?",
+      "q_bn": "কোন কোটটি তোমার সবচেয়ে বেশি পছন্দ?",
+      "de": "Dieser Mantel in Blau gefällt mir am besten, denn er ist am bequemsten und am wärmsten.",
+      "bn": "নীল রঙের এই কোটটি আমার সবচেয়ে বেশি পছন্দ, কারণ এটি সবচেয়ে আরামদায়ক ও সবচেয়ে উষ্ণ।",
+      "grammar": "welcher / dieser + Superlativ (am besten / am bequemsten / am wärmsten)",
+      "alt": [
+        "Der Mantel hier ist am günstigsten und passt sehr gut.",
+        "Dieses Modell gefällt mir am meisten."
+      ]
+    },
+    {
+      "id": "A2-M05-B06",
+      "sec": "B",
+      "q_de": "Dein Ladegerät ist defekt. Was machst du jetzt?",
+      "q_bn": "তোমার চার্জারটি ত্রুটিপূর্ণ। তুমি এখন কী করবে?",
+      "de": "Ich gehe sofort ins Geschäft, reklamiere das Gerät und möchte mein Geld zurückbekommen oder es umtauschen.",
+      "bn": "আমি এখনই দোকানে যাব, যন্ত্রটির ব্যাপারে অভিযোগ করব এবং টাকা ফেরত নিতে বা এটি বদলে নিতে চাইব।",
+      "grammar": "reklamieren + umtauschen + Modalverb möchten",
+      "alt": [
+        "Ich gehe an die Kasse und gebe das Gerät zurück.",
+        "Ich zeige den Kassenbon und tausche das Ladegerät um."
+      ]
+    },
+    {
+      "id": "A2-M05-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Wir wollen morgen zusammen einkaufen gehen. Was für ein Gerät möchtest du kaufen?",
+      "bn": "হ্যালো! আমরা আগামীকাল একসাথে কেনাকাটা করতে যেতে চাই। তুমি কী ধরনের যন্ত্র কিনতে চাও?",
+      "grammar": "was für ein + wollen / möchten"
+    },
+    {
+      "id": "A2-M05-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich möchte einen Kopfhörer und ein Ladegerät kaufen, weil mein Ladegerät kaputt ist.",
+      "bn": "আমি একটি হেডফোন এবং একটি চার্জার কিনতে চাই, কারণ আমার চার্জারটি নষ্ট।",
+      "grammar": "weil + Akkusativ + kaputt",
+      "alt": [
+        "Ich brauche ein Ladegerät und einen Kopfhörer, denn mein Gerät funktioniert nicht."
+      ]
+    },
+    {
+      "id": "A2-M05-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Gut! Im Kaufhaus gibt es eine Abteilung für Elektronik mit zehn Prozent Rabatt als Sonderangebot. Sollen wir um zehn Uhr gehen?",
+      "bn": "ভালো! ডিপার্টমেন্টাল স্টোরে ইলেকট্রনিক্সের একটি বিভাগ আছে যেখানে বিশেষ অফারে দশ শতাংশ ছাড় চলছে। আমরা কি সকাল দশটায় যাব?",
+      "grammar": "es gibt + Sonderangebot / Rabatt + sollen"
+    },
+    {
+      "id": "A2-M05-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Am Nachmittag ist es besser als am Morgen, weil ich bis zwölf Uhr arbeiten muss. Geht es um vierzehn Uhr?",
+      "bn": "সকালের চেয়ে বিকেল বেশি ভালো, কারণ আমাকে বারোটা পর্যন্ত কাজ করতে হবে। দুপুর দুটায় কি যাওয়া যাবে?",
+      "grammar": "Komparativ (besser als) + weil + Vorschlag",
+      "alt": [
+        "Um vierzehn Uhr habe ich mehr Zeit als am Morgen.",
+        "Nachmittags passt es viel besser als um zehn Uhr."
+      ]
+    },
+    {
+      "id": "A2-M05-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, vierzehn Uhr ist perfekt! Dort können wir zwei Modelle vergleichen. Was ist für dich am wichtigsten: der Preis oder die Qualität?",
+      "bn": "হ্যাঁ, দুপুর দুটো একদম ঠিক! সেখানে আমরা দুটি মডেল তুলনা করতে পারব। তোমার কাছে সবচেয়ে গুরুত্বপূর্ণ কী: দাম নাকি মান?",
+      "grammar": "vergleichen + Superlativ (am wichtigsten)"
+    },
+    {
+      "id": "A2-M05-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Die Qualität und die Garantie sind am wichtigsten, aber der Preis soll auch günstig sein. Ein Gerät ohne Garantie kaufe ich nicht.",
+      "bn": "মান এবং ওয়ারেন্টি সবচেয়ে গুরুত্বপূর্ণ, তবে দামও সাশ্রয়ী হওয়া উচিত। ওয়ারেন্টি ছাড়া কোনো যন্ত্র আমি কিনি না।",
+      "grammar": "Superlativ (am wichtigsten) + sollen + ohne",
+      "alt": [
+        "Am wichtigsten ist die Qualität, aber ein Rabatt ist auch super.",
+        "Ich vergleiche immer die Qualität und die Garantie."
+      ]
+    },
+    {
+      "id": "A2-M05-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Das finde ich auch! Ist dein Rucksack so groß wie meine Tasche? Dann können wir alles gut tragen.",
+      "bn": "আমারও তাই মনে হয়! তোমার ব্যাকপ্যাকটি কি আমার ব্যাগের মতোই বড়? তাহলে আমরা সবকিছু ভালোভাবে বহন করতে পারব।",
+      "grammar": "Gleichheit (so groß wie) + können"
+    },
+    {
+      "id": "A2-M05-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, mein Rucksack ist sogar größer als deine Tasche! Wir treffen uns um vierzehn Uhr am Eingang und behalten an der Kasse den Kassenbon.",
+      "bn": "হ্যাঁ, আমার ব্যাকপ্যাকটি তোমার ব্যাগের চেয়েও বড়! আমরা দুপুর দুটায় প্রবেশপথে দেখা করব এবং ক্যাশ কাউন্টারে ক্যাশমেমোটা যত্ন করে রাখব।",
+      "grammar": "Komparativ mit Umlaut (größer als) + Einigung (Teil 3)",
+      "alt": [
+        "Super, dann treffen wir uns um vierzehn Uhr am Eingang!",
+        "Abgemacht! Wir vergleichen alles in der Abteilung und zahlen an der Kasse."
+      ]
+    },
+    {
+      "id": "A2-M05-D01",
+      "sec": "D",
+      "de": "Ich kaufe gern in der Stadt ein und vergleiche dort immer die Preise und die Qualität.",
+      "bn": "আমি শহরে কেনাকাটা করতে পছন্দ করি এবং সেখানে সবসময় দাম ও মান তুলনা করি।",
+      "grammar": "trennbares Verb (einkaufen) + vergleichen",
+      "alt": [
+        "Am Wochenende kaufe ich oft im Kaufhaus ein und vergleiche die Angebote."
+      ]
+    },
+    {
+      "id": "A2-M05-D02",
+      "sec": "D",
+      "de": "Für mich ist ein Geschäft viel besser als das Internet, weil ich die Größe sofort testen kann.",
+      "bn": "আমার কাছে ইন্টারনেটের চেয়ে দোকান অনেক বেশি ভালো, কারণ আমি সাথে সাথেই সাইজ যাচাই করতে পারি।",
+      "grammar": "viel + Komparativ (besser als) + weil",
+      "alt": [
+        "Im Geschäft kann ich Kleidung sofort testen und die Qualität prüfen."
+      ]
+    },
+    {
+      "id": "A2-M05-D03",
+      "sec": "D",
+      "de": "Vor zwei Wochen war mein Ladegerät defekt, aber ich hatte den Kassenbon und konnte es an der Kasse umtauschen.",
+      "bn": "দুই সপ্তাহ আগে আমার চার্জারটি ত্রুটিপূর্ণ ছিল, কিন্তু আমার কাছে ক্যাশমেমো ছিল এবং আমি ক্যাশ কাউন্টারে এটি বদলে নিতে পেরেছিলাম।",
+      "grammar": "Präteritum (war / hatte / konnte) + umtauschen",
+      "alt": [
+        "Vor einem Monat habe ich einen Kopfhörer zurückgegeben, weil er kaputt war."
+      ]
+    },
+    {
+      "id": "A2-M05-D04",
+      "sec": "D",
+      "de": "Meine Schuhe müssen genauso bequem wie praktisch sein, und ein Sonderangebot mit Rabatt gefällt mir am besten.",
+      "bn": "আমার জুতাগুলো ব্যবহারোপযোগীর মতোই আরামদায়ক হতে হবে, আর ছাড়সহ বিশেষ অফার আমার সবচেয়ে বেশি পছন্দ।",
+      "grammar": "genauso … wie + Superlativ (am besten)",
+      "alt": [
+        "Kleidung muss bequem und praktisch sein, und Angebote mit Rabatt finde ich super."
+      ]
+    },
+    {
+      "id": "A2-M05-D05",
+      "sec": "D",
+      "de": "Am wichtigsten sind die Qualität und die Garantie, denn ich möchte ein Gerät nicht oft reklamieren oder zurückgeben.",
+      "bn": "সবচেয়ে গুরুত্বপূর্ণ হলো মান এবং ওয়ারেন্টি, কারণ আমি কোনো যন্ত্র বারবার অভিযোগ করে ফেরত দিতে চাই না।",
+      "grammar": "Superlativ (am wichtigsten) + denn + reklamieren / zurückgeben",
+      "alt": [
+        "Die Garantie ist am wichtigsten, denn ein Umtausch kostet Zeit."
+      ]
+    },
+    {
+      "id": "A2-M05-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Ich habe gestern meinen Kopfhörer zurückgegeben, weil das Gerät leider kaputt war.",
+      "bn": "গতকাল আমি আমার হেডফোনটি ফেরত দিয়েছি, কারণ যন্ত্রটি দুঃখজনকভাবে নষ্ট ছিল।",
+      "grammar": "Perfekt (M01) + weil + Präteritum war",
+      "alt": [
+        "Ich habe die Jacke umgetauscht, weil die Größe zu klein war."
+      ]
+    },
+    {
+      "id": "A2-M05-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Der Kassenbon liegt auf dem Tisch und ich lege die Quittung in die Schublade.",
+      "bn": "ক্যাশমেমোটি টেবিলের ওপর পড়ে আছে এবং আমি রসিদটি ড্রয়ারের ভেতর রাখছি।",
+      "grammar": "Wechselpräpositionen Wo/Wohin (M02) + liegen / legen",
+      "alt": [
+        "Das Ladegerät liegt auf dem Schreibtisch und ich stecke es in die Tasche."
+      ]
+    },
+    {
+      "id": "A2-M05-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Der Verkäufer hat gesagt, dass ich die Quittung für den Umtausch zeigen musste.",
+      "bn": "বিক্রেতা বলেছেন যে পণ্য বদলানোর জন্য আমাকে রসিদটি দেখাতে হয়েছিল।",
+      "grammar": "dass-Satz + Präteritum Modalverb musste (M03)",
+      "alt": [
+        "Die Verkäuferin hat gesagt, dass es zehn Prozent Rabatt gibt."
+      ]
+    },
+    {
+      "id": "A2-M05-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Heute fühle ich mich viel besser als gestern, aber ich soll mich noch ausruhen.",
+      "bn": "আজ আমি গতকালের চেয়ে অনেক বেশি ভালো অনুভব করছি, তবে আমার আরও একটু বিশ্রাম নেওয়া উচিত।",
+      "grammar": "Reflexivverb + sollen (M04) + Komparativ (viel besser als)",
+      "alt": [
+        "Nach dem Tee fühle ich mich besser als am Morgen."
+      ]
+    },
+    {
+      "id": "A2-M05-E05",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Meine Wohnung im Erdgeschoss ist größer als mein Zimmer in [Stadt] und die Küche ist am hellsten.",
+      "bn": "নিচতলায় আমার ফ্ল্যাটটি [Stadt]-এর আমার ঘরের চেয়ে বড় এবং রান্নাঘরটি সবচেয়ে আলোকিত।",
+      "grammar": "Wohnen (M02) + Komparativ (größer als) + Superlativ (am hellsten)",
+      "alt": [
+        "Die Wohnung im zweiten Stock ist ruhiger als im Erdgeschoss."
+      ]
+    }
+  ]
+}

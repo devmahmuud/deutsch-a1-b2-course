@@ -1,0 +1,347 @@
+{
+  "module": 11,
+  "roleplay_scenario_bn": "আপনার বন্ধুদের বিয়ে উপলক্ষে আপনি ও আপনার জার্মান বন্ধু একসাথে একটি চমকপ্রদ অনুষ্ঠানের পরিকল্পনা করছেন। কে উপহার কিনবে, কে সাজসজ্জা ও মোমবাতি আনবে এবং সব অতিথি দাওয়াতপত্র পেয়েছে কি না তা একসাথে ঠিক করুন।",
+  "monologue_prompt_bn": "বাংলাদেশে আপনার শৈশবের উৎসবের স্মৃতি, পরিবারের ঐতিহ্য এবং জার্মানিতে উৎসব দেখার অভিজ্ঞতা নিয়ে একটানা ৫টি জার্মান বাক্য বলুন। (অতীতে als ও immer wenn ব্যবহার করুন।)",
+  "items": [
+    {
+      "id": "A2-M11-A01",
+      "sec": "A",
+      "de": "Als ich klein war, haben wir in meiner Kindheit jedes große Fest mit allen Verwandten gefeiert.",
+      "bn": "আমি যখন ছোট ছিলাম, তখন শৈশবে প্রতিটি বড় উৎসব আমরা সব আত্মীয়স্বজনের সাথে উদযাপন করেছি।",
+      "grammar": "als (Vergangenheit, Lebensphase) + Perfekt (haben … gefeiert)",
+      "alt": [
+        "Als ich Kind war, haben wir das Zuckerfest immer bei meinen Großeltern gefeiert.",
+        "Als ich zwölf Jahre alt war, habe ich meine erste große Hochzeit besucht."
+      ]
+    },
+    {
+      "id": "A2-M11-A02",
+      "sec": "A",
+      "de": "Immer wenn ein wichtiger Feiertag war, haben wir Besuch bekommen und zusammen gegessen.",
+      "bn": "যখনই কোনো গুরুত্বপূর্ণ সরকারি ছুটির দিন হতো, তখনই আমাদের বাসায় অতিথি আসতেন এবং আমরা একসাথে খেতাম।",
+      "grammar": "immer wenn (wiederholte Vergangenheit) + Perfekt",
+      "alt": [
+        "Immer wenn wir früher gefeiert haben, sind alle Verwandten zu Besuch gekommen.",
+        "Wenn im Dezember ein Feiertag ist, besuchen wir unsere Freunde."
+      ]
+    },
+    {
+      "id": "A2-M11-A03",
+      "sec": "A",
+      "de": "Ich weiß noch nicht, ob alle Gäste pünktlich zur Hochzeit kommen.",
+      "bn": "আমি এখনো জানি না, সব অতিথি সময়মতো বিয়েতে আসবেন কি না।",
+      "grammar": "ob-Satz (Unsicherheit, Verb am Ende) + Hochzeit",
+      "alt": [
+        "Ich bin nicht sicher, ob mein Bruder morgen zur Feier kommt.",
+        "Sie fragt, ob wir noch etwas zum Essen mitbringen sollen."
+      ]
+    },
+    {
+      "id": "A2-M11-A04",
+      "sec": "A",
+      "de": "Können Sie mir sagen, ob der Weihnachtsmarkt am Sonntag geöffnet ist?",
+      "bn": "আপনি কি আমাকে বলতে পারেন, রবিবার বড়দিনের মেলা খোলা আছে কি না?",
+      "grammar": "Indirekte Ja/Nein-Frage mit ob + Weihnachtsmarkt",
+      "alt": [
+        "Wissen Sie, ob der Weihnachtsmarkt heute bis zwanzig Uhr geöffnet ist?",
+        "Können Sie mir sagen, ob der Karneval morgen in der Altstadt beginnt?"
+      ]
+    },
+    {
+      "id": "A2-M11-A05",
+      "sec": "A",
+      "de": "Ich erinnere mich sehr gern an diese schöne Tradition und diesen alten Brauch aus meiner Heimat.",
+      "bn": "আমার দেশের এই সুন্দর ঐতিহ্য ও পুরোনো রীতিনীতির কথা আমার খুব আনন্দের সাথে মনে পড়ে।",
+      "grammar": "Reflexivverb sich erinnern an + Tradition / Brauch",
+      "alt": [
+        "Ich erinnere mich noch sehr gut an die Feste aus meiner Kindheit.",
+        "Dieser alte Brauch ist eine wichtige Tradition in unserer Familie."
+      ]
+    },
+    {
+      "id": "A2-M11-A06",
+      "sec": "A",
+      "de": "Wir gratulieren unseren Freunden herzlich zur Hochzeit und schenken ihnen ein schönes Geschenk.",
+      "bn": "আমরা আমাদের বন্ধুদের বিয়ের আন্তরিক অভিনন্দন জানাই এবং তাঁদের একটি সুন্দর উপহার দিই।",
+      "grammar": "Dativ-Verb gratulieren + schenken (Dativ vor Akkusativ)",
+      "alt": [
+        "Ich gratuliere dir herzlich zum Geburtstag und schenke dir Blumen.",
+        "Alle Gäste gratulieren der Familie und bringen ein Geschenk mit."
+      ]
+    },
+    {
+      "id": "A2-M11-B01",
+      "sec": "B",
+      "q_de": "An welches Fest aus Ihrer Kindheit erinnern Sie sich besonders gern?",
+      "q_bn": "আপনার শৈশবের কোন উৎসবের কথা আপনার বিশেষভাবে আনন্দের সাথে মনে পড়ে?",
+      "de": "Als ich zehn Jahre alt war, haben wir das Zuckerfest gefeiert und ich habe viele Geschenke bekommen.",
+      "bn": "আমার বয়স যখন দশ বছর ছিল, তখন আমরা ঈদুল ফিতর উদযাপন করেছি এবং আমি অনেক উপহার পেয়েছি।",
+      "grammar": "als (einmalige Vergangenheit) + Perfekt + Geschenk",
+      "alt": [
+        "Als ich Kind war, war das Neujahrsfest meine schönste Erinnerung.",
+        "Ich erinnere mich gern an die Hochzeit meiner Schwester."
+      ]
+    },
+    {
+      "id": "A2-M11-B02",
+      "sec": "B",
+      "q_de": "Was haben Sie früher immer gemacht, wenn ein Feiertag war?",
+      "q_bn": "আগে সরকারি ছুটির দিন হলে আপনি সবসময় কী করতেন?",
+      "de": "Immer wenn ein Feiertag war, sind unsere Verwandten zu Besuch gekommen und die Stimmung war wunderbar.",
+      "bn": "যখনই সরকারি ছুটির দিন হতো, আমাদের আত্মীয়স্বজন বেড়াতে আসতেন এবং উৎসবের আমেজ চমৎকার হতো।",
+      "grammar": "immer wenn (Vergangenheit) + Perfekt (sind gekommen) + Stimmung",
+      "alt": [
+        "Immer wenn ein Feiertag war, haben wir zusammen gekocht und Musik gehört.",
+        "Immer wenn Besuch da war, haben wir den ganzen Abend gelacht."
+      ]
+    },
+    {
+      "id": "A2-M11-B03",
+      "sec": "B",
+      "q_de": "Wissen Sie, ob es heute Abend ein Feuerwerk gibt?",
+      "q_bn": "আপনি কি জানেন, আজ সন্ধ্যায় আতশবাজি আছে কি না?",
+      "de": "Ich bin nicht sicher, ob es heute ein Feuerwerk gibt, aber wir können die Nachbarn fragen.",
+      "bn": "আমি নিশ্চিত নই আজ আতশবাজি আছে কি না, তবে আমরা প্রতিবেশীদের জিজ্ঞেস করতে পারি।",
+      "grammar": "ob-Satz + es gibt + Feuerwerk",
+      "alt": [
+        "Ja, ich weiß, dass es um Mitternacht ein großes Feuerwerk gibt.",
+        "Ich weiß leider nicht, ob das Feuerwerk heute stattfindet."
+      ]
+    },
+    {
+      "id": "A2-M11-B04",
+      "sec": "B",
+      "q_de": "Haben Sie in Deutschland schon den Karneval erlebt?",
+      "q_bn": "আপনি কি জার্মানিতে ইতিমধ্যে কার্নিভাল উৎসব দেখেছেন?",
+      "de": "Ja, als ich letztes Jahr in Köln war, habe ich den Karneval gesehen und die Stimmung hat mir sehr gefallen.",
+      "bn": "হ্যাঁ, গত বছর আমি যখন কোলোনে ছিলাম, তখন কার্নিভাল দেখেছি এবং উৎসবের আমেজ আমার খুব ভালো লেগেছে।",
+      "grammar": "als (einmalig) + Perfekt (habe gesehen / hat gefallen) + Karneval",
+      "alt": [
+        "Noch nicht, aber ich habe letzten Winter den Weihnachtsmarkt in München besucht.",
+        "Ja, als ich in Köln war, habe ich die bunten Kostüme im Karneval gesehen."
+      ]
+    },
+    {
+      "id": "A2-M11-B05",
+      "sec": "B",
+      "q_de": "Was möchten Sie zur Feier mitbringen?",
+      "q_bn": "উৎসবে আপনি সাথে করে কী নিয়ে আসতে চান?",
+      "de": "Ich möchte eine schöne Dekoration, bunte Kerzen und eine kleine Überraschung mitbringen.",
+      "bn": "আমি সুন্দর সাজসজ্জা, রঙিন মোমবাতি এবং ছোট একটি উপহার সাথে করে নিয়ে আসতে চাই।",
+      "grammar": "möchten + trennbares Verb mitbringen + Dekoration / Kerze",
+      "alt": [
+        "Ich möchte gern Kuchen und bunte Kerzen mitbringen.",
+        "Ich kann die Dekoration für den Raum mitbringen."
+      ]
+    },
+    {
+      "id": "A2-M11-B06",
+      "sec": "B",
+      "q_de": "Haben Sie schon die Einladungskarte geschickt und Ihrem Freund gratuliert?",
+      "q_bn": "আপনি কি ইতিমধ্যে দাওয়াতপত্র পাঠিয়েছেন এবং আপনার বন্ধুকে অভিনন্দন জানিয়েছেন?",
+      "de": "Ja, die Einladungskarte ist schon weg, und ich habe ihm einen herzlichen Glückwunsch geschrieben.",
+      "bn": "হ্যাঁ, দাওয়াতপত্র ইতিমধ্যে পাঠানো হয়ে গেছে এবং আমি তাঁকে আন্তরিক শুভেচ্ছা লিখেছি।",
+      "grammar": "Perfekt + Dativ (ihm) + Einladungskarte / Glückwunsch",
+      "alt": [
+        "Ja, ich habe ihn schon angerufen und ihm herzlich gratuliert.",
+        "Ich schicke die Einladungskarte heute noch per Post."
+      ]
+    },
+    {
+      "id": "A2-M11-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo [Name]! Nächsten Samstag feiern unsere Freunde ihre Hochzeit. Wollen wir zusammen eine kleine Überraschung planen?",
+      "bn": "হ্যালো [Name]! আগামী শনিবার আমাদের বন্ধুদের বিয়ের উৎসব। আমরা কি একসাথে একটি ছোট চমকের পরিকল্পনা করব?",
+      "grammar": "Modalverb wollen + feiern / Hochzeit"
+    },
+    {
+      "id": "A2-M11-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, sehr gern! Weißt du schon, ob alle Verwandten und Freunde die Einladungskarte bekommen haben?",
+      "bn": "হ্যাঁ, অবশ্যই! তুমি কি ইতিমধ্যে জানো, সব আত্মীয়স্বজন ও বন্ধুরা দাওয়াতপত্র পেয়েছে কি না?",
+      "grammar": "ob-Satz + Perfekt + Verwandten / Einladungskarte",
+      "alt": [
+        "Ja, super Idee! Weißt du, ob alle Gäste am Samstag Zeit haben?",
+        "Sehr gern! Ich frage gleich, ob alle Verwandten kommen können."
+      ]
+    },
+    {
+      "id": "A2-M11-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, fast alle kommen! Wer kauft das Geschenk und schreibt den Glückwunsch auf die Karte?",
+      "bn": "হ্যাঁ, প্রায় সবাই আসছে! উপহার কে কিনবে এবং কার্ডে শুভেচ্ছা কে লিখবে?",
+      "grammar": "W-Frage + Geschenk / Glückwunsch"
+    },
+    {
+      "id": "A2-M11-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich kaufe das Geschenk, und wir schreiben zusammen einen lieben Glückwunsch, um dem Paar herzlich zu gratulieren.",
+      "bn": "আমি উপহারটি কিনব, এবং দম্পতিকে আন্তরিক অভিনন্দন জানানোর জন্য আমরা একসাথে সুন্দর শুভেচ্ছা লিখব।",
+      "grammar": "um … zu + Dativ-Verb gratulieren + Geschenk / Glückwunsch",
+      "alt": [
+        "Ich besorge das Geschenk und bringe eine schöne Karte für den Glückwunsch mit.",
+        "Wir können das Geschenk zusammen kaufen und dem Paar gemeinsam gratulieren."
+      ]
+    },
+    {
+      "id": "A2-M11-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Prima! Ich kümmere mich um die Dekoration und bringe schöne Kerzen für die Tische mit. Was meinst du, sollen wir Musik organisieren?",
+      "bn": "চমৎকার! আমি সাজসজ্জার দায়িত্ব নিচ্ছি এবং টেবিলের জন্য সুন্দর মোমবাতি নিয়ে আসব। তোমার কী মনে হয়, আমাদের কি গানের ব্যবস্থা করা উচিত?",
+      "grammar": "sich kümmern um + mitbringen + sollen + Dekoration / Kerze"
+    },
+    {
+      "id": "A2-M11-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, unbedingt! Gute Musik macht immer eine tolle Stimmung. Kannst du fragen, ob wir abends ein kleines Feuerwerk machen dürfen?",
+      "bn": "হ্যাঁ, অবশ্যই! ভালো গান সবসময় দারুণ উৎসবের আমেজ তৈরি করে। তুমি কি জিজ্ঞেস করতে পারো, সন্ধ্যায় আমরা ছোট আতশবাজি ফোটাতে পারব কি না?",
+      "grammar": "ob-Satz + Modalverb dürfen + Stimmung / Feuerwerk",
+      "alt": [
+        "Ja, Musik ist wichtig für eine gute Stimmung! Und ich bringe noch etwas zu essen mit.",
+        "Gute Idee! Ich frage auch, ob wir dort bis Mitternacht feiern dürfen."
+      ]
+    },
+    {
+      "id": "A2-M11-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Gute Frage, ich rufe heute im Restaurant an und frage, ob das erlaubt ist. Wann treffen wir uns am Samstag?",
+      "bn": "ভালো প্রশ্ন, আমি আজ রেস্তোরাঁয় ফোন করে জিজ্ঞেস করব এটি অনুমোদিত কি না। শনিবার আমরা কখন দেখা করব?",
+      "grammar": "anrufen + ob-Satz + Wann-Frage"
+    },
+    {
+      "id": "A2-M11-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Lass uns um sechzehn Uhr treffen, dann können wir in Ruhe alles vorbereiten und das Essen mitbringen.",
+      "bn": "চলো বিকেল চারটায় দেখা করি, তাহলে আমরা শান্তভাবে সবকিছু প্রস্তুত করতে এবং খাবার সাথে নিয়ে আসতে পারব।",
+      "grammar": "Vorschlag (Lass uns) + können + mitbringen",
+      "alt": [
+        "Passt dir fünfzehn Uhr vor dem Restaurant? Dann haben wir genug Zeit.",
+        "Treffen wir uns um sechzehn Uhr! Ich bringe das Geschenk und die Kerzen mit."
+      ]
+    },
+    {
+      "id": "A2-M11-D01",
+      "sec": "D",
+      "de": "Ich habe viele schöne Erinnerungen an die Feste aus meiner Kindheit in Bangladesch.",
+      "bn": "বাংলাদেশে আমার শৈশবের উৎসবগুলো নিয়ে আমার অনেক সুন্দর স্মৃতি আছে।",
+      "grammar": "Erinnerung an + Fest / Kindheit",
+      "alt": [
+        "Meine schönsten Erinnerungen sind die Familienfeste in meiner Kindheit."
+      ]
+    },
+    {
+      "id": "A2-M11-D02",
+      "sec": "D",
+      "de": "Immer wenn wir früher ein großes Fest gefeiert haben, haben wir das Haus mit Kerzen und bunter Dekoration geschmückt.",
+      "bn": "আগে যখনই আমরা বড় কোনো উৎসব উদযাপন করতাম, তখন মোমবাতি ও রঙিন সাজসজ্জা দিয়ে বাড়ি সাজাতাম।",
+      "grammar": "immer wenn (Vergangenheit) + Perfekt + Kerze / Dekoration",
+      "alt": [
+        "Immer wenn ein Fest war, haben wir das ganze Haus bunt dekoriert."
+      ]
+    },
+    {
+      "id": "A2-M11-D03",
+      "sec": "D",
+      "de": "Unsere Verwandten sind zu Besuch gekommen, und wir haben nach alter Tradition zusammen gekocht und Geschenke ausgetauscht.",
+      "bn": "আমাদের আত্মীয়স্বজন বেড়াতে আসতেন, এবং আমরা পুরোনো ঐতিহ্য অনুযায়ী একসাথে রান্না করতাম ও উপহার বিনিময় করতাম।",
+      "grammar": "Perfekt (sein / haben) + Verwandten / Besuch / Tradition / Geschenk",
+      "alt": [
+        "Alle Verwandten sind gekommen und wir haben traditionelles Essen gekocht."
+      ]
+    },
+    {
+      "id": "A2-M11-D04",
+      "sec": "D",
+      "de": "Als ich zum ersten Mal in Deutschland war, habe ich im Dezember einen Weihnachtsmarkt besucht und einen ganz neuen Brauch kennengelernt.",
+      "bn": "আমি যখন প্রথমবার জার্মানিতে গিয়েছিলাম, তখন ডিসেম্বরে একটি বড়দিনের মেলা ঘুরে দেখেছি এবং একদম নতুন একটি রীতিনীতি জেনেছি।",
+      "grammar": "als (einmalig) + Perfekt (besucht / kennengelernt) + Weihnachtsmarkt / Brauch",
+      "alt": [
+        "Als ich im Winter in Deutschland war, habe ich meinen ersten Weihnachtsmarkt erlebt."
+      ]
+    },
+    {
+      "id": "A2-M11-D05",
+      "sec": "D",
+      "de": "Die Stimmung mit den Lichtern war fantastisch, und ich freue mich schon, wenn wir das nächste Fest zusammen feiern.",
+      "bn": "আলোকসজ্জাসহ উৎসবের আমেজ ছিল দারুণ, এবং পরবর্তী উৎসব আমরা একসাথে উদযাপন করব ভেবে এখনই আমার আনন্দ লাগছে।",
+      "grammar": "Präteritum war + wenn (Zukunft) + Stimmung / feiern",
+      "alt": [
+        "Die Stimmung war wunderschön, und ich feiere sehr gern mit Freunden aus beiden Ländern."
+      ]
+    },
+    {
+      "id": "A2-M11-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Ich erinnere mich gern an das letzte Fest, weil die Stimmung besonders warm und freundlich war.",
+      "bn": "গত উৎসবটির কথা আমার আনন্দের সাথে মনে পড়ে, কারণ উৎসবের আমেজ ছিল বিশেষভাবে উষ্ণ ও বন্ধুত্বপূর্ণ।",
+      "grammar": "M01 Review: weil-Satz + sich erinnern + Stimmung",
+      "alt": [
+        "Wir haben lange gefeiert, weil alle Verwandten da waren."
+      ]
+    },
+    {
+      "id": "A2-M11-E02",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Der Karneval ist lauter als der Weihnachtsmarkt, aber am schönsten finde ich das Feuerwerk am Abend.",
+      "bn": "বড়দিনের মেলার চেয়ে কার্নিভাল বেশি কোলাহলপূর্ণ, কিন্তু সন্ধ্যার আতশবাজি আমার কাছে সবচেয়ে সুন্দর লাগে।",
+      "grammar": "M05 Review: Komparativ (lauter als) + Superlativ (am schönsten)",
+      "alt": [
+        "Dieses Fest war größer als letztes Jahr und die Stimmung war besser."
+      ]
+    },
+    {
+      "id": "A2-M11-E03",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Zu einer großen Hochzeit bringt man oft ein schönes Geschenk und einen herzlichen Glückwunsch mit.",
+      "bn": "বড় কোনো বিয়ের অনুষ্ঠানে প্রায়ই সুন্দর একটি উপহার ও আন্তরিক শুভেচ্ছা সাথে নিয়ে যাওয়া হয়।",
+      "grammar": "M07 Review: Adjektivdeklination nach ein + man + mitbringen",
+      "alt": [
+        "Zu einem deutschen Fest bringe ich gern ein kleines Geschenk mit."
+      ]
+    },
+    {
+      "id": "A2-M11-E04",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Wir laden alle Verwandten früh ein, um diesen wichtigen Feiertag gemeinsam zu feiern.",
+      "bn": "এই গুরুত্বপূর্ণ ছুটির দিনটি একসাথে উদযাপন করার জন্য আমরা আগেভাগেই সব আত্মীয়স্বজনকে আমন্ত্রণ জানাই।",
+      "grammar": "M08 Review: um … zu + Verwandten / Feiertag / feiern",
+      "alt": [
+        "Ich backe heute Kuchen, um meinen Freunden eine Freude zu machen."
+      ]
+    },
+    {
+      "id": "A2-M11-E05",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Mein Freund schenkt seiner Schwester eine bunte Kerze und schickt ihr die Einladungskarte per Post.",
+      "bn": "আমার বন্ধু তার বোনকে একটি রঙিন মোমবাতি উপহার দেয় এবং ডাকযোগে তাকে দাওয়াতপত্র পাঠায়।",
+      "grammar": "M09 Review: Dativ vor Akkusativ + Pronomen (ihr) + schenken",
+      "alt": [
+        "Ich schicke meinen Verwandten die Einladungskarte schon einen Monat vorher."
+      ]
+    },
+    {
+      "id": "A2-M11-E06",
+      "sec": "E",
+      "from_m": "10",
+      "de": "Die Einladungskarten werden heute gedruckt, und die Dekoration, die wir ausgesucht haben, ist sehr bunt.",
+      "bn": "দাওয়াতপত্রগুলো আজ ছাপা হচ্ছে, এবং আমরা যে সাজসজ্জা বেছে নিয়েছি তা খুবই রঙিন।",
+      "grammar": "M10 Review: Passiv Präsens + Relativsatz Akkusativ fem. (die)",
+      "alt": [
+        "Das Fest wird im Garten gefeiert, und die Kerzen, die wir gekauft haben, sind sehr schön."
+      ]
+    }
+  ]
+}

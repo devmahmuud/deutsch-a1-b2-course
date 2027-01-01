@@ -1,0 +1,298 @@
+{
+  "module": 3,
+  "roleplay_scenario_bn": "গোয়েথে A2 অংশ ৩ (কর্মক্ষেত্রে শিফট ও কাজের পরিকল্পনা): আপনার সহকর্মী অসুস্থ থাকায় আরেক সহকর্মী (AI)-র সাথে মিলে আগামীকালের সকালের শিফট, ওভারটাইম, মিটিংয়ের সময় এবং শুক্রবার আগেভাগে কাজের দিন শেষ করা (Feierabend) নিয়ে পরিকল্পনা করুন।",
+  "monologue_prompt_bn": "গোয়েথে A2 অংশ ২ (কর্মক্ষেত্র ও কাজ নিয়ে বলা): আপনার দল, দায়িত্ব, শিফট ও বিরতি, গতকালের কাজের অভিজ্ঞতা (konnte / musste / wollte / durfte) এবং ছুটি বা ভবিষ্যৎ আশা (dass) নিয়ে একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A2-M03-A1",
+      "sec": "A",
+      "de": "Der Chef sagt, dass die Besprechung heute um zehn Uhr beginnt.",
+      "bn": "বস বলছেন যে মিটিংটি আজ দশটায় শুরু হবে।",
+      "grammar": "Nebensatz mit dass (Verb am Ende)",
+      "alt": [
+        "Die Chefin sagt, dass wir um neun Uhr eine Besprechung haben."
+      ]
+    },
+    {
+      "id": "A2-M03-A2",
+      "sec": "A",
+      "de": "Ich weiß, dass mein Team alle Aufgaben pünktlich erledigt.",
+      "bn": "আমি জানি যে আমার দল সব দায়িত্ব সময়মতো সম্পন্ন করে।",
+      "grammar": "dass + Team / Aufgabe / pünktlich / erledigen",
+      "alt": [
+        "Ich denke, dass ich diese Aufgabe heute noch erledigen kann."
+      ]
+    },
+    {
+      "id": "A2-M03-A3",
+      "sec": "A",
+      "de": "Gestern musste ich zwei Überstunden machen, aber am Freitag mache ich früher Feierabend.",
+      "bn": "গতকাল আমাকে দুই ঘণ্টা ওভারটাইম করতে হয়েছিল, কিন্তু শুক্রবার আমি আগেভাগে কাজ শেষ করব।",
+      "grammar": "Modalverb Präteritum (musste) + Überstunden + Feierabend",
+      "alt": [
+        "Am Montag musste ich lange arbeiten und konnte nicht pünktlich nach Hause gehen."
+      ]
+    },
+    {
+      "id": "A2-M03-A4",
+      "sec": "A",
+      "de": "Ich konnte gestern nicht in die Frühschicht kommen, aber ich habe dem Chef Bescheid gesagt.",
+      "bn": "আমি গতকাল সকালের শিফটে আসতে পারিনি, কিন্তু আমি বসকে জানিয়ে দিয়েছি।",
+      "grammar": "Modalverb Präteritum (konnte) + Frühschicht + Bescheid sagen",
+      "alt": [
+        "Er konnte die Schicht nicht machen und hat dem Team Bescheid gesagt."
+      ]
+    },
+    {
+      "id": "A2-M03-A5",
+      "sec": "A",
+      "de": "Im August wollte ich Urlaub nehmen, aber ich durfte nur eine Woche frei nehmen.",
+      "bn": "আগস্টে আমি ছুটি নিতে চেয়েছিলাম, কিন্তু আমি মাত্র এক সপ্তাহ ছুটি নিতে পেরেছিলাম।",
+      "grammar": "Modalverben Präteritum (wollte / durfte) + Urlaub",
+      "alt": [
+        "Wir wollten Urlaub machen, aber wir mussten im Büro bleiben."
+      ]
+    },
+    {
+      "id": "A2-M03-A6",
+      "sec": "A",
+      "de": "Die Chefin hat gesagt, dass wir um zwölf Uhr dreißig Minuten Pause haben.",
+      "bn": "বস বলেছেন যে দুপুর বারোটায় আমাদের ত্রিশ মিনিট বিরতি আছে।",
+      "grammar": "Perfekt + dass-Satz + Pause",
+      "alt": [
+        "Ich glaube, dass die Pause heute um halb eins beginnt."
+      ]
+    },
+    {
+      "id": "A2-M03-B1",
+      "sec": "B",
+      "q_de": "Was hat der Chef über die Besprechung gesagt?",
+      "q_bn": "বস মিটিং সম্পর্কে কী বলেছেন?",
+      "de": "Der Chef hat gesagt, dass die Besprechung morgen um elf Uhr ist und alle pünktlich kommen müssen.",
+      "bn": "বস বলেছেন যে মিটিং আগামীকাল এগারোটায় এবং সবাইকে সময়মতো আসতে হবে।",
+      "grammar": "dass-Satz + pünktlich + Modalverb am Ende",
+      "alt": [
+        "Er hat gesagt, dass das Team um elf Uhr eine Besprechung hat."
+      ]
+    },
+    {
+      "id": "A2-M03-B2",
+      "sec": "B",
+      "q_de": "Mussten Sie gestern Überstunden machen?",
+      "q_bn": "গতকাল কি আপনাকে ওভারটাইম করতে হয়েছিল?",
+      "de": "Ja, ich musste zwei Überstunden machen, weil eine Kollegin krank war.",
+      "bn": "হ্যাঁ, আমাকে দুই ঘণ্টা ওভারটাইম করতে হয়েছিল, কারণ একজন সহকর্মী অসুস্থ ছিলেন।",
+      "grammar": "Modalverb Präteritum (musste) + weil + war",
+      "alt": [
+        "Nein, gestern musste ich keine Überstunden machen und hatte pünktlich Feierabend."
+      ]
+    },
+    {
+      "id": "A2-M03-B3",
+      "sec": "B",
+      "q_de": "Welche Schicht hatten Sie gestern und wann war Ihr Feierabend?",
+      "q_bn": "গতকাল আপনার কোন শিফট ছিল এবং কখন আপনার কাজের দিন শেষ হয়েছিল?",
+      "de": "Ich hatte die Frühschicht ab sechs Uhr und mein Feierabend war um vierzehn Uhr.",
+      "bn": "আমার সকাল ছয়টা থেকে সকালের শিফট ছিল এবং আমার কাজ শেষ হয়েছিল দুপুর দুটোয়।",
+      "grammar": "Frühschicht + Feierabend + hatte / war",
+      "alt": [
+        "Ich hatte gestern Frühschicht und durfte um zwei Uhr nach Hause gehen."
+      ]
+    },
+    {
+      "id": "A2-M03-B4",
+      "sec": "B",
+      "q_de": "Konnten Sie heute alle Aufgaben im Team erledigen?",
+      "q_bn": "আপনি কি আজ দলের সব দায়িত্ব সম্পন্ন করতে পেরেছিলেন?",
+      "de": "Ja, ich konnte alle Aufgaben erledigen und habe danach der Chefin Bescheid gesagt.",
+      "bn": "হ্যাঁ, আমি সব দায়িত্ব সম্পন্ন করতে পেরেছিলাম এবং তারপর বসকে জানিয়ে দিয়েছি।",
+      "grammar": "konnte + erledigen + Dativ (der Chefin) + Bescheid sagen",
+      "alt": [
+        "Fast alle Aufgaben konnte ich erledigen, aber eine Aufgabe mache ich morgen."
+      ]
+    },
+    {
+      "id": "A2-M03-B5",
+      "sec": "B",
+      "q_de": "Wollten Sie im Sommer Urlaub nehmen? Durften Sie fahren?",
+      "q_bn": "আপনি কি গ্রীষ্মকালে ছুটি নিতে চেয়েছিলেন? আপনি কি যেতে পেরেছিলেন?",
+      "de": "Ja, ich wollte zwei Wochen Urlaub nehmen und ich durfte im Juli fahren.",
+      "bn": "হ্যাঁ, আমি দুই সপ্তাহ ছুটি নিতে চেয়েছিলাম এবং জুলাই মাসে যেতে পেরেছিলাম।",
+      "grammar": "Modalverben Präteritum (wollte / durfte) + Urlaub",
+      "alt": [
+        "Ich wollte im Juni Urlaub nehmen, aber ich durfte erst im August fahren."
+      ]
+    },
+    {
+      "id": "A2-M03-B6",
+      "sec": "B",
+      "q_de": "Wann machen Sie bei der Arbeit Pause?",
+      "q_bn": "কাজের সময় আপনি কখন বিরতি নেন?",
+      "de": "Ich denke, dass ich heute um zwölf Uhr Pause mache, aber gestern konnte ich erst um dreizehn Uhr essen.",
+      "bn": "আমার মনে হয় আজ আমি বারোটায় বিরতি নেব, কিন্তু গতকাল আমি দুপুর একটার আগে খেতে পারিনি।",
+      "grammar": "dass-Satz + Pause + konnte (Präteritum)",
+      "alt": [
+        "In der Pause trinke ich Kaffee mit dem Team."
+      ]
+    },
+    {
+      "id": "A2-M03-C1",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Frau Meier hat gerade angerufen und gesagt, dass sie krank ist. Kannst du morgen die Frühschicht machen?",
+      "bn": "হ্যালো! মিসেস মায়ার এইমাত্র ফোন করে বলেছেন যে তিনি অসুস্থ। তুমি কি আগামীকাল সকালের শিফট করতে পারবে?",
+      "grammar": "dass-Satz + Frühschicht + Bitte"
+    },
+    {
+      "id": "A2-M03-C2",
+      "sec": "C",
+      "who": "You",
+      "de": "Hallo! Ja, ich kann die Frühschicht machen, aber gestern musste ich schon zwei Überstunden machen.",
+      "bn": "হ্যালো! হ্যাঁ, আমি সকালের শিফট করতে পারব, তবে গতকালই আমাকে দুই ঘণ্টা ওভারটাইম করতে হয়েছে।",
+      "grammar": "Frühschicht + musste + Überstunden",
+      "alt": [
+        "Kein Problem, ich mache morgen die Frühschicht. Wann beginnt sie?"
+      ]
+    },
+    {
+      "id": "A2-M03-C3",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ich weiß, dass du gestern lange arbeiten musstest. Die Schicht beginnt um sechs Uhr. Kannst du pünktlich da sein?",
+      "bn": "আমি জানি যে গতকাল তোমাকে অনেকক্ষণ কাজ করতে হয়েছিল। শিফট সকাল ছয়টায় শুরু হয়। তুমি কি সময়মতো উপস্থিত থাকতে পারবে?",
+      "grammar": "dass + Modalverb Präteritum am Ende (musstest) + pünktlich"
+    },
+    {
+      "id": "A2-M03-C4",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, ich komme pünktlich um sechs Uhr und erledige die Aufgaben am Morgen.",
+      "bn": "হ্যাঁ, আমি সময়মতো সকাল ছয়টায় আসব এবং সকালের কাজগুলো সম্পন্ন করব।",
+      "grammar": "pünktlich + Aufgaben erledigen",
+      "alt": [
+        "Ja, ich bin um sechs Uhr da und mache die Frühschicht gern."
+      ]
+    },
+    {
+      "id": "A2-M03-C5",
+      "sec": "C",
+      "who": "AI",
+      "de": "Vielen Dank! Der Chef hat auch gesagt, dass am Donnerstag um zehn Uhr eine Besprechung ist. Hast du um zehn Uhr Zeit?",
+      "bn": "অনেক ধন্যবাদ! বস আরও বলেছেন যে বৃহস্পতিবার সকাল দশটায় একটি মিটিং আছে। দশটায় কি তোমার সময় আছে?",
+      "grammar": "dass-Satz + Besprechung + Terminabfrage"
+    },
+    {
+      "id": "A2-M03-C6",
+      "sec": "C",
+      "who": "You",
+      "de": "Um zehn Uhr kann ich kommen, aber ich möchte am Freitag um zwölf Uhr Feierabend machen. Geht das?",
+      "bn": "দশটায় আমি আসতে পারব, তবে আমি শুক্রবার দুপুর বারোটায় কাজ শেষ করতে চাই। তা কি চলবে?",
+      "grammar": "Gemeinsam planen + Vorschlag (Feierabend machen)",
+      "alt": [
+        "Ja, um zehn Uhr bin ich bei der Besprechung. Darf ich am Freitag früher Feierabend machen?"
+      ]
+    },
+    {
+      "id": "A2-M03-C7",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, natürlich! Ich denke, dass die Chefin einverstanden ist. Ich sage ihr heute noch Bescheid.",
+      "bn": "হ্যাঁ, অবশ্যই! আমার মনে হয় বস রাজি হবেন। আমি আজই তাঁকে জানিয়ে দেব।",
+      "grammar": "dass-Satz + Bescheid sagen (Dativ ihr)"
+    },
+    {
+      "id": "A2-M03-C8",
+      "sec": "C",
+      "who": "You",
+      "de": "Super, danke! Und ich sage dem Team Bescheid, dass ich morgen in der Frühschicht bin.",
+      "bn": "দারুণ, ধন্যবাদ! আর আমি দলকে জানিয়ে দেব যে আগামীকাল আমি সকালের শিফটে আছি।",
+      "grammar": "dem Team Bescheid sagen + dass-Satz",
+      "alt": [
+        "Toll! Dann sage ich dem Team Bescheid. Bis morgen um sechs Uhr!"
+      ]
+    },
+    {
+      "id": "A2-M03-D1",
+      "sec": "D",
+      "de": "Ich arbeite in einem Team und meine Aufgaben sind interessant, aber ich muss immer pünktlich sein.",
+      "bn": "আমি একটি দলে কাজ করি এবং আমার দায়িত্বগুলো আকর্ষণীয়, তবে আমাকে সবসময় সময়মতো থাকতে হয়।",
+      "grammar": "Kurzvortrag: Team / Aufgaben / pünktlich"
+    },
+    {
+      "id": "A2-M03-D2",
+      "sec": "D",
+      "de": "In dieser Woche habe ich die Frühschicht und mache um zwölf Uhr meine Pause.",
+      "bn": "এই সপ্তাহে আমার সকালের শিফট আছে এবং দুপুর বারোটায় আমি আমার বিরতি নিই।",
+      "grammar": "Frühschicht + Pause + Zeitangabe"
+    },
+    {
+      "id": "A2-M03-D3",
+      "sec": "D",
+      "de": "Gestern musste ich leider zwei Überstunden machen, weil wir eine Besprechung hatten und nicht alles erledigen konnten.",
+      "bn": "গতকাল দুঃখজনকভাবে আমাকে দুই ঘণ্টা ওভারটাইম করতে হয়েছিল, কারণ আমাদের একটি মিটিং ছিল এবং আমরা সব কাজ শেষ করতে পারিনি।",
+      "grammar": "musste / konnten (Präteritum) + weil + Überstunden / Besprechung"
+    },
+    {
+      "id": "A2-M03-D4",
+      "sec": "D",
+      "de": "Der Chef hat aber gesagt, dass ich am Freitag früher Feierabend machen darf.",
+      "bn": "তবে বস বলেছেন যে আমি শুক্রবার আগেভাগে কাজ শেষ করতে পারব।",
+      "grammar": "dass + früher Feierabend + Modalverb am Ende"
+    },
+    {
+      "id": "A2-M03-D5",
+      "sec": "D",
+      "de": "Ich hoffe, dass ich im Herbst zwei Wochen Urlaub nehmen kann, weil ich meine Familie in Bangladesch besuchen möchte.",
+      "bn": "আমি আশা করি যে শরৎকালে আমি দুই সপ্তাহ ছুটি নিতে পারব, কারণ আমি বাংলাদেশে আমার পরিবারের সাথে দেখা করতে চাই।",
+      "grammar": "dass + Urlaub + weil + Modalverb am Ende"
+    },
+    {
+      "id": "A2-M03-E1",
+      "sec": "E",
+      "from_m": "2",
+      "de": "Die Chefin hat gesagt, dass der Bericht auf dem Schreibtisch neben dem Computer liegt.",
+      "bn": "বস বলেছেন যে প্রতিবেদনটি কম্পিউটারের পাশে লেখার টেবিলের ওপর রাখা আছে।",
+      "grammar": "Spiral M02 (Wechselpräpositionen auf dem / neben dem + liegen) + M03 (dass)"
+    },
+    {
+      "id": "A2-M03-E2",
+      "sec": "E",
+      "from_m": "2",
+      "de": "Ich musste gestern den Plan an die Wand hängen und die Bücher ins Regal legen.",
+      "bn": "গতকাল আমাকে তালিকাটি দেয়ালে ঝোলাতে হয়েছিল এবং বইগুলো তাকে রাখতে হয়েছিল।",
+      "grammar": "Spiral M02 (an die Wand hängen / ins Regal legen) + M03 (musste)"
+    },
+    {
+      "id": "A2-M03-E3",
+      "sec": "E",
+      "from_m": "1",
+      "de": "Früher konnte ich kein Deutsch sprechen, aber ich habe viel gelernt, weil ich hier eine Ausbildung machen wollte.",
+      "bn": "আগে আমি জার্মান বলতে পারতাম না, কিন্তু আমি অনেক শিখেছি, কারণ আমি এখানে একটি কারিগরি প্রশিক্ষণ করতে চেয়েছিলাম।",
+      "grammar": "Spiral M01 (früher / weil / Ausbildung) + M03 (konnte / wollte)"
+    },
+    {
+      "id": "A2-M03-E4",
+      "sec": "E",
+      "from_m": "1",
+      "de": "Mein Kollege sagt, dass er vor zwei Jahren nach München umgezogen ist.",
+      "bn": "আমার সহকর্মী বলছেন যে তিনি দুই বছর আগে মিউনিখে বাসা বদলে এসেছেন।",
+      "grammar": "Spiral M01 (vor zwei Jahren + Perfekt umgezogen) + M03 (dass)"
+    },
+    {
+      "id": "A2-M03-E5",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Gestern durfte ich nicht mit dem Auto fahren, weil mein Führerschein zu Hause war.",
+      "bn": "গতকাল আমি গাড়ি চালাতে পারিনি, কারণ আমার ড্রাইভিং লাইসেন্স বাসায় ছিল।",
+      "grammar": "Spiral A1 (mit dem Auto / war) + M01 (weil) + M03 (durfte)"
+    },
+    {
+      "id": "A2-M03-E6",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Ich weiß, dass du am Samstag nicht arbeiten musst, und wir können am Nachmittag Kaffee trinken.",
+      "bn": "আমি জানি যে শনিবার তোমাকে কাজ করতে হবে না, আর আমরা বিকেলে কফি পান করতে পারি।",
+      "grammar": "Spiral A1 (am Samstag / müssen / können) + M03 (dass)"
+    }
+  ]
+}

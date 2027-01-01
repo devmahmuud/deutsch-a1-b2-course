@@ -1,0 +1,337 @@
+{
+  "module": 1,
+  "roleplay_scenario_bn": "Goethe B1 Teil 1 · একসাথে পরিকল্পনা: আপনি এবং আপনার ভাষা কোর্সের সহপাঠী (AI) মিলে ক্লাসের সবার জন্য একটি “জীবনপথ ও অভিজ্ঞতা বিনিময় সন্ধ্যা” আয়োজন করার পরিকল্পনা করছেন। তারিখ, স্থান, কারা নিজের জীবনকাহিনি বলবে এবং খাবার-দাবারের ব্যবস্থা নিয়ে প্রস্তাব, আপত্তি, বিকল্প ও সমঝোতার মাধ্যমে চূড়ান্ত পরিকল্পনা ঠিক করুন।",
+  "monologue_prompt_bn": "Goethe B1 Teil 2 · ৩ মিনিটের প্রেজেন্টেশন (৫ ধাপ): বিষয় — “ভালো ভবিষ্যতের জন্য বিদেশে পাড়ি জমানো” (Auswandern für eine gute Zukunft)। ধারাবাহিকভাবে ৫টি ধাপে বলুন: ১. সূচনা, ২. নিজের অভিজ্ঞতা, ৩. বাংলাদেশে পরিস্থিতি, ৪. সুবিধা-অসুবিধা, ৫. নিজের মত ও উপসংহার।",
+  "items": [
+    {
+      "id": "B1-M01-A1",
+      "sec": "A",
+      "de": "In meiner Kindheit lebte ich in Rajshahi und ging dort gern zur Schule.",
+      "bn": "আমার শৈশবে আমি রাজশাহীতে থাকতাম এবং সেখানে আনন্দের সাথে স্কুলে যেতাম।",
+      "grammar": "G-B1-01 · Präteritum (lebte, ging) + die Kindheit",
+      "alt": [
+        "Als Kind wohnte ich in [Stadt] und besuchte dort die Schule.",
+        "Damals lebte ich mit meiner Familie in Dhaka."
+      ]
+    },
+    {
+      "id": "B1-M01-A2",
+      "sec": "A",
+      "de": "Bevor ich nach Deutschland kam, arbeitete ich drei Jahre in meiner Heimat und sammelte viel Erfahrung.",
+      "bn": "জার্মানিতে আসার আগে আমি আমার মাতৃভূমিতে তিন বছর কাজ করেছিলাম এবং অনেক অভিজ্ঞতা অর্জন করেছিলাম।",
+      "grammar": "G-B1-01 · bevor + Präteritum (kam, arbeitete, sammelte)",
+      "alt": [
+        "Bevor ich auswanderte, lernte ich in Bangladesch intensiv Deutsch.",
+        "Bevor ich nach Deutschland reiste, schrieb ich meinen Lebenslauf."
+      ]
+    },
+    {
+      "id": "B1-M01-A3",
+      "sec": "A",
+      "de": "Nachdem ich meine Deutschprüfung bestanden habe, beginne ich bald eine Ausbildung in Deutschland.",
+      "bn": "আমার জার্মান পরীক্ষা পাস করার পরে আমি শিগগিরই জার্মানিতে একটি প্রশিক্ষণ শুরু করব।",
+      "grammar": "G-B1-01 · nachdem (Perfekt → Präsens)",
+      "alt": [
+        "Nachdem ich meinen Lebenslauf geschrieben habe, bereite ich meine Dokumente vor.",
+        "Nachdem ich im Kurs geübt habe, spreche ich viel sicherer."
+      ]
+    },
+    {
+      "id": "B1-M01-A4",
+      "sec": "A",
+      "de": "Seitdem ich jeden Tag Deutsch spreche, fällt mir der Anfang nicht mehr so schwierig.",
+      "bn": "যখন থেকে আমি প্রতিদিন জার্মান বলি, তখন থেকে শুরুটা আমার কাছে আর অত কঠিন মনে হয় না।",
+      "grammar": "GB1-03 · seitdem + der Anfang + schwierig",
+      "alt": [
+        "Seitdem ich in Deutschland lebe, gewöhne ich mich langsam an das Wetter.",
+        "Seitdem ich hier wohne, finde ich den Alltag viel leichter."
+      ]
+    },
+    {
+      "id": "B1-M01-A5",
+      "sec": "A",
+      "de": "Während ich für die Prüfung lerne, höre ich abends oft deutsche Nachrichten.",
+      "bn": "যখন আমি পরীক্ষার জন্য পড়াশোনা করি, তখন সন্ধ্যায় প্রায়ই জার্মান খবর শুনি।",
+      "grammar": "GB1-03 · während (gleichzeitiger Nebensatz)",
+      "alt": [
+        "Während ich koche, spreche ich mit meiner Familie in der Heimat.",
+        "Während wir im Kurs lernen, schreiben wir viele neue Wörter auf."
+      ]
+    },
+    {
+      "id": "B1-M01-A6",
+      "sec": "A",
+      "de": "Sobald ich eine neue Stadt kenne, bleibt mein Heimweh kleiner, und solange ich ein klares Ziel habe, mache ich weiter.",
+      "bn": "যে মুহূর্তেই আমি নতুন কোনো শহর চিনে ফেলি, আমার দেশের জন্য মন খারাপ কমে যায়, আর যতক্ষণ আমার স্পষ্ট লক্ষ্য আছে, আমি এগিয়ে যাই।",
+      "grammar": "GB1-03 · sobald + solange + das Heimweh",
+      "alt": [
+        "Sobald ich ankomme, rufe ich meine Eltern in der Heimat an.",
+        "Ich bleibe geduldig, bis ich mich an alles gewöhnt habe."
+      ]
+    },
+    {
+      "id": "B1-M01-B1",
+      "sec": "B",
+      "q_de": "Vielen Dank für Ihre interessante Präsentation! Warum haben Sie sich damals für Deutschland entschieden?",
+      "q_bn": "আপনার আকর্ষণীয় প্রেজেন্টেশনের জন্য অনেক ধন্যবাদ! সে সময় আপনি কেন জার্মানিকে বেছে নেওয়ার সিদ্ধান্ত নিয়েছিলেন?",
+      "de": "Danke für Ihre freundliche Rückmeldung! Ich habe mich für Deutschland entschieden, weil es dort gute Chancen für junge Fachkräfte gibt.",
+      "bn": "আপনার আন্তরিক ফিডব্যাকের জন্য ধন্যবাদ! আমি জার্মানিকে বেছে নিয়েছি, কারণ সেখানে তরুণ দক্ষ কর্মীদের জন্য ভালো সুযোগ আছে।",
+      "grammar": "Teil 3 · Rückmeldung + sich entscheiden für + weil",
+      "alt": [
+        "Vielen Dank! Damals suchte ich eine gute Ausbildung und fand Deutschland am besten."
+      ]
+    },
+    {
+      "id": "B1-M01-B2",
+      "sec": "B",
+      "q_de": "Sie haben über den Anfang gesprochen. Was war für Sie in den ersten Monaten am schwierigsten?",
+      "q_bn": "আপনি শুরুর সময়টা নিয়ে বলেছেন। প্রথম কয়েক মাসে আপনার জন্য সবচেয়ে কঠিন কী ছিল?",
+      "de": "Am Anfang waren die neue Sprache und das kalte Wetter wirklich schwierig, aber ich habe mich Schritt für Schritt daran gewöhnt.",
+      "bn": "শুরুতে নতুন ভাষা আর ঠান্ডা আবহাওয়া সত্যিই কঠিন ছিল, তবে আমি ধাপে ধাপে এতে অভ্যস্ত হয়ে গেছি।",
+      "grammar": "Teil 3 · Präteritum (waren) + sich gewöhnen an + daran",
+      "alt": [
+        "Am Anfang hatte ich oft Heimweh, weil meine Familie weit weg war."
+      ]
+    },
+    {
+      "id": "B1-M01-B3",
+      "sec": "B",
+      "q_de": "Wie gehen Sie heute mit Heimweh um, wenn Sie Ihre Heimat vermissen?",
+      "q_bn": "মাতৃভূমির কথা মনে পড়লে আজকাল আপনি দেশের জন্য মন খারাপ কীভাবে সামলান?",
+      "de": "Sobald ich Heimweh habe, rufe ich meine Eltern per Video an und koche ein typisches Essen aus meiner Heimat.",
+      "bn": "যেই মুহূর্তে দেশের জন্য মন খারাপ হয়, আমি বাবা-মাকে ভিডিও কল করি এবং আমার মাতৃভূমির একটি পরিচিত খাবার রান্না করি।",
+      "grammar": "Teil 3 · sobald + das Heimweh + die Heimat",
+      "alt": [
+        "Wenn ich meine Heimat vermisse, spreche ich lange mit meiner Familie und meinen Freunden."
+      ]
+    },
+    {
+      "id": "B1-M01-B4",
+      "sec": "B",
+      "q_de": "Was hat Ihre Familie zu Ihrer Entscheidung zum Auswandern gesagt?",
+      "q_bn": "দেশ ছেড়ে যাওয়ার আপনার সিদ্ধান্ত শুনে আপনার পরিবার কী বলেছিল?",
+      "de": "Am Anfang machte sich meine Mutter Sorgen, aber nach unserem langen Gespräch fand meine ganze Familie die Entscheidung richtig.",
+      "bn": "শুরুতে আমার মা দুশ্চিন্তা করেছিলেন, তবে আমাদের দীর্ঘ আলাপের পর আমার পুরো পরিবার সিদ্ধান্তটিকে সঠিক মনে করেছিল।",
+      "grammar": "Teil 3 · Präteritum (machte, fand) + die Entscheidung",
+      "alt": [
+        "Meine Eltern waren zuerst traurig, aber sie unterstützten meinen Plan von Anfang an."
+      ]
+    },
+    {
+      "id": "B1-M01-B5",
+      "sec": "B",
+      "q_de": "Welcher Punkt in Ihrem Lebenslauf ist für Ihre Zukunft besonders wichtig?",
+      "q_bn": "আপনার জীবনবৃত্তান্তের কোন বিষয়টি আপনার ভবিষ্যতের জন্য বিশেষভাবে গুরুত্বপূর্ণ?",
+      "de": "Für meine Zukunft ist meine praktische Erfahrung sehr wichtig, denn ich arbeitete schon zwei Jahre in meinem Beruf, bevor ich Deutsch lernte.",
+      "bn": "আমার ভবিষ্যতের জন্য আমার ব্যবহারিক অভিজ্ঞতা খুব গুরুত্বপূর্ণ, কারণ জার্মান শেখার আগে আমি ইতিমধ্যেই আমার পেশায় দুই বছর কাজ করেছিলাম।",
+      "grammar": "Teil 3 · der Lebenslauf + die Erfahrung + bevor + Präteritum",
+      "alt": [
+        "Besonders wichtig in meinem Lebenslauf ist mein Schulabschluss und mein Deutschkurs."
+      ]
+    },
+    {
+      "id": "B1-M01-B6",
+      "sec": "B",
+      "q_de": "Jetzt haben Sie die Präsentation Ihres Partners über das Leben im Ausland gehört. Welche Rückmeldung geben Sie ihm?",
+      "q_bn": "এইমাত্র আপনি বিদেশে জীবনযাপন নিয়ে আপনার সঙ্গীর প্রেজেন্টেশন শুনলেন। তাঁকে আপনি কী ফিডব্যাক দেবেন?",
+      "de": "Deine Präsentation hat mir sehr gut gefallen, weil du klar gesprochen hast und spannende Beispiele aus deiner Kindheit genannt hast. Wie lange dauerte es, bis du dich an den neuen Alltag gewöhnt hast?",
+      "bn": "তোমার প্রেজেন্টেশন আমার খুব ভালো লেগেছে, কারণ তুমি স্পষ্টভাবে বলেছ এবং তোমার শৈশবের চমৎকার উদাহরণ দিয়েছ। নতুন দৈনন্দিন জীবনে অভ্যস্ত হতে তোমার কতদিন লেগেছিল?",
+      "grammar": "Teil 3 · Partner-Feedback + bis + sich gewöhnen an",
+      "alt": [
+        "Ich fand deinen Vortrag sehr interessant und gut strukturiert. Hast du noch Kontakt zu deinen alten Schulfreunden?"
+      ]
+    },
+    {
+      "id": "B1-M01-C1",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Wir sollen für unseren Deutschkurs einen gemeinsamen Erfahrungsabend über unsere Lebenswege planen. Ich schlage vor, dass wir uns am Freitag um 18 Uhr in der Sprachschule treffen. Was meinst du?",
+      "bn": "হ্যালো! আমাদের জার্মান কোর্সের জন্য আমরা জীবনপথ নিয়ে একটি যৌথ অভিজ্ঞতা বিনিময় সন্ধ্যা পরিকল্পনা করব। আমি প্রস্তাব করছি আমরা শুক্রবার সন্ধ্যা ৬টায় ভাষা স্কুলে দেখা করি। তুমি কী বলো?",
+      "grammar": "Teil 1 · Vorschlag (Ich schlage vor, dass …)"
+    },
+    {
+      "id": "B1-M01-C2",
+      "sec": "C",
+      "who": "You",
+      "de": "Die Idee finde ich super, aber am Freitag um 18 Uhr habe ich ein Problem, weil viele Kursteilnehmer bis 19 Uhr arbeiten. Wie findest du Samstag um 16 Uhr?",
+      "bn": "ধারণাটা দারুণ, কিন্তু শুক্রবার সন্ধ্যা ৬টায় আমার একটা সমস্যা আছে, কারণ কোর্সের অনেকেই সন্ধ্যা ৭টা পর্যন্ত কাজ করে। শনিবার বিকেল ৪টা তোমার কেমন লাগে?",
+      "grammar": "Teil 1 · Einwand + bis + Alternative",
+      "alt": [
+        "Gute Idee, aber Freitag ist schwierig für mich. Passt dir Samstag um 16 Uhr besser?"
+      ]
+    },
+    {
+      "id": "B1-M01-C3",
+      "sec": "C",
+      "who": "AI",
+      "de": "Stimmt, Samstag um 16 Uhr passt wirklich besser! Sollen wir den Abend im großen Klassenzimmer machen oder lieber ein kleines Café buchen?",
+      "bn": "ঠিক বলেছ, শনিবার বিকেল ৪টা সত্যিই বেশি মানানসই! অনুষ্ঠানটা কি আমরা বড় শ্রেণিকক্ষে করব, নাকি বরং একটি ছোট ক্যাফে বুক করব?",
+      "grammar": "Teil 1 · Zustimmung + Alternative abwägen (oder lieber)"
+    },
+    {
+      "id": "B1-M01-C4",
+      "sec": "C",
+      "who": "You",
+      "de": "Ein Café ist mir zu laut und zu teuer. Im großen Klassenzimmer bleiben wir unter uns, und jeder kann in Ruhe von seiner Heimat und seinen Erfahrungen erzählen.",
+      "bn": "ক্যাফে আমার কাছে বেশি কোলাহলপূর্ণ আর ব্যয়বহুল মনে হয়। বড় শ্রেণিকক্ষে আমরা নিজেদের মতো থাকতে পারব, আর সবাই শান্তভাবে নিজের মাতৃভূমি ও অভিজ্ঞতার কথা বলতে পারবে।",
+      "grammar": "Teil 1 · Einwand + Gegenvorschlag + die Heimat / Erfahrung",
+      "alt": [
+        "Im Klassenzimmer ist es ruhiger und kostenlos. Dort können wir auch Fotos zeigen."
+      ]
+    },
+    {
+      "id": "B1-M01-C5",
+      "sec": "C",
+      "who": "AI",
+      "de": "Das überzeugt mich! Und wie sollen wir das Programm gestalten? Vielleicht erzählt zuerst jeder fünf Minuten aus seinem Lebenslauf, und danach essen wir zusammen.",
+      "bn": "এটা আমাকে রাজি করিয়েছে! আর অনুষ্ঠানসূচি কীভাবে সাজাব? হয়তো প্রথমে প্রত্যেকে পাঁচ মিনিট নিজের জীবনবৃত্তান্ত বলবে, আর তারপর আমরা একসাথে খাব।",
+      "grammar": "Teil 1 · Zustimmung + Programm-Vorschlag"
+    },
+    {
+      "id": "B1-M01-C6",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, gern! Ich kann die Einladung schreiben und Fotos sammeln, sobald alle ihre Bilder schicken. Bringst du Getränke mit, während ich etwas aus Bangladesch koche?",
+      "bn": "হ্যাঁ, অবশ্যই! সবাই ছবি পাঠানোর সাথে সাথেই আমি আমন্ত্রণপত্র লিখতে এবং ছবি সংগ্রহ করতে পারি। আমি বাংলাদেশি কিছু রান্না করার সময় তুমি কি পানীয় নিয়ে আসবে?",
+      "grammar": "Teil 1 · Aufgabenverteilung + sobald + während",
+      "alt": [
+        "Einverstanden! Ich koche ein Gericht aus meiner Heimat, und du kannst dich um die Getränke kümmern."
+      ]
+    },
+    {
+      "id": "B1-M01-C7",
+      "sec": "C",
+      "who": "AI",
+      "de": "Abgemacht, ich bringe Saft, Wasser und Tee mit! Sollen wir uns am Samstag schon um 15:30 Uhr treffen, bevor die anderen kommen?",
+      "bn": "পাকা কথা, আমি জুস, পানি আর চা নিয়ে আসব! অন্যরা আসার আগে আমরা কি শনিবার সাড়ে তিনটায় দেখা করব?",
+      "grammar": "Teil 1 · Einigung + bevor"
+    },
+    {
+      "id": "B1-M01-C8",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, perfekt! Nachdem wir den Raum vorbereitet haben, begrüßen wir alle gemeinsam. Ich freue mich schon auf Samstag!",
+      "bn": "হ্যাঁ, দারুণ! আমরা কক্ষটি প্রস্তুত করার পরে সবাইকে একসাথে স্বাগত জানাব। শনিবারের জন্য আমি এখনই খুব আনন্দিত!",
+      "grammar": "Teil 1 · Abschluss + nachdem (Perfekt → Präsens)",
+      "alt": [
+        "Super, dann machen wir das genau so! Bis Samstag um 15:30 Uhr."
+      ]
+    },
+    {
+      "id": "B1-M01-D1",
+      "sec": "D",
+      "de": "Guten Tag! Heute spreche ich über das Thema „Auswandern für eine gute Zukunft“. Zuerst erzähle ich von meiner eigenen Erfahrung, dann beschreibe ich die Situation in Bangladesch, danach nenne ich Vor- und Nachteile und am Schluss sage ich meine Meinung.",
+      "bn": "শুভ দিন! আজ আমি “ভালো ভবিষ্যতের জন্য বিদেশে পাড়ি জমানো” বিষয়ে বলব। প্রথমে আমি আমার নিজের অভিজ্ঞতার কথা বলব, তারপর বাংলাদেশের পরিস্থিতি বর্ণনা করব, এরপর সুবিধা ও অসুবিধা বলব এবং শেষে আমার মতামত জানাব।",
+      "grammar": "Teil 2 · Schritt 1: Einleitung & Aufbau",
+      "alt": [
+        "Hallo zusammen! Mein Thema heute ist „Auswandern für die Zukunft“. Ich möchte zuerst über meine Erfahrung sprechen und dann über mein Heimatland."
+      ]
+    },
+    {
+      "id": "B1-M01-D2",
+      "sec": "D",
+      "de": "Als ich in meiner Kindheit in Bangladesch aufwuchs, träumte ich oft von einem internationalen Beruf. Bevor ich mich für Deutschland entschied, arbeitete ich hart und lernte jeden Abend Deutsch.",
+      "bn": "আমার শৈশবে যখন আমি বাংলাদেশে বড় হচ্ছিলাম, তখন প্রায়ই একটি আন্তর্জাতিক পেশার স্বপ্ন দেখতাম। জার্মানির ব্যাপারে সিদ্ধান্ত নেওয়ার আগে আমি কঠোর পরিশ্রম করেছিলাম এবং প্রতিদিন সন্ধ্যায় জার্মান শিখেছিলাম।",
+      "grammar": "Teil 2 · Schritt 2: Eigene Erfahrung (Präteritum + bevor)",
+      "alt": [
+        "In meiner Kindheit lebte ich in Dhaka. Bevor ich mich für eine Ausbildung in Deutschland entschied, sammelte ich dort erste Erfahrungen im Beruf."
+      ]
+    },
+    {
+      "id": "B1-M01-D3",
+      "sec": "D",
+      "de": "In meiner Heimat Bangladesch denken heute viele junge Menschen über das Auswandern nach. Damals blieben die meisten Menschen in ihrer Stadt, aber heute gehen viele ins Ausland, um eine bessere Ausbildung oder Arbeit zu finden.",
+      "bn": "আমার মাতৃভূমি বাংলাদেশে আজ অনেক তরুণ-তরুণী বিদেশে পাড়ি জমানোর কথা ভাবে। সে সময় বেশিরভাগ মানুষ নিজের শহরেই থাকত, কিন্তু আজ অনেকেই ভালো প্রশিক্ষণ বা কাজ খুঁজতে বিদেশে যায়।",
+      "grammar": "Teil 2 · Schritt 3: Situation im Heimatland (Präteritum + um … zu)",
+      "alt": [
+        "In Bangladesch möchten viele junge Leute im Ausland studieren oder arbeiten, weil sie neue Erfahrungen sammeln wollen."
+      ]
+    },
+    {
+      "id": "B1-M01-D4",
+      "sec": "D",
+      "de": "Ein großer Vorteil vom Auswandern ist, dass man neue Erfahrungen sammelt, eine neue Sprache lernt und gute Berufschancen bekommt. Ein Nachteil ist aber, dass der Anfang oft schwierig ist und man weit weg von der Familie starkes Heimweh hat.",
+      "bn": "বিদেশে যাওয়ার একটি বড় সুবিধা হলো নতুন অভিজ্ঞতা অর্জন করা, নতুন ভাষা শেখা এবং ভালো পেশাগত সুযোগ পাওয়া যায়। তবে একটি অসুবিধা হলো শুরুটা প্রায়ই কঠিন হয় এবং পরিবার থেকে দূরে থাকায় দেশের জন্য প্রচণ্ড মন খারাপ হয়।",
+      "grammar": "Teil 2 · Schritt 4: Vor- und Nachteile (dass + aber)",
+      "alt": [
+        "Auf der einen Seite bietet das Ausland gute Chancen, auf der anderen Seite vermisst man seine Heimat und braucht Zeit für den Anfang."
+      ]
+    },
+    {
+      "id": "B1-M01-D5",
+      "sec": "D",
+      "de": "Meiner Meinung nach lohnt sich der Schritt ins Ausland, solange man sich gut vorbereitet und die Sprache fleißig lernt. Vielen Dank für Ihre Aufmerksamkeit! Haben Sie noch Fragen?",
+      "bn": "আমার মতে, যতক্ষণ মানুষ ভালোভাবে প্রস্তুতি নেয় এবং মন দিয়ে ভাষা শেখে, ততক্ষণ বিদেশে যাওয়ার পদক্ষেপটি সার্থক হয়। মনোযোগ দিয়ে শোনার জন্য অনেক ধন্যবাদ! আপনাদের কি কোনো প্রশ্ন আছে?",
+      "grammar": "Teil 2 · Schritt 5: Meinung & Schluss (solange)",
+      "alt": [
+        "Ich finde, dass das Auswandern eine große Chance ist, wenn man Geduld hat. Danke fürs Zuhören! Gibt es noch Fragen?"
+      ]
+    },
+    {
+      "id": "B1-M01-E1",
+      "sec": "E",
+      "from_m": "01 (A2)",
+      "de": "Ich habe meinen Lebenslauf komplett auf Deutsch geschrieben, weil ich mich bald um eine Ausbildung bewerben möchte.",
+      "bn": "আমি আমার জীবনবৃত্তান্ত সম্পূর্ণ জার্মান ভাষায় লিখেছি, কারণ আমি শিগগিরই একটি প্রশিক্ষণের জন্য আবেদন করতে চাই।",
+      "grammar": "Spiral A2 M01 · Perfekt + weil + der Lebenslauf",
+      "alt": [
+        "Ich lerne jeden Tag neue Wörter, weil ich in Deutschland arbeiten möchte."
+      ]
+    },
+    {
+      "id": "B1-M01-E2",
+      "sec": "E",
+      "from_m": "03 (A2)",
+      "de": "Damals konnte ich noch kein Deutsch sprechen, und ich wusste nicht, dass die Sprache so wichtig für den Alltag ist.",
+      "bn": "সে সময় আমি মোটেও জার্মান বলতে পারতাম না, আর আমি জানতাম না যে দৈনন্দিন জীবনের জন্য ভাষাটি এত গুরুত্বপূর্ণ।",
+      "grammar": "Spiral A2 M03 · konnte + dass + damals",
+      "alt": [
+        "Am Anfang musste ich jeden Tag üben, dass ich alles im Kurs verstehe."
+      ]
+    },
+    {
+      "id": "B1-M01-E3",
+      "sec": "E",
+      "from_m": "06 (A2)",
+      "de": "Wenn ich eine schwierige Aufgabe habe, gebe ich nicht auf und übe weiter, bis ich die Lösung finde.",
+      "bn": "আমার সামনে কোনো কঠিন কাজ এলে আমি হাল ছাড়ি না এবং সমাধান না পাওয়া পর্যন্ত অনুশীলন চালিয়ে যাই।",
+      "grammar": "Spiral A2 M06 · wenn + bis + schwierig",
+      "alt": [
+        "Wenn ich Heimweh habe, telefoniere ich sofort mit meiner Familie."
+      ]
+    },
+    {
+      "id": "B1-M01-E4",
+      "sec": "E",
+      "from_m": "08 (A2)",
+      "de": "Ich besuche jeden Tag den B1-Kurs, um in Deutschland eine gute Ausbildung anzufangen und bald selbstständig zu leben.",
+      "bn": "জার্মানিতে একটি ভালো প্রশিক্ষণ শুরু করতে এবং শিগগিরই স্বনির্ভরভাবে জীবনযাপন করতে আমি প্রতিদিন B1 কোর্সে যাই।",
+      "grammar": "Spiral A2 M08 · um … zu (trennbares Verb)",
+      "alt": [
+        "Ich übe jeden Abend Sprechen, um die Goethe-B1-Prüfung zu bestehen."
+      ]
+    },
+    {
+      "id": "B1-M01-E5",
+      "sec": "E",
+      "from_m": "11 (A2)",
+      "de": "Als ich zum ersten Mal einen deutschen Film sah, verstand ich nur wenige Wörter, aber heute verstehe ich schon sehr viel.",
+      "bn": "যখন আমি প্রথমবার একটি জার্মান সিনেমা দেখেছিলাম, তখন মাত্র অল্প কয়েকটি শব্দ বুঝেছিলাম, কিন্তু আজ ইতিমধ্যেই অনেক কিছু বুঝি।",
+      "grammar": "Spiral A2 M11 · als (einmalig) + Präteritum (sah, verstand)",
+      "alt": [
+        "Als ich meine erste Deutschstunde hatte, war ich sehr nervös."
+      ]
+    },
+    {
+      "id": "B1-M01-E6",
+      "sec": "E",
+      "from_m": "12 (A2)",
+      "de": "Nächstes Jahr werde ich in Deutschland meine Ausbildung beginnen, und ich bin sicher, dass ich mich schnell daran gewöhnen werde.",
+      "bn": "আগামী বছর আমি জার্মানিতে আমার প্রশিক্ষণ শুরু করব, এবং আমি নিশ্চিত যে আমি দ্রুত এতে অভ্যস্ত হয়ে যাব।",
+      "grammar": "Spiral A2 M12 · Futur I + daran + sich gewöhnen an",
+      "alt": [
+        "Sobald ich mein Visum bekomme, werde ich meinen neuen Lebensweg in Deutschland starten."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "module": 2,
+  "roleplay_scenario_bn": "গোয়েথে A2 অংশ ৩ (বাসা দেখা ও আসবাব সাজানোর পরিকল্পনা): আপনি একটি বাসা দেখতে এসেছেন। বাড়িওয়ালা (AI)-র সাথে ভাড়া, আনুষঙ্গিক খরচ, জামানত, বাড়ির নিয়ম এবং বাসার আসবাবপত্র কোথায় রাখবেন তা নিয়ে আলোচনা ও চুক্তির সময় ঠিক করুন।",
+  "monologue_prompt_bn": "গোয়েথে A2 অংশ ২ (নিজের বাসা নিয়ে বলা): আপনার বাসা সম্পর্কে বলুন — কোন তলায় অবস্থিত, বাড়িওয়ালা ও প্রতিবেশী কেমন, কোন আসবাব কোথায় রেখেছেন (Wohin? Akkusativ / Wo? Dativ) এবং কেন বাসাটি আপনার ভালো লাগে তা নিয়ে একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A2-M02-A1",
+      "sec": "A",
+      "de": "Ich stelle die Lampe auf den Tisch, und jetzt steht die Lampe auf dem Tisch.",
+      "bn": "আমি বাতিটি টেবিলের ওপর দাঁড় করিয়ে রাখছি, আর এখন বাতিটি টেবিলের ওপর দাঁড়িয়ে আছে।",
+      "grammar": "Wechselpräposition auf (Wohin? stellen + Akk. / Wo? stehen + Dat.)",
+      "alt": [
+        "Ich stelle den Stuhl neben den Tisch, und er steht neben dem Tisch."
+      ]
+    },
+    {
+      "id": "A2-M02-A2",
+      "sec": "A",
+      "de": "Ich lege das Buch ins Regal, und das Buch liegt im Regal.",
+      "bn": "আমি বইটি তাকে শুইয়ে রাখছি, আর বইটি তাকে পড়ে আছে।",
+      "grammar": "Wechselpräposition in (legen + ins / liegen + im)",
+      "alt": [
+        "Ich lege den Mietvertrag auf den Schreibtisch, und er liegt auf dem Schreibtisch."
+      ]
+    },
+    {
+      "id": "A2-M02-A3",
+      "sec": "A",
+      "de": "Ich hänge das Bild an die Wand, und jetzt hängt es an der Wand.",
+      "bn": "আমি ছবিটি দেয়ালে ঝোলাচ্ছি, আর এখন এটি দেয়ালে ঝুলছে।",
+      "grammar": "Wechselpräposition an (hängen + Akk. / hängen + Dat.)",
+      "alt": [
+        "Ich hänge meine Jacke hinter die Tür, und sie hängt hinter der Tür."
+      ]
+    },
+    {
+      "id": "A2-M02-A4",
+      "sec": "A",
+      "de": "Der Schlüssel steckt im Schloss, und das Kind sitzt auf dem Stuhl.",
+      "bn": "চাবিটি তালার ভেতরে ঢোকানো আছে, এবং শিশুটি চেয়ারের ওপর বসে আছে।",
+      "grammar": "Positionsverben stecken / sitzen + Dativ",
+      "alt": [
+        "Ich stecke den Schlüssel ins Schloss und setze das Kind auf den Stuhl."
+      ]
+    },
+    {
+      "id": "A2-M02-A5",
+      "sec": "A",
+      "de": "Die Wohnung liegt im zweiten Stock, aber der Keller ist unten im Erdgeschoss.",
+      "bn": "বাসাটি দ্বিতীয় তলায় অবস্থিত, কিন্তু বেসমেন্টটি নিচে নিচতলায় আছে।",
+      "grammar": "Stock / Erdgeschoss + Ortsadverb (unten)",
+      "alt": [
+        "Unsere Wohnung ist oben im dritten Stock und die Kinder spielen draußen."
+      ]
+    },
+    {
+      "id": "A2-M02-A6",
+      "sec": "A",
+      "de": "Der Vermieter erklärt dem Mieter die Hausordnung und den Mietvertrag.",
+      "bn": "বাড়িওয়ালা ভাড়াটিয়াকে বাড়ির নিয়ম ও ভাড়ার চুক্তি বুঝিয়ে দিচ্ছেন।",
+      "grammar": "Wohnen-Wortschatz (Vermieter / Mieter / Hausordnung / Mietvertrag)",
+      "alt": [
+        "Als Mieter lese ich die Hausordnung und unterschreibe den Mietvertrag."
+      ]
+    },
+    {
+      "id": "A2-M02-B1",
+      "sec": "B",
+      "q_de": "In welchem Stock liegt Ihre Wohnung?",
+      "q_bn": "আপনার বাসাটি কত তলায় অবস্থিত?",
+      "de": "Meine Wohnung liegt im Erdgeschoss, aber mein Nachbar wohnt oben im ersten Stock.",
+      "bn": "আমার বাসাটি নিচতলায় অবস্থিত, কিন্তু আমার প্রতিবেশী উপরে প্রথম তলায় থাকেন।",
+      "grammar": "im Erdgeschoss / im ersten Stock + oben",
+      "alt": [
+        "Die Wohnung liegt im zweiten Stock und hat einen Balkon."
+      ]
+    },
+    {
+      "id": "A2-M02-B2",
+      "sec": "B",
+      "q_de": "Wie hoch sind die Miete, die Nebenkosten und die Kaution?",
+      "q_bn": "ভাড়া, আনুষঙ্গিক খরচ ও জামানত কত?",
+      "de": "Die Miete ist 600 Euro, die Nebenkosten sind 150 Euro und die Kaution ist zwei Monatsmieten.",
+      "bn": "ভাড়া ৬০০ ইউরো, আনুষঙ্গিক খরচ ১৫০ ইউরো এবং জামানত দুই মাসের ভাড়া।",
+      "grammar": "Wohnungskosten (Miete / Nebenkosten / Kaution)",
+      "alt": [
+        "Die Nebenkosten sind 120 Euro und die Kaution bezahle ich vor dem Einzug."
+      ]
+    },
+    {
+      "id": "A2-M02-B3",
+      "sec": "B",
+      "q_de": "Wohin stellen Sie die Waschmaschine und wo steht der Tisch?",
+      "q_bn": "আপনি ওয়াশিং মেশিনটি কোথায় রাখছেন এবং টেবিলটি কোথায় আছে?",
+      "de": "Ich stelle die Waschmaschine in die Küche neben den Kühlschrank, und der Tisch steht vor dem Fenster.",
+      "bn": "আমি ওয়াশিং মেশিনটি রান্নাঘরে ফ্রিজের পাশে রাখছি, আর টেবিলটি জানালার সামনে দাঁড়িয়ে আছে।",
+      "grammar": "stellen + Akkusativ (in die / neben den) vs. stehen + Dativ (vor dem)",
+      "alt": [
+        "Die Waschmaschine steht im Bad und der Tisch steht im Wohnzimmer."
+      ]
+    },
+    {
+      "id": "A2-M02-B4",
+      "sec": "B",
+      "q_de": "Wohin legen Sie den Mietvertrag und die Hausordnung?",
+      "q_bn": "আপনি ভাড়ার চুক্তি ও বাড়ির নিয়মাবলি কোথায় রাখছেন?",
+      "de": "Ich lege den Mietvertrag in den Schrank und die Hausordnung liegt auf dem Tisch.",
+      "bn": "আমি ভাড়ার চুক্তিটি আলমারির ভেতরে রাখছি এবং বাড়ির নিয়মাবলি টেবিলের ওপর রাখা আছে।",
+      "grammar": "legen + Akkusativ (in den) vs. liegen + Dativ (auf dem)",
+      "alt": [
+        "Ich habe den Mietvertrag ins Regal gelegt."
+      ]
+    },
+    {
+      "id": "A2-M02-B5",
+      "sec": "B",
+      "q_de": "Wann ist die Besichtigung und wer ist dort?",
+      "q_bn": "বাসা দেখা কবে এবং সেখানে কে থাকবেন?",
+      "de": "Die Besichtigung ist am Freitag um sechzehn Uhr und der Vermieter kommt auch.",
+      "bn": "বাসা দেখা শুক্রবার বিকেল চারটায় এবং বাড়িওয়ালাও আসবেন।",
+      "grammar": "Besichtigung + Zeitangabe + Vermieter",
+      "alt": [
+        "Die Besichtigung ist morgen um zehn Uhr beim Vermieter."
+      ]
+    },
+    {
+      "id": "A2-M02-B6",
+      "sec": "B",
+      "q_de": "Wohnen Sie auf dem Land oder in der Stadt?",
+      "q_bn": "আপনি কি গ্রামে থাকেন নাকি শহরে?",
+      "de": "Jetzt wohne ich in der Stadt, aber am Wochenende fahre ich oft aufs Land.",
+      "bn": "এখন আমি শহরে থাকি, তবে সপ্তাহান্তে প্রায়ই গ্রামে যাই।",
+      "grammar": "in der Stadt (Wo?) vs. aufs Land (Wohin?)",
+      "alt": [
+        "Ich wohne auf dem Land, weil es dort ruhig ist."
+      ]
+    },
+    {
+      "id": "A2-M02-C1",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Kommen Sie bitte herein! Sie kommen zur Besichtigung?",
+      "bn": "শুভ দিন! দয়া করে ভেতরে আসুন! আপনি বাসা দেখতে এসেছেন?",
+      "grammar": "Sie-Imperativ + herein + zur Besichtigung"
+    },
+    {
+      "id": "A2-M02-C2",
+      "sec": "C",
+      "who": "You",
+      "de": "Guten Tag! Ja, genau, ich komme zur Besichtigung. In welchem Stock liegt die Wohnung?",
+      "bn": "শুভ দিন! হ্যাঁ, ঠিক তাই, আমি বাসা দেখতে এসেছি। বাসাটি কত তলায় অবস্থিত?",
+      "grammar": "zur Besichtigung + W-Frage (in welchem Stock)",
+      "alt": [
+        "Guten Tag! Ja, ich bin hier für die Besichtigung. Ist die Wohnung im Erdgeschoss?"
+      ]
+    },
+    {
+      "id": "A2-M02-C3",
+      "sec": "C",
+      "who": "AI",
+      "de": "Die Wohnung liegt im zweiten Stock. Hier ist das Wohnzimmer und dort drinnen ist die Küche.",
+      "bn": "বাসাটি দ্বিতীয় তলায় অবস্থিত। এখানে বসার ঘর এবং ওখানে ভেতরে রান্নাঘর।",
+      "grammar": "im zweiten Stock + Ortsadverb (drinnen)"
+    },
+    {
+      "id": "A2-M02-C4",
+      "sec": "C",
+      "who": "You",
+      "de": "Die Wohnung ist sehr hell! Wie hoch sind die Nebenkosten und die Kaution?",
+      "bn": "বাসাটি খুব আলোকিত! আনুষঙ্গিক খরচ ও জামানত কত?",
+      "grammar": "W-Frage zu Nebenkosten und Kaution",
+      "alt": [
+        "Sehr schön! Wie viel kosten die Nebenkosten und wie hoch ist die Kaution?"
+      ]
+    },
+    {
+      "id": "A2-M02-C5",
+      "sec": "C",
+      "who": "AI",
+      "de": "Die Miete ist 550 Euro, die Nebenkosten sind 130 Euro und die Kaution ist 1100 Euro. Haben Sie Fragen zu den Möbeln?",
+      "bn": "ভাড়া ৫৫০ ইউরো, আনুষঙ্গিক খরচ ১৩০ ইউরো এবং জামানত ১১০০ ইউরো। আসবাবপত্র নিয়ে কি আপনার কোনো প্রশ্ন আছে?",
+      "grammar": "Miete / Nebenkosten / Kaution + Dativ Plural (zu den Möbeln)"
+    },
+    {
+      "id": "A2-M02-C6",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, darf ich die Waschmaschine in die Küche stellen und ein Regal an die Wand hängen?",
+      "bn": "হ্যাঁ, আমি কি ওয়াশিং মেশিনটি রান্নাঘরে রাখতে পারি এবং দেয়ালে একটি তাক ঝোলাতে পারি?",
+      "grammar": "dürfen + Wechselpräpositionen Akkusativ (in die / an die)",
+      "alt": [
+        "Kann ich meinen Schrank zwischen das Fenster und die Tür stellen?"
+      ]
+    },
+    {
+      "id": "A2-M02-C7",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, natürlich! Die Waschmaschine steht dort perfekt neben dem Kühlschrank. Bitte lesen Sie auch die Hausordnung.",
+      "bn": "হ্যাঁ, অবশ্যই! ওয়াশিং মেশিনটি ওখানে ফ্রিজের পাশে দারুণভাবে দাঁড়াবে। অনুগ্রহ করে বাড়ির নিয়মাবলিও পড়ে নেবেন।",
+      "grammar": "stehen + neben dem (Dativ) + Hausordnung"
+    },
+    {
+      "id": "A2-M02-C8",
+      "sec": "C",
+      "who": "You",
+      "de": "Gern! Ich nehme die Wohnung. Wann können wir den Mietvertrag unterschreiben? Am Montag um zehn Uhr?",
+      "bn": "আনন্দের সাথে! আমি বাসাটি নিচ্ছি। আমরা কবে ভাড়ার চুক্তিতে সই করতে পারি? সোমবার সকাল দশটায়?",
+      "grammar": "Gemeinsam planen (Termin) + Mietvertrag unterschreiben",
+      "alt": [
+        "Vielen Dank! Ich unterschreibe den Mietvertrag gern am Montag im Erdgeschoss."
+      ]
+    },
+    {
+      "id": "A2-M02-D1",
+      "sec": "D",
+      "de": "Meine Wohnung liegt im dritten Stock, hat zwei Zimmer und der Vermieter ist sehr freundlich.",
+      "bn": "আমার বাসাটি তৃতীয় তলায় অবস্থিত, এতে দুটি ঘর আছে এবং বাড়িওয়ালা খুব বন্ধুত্বপূর্ণ।",
+      "grammar": "Kurzvortrag: liegen im dritten Stock + Vermieter"
+    },
+    {
+      "id": "A2-M02-D2",
+      "sec": "D",
+      "de": "Ich habe mein Bett unter das Fenster gestellt und eine Lampe über das Bett gehängt.",
+      "bn": "আমি আমার বিছানাটি জানালার নিচে রেখেছি এবং বিছানার ওপরে একটি বাতি ঝুলিয়েছি।",
+      "grammar": "Perfekt der Richtungsverben (gestellt / gehängt) + Akkusativ"
+    },
+    {
+      "id": "A2-M02-D3",
+      "sec": "D",
+      "de": "Mein Schreibtisch steht zwischen dem Schrank und dem Fenster, und meine Bücher liegen im Regal.",
+      "bn": "আমার পড়ার টেবিলটি আলমারি ও জানালার মাঝখানে আছে, আর আমার বইগুলো তাকে রাখা আছে।",
+      "grammar": "Positionsverben (stehen / liegen) + Dativ (zwischen dem / im)"
+    },
+    {
+      "id": "A2-M02-D4",
+      "sec": "D",
+      "de": "Der Schlüssel steckt immer im Schloss, und die Hausordnung hängt an der Wand neben der Tür.",
+      "bn": "চাবিটি সবসময় তালায় ঢোকানো থাকে, আর বাড়ির নিয়মাবলি দরজার পাশে দেয়ালে ঝোলানো আছে।",
+      "grammar": "stecken im / hängen an der / neben der (Dativ)"
+    },
+    {
+      "id": "A2-M02-D5",
+      "sec": "D",
+      "de": "Ich bin hier gern Mieter, weil die Nachbarn ruhig sind und ich draußen auf dem Balkon sitzen kann.",
+      "bn": "আমি এখানে আনন্দের সাথে ভাড়াটিয়া হিসেবে থাকি, কারণ প্রতিবেশীরা শান্ত এবং আমি বাইরে বারান্দায় বসতে পারি।",
+      "grammar": "Mieter + weil + draußen + sitzen auf dem (Dativ)"
+    },
+    {
+      "id": "A2-M02-E1",
+      "sec": "E",
+      "from_m": "1",
+      "de": "Wir sind vor zwei Jahren in diese Wohnung umgezogen, weil das Zimmer früher zu klein war.",
+      "bn": "আমরা দুই বছর আগে এই বাসায় উঠে এসেছি, কারণ আগে ঘরটি খুব ছোট ছিল।",
+      "grammar": "Spiral M01 (vor zwei Jahren / umgezogen / weil / früher) + M02 (in diese Wohnung)"
+    },
+    {
+      "id": "A2-M02-E2",
+      "sec": "E",
+      "from_m": "1",
+      "de": "Ich bin sehr froh, weil mein Vermieter mir den Mietvertrag schon gegeben hat.",
+      "bn": "আমি খুব খুশি, কারণ আমার বাড়িওয়ালা আমাকে ভাড়ার চুক্তিটি ইতিমধ্যেই দিয়ে দিয়েছেন।",
+      "grammar": "Spiral M01 (weil + Perfekt) + M02 (Vermieter / Mietvertrag)"
+    },
+    {
+      "id": "A2-M02-E3",
+      "sec": "E",
+      "from_m": "1",
+      "de": "Seit sechs Monaten wohne ich im Erdgeschoss, weil meine Eltern nicht viele Treppen steigen können.",
+      "bn": "ছয় মাস ধরে আমি নিচতলায় থাকছি, কারণ আমার বাবা-মা অনেক সিঁড়ি ভাঙতে পারেন না।",
+      "grammar": "Spiral M01 (seit + weil) + M02 (im Erdgeschoss)"
+    },
+    {
+      "id": "A2-M02-E4",
+      "sec": "E",
+      "from_m": "1",
+      "de": "Ich habe meine Nachbarn gestern kennengelernt, weil wir zusammen draußen im Garten waren.",
+      "bn": "গতকাল আমার প্রতিবেশীদের সাথে পরিচয় হয়েছে, কারণ আমরা একসাথে বাইরে বাগানে ছিলাম।",
+      "grammar": "Spiral M01 (kennengelernt + weil + waren) + M02 (Nachbarn / draußen)"
+    },
+    {
+      "id": "A2-M02-E5",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Komm rein! Im Wohnzimmer steht ein Sofa, aber es gibt keinen Fernseher.",
+      "bn": "ভেতরে এসো! বসার ঘরে একটি সোফা আছে, কিন্তু কোনো টেলিভিশন নেই।",
+      "grammar": "Spiral A1 (du-Imperativ + es gibt + kein) + M02 (rein / stehen)"
+    },
+    {
+      "id": "A2-M02-E6",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Nach der Arbeit gehe ich raus in den Park, denn dort sitzen meine Freunde auf der Bank.",
+      "bn": "কাজের পর আমি বাইরে পার্কে যাই, কারণ সেখানে আমার বন্ধুরা বেঞ্চে বসে থাকে।",
+      "grammar": "Spiral A1 (denn) + M02 (raus / in den + Akk. / sitzen auf der + Dat.)"
+    }
+  ]
+}

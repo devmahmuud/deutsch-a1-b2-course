@@ -1,0 +1,306 @@
+{
+  "module": 1,
+  "roleplay_scenario_bn": "গোয়েথে A2 অংশ ৩ (একসাথে পরিকল্পনা): আপনি এবং আপনার জার্মান কোর্সের নতুন সহপাঠী (AI) একে অপরের সাথে পরিচিত হচ্ছেন এবং সপ্তাহান্তে একসাথে জার্মান অনুশীলন ও চা-কফি খাওয়ার সময় ও জায়গা ঠিক করছেন।",
+  "monologue_prompt_bn": "গোয়েথে A2 অংশ ২ (নিজের সম্পর্কে বলা): আপনার জীবনকথা বলুন — জন্ম ও শৈশব, স্কুল ও পড়াশোনা, বাসা বদল, কেন জার্মান শিখছেন (weil) এবং ভবিষ্যৎ লক্ষ্য নিয়ে একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A2-M01-A1",
+      "sec": "A",
+      "de": "Ich bin in [Stadt] geboren und in Dhaka aufgewachsen.",
+      "bn": "আমার জন্ম [Stadt]-এ এবং আমি ঢাকায় বড় হয়েছি।",
+      "grammar": "Perfekt mit sein (geboren / aufgewachsen)",
+      "alt": [
+        "Ich bin in Khulna geboren und dort aufgewachsen.",
+        "In meiner Stadt können Kinder ruhig aufwachsen."
+      ]
+    },
+    {
+      "id": "A2-M01-A2",
+      "sec": "A",
+      "de": "Nach der Schule habe ich mein Studium gemacht und meinen Abschluss bekommen.",
+      "bn": "স্কুলের পর আমি আমার বিশ্ববিদ্যালয়ের পড়াশোনা করেছি এবং আমার ডিগ্রি পেয়েছি।",
+      "grammar": "Perfekt mit haben + nach + Dativ + Possessiv Akkusativ",
+      "alt": [
+        "Nach der Schule habe ich vier Jahre studiert.",
+        "Ich habe vor zwei Jahren meinen Abschluss gemacht."
+      ]
+    },
+    {
+      "id": "A2-M01-A3",
+      "sec": "A",
+      "de": "Ich lerne seit einem Jahr Deutsch, weil ich in Deutschland eine Ausbildung machen möchte.",
+      "bn": "আমি এক বছর ধরে জার্মান শিখছি, কারণ আমি জার্মানিতে একটি কারিগরি প্রশিক্ষণ করতে চাই।",
+      "grammar": "seit + Dativ + Nebensatz mit weil (Modalverb am Ende)",
+      "alt": [
+        "Ich lerne Deutsch, weil ich in Berlin arbeiten möchte.",
+        "Seit sechs Monaten lerne ich Deutsch, weil ich eine Ausbildung suche."
+      ]
+    },
+    {
+      "id": "A2-M01-A4",
+      "sec": "A",
+      "de": "Wir sind vor zwei Jahren nach Dhaka umgezogen, weil die Wohnung früher zu klein war.",
+      "bn": "আমরা দুই বছর আগে ঢাকায় বাসা বদলে এসেছি, কারণ আগে বাসাটি খুব ছোট ছিল।",
+      "grammar": "vor + Dativ + Perfekt mit sein (umgezogen) + weil + war am Ende",
+      "alt": [
+        "Ich bin vor zwei Jahren umgezogen, weil mein Arbeitsweg zu lang war.",
+        "Ich möchte bald nach Berlin umziehen, weil ich dort arbeiten will."
+      ]
+    },
+    {
+      "id": "A2-M01-A5",
+      "sec": "A",
+      "de": "Ich habe meine Frau im Studium kennengelernt und wir haben vor zwei Jahren geheiratet.",
+      "bn": "বিশ্ববিদ্যালয়ের পড়াশোনার সময় আমার স্ত্রীর সাথে পরিচয় হয়েছে এবং আমরা দুই বছর আগে বিয়ে করেছি।",
+      "grammar": "Perfekt mit haben (kennengelernt / geheiratet) + vor zwei Jahren",
+      "alt": [
+        "Ich habe meinen Mann in Dhaka kennengelernt und wir möchten im Mai heiraten."
+      ]
+    },
+    {
+      "id": "A2-M01-A6",
+      "sec": "A",
+      "de": "Der Grund ist einfach: Ich möchte in Deutschland als Pfleger arbeiten.",
+      "bn": "কারণটি সহজ: আমি জার্মানিতে একজন সেবাকর্মী হিসেবে কাজ করতে চাই।",
+      "grammar": "der Grund + möchten + Beruf (als + ohne Artikel)",
+      "alt": [
+        "Mein Grund ist klar: Ich will in Deutschland als Krankenschwester arbeiten."
+      ]
+    },
+    {
+      "id": "A2-M01-B1",
+      "sec": "B",
+      "q_de": "Wo sind Sie geboren und wo sind Sie aufgewachsen?",
+      "q_bn": "আপনার জন্ম কোথায় এবং আপনি কোথায় বড় হয়েছেন?",
+      "de": "Ich bin in Sylhet geboren, aber ich bin in Dhaka aufgewachsen.",
+      "bn": "আমার জন্ম সিলেটে, কিন্তু আমি ঢাকায় বড় হয়েছি।",
+      "grammar": "Perfekt mit sein (geboren / aufgewachsen) + aber",
+      "alt": [
+        "Ich bin in Khulna geboren und in Dhaka aufgewachsen.",
+        "Ich bin in [Stadt] geboren und auch dort aufgewachsen."
+      ]
+    },
+    {
+      "id": "A2-M01-B2",
+      "sec": "B",
+      "q_de": "Was haben Sie nach der Schule gemacht?",
+      "q_bn": "স্কুলের পর আপনি কী করেছেন?",
+      "de": "Nach der Schule habe ich vier Jahre studiert und dann bei einer Firma gearbeitet.",
+      "bn": "স্কুলের পর আমি চার বছর পড়াশোনা করেছি এবং তারপর একটি কোম্পানিতে কাজ করেছি।",
+      "grammar": "Perfekt mit haben (studiert / gearbeitet) + bei + Dativ",
+      "alt": [
+        "Nach der Schule habe ich eine Ausbildung gemacht und dann als Krankenschwester gearbeitet."
+      ]
+    },
+    {
+      "id": "A2-M01-B3",
+      "sec": "B",
+      "q_de": "Warum lernen Sie jetzt Deutsch?",
+      "q_bn": "আপনি এখন কেন জার্মান শিখছেন?",
+      "de": "Weil ich in Deutschland in einem Krankenhaus arbeiten möchte.",
+      "bn": "কারণ আমি জার্মানিতে একটি হাসপাতালে কাজ করতে চাই।",
+      "grammar": "Antwort mit weil (Modalverb am Ende)",
+      "alt": [
+        "Ich lerne Deutsch, weil ich in Deutschland eine Ausbildung machen will."
+      ]
+    },
+    {
+      "id": "A2-M01-B4",
+      "sec": "B",
+      "q_de": "Sind Sie schon einmal umgezogen? Warum?",
+      "q_bn": "আপনি কি কখনো বাসা বদলেছেন? কেন?",
+      "de": "Ja, ich bin vor zwei Jahren nach Dhaka umgezogen, weil ich dort einen Kurs gefunden habe.",
+      "bn": "হ্যাঁ, আমি দুই বছর আগে ঢাকায় বাসা বদলে এসেছি, কারণ আমি সেখানে একটি কোর্স পেয়েছি।",
+      "grammar": "Perfekt (umgezogen) + weil + Perfekt am Ende (gefunden habe)",
+      "alt": [
+        "Ja, wir sind umgezogen, weil meine Arbeit weit weg war."
+      ]
+    },
+    {
+      "id": "A2-M01-B5",
+      "sec": "B",
+      "q_de": "Seit wann wohnen Sie schon hier und kennen Sie viele Leute?",
+      "q_bn": "আপনি কত দিন ধরে এখানে থাকছেন এবং আপনি কি অনেক মানুষকে চেনেন?",
+      "de": "Ich wohne seit zwei Jahren hier und ich habe im Deutschkurs viele Freunde kennengelernt.",
+      "bn": "আমি দুই বছর ধরে এখানে থাকছি এবং জার্মান কোর্সে অনেক বন্ধুর সাথে পরিচিত হয়েছি।",
+      "grammar": "seit + Dativ + Perfekt (kennengelernt)",
+      "alt": [
+        "Ich wohne seit einem Jahr hier und habe viele Kollegen kennengelernt."
+      ]
+    },
+    {
+      "id": "A2-M01-B6",
+      "sec": "B",
+      "q_de": "Was haben Sie früher in Bangladesch gemacht?",
+      "q_bn": "আগে আপনি বাংলাদেশে কী করেছেন?",
+      "de": "Früher habe ich in einer Schule gearbeitet, aber ich habe noch nicht geheiratet.",
+      "bn": "আগে আমি একটি স্কুলে কাজ করেছি, তবে আমি এখনো বিয়ে করিনি।",
+      "grammar": "früher + Perfekt mit haben (gearbeitet / geheiratet)",
+      "alt": [
+        "Früher war ich Student und habe bei meinen Eltern gewohnt."
+      ]
+    },
+    {
+      "id": "A2-M01-C1",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Ich bin Lukas. Wir lernen zusammen im Kurs. Woher kommst du und wo bist du aufgewachsen?",
+      "bn": "হ্যালো! আমি লুকাস। আমরা কোর্সে একসাথে শিখছি। তুমি কোথা থেকে এসেছ এবং কোথায় বড় হয়েছ?",
+      "grammar": "W-Fragen + Perfekt mit sein (aufgewachsen)"
+    },
+    {
+      "id": "A2-M01-C2",
+      "sec": "C",
+      "who": "You",
+      "de": "Hallo Lukas! Ich heiße [Name]. Ich bin in Bangladesch geboren und in Dhaka aufgewachsen.",
+      "bn": "হ্যালো লুকাস! আমার নাম [Name]। আমার জন্ম বাংলাদেশে এবং আমি ঢাকায় বড় হয়েছি।",
+      "grammar": "Vorstellung + Perfekt mit sein (geboren / aufgewachsen)",
+      "alt": [
+        "Hallo! Ich bin [Name] und bin in Chattogram geboren und aufgewachsen."
+      ]
+    },
+    {
+      "id": "A2-M01-C3",
+      "sec": "C",
+      "who": "AI",
+      "de": "Sehr schön! Warum lernst du Deutsch? Was ist dein Grund?",
+      "bn": "খুব সুন্দর! তুমি কেন জার্মান শিখছ? তোমার কারণ কী?",
+      "grammar": "Warum-Frage + der Grund"
+    },
+    {
+      "id": "A2-M01-C4",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich lerne Deutsch, weil ich nach meinem Abschluss eine Ausbildung in Deutschland machen möchte.",
+      "bn": "আমি জার্মান শিখছি, কারণ আমার ডিগ্রির পর আমি জার্মানিতে একটি কারিগরি প্রশিক্ষণ করতে চাই।",
+      "grammar": "weil + nach + Dativ + Modalverb am Ende",
+      "alt": [
+        "Weil ich in Deutschland arbeiten und dort wohnen möchte."
+      ]
+    },
+    {
+      "id": "A2-M01-C5",
+      "sec": "C",
+      "who": "AI",
+      "de": "Toll! Wollen wir am Samstag zusammen Deutsch üben? Hast du um zehn Uhr Zeit?",
+      "bn": "দারুণ! আমরা কি শনিবার একসাথে জার্মান অনুশীলন করব? সকাল দশটায় কি তোমার সময় আছে?",
+      "grammar": "Gemeinsam planen (Wollen wir ...?) + Zeitangabe"
+    },
+    {
+      "id": "A2-M01-C6",
+      "sec": "C",
+      "who": "You",
+      "de": "Am Samstag habe ich Zeit, aber um zehn Uhr nicht, weil ich morgens einkaufen muss. Geht elf Uhr?",
+      "bn": "শনিবার আমার সময় আছে, তবে দশটায় না, কারণ সকালে আমাকে বাজার করতে হবে। এগারোটায় কি চলবে?",
+      "grammar": "aber + weil + Modalverb am Ende + Gegenvorschlag",
+      "alt": [
+        "Um zehn Uhr kann ich nicht, weil ich morgens arbeiten muss. Geht elf Uhr?"
+      ]
+    },
+    {
+      "id": "A2-M01-C7",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, elf Uhr ist super! Wo wollen wir lernen? Im Café beim Bahnhof oder in der Bibliothek?",
+      "bn": "হ্যাঁ, এগারোটা দারুণ! আমরা কোথায় পড়ব? স্টেশনের পাশের ক্যাফেতে নাকি লাইব্রেরিতে?",
+      "grammar": "Ortsvorschlag + oder"
+    },
+    {
+      "id": "A2-M01-C8",
+      "sec": "C",
+      "who": "You",
+      "de": "Gehen wir zum Café beim Bahnhof, weil wir dort auch Tee trinken können. Bis Samstag!",
+      "bn": "চলো স্টেশনের পাশের ক্যাফেতে যাই, কারণ সেখানে আমরা চা-ও পান করতে পারব। শনিবার দেখা হবে!",
+      "grammar": "Vorschlag (zum Café) + weil + Modalverb am Ende",
+      "alt": [
+        "Zum Café beim Bahnhof ist super, weil es dort Kaffee und Tee gibt. Bis Samstag!"
+      ]
+    },
+    {
+      "id": "A2-M01-D1",
+      "sec": "D",
+      "de": "Hallo, ich heiße [Name], bin in [Stadt] geboren und in Bangladesch aufgewachsen.",
+      "bn": "হ্যালো, আমার নাম [Name], আমার জন্ম [Stadt]-এ এবং আমি বাংলাদেশে বড় হয়েছি।",
+      "grammar": "Kurzvortrag: Herkunft + Perfekt mit sein",
+      "alt": [
+        "Guten Tag, ich bin [Name] und bin in Dhaka geboren und aufgewachsen."
+      ]
+    },
+    {
+      "id": "A2-M01-D2",
+      "sec": "D",
+      "de": "Nach der Schule habe ich fünf Jahre studiert und meinen Abschluss gemacht.",
+      "bn": "স্কুলের পর আমি পাঁচ বছর পড়াশোনা করেছি এবং আমার ডিগ্রি অর্জন করেছি।",
+      "grammar": "Kurzvortrag: Schule & Studium im Perfekt"
+    },
+    {
+      "id": "A2-M01-D3",
+      "sec": "D",
+      "de": "Früher habe ich bei meinen Eltern gewohnt, aber vor zwei Jahren bin ich nach Dhaka umgezogen.",
+      "bn": "আগে আমি আমার বাবা-মায়ের সাথে থাকতাম, কিন্তু দুই বছর আগে আমি ঢাকায় বাসা বদলে এসেছি।",
+      "grammar": "früher + vor zwei Jahren + Perfekt (haben / sein)"
+    },
+    {
+      "id": "A2-M01-D4",
+      "sec": "D",
+      "de": "Seit einem Jahr lerne ich jeden Tag Deutsch, weil ich in Deutschland eine Ausbildung machen möchte.",
+      "bn": "এক বছর ধরে আমি প্রতিদিন জার্মান শিখছি, কারণ আমি জার্মানিতে একটি কারিগরি প্রশিক্ষণ করতে চাই।",
+      "grammar": "seit + Dativ + weil + Modalverb am Ende"
+    },
+    {
+      "id": "A2-M01-D5",
+      "sec": "D",
+      "de": "Mein Grund ist klar: Ich will dort in einem Krankenhaus arbeiten und viele Menschen kennenlernen.",
+      "bn": "আমার কারণ স্পষ্ট: আমি সেখানে একটি হাসপাতালে কাজ করতে চাই এবং অনেক মানুষের সাথে পরিচিত হতে চাই।",
+      "grammar": "der Grund + wollen + kennenlernen"
+    },
+    {
+      "id": "A2-M01-E1",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Ich stehe jeden Morgen um sechs Uhr auf, weil mein Deutschkurs um acht Uhr anfängt.",
+      "bn": "আমি প্রতিদিন সকাল ছয়টায় ঘুম থেকে উঠি, কারণ আমার জার্মান কোর্স সকাল আটটায় শুরু হয়।",
+      "grammar": "Spiral A1 (trennbare Verben) + weil (trennbares Verb zusammen am Ende)"
+    },
+    {
+      "id": "A2-M01-E2",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Am Sonntag bin ich mit dem Zug zu meinen Eltern gefahren, weil meine Mutter Geburtstag hatte.",
+      "bn": "রোববার আমি ট্রেনে করে আমার বাবা-মায়ের কাছে গিয়েছিলাম, কারণ আমার মায়ের জন্মদিন ছিল।",
+      "grammar": "Spiral A1 (mit dem / Perfekt sein / hatte) + weil"
+    },
+    {
+      "id": "A2-M01-E3",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Ich habe heute keinen Hunger, weil ich schon zu Hause gegessen habe.",
+      "bn": "আজ আমার খিদে নেই, কারণ আমি ইতিমধ্যেই বাসায় খেয়ে নিয়েছি।",
+      "grammar": "Spiral A1 (kein + Perfekt) + weil (Hilfsverb am Ende)"
+    },
+    {
+      "id": "A2-M01-E4",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Mein Bruder arbeitet als Arzt in Dhaka und er ist sehr müde, weil er lange gearbeitet hat.",
+      "bn": "আমার ভাই ঢাকায় ডাক্তার হিসেবে কাজ করেন এবং তিনি খুব ক্লান্ত, কারণ তিনি অনেকক্ষণ কাজ করেছেন।",
+      "grammar": "Spiral A1 (Beruf als + Perfekt) + weil"
+    },
+    {
+      "id": "A2-M01-E5",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Am ersten Mai haben wir nicht gearbeitet, weil der erste Mai ein Feiertag war.",
+      "bn": "পয়লা মে আমরা কাজ করিনি, কারণ পয়লা মে একটি সরকারি ছুটির দিন ছিল।",
+      "grammar": "Spiral A1 (Ordinaldatum + war) + weil"
+    },
+    {
+      "id": "A2-M01-E6",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Ich darf hier nicht laut sprechen, weil die Kinder noch schlafen.",
+      "bn": "আমি এখানে জোরে কথা বলতে পারি না, কারণ বাচ্চারা এখনো ঘুমাচ্ছে।",
+      "grammar": "Spiral A1 (dürfen + nicht) + weil"
+    }
+  ]
+}

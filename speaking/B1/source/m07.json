@@ -1,0 +1,331 @@
+{
+  "module": 7,
+  "roleplay_scenario_bn": "Goethe B1 Teil 1 (যৌথ পরিকল্পনা): আপনার জার্মান কোর্সে “সোশ্যাল মিডিয়া, ভুয়া খবর (Falschmeldung) ও তথ্য সুরক্ষা (Datenschutz)” বিষয়ে একটি দলীয় আলোচনা (Diskussion) ও ফোরাম পোস্ট (Forumsbeitrag) আয়োজন করতে হবে। আপনি ও আপনার সহপাঠী মিলে সময়, আলোচনার বিষয়বস্তু, নির্ভরযোগ্য তথ্যের উৎস (Quelle) যাচাই এবং দায়িত্ব ভাগাভাগি ঠিক করুন।",
+  "monologue_prompt_bn": "Goethe B1 Teil 2 (৩ মিনিটের প্রেজেন্টেশন — ৫ ধাপ): বিষয় — “Soziale Netzwerke im Alltag: Chancen und Gefahren” (দৈনন্দিন জীবনে সামাজিক যোগাযোগমাধ্যম: সম্ভাবনা ও ঝুঁকি)। ঠিক ৫টি ধাপে (১. সূচনা, ২. ব্যক্তিগত অভিজ্ঞতা, ৩. বাংলাদেশে পরিস্থিতি, ৪. সুবিধা-অসুবিধা ও মতামত, ৫. উপসংহার ও ধন্যবাদ) deshalb, außerdem, allerdings, sodass, indem ও als ob ব্যবহার করে আপনার ৩ মিনিটের প্রেজেন্টেশন দিন।",
+  "items": [
+    {
+      "id": "B1-M07-A01",
+      "sec": "A",
+      "de": "Ein soziales Netzwerk erleichtert den Kontakt im Alltag; deshalb nutzen es Millionen Menschen, und außerdem hat es den Vorteil, dass man weltweit schnell informiert bleibt.",
+      "bn": "একটি সামাজিক যোগাযোগমাধ্যম দৈনন্দিন জীবনে যোগাযোগ সহজ করে; তাই কোটি কোটি মানুষ এটি ব্যবহার করে, এবং তা ছাড়া এর সুবিধা হলো বিশ্বজুড়ে দ্রুত খবর পাওয়া যায়।",
+      "grammar": "deshalb / außerdem (Position 1 + Inversion) + soziales Netzwerk / Alltag / Vorteil",
+      "alt": [
+        "Digitale Medien sparen Zeit; außerdem helfen sie beim täglichen Deutschlernen."
+      ]
+    },
+    {
+      "id": "B1-M07-A02",
+      "sec": "A",
+      "de": "Meiner Meinung nach haben Apps einerseits einen positiven Einfluss auf das Lernen; andererseits gibt es viel Werbung, und allerdings achten zu wenige Nutzer auf den Datenschutz.",
+      "bn": "আমার মতে অ্যাপগুলোর একদিকে শেখার ওপর ইতিবাচক প্রভাব আছে; অন্যদিকে প্রচুর বিজ্ঞাপন থাকে, আর অবশ্য খুব কম ব্যবহারকারী তথ্য সুরক্ষার দিকে খেয়াল রাখে।",
+      "grammar": "Meiner Meinung nach + einerseits / andererseits / allerdings + Datenschutz / Werbung / Einfluss",
+      "alt": [
+        "Einerseits sind Nachrichten-Apps kostenlos; andererseits muss man mit viel Werbung rechnen."
+      ]
+    },
+    {
+      "id": "B1-M07-A03",
+      "sec": "A",
+      "de": "Viele Zeitungen berichten, dass spektakuläre Schlagzeilen oft eine Falschmeldung enthalten, und manche Nutzer behaupten, dass sie jede Quelle sofort erkennen.",
+      "bn": "অনেক সংবাদপত্র প্রতিবেদন করে যে চমকপ্রদ শিরোনামে প্রায়ই ভুয়া খবর থাকে, আর কিছু ব্যবহারকারী দাবি করে যে তারা প্রতিটি তথ্যের উৎস সঙ্গে সঙ্গে চিনতে পারে।",
+      "grammar": "Indirekte Rede (Basis: berichten / behaupten + dass) + Schlagzeile / Falschmeldung / Quelle",
+      "alt": [
+        "Ein Journalist hat berichtet, ob die neue Studie über den Medienkonsum wirklich stimmt."
+      ]
+    },
+    {
+      "id": "B1-M07-A04",
+      "sec": "A",
+      "de": "Die ständigen Nachrichten auf dem Handy sind oft so verlockend, dass eine echte Abhängigkeit entsteht, sodass in unserer Diskussion jeder sein Argument klar begründen muss.",
+      "bn": "ফোনের ক্রমাগত বার্তাগুলো প্রায়ই এতটা আকর্ষণীয় হয় যে প্রকৃত আসক্তি তৈরি হয়, যার ফলে আমাদের আলোচনায় প্রত্যেককে নিজের যুক্তি স্পষ্টভাবে ব্যাখ্যা করতে হয়।",
+      "grammar": "so …, dass + sodass (Folgesatz) + Abhängigkeit / Diskussion / Argument / begründen",
+      "alt": [
+        "Er schaut nachts zu lange auf den Bildschirm, sodass er morgens sehr müde ist."
+      ]
+    },
+    {
+      "id": "B1-M07-A05",
+      "sec": "A",
+      "de": "Man vermeidet eine Falschmeldung, indem man vor dem Teilen die Quelle prüft, und diesem Argument in deinem Forumsbeitrag stimme ich völlig zu.",
+      "bn": "শেয়ার করার আগে তথ্যের উৎস যাচাই করার মাধ্যমে ভুয়া খবর এড়ানো যায়, এবং তোমার ফোরাম পোস্টের এই যুক্তির সাথে আমি পুরোপুরি একমত।",
+      "grammar": "indem (Art und Weise, gleiches Subjekt) + zustimmen (+ Dativ) + Forumsbeitrag",
+      "alt": [
+        "Man schützt seine Daten, indem man sichere Passwörter benutzt."
+      ]
+    },
+    {
+      "id": "B1-M07-A06",
+      "sec": "A",
+      "de": "Manche Personen im Internet tun so, als ob sie alles wüssten; ich glaube ihnen aber nicht, ich prüfe nämlich zuerst die Fakten und Nachteile.",
+      "bn": "ইন্টারনেটে কিছু মানুষ এমন ভাব করে, যেন তারা সব জানে; তবে আমি তাদের বিশ্বাস করি না, কারণ আমি আগে তথ্য ও অসুবিধাগুলো যাচাই করি।",
+      "grammar": "als ob + Konjunktiv II (wüssten) + nämlich im Mittelfeld + Nachteil",
+      "alt": [
+        "Die Werbung klingt oft so, als ob das Produkt jedes Problem sofort lösen würde."
+      ]
+    },
+    {
+      "id": "B1-M07-B01",
+      "sec": "B",
+      "q_de": "Wie fanden Sie meine Präsentation über soziale Netzwerke? Stimmen Sie meiner Meinung zu?",
+      "q_bn": "সামাজিক যোগাযোগমাধ্যম নিয়ে আমার প্রেজেন্টেশন আপনার কেমন লেগেছে? আপনি কি আমার মতামতের সাথে একমত?",
+      "de": "Vielen Dank für Ihren spannenden Vortrag! Ihren Argumenten zu den Vorteilen stimme ich gern zu; allerdings finde ich das Risiko beim Datenschutz noch größer und würde dieses Argument gern genauer begründen.",
+      "bn": "আপনার চমৎকার বক্তব্যের জন্য অনেক ধন্যবাদ! সুবিধাগুলো নিয়ে আপনার যুক্তির সাথে আমি আনন্দের সাথে একমত; তবে তথ্য সুরক্ষার ঝুঁকিটিকে আমি আরও বড় মনে করি এবং এই যুক্তিটি আরও স্পষ্টভাবে ব্যাখ্যা করতে চাই।",
+      "grammar": "Teil 3 Rückmeldung + zustimmen (+ Dativ) + allerdings + Argument / begründen / Datenschutz",
+      "alt": [
+        "Ihr Vortrag hatte eine klare Struktur; außerdem haben mir Ihre Beispiele aus dem Alltag gefallen."
+      ]
+    },
+    {
+      "id": "B1-M07-B02",
+      "sec": "B",
+      "q_de": "Wie kann man im Alltag eine Falschmeldung von einer seriösen Nachricht unterscheiden?",
+      "q_bn": "দৈনন্দিন জীবনে একজন কীভাবে ভুয়া খবর ও নির্ভরযোগ্য সংবাদের মধ্যে পার্থক্য করতে পারে?",
+      "de": "Man erkennt eine Falschmeldung am besten, indem man hinter eine laute Schlagzeile schaut, die Quelle genau prüft und vergleicht, was andere bekannte Zeitungen darüber berichten.",
+      "bn": "ভুয়া খবর চেনার সবচেয়ে ভালো উপায় হলো তথ্যের উৎসটি ভালোভাবে যাচাই করা এবং অন্যান্য পরিচিত সংবাদপত্র এ বিষয়ে কী প্রতিবেদন করছে তা তুলনা করা।",
+      "grammar": "indem + berichten + Falschmeldung / Schlagzeile / Quelle",
+      "alt": [
+        "Man schützt sich vor Falschmeldungen, indem man immer zwei unabhängige Quellen vergleicht."
+      ]
+    },
+    {
+      "id": "B1-M07-B03",
+      "sec": "B",
+      "q_de": "Warum machen sich in Deutschland so viele Menschen Sorgen um den Datenschutz und die Werbung im Internet?",
+      "q_bn": "জার্মানিতে এত মানুষ কেন ইন্টারনেটে তথ্য সুরক্ষা ও বিজ্ঞাপন নিয়ে দুশ্চিন্তা করে?",
+      "de": "Viele Plattformen sammeln persönliche Daten für gezielte Werbung; deshalb wollen die Nutzer wissen, wer ihre Informationen sieht. Außerdem berichten Experten oft, dass private Fotos im sozialen Netzwerk fast nie ganz verschwinden.",
+      "bn": "অনেক প্ল্যাটফর্ম নির্দিষ্ট বিজ্ঞাপনের জন্য ব্যক্তিগত তথ্য সংগ্রহ করে; তাই ব্যবহারকারীরা জানতে চান তাঁদের তথ্য কে দেখছে। তা ছাড়া বিশেষজ্ঞরা প্রায়ই প্রতিবেদন করেন যে সামাজিক যোগাযোগমাধ্যমের ব্যক্তিগত ছবি প্রায় কখনোই পুরোপুরি মুছে যায় না।",
+      "grammar": "deshalb / außerdem + berichten, dass + Datenschutz / Werbung / soziales Netzwerk",
+      "alt": [
+        "Die Werbung wird immer persönlicher, sodass viele Menschen ihre Privatsphäre bedroht sehen."
+      ]
+    },
+    {
+      "id": "B1-M07-B04",
+      "sec": "B",
+      "q_de": "Glauben Sie, dass Smartphones bei Jugendlichen zu einer Abhängigkeit führen können?",
+      "q_bn": "আপনি কি মনে করেন স্মার্টফোন তরুণদের মধ্যে আসক্তি তৈরি করতে পারে?",
+      "de": "Ja, dieser Einfluss ist oft so stark, dass manche Jugendliche mehrere Stunden am Tag am Handy verbringen, sodass ihnen Zeit für Sport, Schlaf und echte Gespräche im Alltag fehlt.",
+      "bn": "হ্যাঁ, এই প্রভাব প্রায়ই এতটাই প্রবল হয় যে কিছু তরুণ দিনে কয়েক ঘণ্টা ফোনে কাটায়, যার ফলে দৈনন্দিন জীবনে খেলাধুলা, ঘুম ও সরাসরি কথাবার্তার জন্য তাদের সময় থাকে না।",
+      "grammar": "so …, dass + sodass + Einfluss / Abhängigkeit / Alltag",
+      "alt": [
+        "Viele Jugendliche checken ihr Handy dauernd, sodass ihre Konzentration beim Lernen sinkt."
+      ]
+    },
+    {
+      "id": "B1-M07-B05",
+      "sec": "B",
+      "q_de": "Lesen oder schreiben Sie manchmal einen Forumsbeitrag, wenn es eine interessante Diskussion gibt?",
+      "q_bn": "আকর্ষণীয় কোনো আলোচনা চললে আপনি কি কখনো ফোরাম পোস্ট পড়েন বা লেখেন?",
+      "de": "Ja, das mache ich regelmäßig! Einerseits lerne ich durch andere Meinungen neue Perspektiven kennen; andererseits übe ich dabei, meine eigene Meinung sachlich mit Vor- und Nachteilen zu begründen.",
+      "bn": "হ্যাঁ, আমি নিয়মিত এটি করি! একদিকে অন্যদের মতামত থেকে আমি নতুন দৃষ্টিভঙ্গি জানতে পারি; অন্যদিকে এর মাধ্যমে আমি সুবিধা ও অসুবিধাসহ আমার নিজের মতামত যৌক্তিকভাবে ব্যাখ্যা করার চর্চা করি।",
+      "grammar": "einerseits / andererseits + Forumsbeitrag / Diskussion / Meinung / Vorteil / Nachteil / begründen",
+      "alt": [
+        "Ein guter Forumsbeitrag zeigt Respekt, auch wenn man einem Argument nicht zustimmt."
+      ]
+    },
+    {
+      "id": "B1-M07-B06",
+      "sec": "B",
+      "q_de": "Warum glauben manche Menschen trotzdem unglaublichen Behauptungen in sozialen Netzwerken?",
+      "q_bn": "তবুও কিছু মানুষ কেন সামাজিক যোগাযোগমাধ্যমের অবিশ্বাস্য দাবিগুলোতে বিশ্বাস করে?",
+      "de": "Oft werden Beiträge so emotional geschrieben, als ob die Autoren persönliche Zeugen wären. Manche Menschen prüfen die Quelle nämlich nicht genau und teilen die Nachricht sofort weiter.",
+      "bn": "প্রায়ই পোস্টগুলো এত আবেগপ্রবণভাবে লেখা হয়, যেন লেখকেরা ব্যক্তিগত প্রত্যক্ষদর্শী। কিছু মানুষ তো তথ্যের উৎস ঠিকমতো যাচাই করে না এবং সঙ্গে সঙ্গে খবরটি ছড়িয়ে দেয়।",
+      "grammar": "als ob + Konjunktiv II (wären) + nämlich im Mittelfeld + behaupten / Quelle",
+      "alt": [
+        "Viele Videos wirken so, als ob sie echte Nachrichten wären, obwohl sie frei erfunden sind."
+      ]
+    },
+    {
+      "id": "B1-M07-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Unser Deutschkurs möchte eine Diskussion zum Thema „Soziale Netzwerke und Falschmeldungen“ organisieren und danach einen gemeinsamen Forumsbeitrag schreiben. Wollen wir das Treffen am Freitagabend um neunzehn Uhr machen?",
+      "bn": "হ্যালো! আমাদের জার্মান কোর্স “সামাজিক যোগাযোগমাধ্যম ও ভুয়া খবর” বিষয়ে একটি আলোচনা আয়োজন করতে এবং পরে একসাথে একটি ফোরাম পোস্ট লিখতে চায়। আমরা কি শুক্রবার সন্ধ্যা সাতটায় বৈঠকটি করব?",
+      "grammar": "Teil 1 Vorschlag + Diskussion / soziales Netzwerk / Falschmeldung / Forumsbeitrag"
+    },
+    {
+      "id": "B1-M07-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Das Thema finde ich super; allerdings arbeiten viele Teilnehmer am Freitag lange, sodass sie abends zu müde sind. Deshalb schlage ich vor, dass wir die Diskussion am Samstagvormittag um zehn Uhr machen.",
+      "bn": "বিষয়টি আমার দারুণ লেগেছে; তবে শুক্রবার অনেক অংশগ্রহণকারী দীর্ঘ সময় কাজ করেন, যার ফলে সন্ধ্যায় তাঁরা খুব ক্লান্ত থাকেন। তাই আমি প্রস্তাব করছি যে আমরা শনিবার সকাল দশটায় আলোচনাটি করি।",
+      "grammar": "Einwand + allerdings / sodass / deshalb + Gegenvorschlag",
+      "alt": [
+        "Am Freitagabend haben viele keine Zeit; deshalb wäre Samstag um zehn Uhr viel besser."
+      ]
+    },
+    {
+      "id": "B1-M07-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Da stimme ich dir zu, Samstagvormittag passt allen besser! Worüber sollen wir in der Diskussion genau sprechen? Vielleicht über Werbung und lustige Videos im Alltag?",
+      "bn": "এ বিষয়ে আমি তোমার সাথে একমত, শনিবার সকাল সবার জন্যই বেশি সুবিধাজনক! আলোচনায় আমরা ঠিক কোন বিষয় নিয়ে কথা বলব? হয়তো দৈনন্দিন জীবনের বিজ্ঞাপন ও মজার ভিডিও নিয়ে?",
+      "grammar": "zustimmen (+ Dativ) + Werbung / Alltag"
+    },
+    {
+      "id": "B1-M07-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Werbung ist interessant, aber ich würde den Schwerpunkt lieber auf Datenschutz und Falschmeldungen legen. Außerdem können wir über die Handy-Abhängigkeit sprechen, indem wir konkrete Beispiele aus unserem Alltag sammeln.",
+      "bn": "বিজ্ঞাপন আকর্ষণীয়, তবে আমি বরং মূল জোর তথ্য সুরক্ষা ও ভুয়া খবরের ওপর দিতে চাই। তা ছাড়া আমরা আমাদের দৈনন্দিন জীবন থেকে বাস্তব উদাহরণ সংগ্রহ করার মাধ্যমে ফোন আসক্তি নিয়েও কথা বলতে পারি।",
+      "grammar": "Gegenvorschlag + außerdem / indem + Datenschutz / Falschmeldung / Abhängigkeit",
+      "alt": [
+        "Außerdem sollten wir über Datenschutz sprechen, denn dieses Thema betrifft jeden im Alltag."
+      ]
+    },
+    {
+      "id": "B1-M07-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Gute Idee! Ich habe gestern eine dramatische Schlagzeile in einem kleinen Blog gelesen, der behauptet, dass soziale Netzwerke bald verboten werden. Sollen wir diesen Text einfach ausdrucken?",
+      "bn": "ভালো ধারণা! আমি গতকাল একটি ছোট ব্লগে চমকপ্রদ একটি শিরোনাম পড়েছি, যেখানে দাবি করা হয়েছে যে সামাজিক যোগাযোগমাধ্যম শিগগিরই নিষিদ্ধ হবে। আমরা কি লেখাটি সরাসরি প্রিন্ট করে নেব?",
+      "grammar": "Schlagzeile / behaupten, dass + Vorschlag"
+    },
+    {
+      "id": "B1-M07-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Da stimme ich dir leider nicht zu! Die Schlagzeile klingt so, als ob sie eine typische Falschmeldung wäre. Wir sollten zuerst eine seriöse Quelle suchen, die sachlich über Vor- und Nachteile berichtet, sodass unsere Diskussion glaubwürdig bleibt.",
+      "bn": "দুঃখিত, এ বিষয়ে আমি তোমার সাথে একমত নই! শিরোনামটি শুনে এমন মনে হচ্ছে যেন এটি একটি পরিচিত ভুয়া খবর। আমাদের আগে একটি নির্ভরযোগ্য তথ্যের উৎস খোঁজা উচিত যা নিরপেক্ষভাবে সুবিধা ও অসুবিধা নিয়ে প্রতিবেদন করে, যাতে আমাদের আলোচনাটি বিশ্বাসযোগ্য থাকে।",
+      "grammar": "Widerspruch + als ob + Konjunktiv II + Quelle / berichten / sodass",
+      "alt": [
+        "Dieser Blog ist keine sichere Quelle; deshalb sollten wir lieber Artikel aus bekannten Zeitungen wählen."
+      ]
+    },
+    {
+      "id": "B1-M07-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Stimmt, wir wollen ja gute Argumente! Wie teilen wir die Aufgaben auf? Wer moderiert die Diskussion und wer fasst danach die Meinungen für den Forumsbeitrag zusammen?",
+      "bn": "ঠিক বলেছ, আমরা তো শক্তিশালী যুক্তি চাই! আমরা কাজগুলো কীভাবে ভাগ করব? কে আলোচনা পরিচালনা করবে আর কে পরে ফোরাম পোস্টের জন্য মতামতগুলো সংক্ষেপে লিখবে?",
+      "grammar": "Aufgabenverteilung fragen + Argument / Meinung / Forumsbeitrag"
+    },
+    {
+      "id": "B1-M07-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Einerseits kann ich zwei seriöse Artikel heraussuchen und den Forumsbeitrag schreiben, ich formuliere nämlich gern Argumente. Andererseits könntest du die Diskussion moderieren und auf die Zeit achten. Einverstanden?",
+      "bn": "একদিকে আমি দুটি নির্ভরযোগ্য প্রবন্ধ খুঁজে বের করে ফোরাম পোস্টটি লিখতে পারি, কারণ আমি যুক্তি গুছিয়ে লিখতে ভালোবাসি। অন্যদিকে তুমি আলোচনা পরিচালনা করতে এবং সময়ের দিকে খেয়াল রাখতে পারো। রাজি তো?",
+      "grammar": "Einigung + einerseits / andererseits + nämlich im Mittelfeld + Konjunktiv II",
+      "alt": [
+        "Einverstanden! Ich bereite die Quellen und den Forumsbeitrag vor, und du leitest die Diskussion."
+      ]
+    },
+    {
+      "id": "B1-M07-D01",
+      "sec": "D",
+      "de": "Guten Tag zusammen! Ich spreche heute über das Thema „Soziale Netzwerke im Alltag: Chancen und Gefahren“. Zuerst erzähle ich von meinen persönlichen Erfahrungen, dann erkläre ich die Situation in Bangladesch, danach stelle ich Vor- und Nachteile gegenüber und am Ende begründe ich meine Meinung.",
+      "bn": "সবাইকে শুভ দিন! আজ আমি “দৈনন্দিন জীবনে সামাজিক যোগাযোগমাধ্যম: সম্ভাবনা ও ঝুঁকি” বিষয়ে বলব। প্রথমে আমার ব্যক্তিগত অভিজ্ঞতা বলব, তারপর বাংলাদেশের পরিস্থিতি ব্যাখ্যা করব, এরপর সুবিধা ও অসুবিধা পাশাপাশি তুলে ধরব এবং শেষে আমার মতামত যুক্তিসহ জানাব।",
+      "grammar": "Teil 2 · Schritt 1: Einleitung & Gliederung + soziales Netzwerk / Alltag / Meinung / begründen",
+      "alt": [
+        "Hallo! In meiner Präsentation geht es heute um den Einfluss sozialer Netzwerke auf unseren Alltag."
+      ]
+    },
+    {
+      "id": "B1-M07-D02",
+      "sec": "D",
+      "de": "Ich nutze soziale Netzwerke täglich, um mit meiner Familie in Kontakt zu bleiben; außerdem übe ich Deutsch, indem ich regelmäßig einen kurzen Forumsbeitrag schreibe und seriöse Quellen lese. Dadurch merke ich jeden Tag, wie groß der Einfluss digitaler Medien geworden ist.",
+      "bn": "পরিবারের সাথে যোগাযোগ রাখার জন্য আমি প্রতিদিন সামাজিক যোগাযোগমাধ্যম ব্যবহার করি; তা ছাড়া নিয়মিত ছোট ফোরাম পোস্ট লেখা এবং নির্ভরযোগ্য তথ্যের উৎস পড়ার মাধ্যমে আমি জার্মান চর্চা করি। এর ফলে প্রতিদিন আমি বুঝতে পারি ডিজিটাল মাধ্যমের প্রভাব কতটা বড় হয়ে উঠেছে।",
+      "grammar": "Teil 2 · Schritt 2: Persönliche Erfahrung + außerdem / indem + Forumsbeitrag / Quelle / Einfluss",
+      "alt": [
+        "Persönlich helfen mir Lernvideos sehr; allerdings schalte ich abends mein Handy bewusst aus."
+      ]
+    },
+    {
+      "id": "B1-M07-D03",
+      "sec": "D",
+      "de": "In meinem Heimatland Bangladesch informieren sich Millionen Menschen direkt auf dem Smartphone über aktuelle Schlagzeilen. Viele Medien berichten, dass manche Nutzer ungeprüfte Meldungen sofort teilen, sodass sich eine Falschmeldung manchmal innerhalb weniger Minuten verbreitet.",
+      "bn": "আমার মাতৃভূমি বাংলাদেশে কোটি কোটি মানুষ সরাসরি স্মার্টফোনে সাম্প্রতিক শিরোনাম দেখে খবর জানে। অনেক সংবাদমাধ্যম প্রতিবেদন করে যে কিছু ব্যবহারকারী যাচাই না করেই খবর সঙ্গে সঙ্গে শেয়ার করে, যার ফলে কখনো কখনো কয়েক মিনিটের মধ্যেই ভুয়া খবর ছড়িয়ে পড়ে।",
+      "grammar": "Teil 2 · Schritt 3: Situation im Heimatland + berichten, dass + sodass + Schlagzeile / Falschmeldung",
+      "alt": [
+        "In Bangladesch nutzen fast alle jungen Menschen soziale Netzwerke für Nachrichten und Diskussionen."
+      ]
+    },
+    {
+      "id": "B1-M07-D04",
+      "sec": "D",
+      "de": "Einerseits bieten soziale Netzwerke den Vorteil, dass man weltweit Freunde findet und frei an einer Diskussion teilnimmt. Andererseits sehe ich klare Nachteile bei Werbung, Datenschutz und Abhängigkeit, denn viele Profile wirken so, als ob das Leben anderer Menschen immer perfekt wäre.",
+      "bn": "একদিকে সামাজিক যোগাযোগমাধ্যম এই সুবিধা দেয় যে বিশ্বজুড়ে বন্ধু পাওয়া যায় এবং মুক্তভাবে আলোচনায় অংশ নেওয়া যায়। অন্যদিকে আমি বিজ্ঞাপন, তথ্য সুরক্ষা ও আসক্তির ক্ষেত্রে স্পষ্ট অসুবিধা দেখি, কারণ অনেক প্রোফাইল দেখে এমন মনে হয় যেন অন্য মানুষের জীবন সবসময় নিখুঁত।",
+      "grammar": "Teil 2 · Schritt 4: Vor- und Nachteile + einerseits / andererseits + als ob + Konjunktiv II",
+      "alt": [
+        "Die ständige Werbung nervt mich; allerdings liegt es an uns, wie viel Zeit wir online verbringen."
+      ]
+    },
+    {
+      "id": "B1-M07-D05",
+      "sec": "D",
+      "de": "Deshalb bin ich der Meinung, dass wir soziale Netzwerke bewusst nutzen, Quellen immer prüfen und persönliche Daten schützen sollten. Vielen Dank für Ihre Aufmerksamkeit! Ich freue mich jetzt auf Ihre Fragen und Ihre Rückmeldung.",
+      "bn": "তাই আমি মনে করি যে আমাদের সচেতনভাবে সামাজিক যোগাযোগমাধ্যম ব্যবহার করা, সবসময় তথ্যের উৎস যাচাই করা এবং ব্যক্তিগত তথ্য সুরক্ষিত রাখা উচিত। আপনাদের মনোযোগের জন্য অনেক ধন্যবাদ! এখন আমি আপনাদের প্রশ্ন ও ফিডব্যাকের অপেক্ষায় আছি।",
+      "grammar": "Teil 2 · Schritt 5: Abschluss & Dank + deshalb + Meinung / Quelle",
+      "alt": [
+        "Zusammenfassend sollten Schulen stärker über Datenschutz aufklären. Vielen Dank fürs Zuhören!"
+      ]
+    },
+    {
+      "id": "B1-M07-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Als ich meine Heimat verließ, hatte ich manchmal Heimweh; deshalb rief ich meine Familie täglich über ein soziales Netzwerk an.",
+      "bn": "যখন আমি আমার মাতৃভূমি ছেড়ে এলাম, তখন কখনো কখনো দেশের জন্য মন খারাপ হতো; তাই আমি প্রতিদিন সামাজিক যোগাযোগমাধ্যমে আমার পরিবারকে ফোন করতাম।",
+      "grammar": "Spiral M01 (als + Präteritum + Heimat / Heimweh) + M07 (deshalb + soziales Netzwerk)",
+      "alt": [
+        "Bevor ich auswanderte, habe ich mich in Online-Foren über den Alltag in Deutschland informiert."
+      ]
+    },
+    {
+      "id": "B1-M07-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Bei einer digitalen Bewerbung auf eine Stellenanzeige achte ich auf den Datenschutz; außerdem bereite ich mich vor, indem ich meine Stärken klar begründe.",
+      "bn": "কোনো চাকরির বিজ্ঞাপনে ডিজিটাল আবেদন করার সময় আমি তথ্য সুরক্ষার দিকে খেয়াল রাখি; তা ছাড়া আমার গুণগুলো স্পষ্টভাবে ব্যাখ্যা করার মাধ্যমে আমি প্রস্তুতি নিই।",
+      "grammar": "Ausbildung Bridge · Spiral M02 (Bewerbung / Stellenanzeige / Stärke) + M07 (außerdem / indem + Datenschutz / begründen)",
+      "alt": [
+        "Im Vorstellungsgespräch schadet ein unprofessionelles Profil im sozialen Netzwerk; deshalb schütze ich meine Daten."
+      ]
+    },
+    {
+      "id": "B1-M07-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "In der dualen Ausbildung wird regelmäßig im Team diskutiert, und wenn der Betriebsrat ein gutes Argument nennt, stimmen die Auszubildenden ihm gern zu.",
+      "bn": "দ্বৈত প্রশিক্ষণে নিয়মিত দলের ভেতর আলোচনা হয়, এবং কর্মী পরিষদ যখন কোনো ভালো যুক্তি তুলে ধরে, তখন প্রশিক্ষণার্থীরা আনন্দের সাথে তাতে একমত হন।",
+      "grammar": "Ausbildung Bridge · Spiral M03 (duale Ausbildung / Betriebsrat + Passiv Präsens) + M07 (Argument / zustimmen)",
+      "alt": [
+        "Bei der Diskussion im Betrieb begründet jeder seine Meinung ruhig und respektvoll."
+      ]
+    },
+    {
+      "id": "B1-M07-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Die Hausgruppe, in der viele Nachbarn über den Lärm schreiben, hilft bei Problemen in der Nachbarschaft; allerdings sollte man dort keine falschen Behauptungen verbreiten.",
+      "bn": "যে আবাসিক গ্রুপে অনেক প্রতিবেশী শব্দদূষণ নিয়ে লেখেন, সেটি পাড়া-প্রতিবেশীর সমস্যায় সাহায্য করে; তবে সেখানে কোনো ভুল দাবি ছড়ানো উচিত নয়।",
+      "grammar": "Spiral M04 (Relativsatz mit Präposition + Lärm / Nachbarschaft) + M07 (allerdings + behaupten)",
+      "alt": [
+        "In unserem Haus-Forum hat der Hausmeister berichtet, wann die Heizung repariert wird."
+      ]
+    },
+    {
+      "id": "B1-M07-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Obwohl eine Pflegekraft im Krankenhaus täglich viele Daten der Patienten sieht, gilt strenger Datenschutz, sodass niemand private Informationen über Behandlungen weitererzählt.",
+      "bn": "যদিও হাসপাতালের একজন সেবাকর্মী প্রতিদিন রোগীদের অনেক তথ্য দেখেন, সেখানে কঠোর তথ্য সুরক্ষা নিয়ম প্রযোজ্য, যার ফলে কেউ চিকিৎসা সংক্রান্ত ব্যক্তিগত তথ্য বাইরে বলে না।",
+      "grammar": "Ausbildung Bridge · Spiral M05 (obwohl + Genitiv + Pflegekraft / Patient / Behandlung) + M07 (Datenschutz / sodass)",
+      "alt": [
+        "Wegen des Datenschutzes auf der Station bleiben alle Angaben über Patienten streng vertraulich."
+      ]
+    },
+    {
+      "id": "B1-M07-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Je kritischer der Kunde eine auffällige Werbung prüft, desto seltener fällt er auf eine Falschmeldung herein; außerdem hört er lieber auf die Meinung eines Experten.",
+      "bn": "গ্রাহক কোনো চটকদার বিজ্ঞাপন যত সমালোচনামূলকভাবে যাচাই করে, তত কম সে ভুয়া খবরের ফাঁদে পড়ে; তা ছাড়া সে বরং একজন বিশেষজ্ঞের মতামত শোনে।",
+      "grammar": "Spiral M06 (je … desto + n-Deklination Kunde / Experten) + M07 (Werbung / Falschmeldung / außerdem / Meinung)",
+      "alt": [
+        "Viele Kunden informieren sich zuerst über die Quelle, bevor sie auf eine Online-Werbung klicken."
+      ]
+    }
+  ]
+}

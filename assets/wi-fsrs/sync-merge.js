@@ -127,7 +127,44 @@ export function mergeCourseLevelProgress(localProg, remoteProg) {
   if (lExam !== null && rExam !== null) exam = Math.max(lExam, rExam);
   else exam = lExam !== null ? lExam : rExam;
 
-  return { seen, best, steps, exam };
+  const lt = isPlainObject(l.trainer) ? l.trainer : {};
+  const rt = isPlainObject(r.trainer) ? r.trainer : {};
+  const mergeMaxNumMap = (a, b) => {
+    const out = {};
+    const ks = new Set([...Object.keys(isPlainObject(a) ? a : {}), ...Object.keys(isPlainObject(b) ? b : {})]);
+    for (const k of ks) {
+      const av = typeof a?.[k] === 'number' ? a[k] : -1;
+      const bv = typeof b?.[k] === 'number' ? b[k] : -1;
+      const mx = Math.max(av, bv);
+      if (mx >= 0) out[k] = mx;
+    }
+    return out;
+  };
+  const mergedSchreiben = {};
+  const sKeys = new Set([...Object.keys(isPlainObject(lt.schreiben) ? lt.schreiben : {}), ...Object.keys(isPlainObject(rt.schreiben) ? rt.schreiben : {})]);
+  for (const k of sKeys) {
+    const ls = lt.schreiben?.[k];
+    const rs = rt.schreiben?.[k];
+    if (ls && rs) {
+      mergedSchreiben[k] = (Number(rs.updatedAt) || 0) > (Number(ls.updatedAt) || 0) ? structuredCloneSafe(rs) : structuredCloneSafe(ls);
+    } else if (ls || rs) {
+      mergedSchreiben[k] = structuredCloneSafe(ls || rs);
+    }
+  }
+  const lm = isPlainObject(lt.mock) ? lt.mock : {};
+  const rm = isPlainObject(rt.mock) ? rt.mock : {};
+  const mergedMock = { ...((Number(rm.updatedAt) || 0) > (Number(lm.updatedAt) || 0) ? rm : lm) };
+  if (typeof lm.bestPct === 'number' || typeof rm.bestPct === 'number') {
+    mergedMock.bestPct = Math.max(typeof lm.bestPct === 'number' ? lm.bestPct : 0, typeof rm.bestPct === 'number' ? rm.bestPct : 0);
+  }
+  const trainer = {
+    lesen: mergeMaxNumMap(lt.lesen, rt.lesen),
+    hoeren: mergeMaxNumMap(lt.hoeren, rt.hoeren),
+    schreiben: mergedSchreiben,
+    mock: mergedMock
+  };
+
+  return { seen, best, steps, exam, trainer };
 }
 
 export function mergeEsatiCourses(localCourses = {}, remoteCourses = {}) {

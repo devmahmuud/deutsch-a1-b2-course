@@ -1,0 +1,347 @@
+{
+  "module": 10,
+  "roleplay_scenario_bn": "আপনি জার্মানিতে নতুন এসেছেন এবং আপনার জার্মান বন্ধু আপনাকে নিয়ে আগামীকাল নাগরিক নিবন্ধন অফিস (Bürgeramt) এবং ব্যাংকে যাওয়ার পরিকল্পনা করছেন। কখন দেখা করবেন, কী কী কাগজপত্র নেবেন এবং কোন অ্যাকাউন্ট খুলবেন তা একসাথে ঠিক করুন।",
+  "monologue_prompt_bn": "জার্মানিতে ঠিকানা নিবন্ধন (Anmeldung) করা এবং ব্যাংক অ্যাকাউন্ট খোলার ধাপ ও নিয়ম নিয়ে একটানা ৫টি জার্মান বাক্য বলুন। (Passiv Präsens ও Relativsatz ব্যবহার করুন।)",
+  "items": [
+    {
+      "id": "A2-M10-A01",
+      "sec": "A",
+      "de": "Im Bürgeramt wird das Formular für die Anmeldung genau geprüft.",
+      "bn": "নাগরিক নিবন্ধন অফিসে ঠিকানা নিবন্ধনের ফর্মটি ভালোভাবে যাচাই করা হয়।",
+      "grammar": "Passiv Präsens Sg.: wird + Partizip II (geprüft)",
+      "alt": [
+        "Das Formular wird am Schalter sofort ausgefüllt.",
+        "Im Bürgeramt wird mein Reisepass genau geprüft."
+      ]
+    },
+    {
+      "id": "A2-M10-A02",
+      "sec": "A",
+      "de": "Bei der Bank werden alle Unterlagen schnell kopiert und mein Girokonto wird sofort eröffnet.",
+      "bn": "ব্যাংকে সব কাগজপত্র দ্রুত ফটোকপি করা হয় এবং আমার চলতি অ্যাকাউন্ট সাথে সাথে খোলা হয়।",
+      "grammar": "Passiv Präsens Pl. (werden … kopiert) + Sg. (wird … eröffnet)",
+      "alt": [
+        "Alle Unterlagen werden heute am Schalter geprüft.",
+        "Mein neues Girokonto wird heute kostenlos eröffnet."
+      ]
+    },
+    {
+      "id": "A2-M10-A03",
+      "sec": "A",
+      "de": "Das ist die Bankkarte, die nächste Woche per Post nach Hause kommt.",
+      "bn": "এটি সেই ব্যাংক কার্ড, যেটি আগামী সপ্তাহে ডাকযোগে বাসায় আসবে।",
+      "grammar": "Relativsatz Nominativ fem. (die … kommt)",
+      "alt": [
+        "Das ist die Meldebescheinigung, die sehr wichtig für die Bank ist.",
+        "Hier ist die Bankkarte, die ab Montag funktioniert."
+      ]
+    },
+    {
+      "id": "A2-M10-A04",
+      "sec": "A",
+      "de": "Hier ist der Vertrag, den ich heute am Schalter unterschreibe.",
+      "bn": "এই হলো সেই চুক্তি, যেটিতে আমি আজ কাউন্টারে স্বাক্ষর করছি।",
+      "grammar": "Relativsatz Akkusativ mask. (den … unterschreibe)",
+      "alt": [
+        "Das ist der Reisepass, den ich im Bürgeramt zeige.",
+        "Hier ist der Dauerauftrag, den ich heute einrichte."
+      ]
+    },
+    {
+      "id": "A2-M10-A05",
+      "sec": "A",
+      "de": "Das Konto, das ich bei dieser Bank eröffnet habe, kostet keine Gebühr.",
+      "bn": "এই ব্যাংকে আমি যে অ্যাকাউন্টটি খুলেছি, সেটিতে কোনো ফি লাগে না।",
+      "grammar": "Eingeschobener Relativsatz Akkusativ neutr. (das … eröffnet habe)",
+      "alt": [
+        "Das Formular, das ich gestern ausgefüllt habe, liegt schon hier.",
+        "Das Girokonto, das ich beantragt habe, ist kostenlos."
+      ]
+    },
+    {
+      "id": "A2-M10-A06",
+      "sec": "A",
+      "de": "Die Geheimzahl wird aus Sicherheitsgründen mit einem zweiten Brief geschickt.",
+      "bn": "নিরাপত্তার কারণে পিন নম্বরটি দ্বিতীয় একটি চিঠির মাধ্যমে পাঠানো হয়।",
+      "grammar": "Passiv Präsens (wird … geschickt) + Geheimzahl",
+      "alt": [
+        "Die Bankkarte und die Geheimzahl werden getrennt geschickt.",
+        "Der neue Ausweis wird nach zwei Wochen per Post geschickt."
+      ]
+    },
+    {
+      "id": "A2-M10-B01",
+      "sec": "B",
+      "q_de": "Welche Unterlagen brauchen Sie für die Anmeldung im Bürgeramt?",
+      "q_bn": "নাগরিক নিবন্ধন অফিসে ঠিকানা নিবন্ধনের জন্য আপনার কী কী কাগজপত্র দরকার?",
+      "de": "Ich brauche meinen Reisepass, meinen Ausweis und die Wohnungsgeberbestätigung.",
+      "bn": "আমার পাসপোর্ট, পরিচয়পত্র এবং বাড়িওয়ালার বাসস্থান প্রত্যয়নপত্র দরকার।",
+      "grammar": "Akkusativ + Anmeldung / Bürgeramt / Wohnungsgeberbestätigung",
+      "alt": [
+        "Für die Anmeldung brauche ich meinen Reisepass und das Formular.",
+        "Ich bringe alle Unterlagen und meinen Ausweis mit."
+      ]
+    },
+    {
+      "id": "A2-M10-B02",
+      "sec": "B",
+      "q_de": "Was bekommen Sie nach der Anmeldung im Bürgeramt?",
+      "q_bn": "নাগরিক নিবন্ধন অফিসে নিবন্ধনের পর আপনি কী পাবেন?",
+      "de": "Ich bekomme die Meldebescheinigung, die ich später auch für die Bank brauche.",
+      "bn": "আমি ঠিকানা নিবন্ধন সনদ পাব, যেটি পরে ব্যাংকের জন্যও আমার দরকার হবে।",
+      "grammar": "Relativsatz Akkusativ fem. (die … brauche) + Meldebescheinigung",
+      "alt": [
+        "Ich bekomme die Meldebescheinigung sofort am Schalter.",
+        "Das ist die Meldebescheinigung, die meine neue Adresse zeigt."
+      ]
+    },
+    {
+      "id": "A2-M10-B03",
+      "sec": "B",
+      "q_de": "Wie bezahlen Sie jeden Monat die Miete für Ihre Wohnung?",
+      "q_bn": "আপনি প্রতি মাসে আপনার বাসার ভাড়া কীভাবে পরিশোধ করেন?",
+      "de": "Die Miete wird jeden Monat automatisch mit einem Dauerauftrag überwiesen.",
+      "bn": "ভাড়া প্রতি মাসে স্বয়ংক্রিয়ভাবে নিয়মিত পেমেন্টের মাধ্যমে পাঠানো হয়।",
+      "grammar": "Passiv Präsens (wird … überwiesen) + Dauerauftrag",
+      "alt": [
+        "Ich überweise die Miete jeden Monat mit einem Dauerauftrag.",
+        "Die Miete wird am ersten Tag im Monat überwiesen."
+      ]
+    },
+    {
+      "id": "A2-M10-B04",
+      "sec": "B",
+      "q_de": "Wann beantragen Sie Ihren neuen Aufenthaltstitel?",
+      "q_bn": "আপনি কবে আপনার নতুন আবাসিক অনুমতিপত্রের জন্য আবেদন করবেন?",
+      "de": "Ich beantrage den Aufenthaltstitel nächste Woche, weil mein alter Reisepass noch gültig ist.",
+      "bn": "আমি আগামী সপ্তাহে আবাসিক অনুমতিপত্রের জন্য আবেদন করব, কারণ আমার পুরোনো পাসপোর্টের মেয়াদ এখনো আছে।",
+      "grammar": "beantragen + weil-Satz + Aufenthaltstitel",
+      "alt": [
+        "Ich habe schon einen Termin, um den Aufenthaltstitel zu beantragen.",
+        "Nächsten Montag beantrage ich meinen Aufenthaltstitel beim Amt."
+      ]
+    },
+    {
+      "id": "A2-M10-B05",
+      "sec": "B",
+      "q_de": "Wo sehen Sie jede Überweisung auf Ihrem Girokonto?",
+      "q_bn": "আপনার চলতি ব্যাংক অ্যাকাউন্টের প্রতিটি ট্রান্সফার আপনি কোথায় দেখতে পান?",
+      "de": "Jede Überweisung steht auf dem Kontoauszug, den ich einmal im Monat prüfe.",
+      "bn": "প্রতিটি ব্যাংক ট্রান্সফার ব্যাংক স্টেটমেন্টে থাকে, যেটি আমি মাসে একবার পরীক্ষা করি।",
+      "grammar": "Relativsatz Akkusativ mask. (den … prüfe) + Kontoauszug / Überweisung",
+      "alt": [
+        "Ich sehe jede Überweisung auf dem Kontoauszug oder in der App.",
+        "Der Kontoauszug zeigt jede Überweisung auf meinem Girokonto."
+      ]
+    },
+    {
+      "id": "A2-M10-B06",
+      "sec": "B",
+      "q_de": "Was fehlt noch auf dieser Kündigung?",
+      "q_bn": "এই চুক্তি বাতিলের কাগজে এখনো কী বাকি আছে?",
+      "de": "Auf der Kündigung fehlt noch meine Unterschrift, aber ich unterschreibe sie jetzt sofort.",
+      "bn": "চুক্তি বাতিলের কাগজে এখনো আমার স্বাক্ষর বাকি আছে, তবে আমি এখনই তাতে স্বাক্ষর করছি।",
+      "grammar": "Kündigung + Unterschrift + unterschreiben",
+      "alt": [
+        "Hier fehlen noch das Datum und meine Unterschrift.",
+        "Ich unterschreibe die Kündigung heute und schicke sie sofort ab."
+      ]
+    },
+    {
+      "id": "A2-M10-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo [Name]! Wir wollen morgen zusammen zum Bürgeramt und zur Bank gehen. Wann sollen wir uns treffen?",
+      "bn": "হ্যালো [Name]! আমরা আগামীকাল একসাথে নাগরিক নিবন্ধন অফিস ও ব্যাংকে যেতে চাই। আমাদের কখন দেখা করা উচিত?",
+      "grammar": "Modalverben wollen / sollen + Bürgeramt"
+    },
+    {
+      "id": "A2-M10-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Hallo! Mein Termin im Bürgeramt ist um neun Uhr. Passt dir acht Uhr dreißig vor dem Rathaus?",
+      "bn": "হ্যালো! নাগরিক নিবন্ধন অফিসে আমার অ্যাপয়েন্টমেন্ট সকাল নয়টায়। টাউন হলের সামনে সাড়ে আটটা কি তোমার সুবিধা হবে?",
+      "grammar": "Dativ-Verb passen (dir) + vor dem Rathaus",
+      "alt": [
+        "Treffen wir uns um halb neun vor dem Bürgeramt?",
+        "Passt dir acht Uhr fünfzehn an der Haltestelle?"
+      ]
+    },
+    {
+      "id": "A2-M10-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, acht Uhr dreißig passt mir gut! Hast du schon das Formular ausgefüllt und den Reisepass eingepackt?",
+      "bn": "হ্যাঁ, সাড়ে আটটা আমার খুব সুবিধা হবে! তুমি কি ইতিমধ্যে ফর্মটি পূরণ করেছ এবং পাসপোর্ট সাথে গুছিয়ে নিয়েছ?",
+      "grammar": "Perfekt (ausgefüllt / eingepackt) + Formular / Reisepass"
+    },
+    {
+      "id": "A2-M10-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, ich habe den Reisepass und die Wohnungsgeberbestätigung, die mein Vermieter gestern unterschrieben hat.",
+      "bn": "হ্যাঁ, আমার কাছে পাসপোর্ট এবং বাড়িওয়ালার বাসস্থান প্রত্যয়নপত্র আছে, যেটিতে আমার বাড়িওয়ালা গতকাল স্বাক্ষর করেছেন।",
+      "grammar": "Relativsatz Akkusativ fem. (die … unterschrieben hat) + Wohnungsgeberbestätigung",
+      "alt": [
+        "Ja, ich habe alle Unterlagen und das Formular schon dabei.",
+        "Ja, mein Vermieter hat die Wohnungsgeberbestätigung schon unterschrieben."
+      ]
+    },
+    {
+      "id": "A2-M10-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Super! Nach der Anmeldung gehen wir zur Bank. Welches Konto möchtest du dort beantragen?",
+      "bn": "দারুণ! নিবন্ধনের পর আমরা ব্যাংকে যাব। সেখানে তুমি কোন অ্যাকাউন্টের জন্য আবেদন করতে চাও?",
+      "grammar": "welch- + möchten + Konto / beantragen"
+    },
+    {
+      "id": "A2-M10-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich möchte ein Girokonto beantragen, das keine hohe Gebühr kostet, und gleich einen Dauerauftrag für die Miete einrichten.",
+      "bn": "আমি একটি চলতি অ্যাকাউন্টের জন্য আবেদন করতে চাই, যেটিতে বেশি ফি লাগে না, এবং সাথে সাথে ভাড়ার জন্য একটি নিয়মিত স্বয়ংক্রিয় পেমেন্ট চালু করতে চাই।",
+      "grammar": "Relativsatz Nominativ neutr. (das … kostet) + Girokonto / Gebühr / Dauerauftrag",
+      "alt": [
+        "Ich möchte ein kostenloses Girokonto und eine Bankkarte beantragen.",
+        "Ich brauche ein Girokonto für mein Gehalt und meine Überweisungen."
+      ]
+    },
+    {
+      "id": "A2-M10-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Das ist eine gute Idee! Am Schalter wirst du genau beraten und alle Unterlagen werden sofort geprüft.",
+      "bn": "এটি দারুণ ধারণা! কাউন্টারে তোমাকে ভালোভাবে পরামর্শ দেওয়া হবে এবং সব কাগজপত্র সাথে সাথে যাচাই করা হবে।",
+      "grammar": "Passiv Präsens: wirst … beraten + werden … geprüft"
+    },
+    {
+      "id": "A2-M10-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Vielen Dank für deine Hilfe! Danach überweise ich die erste Miete und lade dich auf einen Kaffee ein.",
+      "bn": "তোমার সাহায্যের জন্য অনেক ধন্যবাদ! এরপর আমি প্রথম মাসের ভাড়া পাঠাব এবং তোমাকে কফির দাওয়াত দেব।",
+      "grammar": "überweisen + Ordinalzahl (erste) + einladen auf + Akkusativ",
+      "alt": [
+        "Danke schön! Bis morgen um acht Uhr dreißig vor dem Bürgeramt!",
+        "Abgemacht! Ich bringe alle Unterlagen und meinen Ausweis pünktlich mit."
+      ]
+    },
+    {
+      "id": "A2-M10-D01",
+      "sec": "D",
+      "de": "Wenn man neu in Deutschland wohnt, macht man zuerst die Anmeldung im Bürgeramt.",
+      "bn": "জার্মানিতে নতুন বসবাস শুরু করলে প্রথমে নাগরিক নিবন্ধন অফিসে ঠিকানা নিবন্ধন করতে হয়।",
+      "grammar": "wenn-Satz + man + Anmeldung / Bürgeramt",
+      "alt": [
+        "In den ersten zwei Wochen meldet man seine Wohnung im Bürgeramt an."
+      ]
+    },
+    {
+      "id": "A2-M10-D02",
+      "sec": "D",
+      "de": "Dort werden der Reisepass, das Formular und die Wohnungsgeberbestätigung genau geprüft.",
+      "bn": "সেখানে পাসপোর্ট, ফর্ম এবং বাড়িওয়ালার বাসস্থান প্রত্যয়নপত্র ভালোভাবে যাচাই করা হয়।",
+      "grammar": "Passiv Präsens Pl. (werden … geprüft)",
+      "alt": [
+        "Am Schalter werden alle Unterlagen und der Ausweis geprüft."
+      ]
+    },
+    {
+      "id": "A2-M10-D03",
+      "sec": "D",
+      "de": "Am Ende bekomme ich die Meldebescheinigung, die für viele Behörden und für die Bank sehr wichtig ist.",
+      "bn": "শেষে আমি ঠিকানা নিবন্ধন সনদ পাই, যেটি অনেক সরকারি অফিস ও ব্যাংকের জন্য খুবই গুরুত্বপূর্ণ।",
+      "grammar": "Relativsatz Nominativ fem. (die … wichtig ist) + Meldebescheinigung",
+      "alt": [
+        "Danach erhalte ich die Meldebescheinigung, die ich für mein Konto brauche."
+      ]
+    },
+    {
+      "id": "A2-M10-D04",
+      "sec": "D",
+      "de": "Danach eröffne ich ein Girokonto und unterschreibe den Vertrag, den ich vorher ruhig lese.",
+      "bn": "এরপর আমি একটি চলতি ব্যাংক অ্যাকাউন্ট খুলি এবং চুক্তিটিতে স্বাক্ষর করি, যেটি আমি আগে শান্তভাবে পড়ে নিই।",
+      "grammar": "Relativsatz Akkusativ mask. (den … lese) + Girokonto / Vertrag",
+      "alt": [
+        "Bei der Bank unterschreibe ich den Vertrag, den mir der Mitarbeiter gibt."
+      ]
+    },
+    {
+      "id": "A2-M10-D05",
+      "sec": "D",
+      "de": "Eine Woche später werden meine Bankkarte und meine Geheimzahl per Post nach Hause geschickt.",
+      "bn": "এক সপ্তাহ পরে আমার ব্যাংক কার্ড এবং পিন নম্বর ডাকযোগে বাসায় পাঠানো হয়।",
+      "grammar": "Passiv Präsens Pl. (werden … geschickt) + Bankkarte / Geheimzahl",
+      "alt": [
+        "Nach einigen Tagen werden die Bankkarte und die Geheimzahl getrennt geschickt."
+      ]
+    },
+    {
+      "id": "A2-M10-E01",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Meine Meldebescheinigung und mein Ausweis liegen in der Mappe auf dem Schreibtisch.",
+      "bn": "আমার ঠিকানা নিবন্ধন সনদ এবং পরিচয়পত্র ডেস্কের ওপরের ফাইলের ভেতর রাখা আছে।",
+      "grammar": "M02 Review: Wechselpräpositionen Dativ (in der / auf dem) + liegen",
+      "alt": [
+        "Ich lege meinen Ausweis und meinen Reisepass in die Tasche."
+      ]
+    },
+    {
+      "id": "A2-M10-E02",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Der Mitarbeiter hat mir erklärt, dass ich meinen Aufenthaltstitel rechtzeitig beantragen musste.",
+      "bn": "কর্মকর্তা আমাকে বুঝিয়ে বলেছিলেন যে, আমাকে সময়মতো আবাসিক অনুমতিপত্রের জন্য আবেদন করতে হয়েছিল।",
+      "grammar": "M03 Review: dass-Satz + Präteritum Modalverb (musste) + Aufenthaltstitel",
+      "alt": [
+        "Sie hat gesagt, dass ich das Formular selbst unterschreiben musste."
+      ]
+    },
+    {
+      "id": "A2-M10-E03",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Sie sollen das Formular bitte genau prüfen und die Unterschrift nicht vergessen.",
+      "bn": "আপনার অনুগ্রহ করে ফর্মটি ভালোভাবে যাচাই করা উচিত এবং স্বাক্ষর করতে ভুলে যাওয়া উচিত নয়।",
+      "grammar": "M04 Review: Modalverb sollen + Formular / Unterschrift",
+      "alt": [
+        "Ich soll meinen Ausweis und die Unterlagen morgen mitbringen."
+      ]
+    },
+    {
+      "id": "A2-M10-E04",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Wenn man eine Kündigung schreibt, schickt man den Brief am besten früh per Post.",
+      "bn": "চুক্তি বাতিলের চিঠি লিখলে তা সবচেয়ে ভালো হয় আগেভাগে ডাকযোগে পাঠানো।",
+      "grammar": "M06 Review: wenn-Satz + man + Kündigung",
+      "alt": [
+        "Wenn man die Geheimzahl vergisst, ruft man sofort bei der Bank an."
+      ]
+    },
+    {
+      "id": "A2-M10-E05",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Ich prüfe jede Woche meinen Kontoauszug, um jede Überweisung genau zu kontrollieren.",
+      "bn": "আমি প্রতি সপ্তাহে আমার ব্যাংক স্টেটমেন্ট দেখি, প্রতিটি ব্যাংক ট্রান্সফার সঠিকভাবে যাচাই করার জন্য।",
+      "grammar": "M08 Review: um … zu + Kontoauszug / Überweisung",
+      "alt": [
+        "Ich richte einen Dauerauftrag ein, um die Miete immer pünktlich zu überweisen."
+      ]
+    },
+    {
+      "id": "A2-M10-E06",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Können Sie mir sagen, wie hoch die Gebühr für den neuen Aufenthaltstitel ist?",
+      "bn": "আপনি কি আমাকে বলতে পারেন, নতুন আবাসিক অনুমতিপত্রের সরকারি ফি কত?",
+      "grammar": "M09 Review: Indirekte W-Frage (wie hoch … ist) + Gebühr / Aufenthaltstitel",
+      "alt": [
+        "Wissen Sie, wann das Bürgeramt morgen geöffnet ist?"
+      ]
+    }
+  ]
+}

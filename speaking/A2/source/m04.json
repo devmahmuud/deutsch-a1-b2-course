@@ -1,0 +1,300 @@
+{
+  "module": 4,
+  "roleplay_scenario_bn": "গোয়েথে A2 অংশ ৩ (ডাক্তারের চেম্বার ও ফার্মেসির পরিকল্পনা): আপনার প্রচণ্ড ঠান্ডা লেগেছে। আপনার বন্ধু (AI)-র সাথে আলোচনা করে পরিকল্পনা করুন কখন ডাক্তারের চেম্বারে গিয়ে নিবন্ধন করবেন, ফার্মেসি থেকে ওষুধ ও মলম আনবেন এবং বসকে অসুস্থতার ছুটিপত্রের কথা কীভাবে জানাবেন।",
+  "monologue_prompt_bn": "গোয়েথে A2 অংশ ২ (অসুস্থতা ও স্বাস্থ্য নিয়ে বলা): সম্প্রতি আপনার ঠান্ডা লাগার অভিজ্ঞতা বলুন — কী উপসর্গ হয়েছিল (sich fühlen / sich erkälten), ডাক্তারের চেম্বারে কী করেছেন, ডাক্তার কী পরামর্শ দিয়েছেন (sollen) এবং বিশ্রাম নেওয়া নিয়ে একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A2-M04-A1",
+      "sec": "A",
+      "de": "Ich fühle mich heute schwach, weil ich mich gestern erkältet habe.",
+      "bn": "আজ আমার দুর্বল লাগছে, কারণ গতকাল আমার ঠান্ডা লেগেছে।",
+      "grammar": "Reflexive Verben (sich fühlen / sich erkälten im Perfekt mit haben)",
+      "alt": [
+        "Ich fühle mich nicht wohl, denn ich habe Fieber und Husten.",
+        "Wir fühlen uns heute wieder fit."
+      ]
+    },
+    {
+      "id": "A2-M04-A2",
+      "sec": "A",
+      "de": "Der Arzt sagt, ich soll viel Wasser trinken und mich drei Tage gut ausruhen.",
+      "bn": "ডাক্তার বলেছেন, আমার বেশি করে পানি পান করা এবং তিন দিন ভালো করে বিশ্রাম নেওয়া উচিত।",
+      "grammar": "Modalverb sollen + reflexives Verb (sich ausruhen)",
+      "alt": [
+        "Du sollst dich heute ausruhen und im Bett bleiben.",
+        "Der Arzt sagt, dass sich der Patient drei Tage gut ausruhen soll."
+      ]
+    },
+    {
+      "id": "A2-M04-A3",
+      "sec": "A",
+      "de": "Ich habe mich in der Praxis mit meiner Versichertenkarte angemeldet.",
+      "bn": "আমি আমার স্বাস্থ্যবিমা কার্ড দিয়ে চেম্বারে নিবন্ধন করেছি।",
+      "grammar": "Reflexives Perfekt mit haben (sich anmelden) + Versichertenkarte",
+      "alt": [
+        "Ich möchte mich mit meiner Versichertenkarte für die Sprechstunde anmelden."
+      ]
+    },
+    {
+      "id": "A2-M04-A4",
+      "sec": "A",
+      "de": "Nach der Untersuchung verschreibt der Arzt mir ein Rezept für ein Medikament aus der Apotheke.",
+      "bn": "ডাক্তারি পরীক্ষার পর ডাক্তার আমাকে ফার্মেসি থেকে একটি ওষুধের জন্য প্রেসক্রিপশন লিখে দেন।",
+      "grammar": "Untersuchung / verschreiben / Rezept / Medikament / Apotheke",
+      "alt": [
+        "Die Ärztin hat mir ein Rezept für Tabletten und eine Salbe verschrieben."
+      ]
+    },
+    {
+      "id": "A2-M04-A5",
+      "sec": "A",
+      "de": "Ich soll dreimal am Tag eine Tablette nach dem Essen einnehmen.",
+      "bn": "খাবারের পর দিনে তিনবার আমার একটি করে ট্যাবলেট সেবন করা উচিত।",
+      "grammar": "sollen + trennbares Verb (einnehmen) + Tablette",
+      "alt": [
+        "Sie sollen dieses Medikament morgens und abends einnehmen."
+      ]
+    },
+    {
+      "id": "A2-M04-A6",
+      "sec": "A",
+      "de": "Für meine Gesundheit wasche ich mir oft die Hände und ruhe mich am Wochenende aus.",
+      "bn": "আমার স্বাস্থ্যের জন্য আমি প্রায়ই হাত ধুই এবং সপ্তাহান্তে বিশ্রাম নিই।",
+      "grammar": "Reflexiv Dativ bei Körperteilen (mir die Hände) + sich ausruhen",
+      "alt": [
+        "Morgens putze ich mir die Zähne und wasche mir das Gesicht."
+      ]
+    },
+    {
+      "id": "A2-M04-B1",
+      "sec": "B",
+      "q_de": "Wie fühlen Sie sich heute? Was fehlt Ihnen?",
+      "q_bn": "আজ আপনার কেমন লাগছে? আপনার কী সমস্যা হয়েছে?",
+      "de": "Ich fühle mich sehr müde und habe eine Erkältung mit Husten, Schnupfen und etwas Fieber.",
+      "bn": "আমার খুব ক্লান্ত লাগছে এবং কাশি, সর্দি ও হালকা জ্বরসহ আমার ঠান্ডা লেগেছে।",
+      "grammar": "sich fühlen + Erkältung / Husten / Schnupfen / Fieber",
+      "alt": [
+        "Ich habe mich stark erkältet und fühle mich schwach."
+      ]
+    },
+    {
+      "id": "A2-M04-B2",
+      "sec": "B",
+      "q_de": "Haben Sie eine Allergie gegen Medikamente?",
+      "q_bn": "কোনো ওষুধের প্রতি কি আপনার অ্যালার্জি আছে?",
+      "de": "Nein, ich habe keine Allergie gegen Medikamente, aber ich brauche bitte eine Salbe gegen Schmerzen.",
+      "bn": "না, ওষুধের প্রতি আমার কোনো অ্যালার্জি নেই, তবে ব্যথার জন্য আমার অনুগ্রহ করে একটি মলম দরকার।",
+      "grammar": "Allergie + gegen + Akkusativ + Salbe",
+      "alt": [
+        "Ja, ich habe eine Allergie gegen ein Medikament."
+      ]
+    },
+    {
+      "id": "A2-M04-B3",
+      "sec": "B",
+      "q_de": "Wie oft sollen Sie die Tabletten einnehmen?",
+      "q_bn": "ট্যাবলেটগুলো আপনার কতবার সেবন করা উচিত?",
+      "de": "Der Arzt hat gesagt, dass ich morgens und abends eine Tablette mit Wasser einnehmen soll.",
+      "bn": "ডাক্তার বলেছেন যে আমার সকালে ও সন্ধ্যায় পানির সাথে একটি করে ট্যাবলেট সেবন করা উচিত।",
+      "grammar": "dass-Satz + einnehmen + sollen am Ende",
+      "alt": [
+        "Ich soll dreimal täglich eine Tablette nach dem Essen einnehmen."
+      ]
+    },
+    {
+      "id": "A2-M04-B4",
+      "sec": "B",
+      "q_de": "Wann ist die Sprechstunde beim Arzt und was machen Sie bei einem Notfall?",
+      "q_bn": "ডাক্তারের দেখার সময় কখন এবং জরুরি অবস্থায় আপনি কী করেন?",
+      "de": "Die Sprechstunde ist von acht bis zwölf Uhr, aber bei einem Notfall gehe ich sofort ins Krankenhaus.",
+      "bn": "ডাক্তারের দেখার সময় সকাল আটটা থেকে বারোটা পর্যন্ত, কিন্তু জরুরি অবস্থায় আমি সাথে সাথে হাসপাতালে যাই।",
+      "grammar": "Sprechstunde + bei einem Notfall + ins Krankenhaus",
+      "alt": [
+        "Bei einem Notfall rufe ich sofort die 112 an."
+      ]
+    },
+    {
+      "id": "A2-M04-B5",
+      "sec": "B",
+      "q_de": "Bekommen Sie vom Arzt eine Krankschreibung für die Arbeit?",
+      "q_bn": "কাজের জন্য কি আপনি ডাক্তারের কাছ থেকে অসুস্থতার ছুটিপত্র পাচ্ছেন?",
+      "de": "Ja, der Arzt gibt mir eine Krankschreibung für drei Tage, weil ich mich zu Hause ausruhen soll.",
+      "bn": "হ্যাঁ, ডাক্তার আমাকে তিন দিনের অসুস্থতার ছুটিপত্র দিচ্ছেন, কারণ আমার বাসায় বিশ্রাম নেওয়া উচিত।",
+      "grammar": "Krankschreibung + weil + sich ausruhen + sollen",
+      "alt": [
+        "Ja, ich bekomme eine Krankschreibung und schicke sie an meine Firma."
+      ]
+    },
+    {
+      "id": "A2-M04-B6",
+      "sec": "B",
+      "q_de": "Was machen Sie für Ihre Gesundheit?",
+      "q_bn": "আপনার স্বাস্থ্যের জন্য আপনি কী করেন?",
+      "de": "Für meine Gesundheit schlafe ich genug, trinke viel Wasser und ruhe mich nach der Arbeit aus.",
+      "bn": "আমার স্বাস্থ্যের জন্য আমি পর্যাপ্ত ঘুমাই, প্রচুর পানি পান করি এবং কাজের পর বিশ্রাম নিই।",
+      "grammar": "Gesundheit + sich ausruhen (trennbar + reflexiv)",
+      "alt": [
+        "Ich esse viel Obst und gehe jeden Tag draußen spazieren."
+      ]
+    },
+    {
+      "id": "A2-M04-C1",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Du siehst müde aus. Wie fühlst du dich heute?",
+      "bn": "হ্যালো! তোমাকে ক্লান্ত দেখাচ্ছে। আজ তোমার কেমন লাগছে?",
+      "grammar": "W-Frage + sich fühlen (du)"
+    },
+    {
+      "id": "A2-M04-C2",
+      "sec": "C",
+      "who": "You",
+      "de": "Hallo! Ich fühle mich gar nicht gut. Ich habe mich erkältet und habe Husten, Schnupfen und Fieber.",
+      "bn": "হ্যালো! আমার একদমই ভালো লাগছে না। আমার ঠান্ডা লেগেছে এবং কাশি, সর্দি ও জ্বর আছে।",
+      "grammar": "sich fühlen + sich erkälten (Perfekt mit haben) + Symptome",
+      "alt": [
+        "Mir geht es nicht gut, weil ich eine Erkältung und Fieber habe."
+      ]
+    },
+    {
+      "id": "A2-M04-C3",
+      "sec": "C",
+      "who": "AI",
+      "de": "Oh nein! Du sollst heute in die Sprechstunde gehen. Hast du deine Versichertenkarte dabei?",
+      "bn": "ওহ না! তোমার আজ ডাক্তারের চেম্বারে যাওয়া উচিত। তোমার কাছে কি স্বাস্থ্যবিমা কার্ড আছে?",
+      "grammar": "Ratschlag mit sollen (du sollst) + Sprechstunde + Versichertenkarte"
+    },
+    {
+      "id": "A2-M04-C4",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, die Versichertenkarte liegt schon auf dem Tisch. Kannst du mich um neun Uhr zum Arzt bringen?",
+      "bn": "হ্যাঁ, স্বাস্থ্যবিমা কার্ড ইতিমধ্যেই টেবিলের ওপর আছে। তুমি কি সকাল নয়টায় আমাকে ডাক্তারের কাছে নিয়ে যেতে পারবে?",
+      "grammar": "Gemeinsam planen + Wechselpräposition (auf dem) + Bitte",
+      "alt": [
+        "Ja, ich habe meine Versichertenkarte hier. Wir können um neun Uhr zur Praxis fahren."
+      ]
+    },
+    {
+      "id": "A2-M04-C5",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, sehr gern! Ich fahre dich um neun Uhr zur Praxis, und du meldest dich dort an. Was machen wir danach?",
+      "bn": "হ্যাঁ, আনন্দের সাথে! আমি সকাল নয়টায় তোমাকে চেম্বারে নিয়ে যাব, আর তুমি সেখানে নিবন্ধন করবে। তারপর আমরা কী করব?",
+      "grammar": "sich anmelden (du meldest dich an) + Planungsfrage"
+    },
+    {
+      "id": "A2-M04-C6",
+      "sec": "C",
+      "who": "You",
+      "de": "Nach der Untersuchung gehen wir zusammen zur Apotheke, weil mir der Arzt bestimmt ein Rezept für Tabletten und eine Salbe verschreibt.",
+      "bn": "ডাক্তারি পরীক্ষার পর আমরা একসাথে ফার্মেসিতে যাব, কারণ ডাক্তার নিশ্চয়ই আমাকে ট্যাবলেট ও মলমের প্রেসক্রিপশন লিখে দেবেন।",
+      "grammar": "Untersuchung / Apotheke / weil + Rezept verschreiben",
+      "alt": [
+        "Danach hole ich mit dem Rezept mein Medikament aus der Apotheke."
+      ]
+    },
+    {
+      "id": "A2-M04-C7",
+      "sec": "C",
+      "who": "AI",
+      "de": "Gut! Und soll ich deiner Chefin heute Bescheid sagen, dass du eine Krankschreibung hast?",
+      "bn": "ভালো! আর আমি কি আজ তোমার বসকে জানিয়ে দেব যে তোমার অসুস্থতার ছুটিপত্র আছে?",
+      "grammar": "sollen (Angebot) + Bescheid sagen + dass + Krankschreibung"
+    },
+    {
+      "id": "A2-M04-C8",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, bitte sag ihr Bescheid! Danach lege ich mich ins Bett und ruhe mich gut aus.",
+      "bn": "হ্যাঁ, দয়া করে তাঁকে জানিয়ে দাও! তারপর আমি বিছানায় শুয়ে পড়ব এবং ভালোভাবে বিশ্রাম নেব।",
+      "grammar": "du-Imperativ + sich legen (ins Bett) + sich ausruhen",
+      "alt": [
+        "Vielen Dank! Dann gehe ich nach Hause, nehme die Tabletten ein und ruhe mich aus."
+      ]
+    },
+    {
+      "id": "A2-M04-D1",
+      "sec": "D",
+      "de": "Am Montag habe ich mich stark erkältet und habe mich sehr schwach gefühlt.",
+      "bn": "সোমবার আমার বেশ ঠান্ডা লেগেছিল এবং আমার খুব দুর্বল লেগেছিল।",
+      "grammar": "Kurzvortrag: Reflexive Verben im Perfekt mit haben"
+    },
+    {
+      "id": "A2-M04-D2",
+      "sec": "D",
+      "de": "Ich hatte Fieber, Husten und Schnupfen, aber zum Glück war es kein Notfall.",
+      "bn": "আমার জ্বর, কাশি ও সর্দি ছিল, কিন্তু সৌভাগ্যবশত এটি কোনো জরুরি অবস্থা ছিল না।",
+      "grammar": "Symptome + Notfall + hatte / war"
+    },
+    {
+      "id": "A2-M04-D3",
+      "sec": "D",
+      "de": "Ich bin in die Sprechstunde gegangen, habe mich mit der Versichertenkarte angemeldet und hatte eine Untersuchung.",
+      "bn": "আমি ডাক্তারের দেখার সময়ে গিয়েছি, স্বাস্থ্যবিমা কার্ড দিয়ে নিবন্ধন করেছি এবং ডাক্তারি পরীক্ষা করিয়েছি।",
+      "grammar": "Sprechstunde + sich anmelden (Perfekt) + Untersuchung"
+    },
+    {
+      "id": "A2-M04-D4",
+      "sec": "D",
+      "de": "Der Arzt hat mir ein Rezept für ein Medikament verschrieben und mir eine Krankschreibung für drei Tage gegeben.",
+      "bn": "ডাক্তার আমাকে একটি ওষুধের জন্য প্রেসক্রিপশন লিখে দিয়েছেন এবং তিন দিনের অসুস্থতার ছুটিপত্র দিয়েছেন।",
+      "grammar": "Perfekt (verschrieben / gegeben) + Rezept / Medikament / Krankschreibung"
+    },
+    {
+      "id": "A2-M04-D5",
+      "sec": "D",
+      "de": "Er hat gesagt, dass ich die Tabletten nach dem Essen einnehmen, viel Tee trinken und mich gut ausruhen soll.",
+      "bn": "তিনি বলেছেন যে খাবারের পর আমার ট্যাবলেটগুলো সেবন করা, প্রচুর চা পান করা এবং ভালো করে বিশ্রাম নেওয়া উচিত।",
+      "grammar": "dass + einnehmen / sich ausruhen + sollen am Ende"
+    },
+    {
+      "id": "A2-M04-E1",
+      "sec": "E",
+      "from_m": "3",
+      "de": "Gestern konnte ich nicht zur Arbeit gehen, aber ich habe dem Chef Bescheid gesagt, dass ich krank bin.",
+      "bn": "গতকাল আমি কাজে যেতে পারিনি, কিন্তু আমি বসকে জানিয়ে দিয়েছি যে আমি অসুস্থ।",
+      "grammar": "Spiral M03 (konnte / Bescheid sagen / dass) + M04 (Krankheit)"
+    },
+    {
+      "id": "A2-M04-E2",
+      "sec": "E",
+      "from_m": "3",
+      "de": "Meine Kollegin musste heute in der Frühschicht bleiben, weil ich mich zu Hause ausruhen soll.",
+      "bn": "আমার সহকর্মীকে আজ সকালের শিফটে থাকতে হয়েছিল, কারণ আমার বাসায় বিশ্রাম নেওয়া উচিত।",
+      "grammar": "Spiral M03 (musste / Frühschicht) + M01 (weil) + M04 (sich ausruhen / soll)"
+    },
+    {
+      "id": "A2-M04-E3",
+      "sec": "E",
+      "from_m": "2",
+      "de": "Ich stelle die Tasse Tee neben das Bett, und die Tabletten liegen auf dem Tisch.",
+      "bn": "আমি চায়ের কাপটি বিছানার পাশে রাখছি, আর ট্যাবলেটগুলো টেবিলের ওপর আছে।",
+      "grammar": "Spiral M02 (stellen neben das / liegen auf dem) + M04 (Tabletten)"
+    },
+    {
+      "id": "A2-M04-E4",
+      "sec": "E",
+      "from_m": "2",
+      "de": "Das Rezept steckt in meiner Tasche und die Salbe liegt im Schrank im Bad.",
+      "bn": "প্রেসক্রিপশনটি আমার ব্যাগের ভেতরে আছে এবং মলমটি বাথরুমের আলমারিতে রাখা আছে।",
+      "grammar": "Spiral M02 (stecken in / liegen im) + M04 (Rezept / Salbe)"
+    },
+    {
+      "id": "A2-M04-E5",
+      "sec": "E",
+      "from_m": "1",
+      "de": "Seit gestern Abend fühle ich mich krank, weil ich im Regen ohne Jacke nach Hause gegangen bin.",
+      "bn": "গতকাল সন্ধ্যা থেকে আমার অসুস্থ লাগছে, কারণ আমি জ্যাকেট ছাড়া বৃষ্টিতে হেঁটে বাসায় গিয়েছিলাম।",
+      "grammar": "Spiral M01 (seit / weil / Perfekt mit sein) + M04 (sich fühlen)"
+    },
+    {
+      "id": "A2-M04-E6",
+      "sec": "E",
+      "from_m": "A1",
+      "de": "Setzen Sie sich bitte auf den Stuhl und nehmen Sie das Medikament immer mit viel Wasser ein!",
+      "bn": "দয়া করে চেয়ারে বসুন এবং ওষুধটি সবসময় বেশি করে পানির সাথে সেবন করুন!",
+      "grammar": "Spiral A1 (Sie-Imperativ) + M02 (auf den Stuhl) + M04 (reflexiver Imperativ + einnehmen)"
+    }
+  ]
+}
