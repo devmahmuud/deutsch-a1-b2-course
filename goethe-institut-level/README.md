@@ -11,7 +11,7 @@
    - আমাদের প্রজেক্টে থাকা `B2` কোর্সটি অতিরিক্ত বোনাস হিসেবে অক্ষুণ্ণ থাকবে, কিন্তু আমাদের প্রধান গুণগত লক্ষ্য ও শতভাগ সমতা যাচাইয়ের মানদণ্ড হলো **Goethe A1 + A2 + B1**।
 2. **লেভেল-প্লেসমেন্টের নমনীয়তা (Cross-Level Placement Rule):**
    - Goethe-Institut-এ যে ব্যাকরণটি `B1`-এ আছে, তা আমাদের প্রজেক্টে `A2`-এ থাকতে পারে (অথবা `A2`-এর কোনো বিষয় `A1`/`B1`-এ থাকতে পারে)—এতে কোনো সমস্যা নেই।
-   - **চূড়ান্ত শর্ত:** Goethe-Institut-এর **A1–B1 স্তরের ১০৬টি ক্যানোনিকাল ব্যাকরণ ইউনিটের একটিও যেন আমাদের A1–B1 কোর্স থেকে বাদ না পড়ে**, এবং কোনো ব্যাকরণ যেন আগে না শিখিয়ে পরবর্তী সংলাপ/কুইজে ঢুকে না পড়ে (`grammar-self-containment-rule`)।
+   - **চূড়ান্ত শর্ত:** Goethe-Institut-এর **A1–B1 স্তরের ১১৫টি ক্যানোনিকাল ব্যাকরণ ইউনিটের (v2.0.0, স্বাধীন অডিটে যাচাইকৃত) একটিও যেন আমাদের A1–B1 কোর্স থেকে বাদ না পড়ে**, এবং কোনো ব্যাকরণ যেন আগে না শিখিয়ে পরবর্তী সংলাপ/কুইজে ঢুকে না পড়ে (`grammar-self-containment-rule`)।
 3. **ভাষা নীতি (`Deutsch + বাংলা`):**
    - কোর্সের সকল ব্যাখ্যা, টেবিল, উদাহরণ ও UI সম্পূর্ণ **জার্মান + বাংলা** থাকবে (ইংরেজি ব্যাখ্যা নয়)।
 
@@ -23,10 +23,10 @@
 |---|---|
 | [`MASTER-PLAN.md`](./MASTER-PLAN.md) | বিশ্বমানের ধাপে ধাপে রোডম্যাপ: Phase 0 (ছোট ফিক্স + ক্যাটালগ) → Phase 1 (১০০% Goethe A1–B1 ব্যাকরণ পূরণ ও জিরো-লিক অডিট) → Phase 2 (Ausbildung ৪-স্কিল: Lesen, Hören, Schreiben, A2/B1 Sprechen, Timed Mock Exam) |
 | [`sources/goethe-official-references.md`](./sources/goethe-official-references.md) | Goethe-Institut অফিসিয়াল হ্যান্ডবুক, Profile Deutsch, এবং **A1 / A2 / B1-এর সঠিক পরীক্ষার সময়, অংশ ও অডিও প্লেব্যাক নিয়ম** |
-| [`catalog/goethe-a1-b1-master-matrix.json`](./catalog/goethe-a1-b1-master-matrix.json) | মেশিন-রিডেবল মাস্টার ডেটাবেস — **মোট ১০৬টি Goethe A1–B1 ব্যাকরণ ইউনিট** (`GA1-01..32`, `GA2-01..30`, `GB1-01..44`) |
-| [`catalog/goethe-a1-grammar.md`](./catalog/goethe-a1-grammar.md) | Goethe-Zertifikat A1 (*Start Deutsch 1*) — ৩২টি ব্যাকরণ ইউনিটের বিস্তারিত তালিকা, উৎস, ব্যবহারিক পরিস্থিতি ও বর্তমান অবস্থা |
-| [`catalog/goethe-a2-grammar.md`](./catalog/goethe-a2-grammar.md) | Goethe-Zertifikat A2 — ৩০টি ব্যাকরণ ইউনিটের বিস্তারিত তালিকা, উৎস, ব্যবহারিক পরিস্থিতি ও বর্তমান অবস্থা |
-| [`catalog/goethe-b1-grammar.md`](./catalog/goethe-b1-grammar.md) | Goethe-Zertifikat B1 — ৪৪টি ব্যাকরণ ইউনিটের বিস্তারিত তালিকা, উৎস, ব্যবহারিক পরিস্থিতি ও বর্তমান অবস্থা |
+| [`catalog/goethe-a1-b1-master-matrix.json`](./catalog/goethe-a1-b1-master-matrix.json) | মেশিন-রিডেবল মাস্টার ডেটাবেস (v2.0.0) — **মোট ১১৫টি Goethe A1–B1 ব্যাকরণ ইউনিট** (`GA1-01..34`, `GA2-01..33`, `GB1-01..48`; `112 core_active` + `3 rezeptiv_b1_plus`) |
+| [`catalog/goethe-a1-grammar.md`](./catalog/goethe-a1-grammar.md) | Goethe-Zertifikat A1 (*Start Deutsch 1*) — ৩৪টি ব্যাকরণ ইউনিটের বিস্তারিত তালিকা, উৎস, ব্যবহারিক পরিস্থিতি ও বর্তমান অবস্থা |
+| [`catalog/goethe-a2-grammar.md`](./catalog/goethe-a2-grammar.md) | Goethe-Zertifikat A2 — ৩৩টি ব্যাকরণ ইউনিটের বিস্তারিত তালিকা, উৎস, ব্যবহারিক পরিস্থিতি ও বর্তমান অবস্থা |
+| [`catalog/goethe-b1-grammar.md`](./catalog/goethe-b1-grammar.md) | Goethe-Zertifikat B1 — ৪৮টি ব্যাকরণ ইউনিটের বিস্তারিত তালিকা, উৎস, ব্যবহারিক পরিস্থিতি ও বর্তমান অবস্থা |
 | [`audit/check_goethe_coverage.py`](./audit/check_goethe_coverage.py) | স্বয়ংক্রিয় পাইথন অডিটর — মাস্টার ম্যাট্রিক্সকে `courses/a1.js`, `a2.js`, `b1.js`, `b2.js` ও `grammar-registry.json`-এর সাথে মিলিয়ে লাইভ গ্যাপ রিপোর্ট ও Markdown ক্যাটালগ তৈরি করে |
 | [`audit/coverage-gap-report.md`](./audit/coverage-gap-report.md) | সর্বশেষ অটো-জেনারেটেড গাণিতিক গ্যাপ রিপোর্ট (কত % কভার, কোনগুলো `MISSING`, কোনগুলো `IN_B2_ONLY`, কোনগুলো `PARTIAL`) |
 

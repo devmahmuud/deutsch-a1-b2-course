@@ -27,6 +27,12 @@ REGISTRY_PATH = ROOT / "grammar-audit" / "registry" / "grammar-registry.json"
 VALID_LEVELS = {"A1", "A2", "B1"}
 VALID_STATUSES = {"COVERED_A1_B1", "PARTIAL_A1_B1", "IN_B2_ONLY", "MISSING"}
 VALID_PRIORITIES = {"kritisch", "hoch", "mittel"}
+VALID_SCOPE_TIERS = {"core_active", "rezeptiv_b1_plus"}
+
+SCOPE_BN = {
+    "core_active": "সক্রিয় A1–B1 (Core Active)",
+    "rezeptiv_b1_plus": "রিসেপ্টিভ B1+ (Rezeptiv / B1+ সীমারেখা)",
+}
 
 STATUS_BADGE = {
     "COVERED_A1_B1": "✅ কভার আছে (A1–B1)",
@@ -95,7 +101,7 @@ def validate_matrix(data: dict, course_mods: dict) -> list[str]:
         for req in [
             "id", "goethe_level", "domain", "name_de", "name_bn",
             "official_source", "key_structures", "situations_bn",
-            "ausbildung_priority", "project_status", "current_modules",
+            "ausbildung_priority", "scope_tier", "project_status", "current_modules",
             "recommended_target_module", "gap_notes_bn",
         ]:
             if req not in u:
@@ -107,6 +113,8 @@ def validate_matrix(data: dict, course_mods: dict) -> list[str]:
             errors.append(f"{uid}: invalid project_status '{u.get('project_status')}'")
         if u.get("ausbildung_priority") not in VALID_PRIORITIES:
             errors.append(f"{uid}: invalid priority '{u.get('ausbildung_priority')}'")
+        if u.get("scope_tier") not in VALID_SCOPE_TIERS:
+            errors.append(f"{uid}: invalid scope_tier '{u.get('scope_tier')}'")
         if not u.get("key_structures"):
             errors.append(f"{uid}: empty key_structures")
 
@@ -187,7 +195,7 @@ def render_level_catalog(level: str, units: list[dict], mod_lookup: dict) -> str
             lines.append(f"#### `{u['id']}` — {u['name_de']}")
             lines.append(f"- **বাংলা নাম:** {u['name_bn']}")
             lines.append(f"- **অফিসিয়াল উৎস:** {u['official_source']}")
-            lines.append(f"- **Ausbildung গুরুত্ব:** {PRIO_BN[u['ausbildung_priority']]}")
+            lines.append(f"- **Ausbildung গুরুত্ব:** {PRIO_BN[u['ausbildung_priority']]} · **স্কোপ:** {SCOPE_BN[u['scope_tier']]}")
             lines.append(f"- **প্রজেক্টে বর্তমান অবস্থা:** {STATUS_BADGE[u['project_status']]} — {cur_str}")
             lines.append(f"- **টার্গেট মডিউল (A1–B1):** `{u['recommended_target_module']}`")
             lines.append("- **মূল কাঠামো ও উদাহরণ:**")
@@ -208,13 +216,18 @@ def render_gap_report(data: dict, reg_count: int) -> str:
     full_pct = (c_all["COVERED_A1_B1"] / total * 100) if total else 0
     partial_plus_full = ((c_all["COVERED_A1_B1"] + c_all["PARTIAL_A1_B1"]) / total * 100) if total else 0
 
+    a1_n = sum(1 for u in units if u["goethe_level"] == "A1")
+    a2_n = sum(1 for u in units if u["goethe_level"] == "A2")
+    b1_n = sum(1 for u in units if u["goethe_level"] == "B1")
+    rez_n = sum(1 for u in units if u.get("scope_tier") == "rezeptiv_b1_plus")
+
     lines = [
         "# Goethe-Institut A1–B1 ব্যাকরণ কভারেজ ও গ্যাপ অডিট রিপোর্ট",
         "",
-        f"- **তারিখ:** `{data.get('updated')}`",
+        f"- **তারিখ:** `{data.get('updated')}` · **স্কিমা:** `v{data.get('schema_version')}`",
         f"- **মানদণ্ড:** {data.get('target_standard')}",
-        f"- **মোট ক্যানোনিকাল Goethe A1–B1 ব্যাকরণ ইউনিট:** **{total}** (`A1: 32`, `A2: 30`, `B1: 44`)",
-        f"- **বর্তমান `grammar-registry.json` নিয়ম সংখ্যা:** `{reg_count}` *(Phase 1-এ এটি ১০৬ ইউনিটের সাথে সিঙ্ক করা হবে)*",
+        f"- **মোট ক্যানোনিকাল Goethe A1–B1 ব্যাকরণ ইউনিট:** **{total}** (`A1: {a1_n}`, `A2: {a2_n}`, `B1: {b1_n}`; এর মধ্যে সক্রিয় কোর `{total - rez_n}` + রিসেপ্টিভ B1+ সীমারেখা `{rez_n}`)",
+        f"- **বর্তমান `grammar-registry.json` নিয়ম সংখ্যা:** `{reg_count}` *(Phase 1-এ এটি {total} ইউনিটের সাথে সিঙ্ক করা হবে)*",
         "",
         "---",
         "",
