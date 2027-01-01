@@ -20,15 +20,15 @@
         {
           "de": "Guten Morgen",
           "tokens": [
-            "guten",
-            "morgen"
+            "morgen",
+            "guten"
           ]
         },
         {
           "de": "Guten Tag",
           "tokens": [
-            "guten",
-            "tag"
+            "tag",
+            "guten"
           ]
         },
         {
@@ -54,8 +54,8 @@
         {
           "de": "Wie heißen Sie?",
           "tokens": [
-            "heißen",
             "sie",
+            "heißen",
             "wie"
           ]
         },
@@ -69,18 +69,18 @@
         {
           "de": "Woher kommen Sie?",
           "tokens": [
-            "sie",
             "kommen",
-            "woher"
+            "woher",
+            "sie"
           ]
         },
         {
           "de": "Ich komme aus Bangladesch.",
           "tokens": [
-            "ich",
             "komme",
-            "aus",
-            "bangladesch"
+            "ich",
+            "bangladesch",
+            "aus"
           ]
         },
         {
@@ -93,8 +93,8 @@
         {
           "de": "Gut, danke.",
           "tokens": [
-            "danke",
-            "gut"
+            "gut",
+            "danke"
           ]
         },
         {
@@ -317,9 +317,9 @@
         {
           "de": "Wie alt sind Sie?",
           "tokens": [
-            "sind",
             "sie",
             "alt",
+            "sind",
             "wie"
           ]
         }
@@ -1368,9 +1368,9 @@
         {
           "de": "Wie viel kostet das?",
           "tokens": [
-            "das",
-            "kostet",
             "viel",
+            "kostet",
+            "das",
             "wie"
           ]
         },
@@ -1425,8 +1425,8 @@
         {
           "de": "Ich nehme …",
           "tokens": [
-            "ich",
-            "nehme"
+            "nehme",
+            "ich"
           ]
         },
         {
@@ -2371,9 +2371,9 @@
         {
           "de": "um acht Uhr",
           "tokens": [
-            "acht",
+            "um",
             "uhr",
-            "um"
+            "acht"
           ]
         },
         {
@@ -2386,17 +2386,17 @@
         {
           "de": "Viertel nach drei",
           "tokens": [
+            "nach",
             "viertel",
-            "drei",
-            "nach"
+            "drei"
           ]
         },
         {
           "de": "Viertel vor vier",
           "tokens": [
             "viertel",
-            "vor",
-            "vier"
+            "vier",
+            "vor"
           ]
         },
         {
@@ -2922,8 +2922,8 @@
           "de": "der Kollege / die Kollegin",
           "tokens": [
             "die",
-            "kollege",
-            "kollegin"
+            "kollegin",
+            "kollege"
           ]
         },
         {
@@ -2994,10 +2994,10 @@
           "de": "Was sind Sie von Beruf?",
           "tokens": [
             "von",
-            "sind",
             "was",
             "sie",
-            "beruf"
+            "beruf",
+            "sind"
           ]
         },
         {
@@ -3622,16 +3622,16 @@
         {
           "de": "Wo ist …?",
           "tokens": [
-            "wo",
-            "ist"
+            "ist",
+            "wo"
           ]
         },
         {
           "de": "Wie komme ich zum …?",
           "tokens": [
-            "ich",
             "komme",
             "zum",
+            "ich",
             "wie"
           ]
         },
@@ -4337,9 +4337,9 @@
         {
           "de": "Was fehlt Ihnen?",
           "tokens": [
+            "ihnen",
             "was",
-            "fehlt",
-            "ihnen"
+            "fehlt"
           ]
         }
       ],
@@ -5017,8 +5017,8 @@
         {
           "de": "Musik hören",
           "tokens": [
-            "musik",
-            "hören"
+            "hören",
+            "musik"
           ]
         },
         {
@@ -5049,16 +5049,16 @@
         {
           "de": "Es ist kalt.",
           "tokens": [
-            "es",
+            "kalt",
             "ist",
-            "kalt"
+            "es"
           ]
         },
         {
           "de": "Es ist warm.",
           "tokens": [
-            "es",
             "ist",
+            "es",
             "warm"
           ]
         },
@@ -5797,23 +5797,23 @@
         {
           "de": "Hast du Zeit?",
           "tokens": [
-            "zeit",
             "du",
-            "hast"
+            "hast",
+            "zeit"
           ]
         },
         {
           "de": "Ja, gern!",
           "tokens": [
-            "gern",
-            "ja"
+            "ja",
+            "gern"
           ]
         },
         {
           "de": "Leider nicht.",
           "tokens": [
-            "leider",
-            "nicht"
+            "nicht",
+            "leider"
           ]
         },
         {
@@ -5873,8 +5873,8 @@
         {
           "de": "Bis bald!",
           "tokens": [
-            "bald",
-            "bis"
+            "bis",
+            "bald"
           ]
         }
       ],
@@ -6730,33 +6730,33 @@
         {
           "de": "Das gefällt mir.",
           "tokens": [
-            "gefällt",
-            "mir"
+            "mir",
+            "gefällt"
           ]
         },
         {
           "de": "Kann ich das anprobieren?",
           "tokens": [
-            "ich",
-            "das",
+            "anprobieren",
             "kann",
-            "anprobieren"
+            "ich",
+            "das"
           ]
         },
         {
           "de": "welcher / welche / welches",
           "tokens": [
             "welches",
-            "welche",
-            "welcher"
+            "welcher",
+            "welche"
           ]
         },
         {
           "de": "dieser / diese / dieses",
           "tokens": [
+            "dieser",
             "dieses",
-            "diese",
-            "dieser"
+            "diese"
           ]
         }
       ],
@@ -7671,9 +7671,9 @@
         {
           "de": "Ich war in …",
           "tokens": [
-            "ich",
             "war",
-            "in"
+            "in",
+            "ich"
           ]
         }
       ],
@@ -8632,8 +8632,8 @@
         {
           "de": "sich anmelden",
           "tokens": [
-            "anmelden",
-            "sich"
+            "sich",
+            "anmelden"
           ]
         }
       ],
@@ -9637,17 +9637,17 @@
         {
           "de": "Alles Gute zum Geburtstag!",
           "tokens": [
-            "zum",
             "alles",
             "geburtstag",
-            "gute"
+            "gute",
+            "zum"
           ]
         },
         {
           "de": "Frohe Weihnachten!",
           "tokens": [
-            "frohe",
-            "weihnachten"
+            "weihnachten",
+            "frohe"
           ]
         },
         {
@@ -9659,8 +9659,8 @@
         {
           "de": "am liebsten",
           "tokens": [
-            "liebsten",
-            "am"
+            "am",
+            "liebsten"
           ]
         }
       ],
