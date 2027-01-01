@@ -2,7 +2,12 @@
   "schema_version": "1.0",
   "updated": "2027-01-01",
   "policy": "Zero Unexplained Grammar: every grammar structure used at or before module M must be explicitly explained and quizzed at or before module M.",
-  "level_order": ["A1", "A2", "B1", "B2"],
+  "level_order": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+  ],
   "rules": [
     {
       "id": "G-A1-01",
@@ -395,7 +400,7 @@
       "category": "macro",
       "taught_level": "A2",
       "taught_module": 7,
-      "pattern": "\\b(leckerer|scharfe|frischen|kaltes|neuen|starken|leichtes|bekannte|anderes|nächsten|langen|warmen|großes)\\b",
+      "pattern": "\\b(leckerer|scharfe|frischen|kaltes|neuen|starken|leichtes|bekannte|anderes|(?<!am )nächsten|langen|warmen|großes)\\b",
       "quiz_pattern": "\\b(leckerer|scharfe|frischen|kaltes|neuen)\\b",
       "default_tier": 2,
       "notes": "Used early in A2 M04, M05, M06 before M07."
@@ -548,33 +553,33 @@
       "name": "Passive with modal verbs (muss/kann/darf + Part. II + werden)",
       "category": "macro",
       "taught_level": "B1",
-      "taught_module": 10,
+      "taught_module": 3,
       "pattern": "\\b(eingereicht werden|beglaubigt werden|verlängert werden|überschritten werden|beachtet werden|gekündigt werden)\\b",
-      "quiz_pattern": "\\b(eingereicht werden|können|werden darf|konnte|werden)\\b",
+      "quiz_pattern": "\\b(müssen|kann|darf)\\b.*werden|werden.*\\b(müssen|kann|darf)\\b|beachtet",
       "default_tier": 2,
-      "notes": "ESATI B1 M03 already previews modal passive ('müssen beachtet werden') before M10 formal module."
+      "notes": "Modal passive formally introduced & quizzed in B1 M03 (expanded in B1 M10 for subordinate clauses)."
     },
     {
       "id": "G-B1-11",
       "name": "Plusquamperfekt (hatte/war + Partizip II)",
       "category": "macro",
       "taught_level": "B1",
-      "taught_module": 11,
+      "taught_module": 1,
       "pattern": "\\b(gemacht hatte|gegessen hatte|beendet hatte|geübt hatte|gezogen war|bekommen hatte|geworden war|übertragen hatte)\\b",
-      "quiz_pattern": "\\b(hatte|waren|war)\\b",
+      "quiz_pattern": "\\b(hatte|war|gefrühstückt|beendet|nachdem)\\b",
       "default_tier": 2,
-      "notes": "ESATI B1 M01 uses/quizzes Plusquamperfekt ('Nachdem ich gegessen hatte') before M11 formal explanation."
+      "notes": "Plusquamperfekt & nachdem tense sequence formally taught & quizzed in B1 M01 and reinforced in B1 M11 (GB1-02)."
     },
     {
       "id": "G-B2-01",
       "name": "Pronominaladverbien da(r)- / wo(r)- (dafür, darauf, daran, davon, wozu, worauf)",
       "category": "macro",
-      "taught_level": "B2",
-      "taught_module": 1,
+      "taught_level": "A2",
+      "taught_module": 12,
       "pattern": "\\b([Dd]afür|[Dd]arauf|[Dd]aran|[Dd]avon|[Dd]arüber|[Ww]orauf|[Ww]ozu)\\b",
-      "quiz_pattern": "\\b(Worauf|davon|auf|an)\\b",
+      "quiz_pattern": "\\b(Worauf|Woran|Wofür|darauf|dafür|darüber|davon)\\b",
       "default_tier": 3,
-      "notes": "Appears early in A2 M03 ('Dafür'), A2 M05 ('darauf'), B1 M01 ('daran')."
+      "notes": "Core Verb+Präp & da(r)-/wo(r)- moved to A2 M12 (GA2-24) and expanded in B1 M06 (GB1-26) & B2 M01."
     },
     {
       "id": "G-B2-04",
@@ -593,10 +598,10 @@
       "category": "macro",
       "taught_level": "B2",
       "taught_module": 5,
-      "pattern": "\\b(sei\\b|seien\\b|er habe\\b|sie habe\\b|könne\\b|müsse\\b|solle\\b|dürfe\\b|gelte\\b)",
+      "pattern": "\\b(seien|seiest|könne|müsse|solle|wolle|dürfe)\\b",
       "quiz_pattern": "\\b(sei|seien|habe|müssten|solle|gelte|könne)\\b",
       "default_tier": 4,
-      "notes": "Core B2 M05 grammar."
+      "notes": "Active Konjunktiv I in B2 M05; light receptive recognition of 'sei/habe' in news introduced in B1 M07 (GB1-38)."
     },
     {
       "id": "G-B2-06",
@@ -615,7 +620,7 @@
       "category": "macro",
       "taught_level": "B2",
       "taught_module": 7,
-      "pattern": "\\b(dürfte|worden sein|verloren haben|gewusst haben)\\b",
+      "pattern": "\\b(dürfte(?=.{0,55}\\b(sein|haben|werden|bleiben|liegen|stimmen|betragen)\\b)|worden sein|verloren haben|gewusst haben)\\b",
       "quiz_pattern": "\\b(muss|soll|will|dürfte|kann)\\b",
       "default_tier": 4,
       "notes": "Core B2 M07 grammar."
@@ -626,10 +631,10 @@
       "category": "macro",
       "taught_level": "B2",
       "taught_module": 8,
-      "pattern": "\\b([Ff]alls|sofern|es sei denn|indem|Indem)\\b",
+      "pattern": "\\b(sofern|vorausgesetzt,\\s*dass|es sei denn)\\b",
       "quiz_pattern": "\\b(Hätten|Sinken|indem|sofern|es sei denn)\\b",
       "default_tier": 4,
-      "notes": "'Falls' leaks into A2 M09 dlg[9]!"
+      "notes": "Advanced B2 conditionals in B2 M08; indem moved to B1 M07 (GB1-09) & falls/sonst moved to B1 M10 (GB1-10)."
     },
     {
       "id": "G-B2-09",
@@ -668,12 +673,56 @@
       "id": "G-M-07",
       "name": "Causative 'lassen + Infinitiv' (lasse übersetzen / reparieren)",
       "category": "micro",
-      "taught_level": null,
-      "taught_module": null,
+      "taught_level": "B1",
+      "taught_module": 3,
       "pattern": "\\b(lasse|lässt|lassen)\\b[^.?!]*\\b(übersetzen|reparieren|schneiden|prüfen)\\b",
-      "quiz_pattern": "\\blasse\\b",
+      "quiz_pattern": "\\blassen\\b",
       "default_tier": 4,
-      "notes": "Leaks into A2 M08 dlg[4] ('lasse ich meine Zeugnisse übersetzen') without explanation."
+      "notes": "All 4 B1 uses of lassen + Perfekt Ersatzinfinitiv (reparieren lassen) formally taught & quizzed in B1 M03 (GB1-19)."
+    },
+    {
+      "id": "G-B1-02a",
+      "name": "nicht/kein/nur brauchen + zu",
+      "category": "macro",
+      "taught_level": "B1",
+      "taught_module": 2,
+      "pattern": "\\bbrauch(?:e|st|t|en)\\b[^.!?\\n]{0,35}\\b(nicht|kein\\w*|nur)\\b[^.!?\\n]{0,35}\\bzu\\b",
+      "quiz_pattern": "\\bbrauchst\\b.*\\bzu\\b",
+      "default_tier": 2,
+      "notes": "GB1-18 formally taught & quizzed in B1 M02."
+    },
+    {
+      "id": "G-B1-07a",
+      "name": "Result clauses (sodass / so ..., dass) & indem",
+      "category": "macro",
+      "taught_level": "B1",
+      "taught_module": 7,
+      "pattern": "\\b(sodass|so\\s+dass|indem)\\b",
+      "quiz_pattern": "(so\\s*…\\s*dass|sodass|indem)",
+      "default_tier": 2,
+      "notes": "GB1-07 & GB1-09 formally taught & quizzed in B1 M07."
+    },
+    {
+      "id": "G-B1-08a",
+      "name": "ohne ... zu & (an)statt ... zu infinitive clauses",
+      "category": "macro",
+      "taught_level": "B1",
+      "taught_module": 8,
+      "pattern": "\\b(ohne\\s+[^.!?\\n]{1,35}\\bzu\\b|(?:an)?statt\\s+[^.!?\\n]{1,35}\\bzu\\b)",
+      "quiz_pattern": "\\b(Anstatt|ohne)\\b",
+      "default_tier": 2,
+      "notes": "GB1-08 formally taught & quizzed in B1 M08."
+    },
+    {
+      "id": "G-B1-10a",
+      "name": "Conditional falls & sonst",
+      "category": "macro",
+      "taught_level": "B1",
+      "taught_module": 10,
+      "pattern": ",\\s*sonst\\s+[a-zäöüß]+|\\b[Ff]alls\\b",
+      "quiz_pattern": "\\b(Falls|sonst)\\b",
+      "default_tier": 2,
+      "notes": "GB1-10 formally taught & quizzed in B1 M10."
     }
   ]
 }

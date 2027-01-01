@@ -667,11 +667,17 @@ function pane(m,n){
   }
   else if(tab==="grammar"){
     const g=m.grammar;
+    const renderGCard=(item,isExtra)=>{
+      const hasTbl=Array.isArray(item.head)&&item.head.length&&Array.isArray(item.rows)&&item.rows.length;
+      const badgeHtml=item.badge?`<div class="goethe-pill ${item.rezeptiv?"rez":""} bn" lang="bn">${esc(item.badge)}</div>`:"";
+      return `<div class="card${isExtra?" g-extra":""}">${badgeHtml}<h2 class="bn">${esc(item.title[1]||item.title[0])}</h2>${bnRich(item.intro[1])}
+        ${hasTbl?`<div class="tablewrap"><table><thead><tr>${item.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead>
+        <tbody>${item.rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:""}
+        ${(item.tips||[]).map(t=>`<div class="ex">${bnRich(t[1])}</div>`).join("")}</div>`;
+    };
+    const extras=(g.extra||[]).map(ex=>renderGCard(ex,true)).join("");
     p.innerHTML=`<div class="wi-hint-bar bn" lang="bn"><span>💡 টেবিল বা উদাহরণের যেকোনো জার্মান শব্দে ট্যাপ করলে অর্থ, ভার্ব ফর্ম ও Anki FSRS শিট খুলবে</span></div>
-      <div class="card"><h2 class="bn">${esc(g.title[1]||g.title[0])}</h2>${bnRich(g.intro[1])}
-      <div class="tablewrap"><table><thead><tr>${g.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead>
-      <tbody>${g.rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
-      ${g.tips.map(t=>`<div class="ex">${bnRich(t[1])}</div>`).join("")}</div>`;
+      ${renderGCard(g,false)}${extras}`;
   }
   else if(tab==="dialogue"){
     p.innerHTML=`<div class="row">

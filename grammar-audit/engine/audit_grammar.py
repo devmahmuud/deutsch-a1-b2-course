@@ -54,6 +54,13 @@ def collect_module_text(m):
         items.append((f"grammar.row[{i}]", " | ".join(clean_html(c) for c in r)))
     for i, t in enumerate(gr.get("tips") or [], 1):
         items.append((f"grammar.tip[{i}]", clean_html(t[0])))
+    for ei, ex in enumerate(gr.get("extra") or [], 1):
+        if ex.get("intro"):
+            items.append((f"grammar.extra[{ei}].intro", clean_html(ex["intro"][0])))
+        for ri, r in enumerate(ex.get("rows") or [], 1):
+            items.append((f"grammar.extra[{ei}].row[{ri}]", " | ".join(clean_html(c) for c in r)))
+        for ti, t in enumerate(ex.get("tips") or [], 1):
+            items.append((f"grammar.extra[{ei}].tip[{ti}]", clean_html(t[0])))
     for i, d in enumerate(m.get("dialogue") or [], 1):
         items.append((f"dialogue[{i}]", d[1]))
     for i, q in enumerate(m.get("quiz") or [], 1):
@@ -92,6 +99,14 @@ def check_structural_hygiene(lvl, course):
                 "kind": "MISSING_BN_GRAMMAR_TITLE",
                 "detail": f"M{idx:02d} ({m['de']}): grammar.title[1] (বাংলা ব্যাকরণ শিরোনাম) ফাঁকা।"
             })
+        for ei, ex in enumerate(gr.get("extra") or [], 1):
+            et = ex.get("title") or ["", ""]
+            if len(et) < 2 or not str(et[1]).strip():
+                issues.append({
+                    "module": idx,
+                    "kind": "MISSING_BN_EXTRA_TITLE",
+                    "detail": f"M{idx:02d} ({m['de']}): grammar.extra[{ei}].title[1] ফাঁকা।"
+                })
         if not m.get("guide"):
             issues.append({
                 "module": idx,

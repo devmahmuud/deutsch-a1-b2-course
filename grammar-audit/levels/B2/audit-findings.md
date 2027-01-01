@@ -1,7 +1,7 @@
 # B2 — Automated Zero-Unexplained-Grammar Audit Findings
 
-> **Generated:** `2027-01-01 16:02:03` · **Engine:** `grammar-audit/engine/audit_grammar.py`  
-> **Summary:** ✅ `45` PASS · ❌ `0` NEVER EXPLAINED · ⚠️ `0` EARLY LEAKS · 🟡 `0` NO QUIZ · 🧹 `0` Structural Notes · 📌 `0` Open Student Discoveries
+> **Generated:** `2027-01-01 17:50:05` · **Engine:** `grammar-audit/engine/audit_grammar.py`  
+> **Summary:** ✅ `48` PASS · ❌ `0` NEVER EXPLAINED · ⚠️ `0` EARLY LEAKS · 🟡 `0` NO QUIZ · 🧹 `0` Structural Notes · 📌 `0` Open Student Discoveries
 
 ---
 
@@ -55,15 +55,18 @@
 - `G-B1-07` **Conjunctive adverbs (deshalb, außerdem, allerdings)** — শেখানো হয়েছে `B1 M07` (2 হিট)
 - `G-B1-08` **Purpose clause 'damit' (different subjects)** — শেখানো হয়েছে `B1 M08` (1 হিট)
 - `G-B1-09` **Two-part connectors (nicht nur…sondern auch, sowohl…als auch, weder…noch, zwar…aber)** — শেখানো হয়েছে `B1 M09` (6 হিট)
-- `G-B2-01` **Pronominaladverbien da(r)- / wo(r)- (dafür, darauf, daran, davon, wozu, worauf)** — শেখানো হয়েছে `B2 M01` (19 হিট)
+- `G-B2-01` **Pronominaladverbien da(r)- / wo(r)- (dafür, darauf, daran, davon, wozu, worauf)** — শেখানো হয়েছে `A2 M12` (19 হিট)
 - `G-B2-04` **Extended participle phrases & Gerundivum (zu + Partizip I)** — শেখানো হয়েছে `B2 M04` (8 হিট)
-- `G-B2-05` **Konjunktiv I in reported speech (sei, seien, habe, könne, müsse, solle)** — শেখানো হয়েছে `B2 M05` (27 হিট)
+- `G-B2-05` **Konjunktiv I in reported speech (sei, seien, habe, könne, müsse, solle)** — শেখানো হয়েছে `B2 M05` (15 হিট)
 - `G-B2-06` **Adversative clause 'wohingegen'** — শেখানো হয়েছে `B2 M06` (8 হিট)
-- `G-B2-07` **Subjective modals (dürfte, muss/soll/will ... haben/sein)** — শেখানো হয়েছে `B2 M07` (15 হিট)
-- `G-B2-08` **Conditionals with falls/sofern/es sei denn, verb-first conditionals & indem** — শেখানো হয়েছে `B2 M08` (23 হিট)
+- `G-B2-07` **Subjective modals (dürfte, muss/soll/will ... haben/sein)** — শেখানো হয়েছে `B2 M07` (12 হিট)
+- `G-B2-08` **Conditionals with falls/sofern/es sei denn, verb-first conditionals & indem** — শেখানো হয়েছে `B2 M08` (11 হিট)
 - `G-B2-09` **Formal concession & contrast (obgleich, dennoch, hingegen, ungeachtet)** — শেখানো হয়েছে `B2 M09` (23 হিট)
 - `G-B2-10` **Funktionsverbgefüge (Entscheidung treffen, Kritik üben, Kompromiss schließen)** — শেখানো হয়েছে `B2 M10` (6 হিট)
 - `G-B2-11` **Nominalstil prepositions (aufgrund, infolge, bezüglich) & cohesion (infolgedessen)** — শেখানো হয়েছে `B2 M11` (17 হিট)
+- `G-B1-07a` **Result clauses (sodass / so ..., dass) & indem** — শেখানো হয়েছে `B1 M07` (10 হিট)
+- `G-B1-08a` **ohne ... zu & (an)statt ... zu infinitive clauses** — শেখানো হয়েছে `B1 M08` (2 হিট)
+- `G-B1-10a` **Conditional falls & sonst** — শেখানো হয়েছে `B1 M10` (6 হিট)
 
 ## 5. 🧹 স্ট্রাকচারাল হাইজিন নোট (UI/UX ও বাংলা প্যারিটি)
 

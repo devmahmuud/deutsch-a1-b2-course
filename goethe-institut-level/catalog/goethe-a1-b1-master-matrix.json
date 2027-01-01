@@ -27,13 +27,13 @@
       ],
       "situations_bn": "নিজের পরিচয়, ঠিকানা, পেশা, দৈনন্দিন কাজকর্ম ও ফর্ম পূরণে প্রতিটি বাক্যে ব্যবহৃত হয়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M02",
         "A1 M08"
       ],
       "recommended_target_module": "A1 M02",
-      "gap_notes_bn": "মূল কনজুগেশন A1 M02-এ আছে; `wissen` (ich/er weiß), `-m/-n` (`öffnest`) ও `-eln` (`sammeln`) A1 M02-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`wissen`, `-m/-n`, `-eln/-ern` ও `-x` সহ A1 M02-এ যুক্ত ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -52,14 +52,14 @@
       ],
       "situations_bn": "রেস্তোরাঁয় খাবার অর্ডার, কেনাকাটা, যাতায়াত, অবসর ও কর্মক্ষেত্রে কথোপকথনে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M04",
         "A1 M05",
         "A1 M11"
       ],
       "recommended_target_module": "A1 M04",
-      "gap_notes_bn": "মূল e→i/ie ও a→ä আছে; `au → äu` (`laufen`) ও `halten/raten/laden` (-et ছাড়া) A1 M11-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`au → äu` `laufen` ও `halten/raten` সহ A1 M11-এ যুক্ত ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -98,13 +98,13 @@
       ],
       "situations_bn": "দৈনন্দিন রুটিন, ফোন কল, কেনাকাটা, ট্রেন বদলানো (umsteigen) ও অফিসের শিফট বর্ণনায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M07",
         "A1 M12"
       ],
       "recommended_target_module": "A1 M07",
-      "gap_notes_bn": "বিচ্ছিন্ন ক্রিয়া A1 M07-এ ভালোভাবে আছে; অবিচ্ছিন্ন উপসর্গ (be-, ver-, er-) শুধু M12 Perfekt-এ উল্লেখ আছে—M07-এ দুই লাইনের তুলনা যোগ করলে পূর্ণাঙ্গ হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (বিচ্ছিন্ন বনাম অবিচ্ছিন্ন ৮ উপসর্গ A1 M07-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -122,7 +122,7 @@
       ],
       "situations_bn": "ডাক্তার, অফিস নিয়মকানুন, খাবার অর্ডার, অনুমতি চাওয়া ও কর্মক্ষেত্রে নির্দেশনায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M04",
         "A1 M10",
@@ -131,7 +131,7 @@
         "A2 M04"
       ],
       "recommended_target_module": "A1 M10",
-      "gap_notes_bn": "können/müssen/wollen/dürfen/sollen/möchten আছে, কিন্তু মূল `mögen` (`ich mag`), `nicht müssen` বনাম `nicht dürfen` পার্থক্য এবং Modalverb-Ellipse A1 M10/M15-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (৬ষ্ঠ Modalverb `mögen` ও Ellipse A1 M10-এ, `nicht müssen` বনাম `nicht dürfen` A1 M15-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -150,13 +150,13 @@
       ],
       "situations_bn": "গতকাল/সপ্তাহান্তের ঘটনা বলা, কাজের অভিজ্ঞতা ও ভ্রমণের গল্প বলায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M12",
         "A2 M01"
       ],
       "recommended_target_module": "A1 M12",
-      "gap_notes_bn": "মূল Perfekt A1 M12 ও A2 M01-এ আছে; `Mischverben` Partizip II (`gebracht/gedacht/gewusst`), `passieren/bleiben` ও reflexiv=`haben` নিয়ম A2 M01-এ যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`sein`-ব্যতিক্রম `bleiben/passieren` ও মিশ্র ক্রিয়া `gebracht/gedacht/gewusst` A1 M12-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -197,14 +197,14 @@
       ],
       "situations_bn": "পথনির্দেশ দেওয়া, ডাক্তারের পরামর্শ, অফিস ও প্রশিক্ষণস্থলের নির্দেশাবলিতে।",
       "ausbildung_priority": "hoch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M08",
         "A1 M09",
         "A1 M15"
       ],
       "recommended_target_module": "A1 M15",
-      "gap_notes_bn": "du/ihr/Sie আছে; **`wir`-Imperativ**, `-e`-বাধ্যবাধকতা (`Warte!/Öffne!`), `Seien Sie!` ও trennbar/reflexiv Imperativ A1 M15-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`wir`-Imperativ, `-e`-বাধ্যবাধকতা, `Seien Sie!` ও trennbar/reflexiv A1 M15-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -224,14 +224,14 @@
       ],
       "situations_bn": "বাজার করা, পরিবার, পেশা, ফর্ম ও যেকোনো লিখিত-মৌখিক যোগাযোগে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M03",
         "A1 M05",
         "A1 M08"
       ],
       "recommended_target_module": "A1 M05",
-      "gap_notes_bn": "মূল Plural ও `-in` আছে; Diminutiv `-chen/-lein`, Maskulin/Neutrum Genus-সংকেত ও `-innen` বহুবচন A1 M05/M08-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (Diminutiv `-chen/-lein`, লিঙ্গ-সংকেত A1 M05-এ ও `-innen` বহুবচন A1 M08-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -249,7 +249,7 @@
       ],
       "situations_bn": "বস্তু চিহ্নিত করা, পেশা ও জাতীয়তা বলা এবং খাবার-পানীয় অর্ডারে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M03",
         "A1 M04",
@@ -257,7 +257,7 @@
         "A1 M08"
       ],
       "recommended_target_module": "A1 M03",
-      "gap_notes_bn": "মূল আর্টিকেল কভার আছে; `als + Beruf` (A1 M08) ও `ohne Ausweis / Hunger / Sprachen` Nullartikel তালিকা A1 M08-এ সম্পূর্ণ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`als + Beruf`, `ohne Ausweis`, ভাষা ও অনুভূতি A1 M08-এ যুক্ত)।",
       "scope_tier": "core_active"
     },
     {
@@ -298,7 +298,7 @@
       ],
       "situations_bn": "কুশল বিনিময়, ডাক্তারের কাছে অসুবিধা বলা, পোশাক মানানসই হওয়া ও সাহায্য চাওয়ায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M09",
         "A1 M10",
@@ -306,7 +306,7 @@
         "A2 M09"
       ],
       "recommended_target_module": "A1 M09",
-      "gap_notes_bn": "Dativ ও Dativverben কভার আছে; Plural-Dativ `-n`-এর ব্যতিক্রম (`den Frauen`, `den Autos`) A1 M09-এ এক লাইন টিপ হিসেবে যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (Dativ Plural `-n`-ব্যতিক্রম `den Autos / den Frauen` A1 M09-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -388,14 +388,14 @@
       ],
       "situations_bn": "সাধারণ নিয়মকানুন, আবহাওয়া, রেস্তোরাঁ (Möchten Sie noch etwas?) ও দৈনন্দিন কথায়।",
       "ausbildung_priority": "hoch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M06",
         "A1 M11",
         "A1 M15"
       ],
       "recommended_target_module": "A1 M15",
-      "gap_notes_bn": "man ও es শেখানো আছে; etwas, nichts, alle, jeder-এর সংক্ষিপ্ত তালিকা ও উদাহরণ A1 M15 বা A2 M05-এ যোগ করা উচিত।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`man`, `es`, `etwas`, `nichts`, `alle`, `jeder` A1 M15-এ টেবিলসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -434,13 +434,13 @@
       ],
       "situations_bn": "যাতায়াত, কর্মক্ষেত্র, ডাক্তার, সময়কাল ও বাড়ি ফেরা বোঝাতে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M08",
         "A1 M09"
       ],
       "recommended_target_module": "A1 M09",
-      "gap_notes_bn": "৭টি প্রধান Dativ প্রিপজিশন আছে; **`außer + Dativ`** (`außer mir / außer Betrieb`), `ab` ও `aufs/fürs/ums` A1 M09 বা A2 M06-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`außer`, `ab` ও `zum/zur/beim/vom/im/am/ins/ans/aufs/fürs/ums` A1 M09-এ)।",
       "scope_tier": "core_active"
     },
     {
@@ -457,13 +457,13 @@
       ],
       "situations_bn": "ভ্রমণ, বসবাস, জন্মস্থান ও দিকনির্দেশনায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M09",
         "A1 M14"
       ],
       "recommended_target_module": "A1 M14",
-      "gap_notes_bn": "`nach/in/aus` আছে; **`Woher? von + Dativ`** (`vom Arzt / von der Arbeit`) ও `am Meer / auf der Bank / aufs Land` A1 M09/M14-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Woher? von + Dativ` A1 M09-এ এবং `ans/am Meer`, `aufs Land`, `in die Berge` A1 M14-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -481,7 +481,7 @@
       ],
       "situations_bn": "অ্যাপয়েন্টমেন্ট নেওয়া, কাজের শিফট, খোলার সময় ও তারিখ বলায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M07",
         "A1 M09",
@@ -489,7 +489,7 @@
         "A1 M16"
       ],
       "recommended_target_module": "A1 M07",
-      "gap_notes_bn": "um/am/im/von…bis/seit আছে; **`in der Nacht`**, **সালের আগে `in` না বসা (`1998`, কখনোই `*in 1998` নয়)** এবং `bei/gegen/zwischen/zu` A1 M16 বা A2 M06-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`in der Nacht`, সালের আগে `in` না বসা, `bei/gegen/zwischen/zu` A1 M16-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -526,13 +526,14 @@
       ],
       "situations_bn": "দৈনন্দিন তথ্য জানা, Goethe Sprechen প্রশ্নোত্তর ও ইন্টারভিউয়ে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M01",
-        "A1 M02"
+        "A1 M02",
+        "A1 M13"
       ],
       "recommended_target_module": "A1 M01",
-      "gap_notes_bn": "মূল W-প্রশ্ন আছে; কারকভিত্তিক `Wen? / Wem? / Wessen?` A1 M13 / A2 M09-এ যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Wer / Wen / Wem / Wessen` A1 M13-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -548,10 +549,12 @@
       ],
       "situations_bn": "কথোপকথনে ভুল ধারণা ভাঙাতে, Hören পরীক্ষায় এবং কর্মক্ষেত্রে স্পষ্ট উত্তরে অত্যন্ত জরুরি।",
       "ausbildung_priority": "hoch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A1 M06"
+      ],
       "recommended_target_module": "A1 M06",
-      "gap_notes_bn": "A1 M06 (kein ও nicht)-এর সাথে ছোট নিয়ম ও কুইজ হিসেবে যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`ja / nein / doch` A1 M06-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -569,12 +572,12 @@
       ],
       "situations_bn": "অপছন্দ, অনুপলব্ধতা, না বলা ও ফর্ম/ইমেইলে বাতিল জানানোর সময়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M06"
       ],
       "recommended_target_module": "A1 M06",
-      "gap_notes_bn": "kein বনাম nicht A1 M06-এ আছে, তবে বাক্যে nicht ঠিক কোথায় বসে (ক্রিয়ার শেষে, বিশেষণ/স্থান-প্রিপজিশনের আগে) সেই অবস্থান-নিয়মটি স্পষ্ট করে যোগ করা প্রয়োজন।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`kein` বনাম `nicht` ও বাক্যে `nicht`-এর সঠিক অবস্থান A1 M06-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -590,12 +593,12 @@
       ],
       "situations_bn": "ছোট দুটি বাক্য জোড়া দেওয়া, কারণ বলা, বিকল্প দেওয়া ও ভুল সংশোধনে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M16"
       ],
       "recommended_target_module": "A1 M16",
-      "gap_notes_bn": "und, aber, oder, denn A1 M16-এ আছে; একক sondern (নেতিবাচকের পর বিপরীত সংশোধন) A1 M16-এ যোগ করা দরকার।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (৫ম Position-0 সংযোজক `sondern` বনাম `aber` A1 M16-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -633,13 +636,13 @@
       ],
       "situations_bn": "দৈনন্দিন রুটিন, অবসর সময়, কাজের অভ্যাস ও গল্পের ধারাবাহিকতা বলায়।",
       "ausbildung_priority": "hoch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M07",
         "A1 M11"
       ],
       "recommended_target_module": "A1 M11",
-      "gap_notes_bn": "শব্দ হিসেবে ব্যবহৃত আছে, কিন্তু A1 M11-এ পৌনঃপুনিকতার স্কেল (immer → nie) ও ক্রিয়া-অবস্থানের একটি ছোট নোট যোগ করলে আরও স্পষ্ট হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`immer → nie` স্কেল ও `zuerst/dann/danach` A1 M11-এ)।",
       "scope_tier": "core_active"
     },
     {
@@ -679,7 +682,7 @@
       ],
       "situations_bn": "সুপারমার্কেট, ট্রেন/বাসের সময়সূচি, জন্মতারিখ, ফর্ম ও বেতন/দাম বোঝায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A1 M02",
         "A1 M05",
@@ -687,7 +690,7 @@
         "A1 M16"
       ],
       "recommended_target_module": "A1 M05",
-      "gap_notes_bn": "সংখ্যা, দাম, সময় ও তারিখ সবই আছে; শুধু পরিমাপক বিশেষ্যে বহুবচন না হওয়ার নিয়ম (zwei Glas Wasser, 200 Gramm) A1 M05-এ এক লাইন টিপ হিসেবে যোগ করা উচিত।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Maßangaben` A1 M05-এ, সাল পড়া A1 M16-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -702,10 +705,12 @@
       ],
       "situations_bn": "জার্মান দীর্ঘ শব্দ ভেঙে অর্থ ও আর্টিকেল চেনার সবচেয়ে কার্যকর কৌশল (বিশেষত Lesen ও Ausbildung কারিগরি শব্দে)।",
       "ausbildung_priority": "hoch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A1 M05"
+      ],
       "recommended_target_module": "A1 M05",
-      "gap_notes_bn": "A1 M05 বা M06-এ ছোট গ্রামার টিপ + কুইজ প্রশ্ন হিসেবে যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Nomen-Komposita` A1 M05-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -722,10 +727,12 @@
       ],
       "situations_bn": "পরিবার, বন্ধু ও সহকর্মীর জিনিসপত্র নির্দেশ করতে দৈনন্দিন কথায়।",
       "ausbildung_priority": "mittel",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A1 M03"
+      ],
       "recommended_target_module": "A1 M03",
-      "gap_notes_bn": "A1 M03 (পরিবার)-এ ছোট টিপ হিসেবে যোগ করা সহজ ও প্রাসঙ্গিক।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Annas Buch`, `Lukas’ Auto`, `von` A1 M03-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -763,10 +770,12 @@
       "situations_bn": "নিজের বা অন্যের পরিচয়, পেশার লক্ষ্য ও বৈশিষ্ট্য বর্ণনায়—ইংরেজি/বাংলা ভাষাভাষীদের সবচেয়ে সাধারণ `einen`-ভুল ঠেকাতে অপরিহার্য।",
       "ausbildung_priority": "kritisch",
       "scope_tier": "core_active",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A1 M04"
+      ],
       "recommended_target_module": "A1 M04",
-      "gap_notes_bn": "স্বাধীন অডিটে ধরা মূল ফাঁক! A1 M04 (Akkusativ)-এ `haben/brauchen` (+ Akk.) বনাম `sein/werden/bleiben` (+ Nominativ) তুলনা ও কুইজসহ যোগ করতে হবে।"
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Kopulaverben + doppelter Nominativ` A1 M04-এ টেবিল ও কুইজসহ)।"
     },
     {
       "id": "GA1-34",
@@ -782,10 +791,12 @@
       "situations_bn": "অ্যাপয়েন্টমেন্ট, ভ্রমণ, A2/B1 Sprechen পরিকল্পনা ও দৈনন্দিন কথায় (যাতে শিক্ষার্থীরা সর্বত্র অস্বাভাবিক `werden` না বসায়)।",
       "ausbildung_priority": "hoch",
       "scope_tier": "core_active",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A1 M07"
+      ],
       "recommended_target_module": "A1 M07",
-      "gap_notes_bn": "স্বাধীন অডিটে ধরা ফাঁক! A1 M07 (সময় ও রুটিন) এবং A2 M12 (Futur I-এর সাথে তুলনা)-এ স্পষ্ট করে যোগ করতে হবে।"
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Präsens mit Zukunftsbedeutung` A1 M07-এ টেবিল ও কুইজসহ)।"
     },
     {
       "id": "GA2-01",
@@ -886,12 +897,12 @@
       ],
       "situations_bn": "বাসা বদলানো, গুদাম/ওয়ার্কশপ/হাসপাতালে জিনিসপত্র কোথায় আছে ও কোথায় রাখতে হবে তা বলতে।",
       "ausbildung_priority": "hoch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M02"
       ],
       "recommended_target_module": "A2 M02",
-      "gap_notes_bn": "A2 M02 টিপে সংক্ষেপে আছে, কিন্তু sitzen/setzen, stecken এবং নিয়মিত বনাম অনিয়মিত Perfekt পার্থক্য টেবিল যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (৫ জোড়া `stehen/stellen, liegen/legen, sitzen/setzen, hängen, stecken` + D-A-CH Perfekt নোট A2 M02-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -931,10 +942,12 @@
       ],
       "situations_bn": "অফিসে ডকুমেন্ট পাঠানো, কাউকে কিছু দেওয়া বা ব্যাখ্যা করা—Goethe Schreiben ও Sprechen-এর অন্যতম সাধারণ ভুলের জায়গা।",
       "ausbildung_priority": "kritisch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M09"
+      ],
       "recommended_target_module": "A2 M09",
-      "gap_notes_bn": "A2 M09 (Dativ ক্রিয়া)-এর সাথে পরিষ্কার ৩-সারির টেবিল ও কুইজসহ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Dativ vor Akkusativ`, `Pronomen vor Nomen`, `Akkusativ vor Dativ` ও ইনভার্শন A2 M09-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1057,12 +1070,12 @@
       ],
       "situations_bn": "ইমেইলে যুক্তি দেওয়া, সিদ্ধান্তের কারণ জানানো ও মতামত লেখায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "B1 M07"
       ],
       "recommended_target_module": "B1 M07",
-      "gap_notes_bn": "deshalb/denn/weil B1 M07-এ আছে; **`nämlich` (বাধ্যতামূলক Mittelfeld!)** ও **`also`** (Pos. 1) B1 M07-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`deshalb`, `denn`, `weil`, `also` ও Mittelfeld-বাধ্যতামূলক `nämlich` B1 M07-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1082,12 +1095,12 @@
       ],
       "situations_bn": "কেনাকাটা, বাসা/চাকরির অফার তুলনা ও প্রেজেন্টেশনে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M05"
       ],
       "recommended_target_module": "A2 M05",
-      "gap_notes_bn": "A2 M05-এ মূল তুলনা আছে; `am größten / am höchsten / am nächsten` ও `viel besser` (কখনোই `*mehr besser` নয়) A2 M05-এ স্পষ্ট করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (Umlaut, `am größten/höchsten/nächsten`, `viel besser`, `immer + Komp.` A2 M05-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1124,12 +1137,12 @@
       ],
       "situations_bn": "রেস্তোরাঁ, কেনাকাটা, বাসা খোঁজা ও আবেদনপত্রে বর্ণনায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M07"
       ],
       "recommended_target_module": "A2 M07",
-      "gap_notes_bn": "একবচন কভার আছে; বহুবচন `keine/meine + -en` (`keine neuen Bücher`) স্পষ্ট করে উদাহরণ ও কুইজে যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (একবচন ও বহুবচন `keine/meine + -en` A2 M07-এ যুক্ত)।",
       "scope_tier": "core_active"
     },
     {
@@ -1146,10 +1159,12 @@
       ],
       "situations_bn": "খাবার-পানীয়, আবহাওয়া (bei schönem Wetter), কাজের অভিজ্ঞতা (mit großer Motivation, nach langer Erfahrung) ও চিঠির সম্ভাষণে (Liebe Freunde, Sehr geehrter Herr…) অত্যন্ত জরুরি!",
       "ausbildung_priority": "kritisch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M07"
+      ],
       "recommended_target_module": "A2 M07",
-      "gap_notes_bn": "Claude-এর ধরা বড় ফাঁক! A2 M07-এ পূর্ণ Nullartikel টেবিল ও কুইজ যুক্ত করতে হবে (মূল নিয়ম ১-এ আজ সতর্কতা যোগ করা হয়েছে)।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Nullartikel / starke Deklination` পূর্ণ Nom./Akk./Dat. টেবিল ও কুইজসহ A2 M07-এ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1166,10 +1181,12 @@
       ],
       "situations_bn": "বর্ণনা, পোশাক, বাসা ও শহরের জায়গার নাম বলার সময় সঠিক বানান ও উচ্চারণে।",
       "ausbildung_priority": "mittel",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M07"
+      ],
       "recommended_target_module": "A2 M07",
-      "gap_notes_bn": "A2 M07-এ ছোট ব্যতিক্রম বক্স ও ১টি কুইজ প্রশ্ন হিসেবে যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`hoch→hoher`, `teuer→teurer`, `dunkel→dunkler`, `müde→müder`, `rosa/lila/Berliner` A2 M07-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1294,12 +1311,13 @@
       ],
       "situations_bn": "ইমেইল লেখা (Ich freue mich auf Ihre Antwort!), ইন্টারভিউ (Ich interessiere mich für diese Ausbildung) ও কথোপকথনে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "A2 M12",
         "B2 M01"
       ],
       "recommended_target_module": "A2 M12",
-      "gap_notes_bn": "বর্তমানে প্রথম শেখানো হয় B2 M01-এ! A2 M12-এ প্রাথমিক তালিকা ও B1 M06-এ পূর্ণ da-/wo- সিস্টেম আনতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`warten auf, sich freuen auf/über, denken an, sich interessieren für, träumen von` + `da(r)-/wo(r)-` A2 M12-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1317,10 +1335,12 @@
       ],
       "situations_bn": "স্বাভাবিক দৈনন্দিন কথোপকথন, দোকান, অফিস ও Hören পরীক্ষায় শব্দ পুনরাবৃত্তি এড়াতে।",
       "ausbildung_priority": "hoch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M05"
+      ],
       "recommended_target_module": "A2 M05",
-      "gap_notes_bn": "A2 M05 (কেনাকাটা)-এ টেবিল ও কুইজসহ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`einer/keiner/eins/welche`, `jemand/niemand` A2 M05-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1339,12 +1359,13 @@
       ],
       "situations_bn": "বাসা খোঁজা, কেনাকাটা ও কোনো কিছুর ধরন/মান জিজ্ঞাসা করায়।",
       "ausbildung_priority": "mittel",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
-        "A1 M13"
+        "A1 M13",
+        "A2 M05"
       ],
       "recommended_target_module": "A2 M05",
-      "gap_notes_bn": "dieser/welcher A1 M13-এ আছে; was für ein (বনাম welcher) ও betontes der/die/das A2 M05-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`was für ein` Sg./Pl., betontes `denen`, `derselbe vs. der gleiche` A2 M05-এ যুক্ত)।",
       "scope_tier": "core_active"
     },
     {
@@ -1362,13 +1383,13 @@
       ],
       "situations_bn": "পথনির্দেশ, ট্রেন ভ্রমণ, চুক্তির মেয়াদ ও কাজের সময়সূচিতে।",
       "ausbildung_priority": "hoch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M02",
         "A2 M06"
       ],
       "recommended_target_module": "A2 M06",
-      "gap_notes_bn": "Wechselpräpositionen আছে, কিন্তু in (ভবিষ্যৎ), vor (অতীত), gegenüber ও entlang A2 M06-এ সংক্ষেপে টেবিল আকারে যোগ করা দরকার।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`in` ভবিষ্যৎ, `vor` অতীত, `gegenüber`, `entlang`, `aus Holz / vor Freude / auf Deutsch` A2 M06-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1385,10 +1406,12 @@
       ],
       "situations_bn": "স্বাভাবিক জার্মান বাক্য সাজানো ও Schreiben-এ বাক্যের শুদ্ধ ক্রম বজায় রাখতে।",
       "ausbildung_priority": "hoch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M06"
+      ],
       "recommended_target_module": "A2 M06",
-      "gap_notes_bn": "A2 M06 (ভ্রমণ)-এ TEKAMOLO + erweitere Negation যুক্ত করলে উদাহরণগুলো খুব বাস্তব হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`TEKAMOLO`, একাধিক সময়ের ক্রম ও `nicht mehr/noch nicht/nie/nirgends` A2 M06-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1405,10 +1428,12 @@
       ],
       "situations_bn": "ভবনের ভেতর ও কর্মক্ষেত্রে নির্দেশনা বোঝা (Hören ও Alltag)।",
       "ausbildung_priority": "mittel",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M02"
+      ],
       "recommended_target_module": "A2 M02",
-      "gap_notes_bn": "A2 M02 (বাসস্থান)-এ সংক্ষিপ্ত নোট হিসেবে যোগ করা যায়।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`hin/her`, কথ্য `rein/raus/rauf/runter/rüber`, `oben/unten/drinnen/draußen` A2 M02-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1425,13 +1450,12 @@
       ],
       "situations_bn": "নতুন শব্দের আর্টিকেল অনুমান (৯৯% নির্ভুলতা!) ও পার্টিসিপল গঠনে।",
       "ausbildung_priority": "hoch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
-        "A1 M12",
-        "B2 M11"
+        "A2 M08"
       ],
       "recommended_target_module": "A2 M08",
-      "gap_notes_bn": "A2 M08 (পড়াশোনা ও Ausbildung)-এ -ung/-heit/-keit ও উপসর্গ গাইড যোগ করলে শিক্ষার্থীরা হাজারো শব্দের আর্টিকেল নিজেই বুঝতে পারবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (অবিচ্ছিন্ন ৮ উপসর্গ, দ্বৈত `umfahren/übersetzen/wiederholen`, `-ung/-heit/-keit` A2 M08-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1448,10 +1472,12 @@
       "situations_bn": "কথোপকথনে পুনরাবৃত্তি এড়ানো, কর্মক্ষেত্রে জিনিসপত্র শনাক্ত করা এবং Goethe Hören/Sprechen-এ।",
       "ausbildung_priority": "hoch",
       "scope_tier": "core_active",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M05"
+      ],
       "recommended_target_module": "A2 M05",
-      "gap_notes_bn": "স্বাধীন অডিটে ধরা ফাঁক! A2 M05-এ `einer/keiner/welche` (`GA2-25`)-এর পাশাপাশি টেবিল ও কুইজসহ যোগ করতে হবে।"
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Possessivpronomen ohne Nomen`: `meiner/meine/meins` A2 M05-এ টেবিল ও কুইজসহ)।"
     },
     {
       "id": "GA2-32",
@@ -1467,10 +1493,12 @@
       "situations_bn": "কাজের রুটিন, শিফট, পরীক্ষার প্রস্তুতি, ইমেইল ও কথা বলায় প্রতিদিন ব্যবহৃত হয় (`*am jeden Tag` ভুল ঠেকাতে অত্যন্ত জরুরি)।",
       "ausbildung_priority": "kritisch",
       "scope_tier": "core_active",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M07"
+      ],
       "recommended_target_module": "A2 M06",
-      "gap_notes_bn": "স্বাধীন অডিটে ধরা অত্যন্ত জরুরি ফাঁক! A2 M06-এ টেবিল ও কুইজসহ যুক্ত করতে হবে।"
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Temporaler Akkusativ`: `jeden Tag, nächsten Montag, den ganzen Tag` A2 M07-এ টেবিল ও কুইজসহ)।"
     },
     {
       "id": "GA2-33",
@@ -1486,10 +1514,12 @@
       "situations_bn": "Goethe Hören ও Lesen-এর সবচেয়ে পরিচিত ট্র্যাপ প্রশ্ন (সময়, ভাড়া, অভিজ্ঞতা ও বয়স বুঝতে) ও দৈনন্দিন কথায়।",
       "ausbildung_priority": "kritisch",
       "scope_tier": "core_active",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M06"
+      ],
       "recommended_target_module": "A2 M06",
-      "gap_notes_bn": "স্বাধীন অডিটে ধরা বড় ফাঁক! A2 M06-এ `schon vs erst` ও `noch vs nur` স্পষ্ট তুলনা ও কুইজসহ যোগ করতে হবে।"
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`schon vs. erst`, `noch vs. nur` A2 M06-এ টেবিল ও কুইজসহ)।"
     },
     {
       "id": "GB1-01",
@@ -1527,13 +1557,13 @@
       ],
       "situations_bn": "জীবনের ধারাবাহিক ঘটনা বর্ণনা, রিপোর্ট লেখা ও B1 Lesen-এ ঘটনার সময়ক্রম বুঝতে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "B1 M01",
         "B1 M11"
       ],
       "recommended_target_module": "B1 M11",
-      "gap_notes_bn": "অতীতের `nachdem + Plusquamperfekt → Präteritum` কভার আছে; বর্তমান/ভবিষ্যতের **`nachdem + Perfekt → Präsens/Futur I`** নিয়মটি B1 M11-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Plusquamperfekt` ও বর্তমান/ভবিষ্যতের `nachdem + Perfekt → Präsens` B1 M01 ও M11-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1551,13 +1581,13 @@
       ],
       "situations_bn": "দৈনন্দিন পরিকল্পনা, কাজের সময়সীমা, প্রবাস জীবনের অভিজ্ঞতা ও B1 Schreiben/Sprechen-এ।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "B1 M01",
         "B1 M11"
       ],
       "recommended_target_module": "B1 M01",
-      "gap_notes_bn": "Claude ও আমার অডিটে ধরা বড় ফাঁক! বর্তমানে কেবল nachdem ও bevor আছে; bis, seit/seitdem, সময়বাচক während, sobald ও solange B1 M01-এ পূর্ণ টেবিল ও কুইজসহ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`bevor/ehe, nachdem, während, bis, seit/seitdem, sobald, solange` B1 M01-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1574,14 +1604,14 @@
       ],
       "situations_bn": "আনুষ্ঠানিক ইমেইল (B1 Schreiben Teil 3: ছুটি/বাতিল), যুক্তি ও ব্যাখ্যায় `da` অত্যন্ত প্রচলিত।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M01",
         "B1 M05",
         "B1 M07"
       ],
       "recommended_target_module": "B1 M05",
-      "gap_notes_bn": "weil, denn, deshalb, wegen আছে—কিন্তু কারণবাচক অধীন বাক্য `da` (Da ich krank bin, …) কোথাও শেখানো হয়নি! B1 M05-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (কারণবাচক `da` B1 M05-এ এবং `nämlich` B1 M07-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1640,10 +1670,12 @@
       ],
       "situations_bn": "ঘটনার ফলাফল ব্যাখ্যা, অভিযোগের ইমেইল, ফোরাম পোস্ট (Schreiben Teil 1 ও 2) ও B1 Lesen-এ।",
       "ausbildung_priority": "kritisch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M07"
+      ],
       "recommended_target_module": "B1 M07",
-      "gap_notes_bn": "Claude-এর ধরা বড় ফাঁক! B1 M07-এ sodass এবং so…, dass-এর ব্যাখ্যা, টেবিল ও কুইজ যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`sodass` ও `so …, dass` B1 M07-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1660,10 +1692,12 @@
       ],
       "situations_bn": "B1 Schreiben ও Sprechen-এ উচ্চ মানের বাক্য তৈরি (পরীক্ষায় ভালো স্কোরের অন্যতম চাবিকাঠি)।",
       "ausbildung_priority": "kritisch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M08"
+      ],
       "recommended_target_module": "B1 M08",
-      "gap_notes_bn": "Claude-এর ধরা বড় ফাঁক! B1 M08-এ um…zu/damit-এর সাথে vollständige Infinitivgruppen হিসেবে যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`ohne … zu / ohne dass`, `(an)statt … zu / dass` ও `stattdessen` B1 M08-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1680,12 +1714,13 @@
       ],
       "situations_bn": "সমাধান প্রস্তাব করা, পরিবেশ/স্বাস্থ্য/পড়াশোনার পরামর্শ ও B1 Sprechen Teil 2 প্রেজেন্টেশনে।",
       "ausbildung_priority": "hoch",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "B1 M07",
         "B2 M08"
       ],
       "recommended_target_module": "B1 M07",
-      "gap_notes_bn": "বর্তমানে শুধু B2 M08-এ আছে; B1 M07 বা M08-এ নিয়ে আসতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`indem` একই কর্তা বনাম `dadurch, dass` ভিন্ন কর্তা B1 M07-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1701,13 +1736,14 @@
       ],
       "situations_bn": "আনুষ্ঠানিক ইমেইল সমাপ্তি (Falls Sie Fragen haben…), কর্মক্ষেত্রের সতর্কতা ও পরিকল্পনায়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M06",
+        "B1 M10",
         "B2 M08"
       ],
       "recommended_target_module": "B1 M10",
-      "gap_notes_bn": "wenn আছে A2 M06-এ, falls আছে শুধু B2 M08-এ, আর sonst কোথাও নেই! falls ও sonst B1 M10 (আনুষ্ঠানিক চিঠি ও অধিকার)-এ যুক্ত করা অত্যন্ত প্রাসঙ্গিক।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`falls` ও `sonst` B1 M10-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1724,14 +1760,14 @@
       ],
       "situations_bn": "সুবিধা-অসুবিধা (Vor- und Nachteile) আলোচনা — Goethe B1 Schreiben Teil 2 ও Sprechen Teil 2-এর প্রাণ।",
       "ausbildung_priority": "hoch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "B1 M07",
         "B2 M06",
         "B2 M09"
       ],
       "recommended_target_module": "B1 M07",
-      "gap_notes_bn": "allerdings আছে B1 M07-এ; বৈপরীত্যমূলক während ও dagegen/jedoch B2 থেকে B1 M07-এ যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (বৈপরীত্যমূলক `während`, `dagegen`, `jedoch` Pos. 0/1 ও `allerdings` B1 M07-এ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1792,13 +1828,13 @@
       ],
       "situations_bn": "Goethe B1 Sprechen ও Schreiben-এ কল্পনা, স্বপ্ন, পরামর্শ (An deiner Stelle würde ich…) এবং শর্তসাপেক্ষ প্রস্তাব দিতে সবচেয়ে গুরুত্বপূর্ণ কাঠামো!",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M12",
         "B1 M02"
       ],
       "recommended_target_module": "B1 M02",
-      "gap_notes_bn": "Claude-এর ধরা ১ নম্বর ফাঁক! A2 M12 ও B1 M02-এ শুধু একক ভদ্র রূপ আছে; পূর্ণ `Wenn ich … hätte/wäre, würde/könnte ich …` শর্তবাক্য ও অবাস্তব ইচ্ছা B1 M02-এ টেবিল ও কুইজসহ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Wenn ich Zeit hätte, würde ich …`, `wenn`-ছাড়া `Hätte ich…`, অবাস্তব ইচ্ছা ও `An deiner Stelle` B1 M02-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1814,10 +1850,12 @@
       ],
       "situations_bn": "কারও আচরণ, অনুভূতি বা পরিস্থিতি বর্ণনা করতে কথ্য জার্মান ও B1 Lesen-এ।",
       "ausbildung_priority": "mittel",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M07"
+      ],
       "recommended_target_module": "B1 M07",
-      "gap_notes_bn": "Claude-এর ধরা ফাঁক! B1 M07-এ als ob + Konjunktiv II যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`als ob / als` + Konjunktiv II Gegenwart B1 M07-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1833,12 +1871,13 @@
       ],
       "situations_bn": "অতীতের ভুল বা আক্ষেপ প্রকাশে এবং B1+ পাঠে বোঝার জন্য।",
       "ausbildung_priority": "mittel",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "B1 M11",
         "B2 M02"
       ],
       "recommended_target_module": "B1 M11",
-      "gap_notes_bn": "B1+/B2 সীমারেখা (রিসেপ্টিভ): B1 M11-এ কেবল ২–৩ লাইনের পরিচিতি নোট; Modalverb-সহ জটিল রূপ (hätte…machen sollen) B2-এর জন্য থাকবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`rezeptiv_b1_plus` পরিচিতি ও কুইজ B1 M11-এ; বিস্তারিত সক্রিয় অনুশীলন B2 M02-এ)।",
       "scope_tier": "rezeptiv_b1_plus"
     },
     {
@@ -1856,13 +1895,13 @@
       ],
       "situations_bn": "ইমেইল, পরিকল্পনা, ইন্টারভিউ ও পরামর্শ দেওয়া—B1 Schreiben-এ অপরিহার্য।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M08",
         "B1 M02"
       ],
       "recommended_target_module": "B1 M02",
-      "gap_notes_bn": "মূল `zu + Infinitiv` কভার আছে; `sehen/hören/lassen` (`zu`-ছাড়া), `helfen/lernen` ও Modalverb/Passiv-সহ `zu` (`arbeiten zu können`) B1 M02-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`zu`-সহ ও `zu`-ছাড়া পূর্ণ তালিকা, `helfen/lernen` এবং Modalverb-সহ `arbeiten zu können` B1 M02-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1879,10 +1918,12 @@
       ],
       "situations_bn": "কর্মক্ষেত্র, অফিস ও দৈনন্দিন কথায় ভদ্রভাবে 'দরকার নেই' বোঝাতে জার্মানরা nicht müssen-এর বদলে এটাই বেশি বলে!",
       "ausbildung_priority": "kritisch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M02"
+      ],
       "recommended_target_module": "B1 M02",
-      "gap_notes_bn": "Claude-এর ধরা বড় ফাঁক! B1 M02 (Infinitiv mit zu)-এ টেবিল ও কুইজসহ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`nicht / kein / nur brauchen + zu` ও হ্যাঁ-বোধক সতর্কতা B1 M02-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1901,12 +1942,13 @@
       ],
       "situations_bn": "গাড়ি/ফোন মেরামত, চুল কাটা, সহকর্মীকে প্রস্তাব দেওয়া ও অফিসের সমস্যা সমাধানে প্রচুর ব্যবহৃত হয়।",
       "ausbildung_priority": "kritisch",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "B1 M03",
         "B2 M03"
       ],
       "recommended_target_module": "B1 M03",
-      "gap_notes_bn": "আমার অতিরিক্ত অডিটে ধরা বড় ফাঁক! B2 M03-এ শুধু ৪ নম্বর ব্যবহার (`sich lassen`) আছে; ১–৩ নম্বর মূল B1 ব্যবহার কোথাও নেই! চারটি রূপই B1 M03-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`lassen`-এর ৪টি B1 অর্থ + Perfekt Ersatzinfinitiv `habe reparieren lassen` B1 M03-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1926,13 +1968,13 @@
       ],
       "situations_bn": "কারখানা, হাসপাতাল, অফিসিয়াল বিজ্ঞপ্তি, চুক্তি ও সংবাদ প্রতিবেদনে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M10",
         "B1 M03"
       ],
       "recommended_target_module": "B1 M03",
-      "gap_notes_bn": "Präsens, Präteritum ও von আছে; কিন্তু Perfekt Passiv (`ist … worden`), অকর্তৃবাচক Passiv (`Hier wird gearbeitet`) ও `durch` B1 M03-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Perfekt Passiv worden`, `Dativ-Passiv Mir wird geholfen`, অকর্তৃবাচক `es`-লোপ, `von vs. durch` B1 M03-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1972,12 +2014,13 @@
       ],
       "situations_bn": "দোকান খোলা/বন্ধ, সিট রিজার্ভ, যন্ত্রপাতি রেডি/নষ্ট, অফিসিয়াল সাইনবোর্ড ও Lesen-এ।",
       "ausbildung_priority": "hoch",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "B1 M03",
         "B2 M04"
       ],
       "recommended_target_module": "B1 M03",
-      "gap_notes_bn": "বর্তমানে শুধু B2 M04 টিপে আছে; B1 M03-এ Vorgangspassiv বনাম Zustandspassiv তুলনা টেবিল আনতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Zustandspassiv Präsens/Präteritum` বনাম `Vorgangspassiv` ও সক্রিয় `sein`-Perfekt B1 M03-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -1993,13 +2036,13 @@
       ],
       "situations_bn": "ব্যক্তি, কোম্পানি, বাসা ও নথিপত্রের বিস্তারিত বিবরণে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "A2 M10",
         "B1 M04"
       ],
       "recommended_target_module": "B1 M04",
-      "gap_notes_bn": "সব ৪ কারক কভার আছে; `dessen/deren`-এর পরে আর্টিকেলহীন শক্ত বিশেষণ বিভক্তি (`dessen alter Hund`) B1 M04-এ টিপ হিসেবে যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (৪টি কারক + `dessen/deren`-এর পর আর্টিকেলহীন শক্ত বিশেষণ বিভক্তি B1 M04-এ যুক্ত)।",
       "scope_tier": "core_active"
     },
     {
@@ -2040,10 +2083,12 @@
       ],
       "situations_bn": "মতামত প্রকাশ, অভিজ্ঞতা বলা ও B1 Sprechen/Schreiben-এ অত্যন্ত স্বাভাবিক জার্মান কাঠামো।",
       "ausbildung_priority": "hoch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M04"
+      ],
       "recommended_target_module": "B1 M04",
-      "gap_notes_bn": "Claude-এর ধরা ফাঁক! B1 M04 (Relativsätze)-এ wo ও was-এর নিয়ম ও কুইজ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`wo / wohin / woher`, `alles/etwas/nichts/Superlativ + was`, পুরো বাক্যে `was`, `worüber`, `wer…der` B1 M04-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2061,12 +2106,14 @@
       ],
       "situations_bn": "Goethe B1 Schreiben (আবেদন, অভিযোগ, ইমেইল) ও Sprechen-এ প্রতিদিন লাগে—সবচেয়ে বেশি নম্বর ওঠা/কাটার জায়গা!",
       "ausbildung_priority": "kritisch",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "A2 M12",
+        "B1 M06",
         "B2 M01"
       ],
       "recommended_target_module": "B1 M06",
-      "gap_notes_bn": "Claude-এর ধরা প্রধান ফাঁক! বর্তমানে প্রথম আসে B2 M01-এ। এটি অবশ্যই B1 M06-এ (বিস্তারিত B1 ক্রিয়া তালিকা ও da-/wo- কুইজসহ) নিয়ে আসতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (সম্পূর্ণ B1 ও Ausbildung প্রিপজিশনযুক্ত ক্রিয়া, ২-প্রিপজিশন ক্রিয়া ও `da(r)-/wo(r)-` B1 M06-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2083,12 +2130,13 @@
       ],
       "situations_bn": "ইমেইল, মতামত পোস্ট ও পেশাদার আলোচনায় দুটি বাক্যাংশ নিখুঁতভাবে যুক্ত করতে।",
       "ausbildung_priority": "hoch",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "B1 M06",
         "B2 M01"
       ],
       "recommended_target_module": "B1 M06",
-      "gap_notes_bn": "B1 M06-এ Pronominaladverbien-এর সাথেই Korrelat (`darauf, dass… / darauf, … zu`) যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`es / darauf / damit / daran` Korrelat ও Vorfeld-এ `es`-লোপ B1 M06-এ যুক্ত)।",
       "scope_tier": "core_active"
     },
     {
@@ -2125,12 +2173,12 @@
       ],
       "situations_bn": "আনুষ্ঠানিক চিঠি, অফিসের সময়সূচি, চুক্তির সময়সীমা ও সংবাদ পাঠে।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "B1 M05"
       ],
       "recommended_target_module": "B1 M05",
-      "gap_notes_bn": "wegen, trotz, während, statt আছে; innerhalb ও außerhalb (যা খোলার সময় ও অফিসে খুব আসে) B1 M05-এ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`wegen, trotz, während, statt, innerhalb, außerhalb` + Dativ/von বিকল্প B1 M05-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2148,14 +2196,14 @@
       ],
       "situations_bn": "হাসপাতাল (der Patient), কর্মক্ষেত্র (der Kollege, der Kunde), চিঠির সম্ভাষণ (Herrn Müller) ও B1 Schreiben-এ।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "B1 M05",
         "B1 M06",
         "B1 M12"
       ],
       "recommended_target_module": "B1 M06",
-      "gap_notes_bn": "মূল n-Deklination B1 M06-এ আছে; `das Herz` (ক্লীবলিঙ্গ, Akk. `das Herz`), `Herr` (Sg. `-n`/Pl. `-en`) ও `Angestellte` বনাম `Student` পার্থক্য স্পষ্ট করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (মূল n-Deklination + ক্লীবলিঙ্গ `das Herz` Akk. সতর্কতা, `der Herr` Sg./Pl., `der Nachbar` B1 M06-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2171,12 +2219,13 @@
       ],
       "situations_bn": "B1 Schreiben ও আনুষ্ঠানিক প্রকাশভঙ্গিতে নির্ভুল ব্যাকরণের জন্য।",
       "ausbildung_priority": "hoch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
-        "A2 M07"
+        "A2 M07",
+        "B1 M05"
       ],
       "recommended_target_module": "B1 M05",
-      "gap_notes_bn": "A2 M07-এ Nullartikel যোগ করার পাশাপাশি B1 M05 (Genitiv)-এ Genitiv-এ বিশেষণ বিভক্তি (`wegen des schlechten Wetters`) যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (নির্দিষ্ট/অনির্দিষ্ট/Nullartikel A2 M07-এ এবং Genitiv বিশেষণ বিভক্তি B1 M05-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2192,10 +2241,12 @@
       ],
       "situations_bn": "বাসা খোঁজা, কেনাকাটা, চাকরির অফার ও ভ্রমণের সিদ্ধান্তে প্রতিদিন ব্যবহৃত হয়।",
       "ausbildung_priority": "hoch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "A2 M07"
+      ],
       "recommended_target_module": "A2 M05",
-      "gap_notes_bn": "আমার অতিরিক্ত অডিটে ধরা ফাঁক! A2 M05 বা B1 M06-এ ছোট টেবিল ও কুইজসহ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Attributiver Komparativ & Superlativ`: `eine größere Wohnung`, `das beste Restaurant` — `am` ছাড়া, A2 M07-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2212,12 +2263,13 @@
       ],
       "situations_bn": "বিজ্ঞাপন, সংবাদ, পণ্যের বিবরণ, ফর্ম ও কর্মক্ষেত্রে (der ausgefüllte Antrag) প্রচুর আসে।",
       "ausbildung_priority": "hoch",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "B1 M09",
         "B2 M04"
       ],
       "recommended_target_module": "B1 M09",
-      "gap_notes_bn": "আমার অতিরিক্ত অডিটে ধরা ফাঁক! বর্তমানে প্রথম আসে B2 M04-এ (জটিল extended phrases সহ); সহজ B1 রূপটি B1 M09-এ আনা প্রয়োজন।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (Partizip I `-end` ও Partizip II বিশেষ্যের আগে + ব্যতিক্রম B1 M09-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2235,10 +2287,12 @@
       ],
       "situations_bn": "Ausbildung-এর সবচেয়ে পরিচিত শব্দই হলো `der/die Auszubildende` ও `der/die Angestellte`! এছাড়া চিঠিতে `Alles Gute!` ও `etwas Wichtiges` নিত্যব্যবহার্য।",
       "ausbildung_priority": "kritisch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M09"
+      ],
       "recommended_target_module": "B1 M09",
-      "gap_notes_bn": "B1 M09-এ `der/ein Auszubildende(r)` ও `etwas Neues`-এর স্পষ্ট নিয়ম ও কুইজ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`der/ein Auszubildende(r)`, `der/ein Angestellte(r)`, `alles Gute` বনাম `etwas Neues`, `beim Essen` B1 M09-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2255,10 +2309,12 @@
       ],
       "situations_bn": "স্বাভাবিক জার্মান কথোপকথন, রেডিও আলোচনা (Hören Teil 4) ও মতামত প্রকাশে।",
       "ausbildung_priority": "mittel",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M10"
+      ],
       "recommended_target_module": "B1 M10",
-      "gap_notes_bn": "আমার অতিরিক্ত অডিটে ধরা ফাঁক! B1 M10-এ সংক্ষিপ্ত টেবিল ও উদাহরণ যোগ করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`man → einen/einem`, `jemand(en/em)`, `irgend-` B1 M10-এ টেবিল ও কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2273,10 +2329,12 @@
       ],
       "situations_bn": "দলগত কাজ (Teamarbeit), প্রতিবেশী ও সামাজিক সম্পর্ক বর্ণনায়।",
       "ausbildung_priority": "mittel",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M09"
+      ],
       "recommended_target_module": "B1 M09",
-      "gap_notes_bn": "B1 M09 (সমাজ ও সহাবস্থান)-এ সংক্ষেপে যোগ করা খুব মানানসই হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`sich / einander / miteinander` B1 M09-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2334,12 +2392,13 @@
       ],
       "situations_bn": "Hören Teil 1 ও Teil 3 (স্বাভাবিক কথোপকথন) এবং Sprechen-এ প্রাকৃতিক ও ভদ্র জার্মান বুঝতে ও বলতে।",
       "ausbildung_priority": "hoch",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "B1 M10",
         "B2 M02"
       ],
       "recommended_target_module": "B1 M10",
-      "gap_notes_bn": "বর্তমানে শুধু B2 M02-এ আছে; B1 M10 বা B1 M02-এ ব্যবহারিক ৬টি Modalpartikel যুক্ত করা দরকার।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`doch, mal, ja, denn, eigentlich, schon, wohl, eben/halt, bloß` B1 M10-এ টেবিলসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2376,10 +2435,12 @@
       ],
       "situations_bn": "অতীতের কথা পড়তে ও শুনতে গিয়ে `habe … machen müssen / können` দেখে বিভ্রান্ত না হওয়ার জন্য।",
       "ausbildung_priority": "mittel",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M10"
+      ],
       "recommended_target_module": "B1 M10",
-      "gap_notes_bn": "B1+/B2 সীমারেখা (রিসেপ্টিভ): B1 M10 বা M01-এ কেবল ২-লাইনের চেনা-নোট; Nebensatz-এ `weil ich nicht habe kommen können` শতভাগ B2।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`rezeptiv_b1_plus` রিসেপ্টিভ নোট B1 M10-এ)।",
       "scope_tier": "rezeptiv_b1_plus"
     },
     {
@@ -2397,13 +2458,14 @@
       ],
       "situations_bn": "অচেনা B1 Lesen শব্দ ভেঙে অর্থ অনুমান করতে ও Ausbildung নথিপত্র দ্রুত পড়তে।",
       "ausbildung_priority": "hoch",
-      "project_status": "IN_B2_ONLY",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
+        "B1 M10",
         "B2 M03",
         "B2 M11"
       ],
       "recommended_target_module": "B1 M10",
-      "gap_notes_bn": "B2 M03 (`-bar/-lich`) ও B2 M11 (`-ung / das + Infinitiv`)-এ ছড়িয়ে আছে; B1 M10-এ সংক্ষিপ্ত B1 Wortbildung টেবিল আনা দরকার।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`-bar, -los, -ig, -lich, -isch, un-`, `-ung/-heit/-keit/-schaft/-tion/-tät` ও Fugenlaute `-s/-n/-e/-er` B1 M10-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2418,10 +2480,12 @@
       ],
       "situations_bn": "দীর্ঘ ও সুন্দর B1 বাক্য গঠন ও Schreiben-এ বাক্যবিন্যাসের ভুল কমাতে।",
       "ausbildung_priority": "hoch",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M11"
+      ],
       "recommended_target_module": "B1 M11",
-      "gap_notes_bn": "B1 M11-এ সংক্ষিপ্ত ভিজ্যুয়াল কাঠামো টেবিল হিসেবে যুক্ত করতে হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Vorfeld / Mittelfeld / Nachfeld` পূর্ণ টেবিল ও কুইজসহ B1 M11-এ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2441,14 +2505,14 @@
       ],
       "situations_bn": "Goethe B1 Schreiben-এর ৩টি লেখাতেই অপ্রয়োজনীয় নম্বর কাটা এড়াতে অপরিহার্য।",
       "ausbildung_priority": "kritisch",
-      "project_status": "PARTIAL_A1_B1",
+      "project_status": "COVERED_A1_B1",
       "current_modules": [
         "B1 M04",
         "B1 M10",
         "B1 M12"
       ],
       "recommended_target_module": "B1 M12",
-      "gap_notes_bn": "বিচ্ছিন্ন টিপ হিসেবে আছে; B1 M12-এ `dass vs das`, `ß vs ss` ও কমার একত্রিত চেকলিস্ট যুক্ত করলে পরিপূর্ণ হবে।",
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (কমার নিয়ম, `dass/das`, `ß/ss`, `Briefanrede`, কমাছাড়া `Mit freundlichen Grüßen`, `heute Abend vs. abends` B1 M12-এ কুইজসহ)।",
       "scope_tier": "core_active"
     },
     {
@@ -2465,10 +2529,12 @@
       "situations_bn": "Goethe B1 Schreiben (মতামত ও অভিজ্ঞতা), Ausbildung ইন্টারভিউ (`Ich bin an Technik interessiert`) ও Pflege/ডাক্তার (`allergisch gegen`)।",
       "ausbildung_priority": "kritisch",
       "scope_tier": "core_active",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M06"
+      ],
       "recommended_target_module": "B1 M06",
-      "gap_notes_bn": "স্বাধীন অডিটে ধরা বড় ফাঁক! B1 M06-এ Verben mit Präpositionen (`GB1-26`)-এর সাথেই Adjektive mit Präpositionen টেবিল ও কুইজ যুক্ত করতে হবে।"
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Adjektive mit festen Präpositionen`: `zufrieden mit, interessiert an, stolz auf, allergisch gegen…` B1 M06-এ কুইজসহ)।"
     },
     {
       "id": "GB1-46",
@@ -2484,10 +2550,12 @@
       "situations_bn": "Bewerbung/Anschreiben (`Ich habe großes Interesse an einer Ausbildung`) এবং B1 Schreiben-এর ইমেইল ও ফোরাম পোস্টে।",
       "ausbildung_priority": "kritisch",
       "scope_tier": "core_active",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M06"
+      ],
       "recommended_target_module": "B1 M06",
-      "gap_notes_bn": "স্বাধীন অডিটে ধরা বড় ফাঁক! B1 M06-এ `Interesse an` বনাম `sich interessieren für` পার্থক্যসহ টেবিল ও কুইজ যুক্ত করতে হবে।"
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`Nomen mit festen Präpositionen`: `Interesse an` vs `sich interessieren für`, `Angst vor, Lust auf, Antwort auf…` B1 M06-এ কুইজসহ)।"
     },
     {
       "id": "GB1-47",
@@ -2503,10 +2571,12 @@
       "situations_bn": "B1 Schreiben Teil 2 (সমাজ ও মতামত), প্রেজেন্টেশন ও Lesen-এ দল/সংখ্যা বোঝাতে প্রচুর ব্যবহৃত হয়।",
       "ausbildung_priority": "hoch",
       "scope_tier": "core_active",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M09"
+      ],
       "recommended_target_module": "B1 M09",
-      "gap_notes_bn": "স্বাধীন অডিটে ধরা ফাঁক! B1 M09-এ `viele nette` বনাম `alle netten` এবং `beide` বনাম `die beiden` কুইজসহ যোগ করতে হবে।"
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`viele/einige/manche/mehrere` শক্ত `-e` বনাম `alle/diese` দুর্বল `-en` ও `beide/die beiden` B1 M09-এ কুইজসহ)।"
     },
     {
       "id": "GB1-48",
@@ -2522,10 +2592,12 @@
       "situations_bn": "B1 Schreiben ও Sprechen-এ কোনো কিছু কেন সম্ভব নয় তা সংক্ষেপে ও উচ্চমানের ব্যাকরণে প্রকাশ করতে।",
       "ausbildung_priority": "hoch",
       "scope_tier": "core_active",
-      "project_status": "MISSING",
-      "current_modules": [],
+      "project_status": "COVERED_A1_B1",
+      "current_modules": [
+        "B1 M08"
+      ],
       "recommended_target_module": "B1 M08",
-      "gap_notes_bn": "স্বাধীন অডিটে ধরা ফাঁক! B1 M08-এ `um…zu / ohne…zu / statt…zu`-এর সাথে চতুর্থ Infinitiv গঠন হিসেবে যুক্ত করতে হবে।"
+      "gap_notes_bn": "সম্পূর্ণ কভার আছে (`zu + Adjektiv + um … zu` ও `nicht … genug, um … zu` B1 M08-এ টেবিল ও কুইজসহ)।"
     }
   ],
   "audit_verification": "Independently cross-audited line-by-line against goethe.de (Durchführungsbestimmungen & Modellsätze A1–B1), Profile Deutsch, BAMF Rahmencurriculum, Netzwerk neu A1–B1, Grammatik aktiv A1–B1 & Duden (v2.0.0: 115 canonical units)."
