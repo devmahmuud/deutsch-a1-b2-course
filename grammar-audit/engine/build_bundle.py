@@ -237,6 +237,12 @@ def main():
     config_js = safe_script(read_text("assets/config.js"))
     lexicon_js = safe_script(build_lexicon_bundle())
     wi_fsrs_js = safe_script(build_wi_fsrs_bundle())
+    speaking_blocks = []
+    for lvl in ("a1", "a2", "b1", "b2"):
+        sp_rel = f"assets/speaking-{lvl}.js"
+        if os.path.exists(os.path.join(BASE, sp_rel)):
+            speaking_blocks.append(safe_script(read_text(sp_rel)))
+    speaking_js = "\n".join(speaking_blocks)
     course_js = safe_script(read_text("assets/course.js"))
     icon_svg = read_text("assets/icon.svg")
     icon_data_uri = "data:image/svg+xml," + urllib.parse.quote(icon_svg, safe="")
@@ -334,6 +340,9 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
 </script>
 <script>
 {bundled_courses}
+</script>
+<script>
+{speaking_js}
 </script>
 <script>
 {course_js}

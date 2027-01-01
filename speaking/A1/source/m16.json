@@ -1,0 +1,434 @@
+{
+  "module": 16,
+  "roleplay_scenario_bn": "এটি আপনার A1 সমাপনী সংলাপ (Capstone Roleplay)! আপনার জন্মদিনে আপনার জার্মান বন্ধু (AI) আপনাকে শুভেচ্ছা ও উপহার দিচ্ছেন এবং বাংলাদেশ ও জার্মানির উৎসব (Zuckerfest, Pohela Boishakh, Weihnachten, Ostern, Silvester) ও আপনার পছন্দ নিয়ে কথা বলছেন।",
+  "monologue_prompt_bn": "এটি আপনার A1 সমাপনী (Capstone) বক্তৃতা! নিজের পরিচয়, জন্মতারিখ, দুই দেশের উৎসব, পছন্দ (gern / lieber / am liebsten) এবং জার্মান শেখার কারণ (denn) নিয়ে একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A1-M16-A01",
+      "sec": "A",
+      "de": "Heute ist der erste Mai, und der erste Mai ist ein Feiertag.",
+      "bn": "আজ পয়লা মে, এবং পয়লা মে একটি সরকারি ছুটির দিন।",
+      "grammar": "Ordinalzahl (der erste) + und + Feiertag",
+      "alt": [
+        "Heute ist der zweite Juni.",
+        "Heute ist der dritte Oktober."
+      ]
+    },
+    {
+      "id": "A1-M16-A02",
+      "sec": "A",
+      "de": "Mein Geburtstag ist am zwölften August und ich feiere ein Fest.",
+      "bn": "আমার জন্মদিন ১২ আগস্ট এবং আমি একটি উৎসব উদযাপন করি।",
+      "grammar": "Datum (am + Ordinalzahl + -en) + feiern",
+      "alt": [
+        "Mein Geburtstag ist am dritten März.",
+        "Mein Geburtstag ist am [Datum]."
+      ]
+    },
+    {
+      "id": "A1-M16-A03",
+      "sec": "A",
+      "de": "Silvester ist am einunddreißigsten Dezember und Neujahr ist am ersten Januar.",
+      "bn": "সিলভেস্টার ৩১ ডিসেম্বর এবং নববর্ষ পয়লা জানুয়ারি।",
+      "grammar": "Ordinalzahlen im Datum (-ste / erste)",
+      "alt": [
+        "Am einunddreißigsten Dezember feiern wir Silvester."
+      ]
+    },
+    {
+      "id": "A1-M16-A04",
+      "sec": "A",
+      "de": "Ich komme heute nicht zur Arbeit, denn ich bin krank.",
+      "bn": "আমি আজ কাজে আসছি না, কারণ আমি অসুস্থ।",
+      "grammar": "Konjunktion denn (Position 0, keine Verb-Änderung)",
+      "alt": [
+        "Ich lerne Deutsch, denn ich will in Deutschland arbeiten."
+      ]
+    },
+    {
+      "id": "A1-M16-A05",
+      "sec": "A",
+      "de": "Ich trinke gern Tee, aber lieber Kaffee und am liebsten Wasser.",
+      "bn": "আমি চা পছন্দ করি, তবে কফি বেশি পছন্দ করি এবং সবচেয়ে বেশি পছন্দ করি পানি।",
+      "grammar": "gern → lieber → am liebsten + aber / und",
+      "alt": [
+        "Ich esse gern Fisch, aber am liebsten Reis mit Hähnchen."
+      ]
+    },
+    {
+      "id": "A1-M16-A06",
+      "sec": "A",
+      "de": "Alles Gute zum Geburtstag! Herzlichen Glückwunsch und hier ist ein Geschenk!",
+      "bn": "শুভ জন্মদিন! আন্তরিক অভিনন্দন এবং এই যে একটি উপহার!",
+      "grammar": "Glückwünsche + Geschenk",
+      "alt": [
+        "Frohe Weihnachten! Herzlichen Glückwunsch zum Geburtstag!"
+      ]
+    },
+    {
+      "id": "A1-M16-B01",
+      "sec": "B",
+      "q_de": "Welches Datum ist heute?",
+      "q_bn": "আজ কত তারিখ?",
+      "de": "Heute ist der zweite Juni.",
+      "bn": "আজ দোসরা জুন।",
+      "grammar": "Datum fragen (Welches Datum) + Ordinalzahl",
+      "alt": [
+        "Heute ist der siebte Juli.",
+        "Heute ist der achte März."
+      ]
+    },
+    {
+      "id": "A1-M16-B02",
+      "sec": "B",
+      "q_de": "Wann hast du Geburtstag?",
+      "q_bn": "তোমার জন্মদিন কবে?",
+      "de": "Ich habe am zehnten Oktober Geburtstag.",
+      "bn": "আমার জন্মদিন ১০ অক্টোবর।",
+      "grammar": "Datum (am + Ordinalzahl + -en)",
+      "alt": [
+        "Am ersten Mai.",
+        "Am zwanzigsten April."
+      ]
+    },
+    {
+      "id": "A1-M16-B03",
+      "sec": "B",
+      "q_de": "Was feiert ihr in Bangladesch?",
+      "q_bn": "বাংলাদেশে তোমরা কী উদযাপন করো?",
+      "de": "Wir feiern das Zuckerfest und Pohela Boishakh, unser Neujahr.",
+      "bn": "আমরা ঈদুল ফিতর ও পহেলা বৈশাখ, আমাদের নববর্ষ উদযাপন করি।",
+      "grammar": "feiern + Feste",
+      "alt": [
+        "Wir feiern das Zuckerfest mit der Familie."
+      ]
+    },
+    {
+      "id": "A1-M16-B04",
+      "sec": "B",
+      "q_de": "Wann feiert man in Deutschland Weihnachten und Ostern?",
+      "q_bn": "জার্মানিতে বড়দিন ও ইস্টার কবে উদযাপন করা হয়?",
+      "de": "Weihnachten feiert man im Dezember und Ostern im März oder April.",
+      "bn": "বড়দিন ডিসেম্বরে এবং ইস্টার মার্চ অথবা এপ্রিলে উদযাপন করা হয়।",
+      "grammar": "man + im + Monat + oder",
+      "alt": [
+        "Weihnachten ist im Dezember und Ostern ist im Frühling."
+      ]
+    },
+    {
+      "id": "A1-M16-B05",
+      "sec": "B",
+      "q_de": "Feierst du lieber mit der Familie oder mit Freunden?",
+      "q_bn": "তুমি পরিবারের সাথে উদযাপন করতে বেশি পছন্দ করো, নাকি বন্ধুদের সাথে?",
+      "de": "Ich feiere gern mit Freunden, aber am liebsten mit meiner Familie.",
+      "bn": "আমি বন্ধুদের সাথে উদযাপন করতে পছন্দ করি, তবে সবচেয়ে বেশি আমার পরিবারের সাথে।",
+      "grammar": "gern / lieber / am liebsten + mit + Dativ",
+      "alt": [
+        "Am liebsten feiere ich mit meiner Familie."
+      ]
+    },
+    {
+      "id": "A1-M16-B06",
+      "sec": "B",
+      "q_de": "Kommst du am Samstag zu meinem Fest?",
+      "q_bn": "তুমি কি শনিবার আমার উৎসবে আসবে?",
+      "de": "Leider nicht, denn ich muss am Samstag arbeiten.",
+      "bn": "দুঃখিত না, কারণ শনিবার আমাকে কাজ করতে হবে।",
+      "grammar": "denn + Modalverb müssen + am Samstag",
+      "alt": [
+        "Ja, gern! Ich kaufe ein Geschenk für dich."
+      ]
+    },
+    {
+      "id": "A1-M16-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Alles Gute zum Geburtstag und herzlichen Glückwunsch!",
+      "bn": "হ্যালো! শুভ জন্মদিন এবং আন্তরিক অভিনন্দন!",
+      "grammar": "Glückwünsche zum Geburtstag"
+    },
+    {
+      "id": "A1-M16-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Vielen Dank! Das Geschenk gefällt mir sehr gut.",
+      "bn": "অনেক ধন্যবাদ! উপহারটি আমার খুব পছন্দ হয়েছে।",
+      "grammar": "Geschenk + gefallen + Dativ (mir)",
+      "alt": [
+        "Danke schön! Das Geschenk ist sehr schön."
+      ]
+    },
+    {
+      "id": "A1-M16-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Gern! Wann feierst du deinen Geburtstag?",
+      "bn": "স্বাগতম! তুমি তোমার জন্মদিন কবে উদযাপন করবে?",
+      "grammar": "feiern + Possessivartikel Akkusativ (deinen)"
+    },
+    {
+      "id": "A1-M16-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich feiere am elften Mai, denn am Samstag habe ich Zeit.",
+      "bn": "আমি ১১ মে উদযাপন করব, কারণ শনিবার আমার সময় আছে।",
+      "grammar": "am + Ordinalzahl + denn",
+      "alt": [
+        "Ich feiere am Wochenende mit Freunden."
+      ]
+    },
+    {
+      "id": "A1-M16-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Toll! Was feiert ihr in Bangladesch?",
+      "bn": "দারুণ! বাংলাদেশে তোমরা কী উদযাপন করো?",
+      "grammar": "W-Frage + feiern (ihr)"
+    },
+    {
+      "id": "A1-M16-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Wir feiern das Zuckerfest und Pohela Boishakh. Und ihr?",
+      "bn": "আমরা ঈদুল ফিতর আর পহেলা বৈশাখ উদযাপন করি। আর তোমরা?",
+      "grammar": "Feste + und",
+      "alt": [
+        "Wir feiern das Zuckerfest mit der Familie."
+      ]
+    },
+    {
+      "id": "A1-M16-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Interessant! Wir feiern Weihnachten, Ostern und Silvester. Feierst du lieber zu Hause oder im Hotel?",
+      "bn": "চমৎকার! আমরা বড়দিন, ইস্টার ও সিলভেস্টার উদযাপন করি। তুমি বাসায় উদযাপন করতে বেশি পছন্দ করো নাকি হোটেলে?",
+      "grammar": "lieber + oder + Feste"
+    },
+    {
+      "id": "A1-M16-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Am liebsten feiere ich zu Hause, denn wir kochen zusammen. Frohe Weihnachten im Dezember!",
+      "bn": "সবচেয়ে বেশি আমি বাসায় উদযাপন করি, কারণ আমরা একসাথে রান্না করি। ডিসেম্বরে শুভ বড়দিন!",
+      "grammar": "am liebsten + denn + Frohe Weihnachten",
+      "alt": [
+        "Ich feiere lieber zu Hause mit meiner Familie."
+      ]
+    },
+    {
+      "id": "A1-M16-D01",
+      "sec": "D",
+      "de": "Hallo, ich heiße [Name], komme aus Bangladesch und lerne jetzt Deutsch.",
+      "bn": "হ্যালো, আমার নাম [Name], আমি বাংলাদেশ থেকে এসেছি এবং এখন জার্মান শিখছি।",
+      "grammar": "Vorstellung + und",
+      "alt": [
+        "Guten Tag, ich bin [Name] und komme aus Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M16-D02",
+      "sec": "D",
+      "de": "Mein Geburtstag ist am [Datum] und ich feiere gern mit meiner Familie.",
+      "bn": "আমার জন্মদিন [Datum] তারিখে এবং আমি পরিবারের সাথে উদযাপন করতে পছন্দ করি।",
+      "grammar": "Datum + gern + mit + Dativ",
+      "alt": [
+        "Mein Geburtstag ist am vierten Mai und ich feiere mit Freunden."
+      ]
+    },
+    {
+      "id": "A1-M16-D03",
+      "sec": "D",
+      "de": "In Bangladesch feiern wir das Zuckerfest und in Deutschland feiert man Weihnachten und Ostern.",
+      "bn": "বাংলাদেশে আমরা ঈদুল ফিতর উদযাপন করি এবং জার্মানিতে বড়দিন ও ইস্টার উদযাপন করা হয়।",
+      "grammar": "feiern + man + und",
+      "alt": [
+        "Wir feiern das Zuckerfest und Pohela Boishakh."
+      ]
+    },
+    {
+      "id": "A1-M16-D04",
+      "sec": "D",
+      "de": "Ich lese gern, aber ich reise lieber und am liebsten spreche ich Deutsch.",
+      "bn": "আমি পড়তে পছন্দ করি, তবে ভ্রমণ করতে বেশি পছন্দ করি এবং সবচেয়ে বেশি পছন্দ করি জার্মান বলতে।",
+      "grammar": "gern → lieber → am liebsten + aber / und",
+      "alt": [
+        "Ich spiele gern Fußball, aber am liebsten reise ich."
+      ]
+    },
+    {
+      "id": "A1-M16-D05",
+      "sec": "D",
+      "de": "Ich mache heute den Abschlusstest, denn nächstes Jahr will ich in Deutschland arbeiten.",
+      "bn": "আজ আমি সমাপনী পরীক্ষা দিচ্ছি, কারণ আগামী বছর আমি জার্মানিতে কাজ করতে চাই।",
+      "grammar": "denn + Modalverb wollen + A1-Ziel",
+      "alt": [
+        "Ich lerne Deutsch, denn ich will in München arbeiten."
+      ]
+    },
+    {
+      "id": "A1-M16-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Abend! Ich heiße [Name], komme aus Bangladesch und es freut mich sehr!",
+      "bn": "শুভ সন্ধ্যা! আমার নাম [Name], আমি বাংলাদেশ থেকে এসেছি এবং পরিচিত হয়ে খুব ভালো লাগল!",
+      "grammar": "Begrüßung + heißen / kommen aus",
+      "alt": [
+        "Guten Tag! Wie heißen Sie und woher kommen Sie?"
+      ]
+    },
+    {
+      "id": "A1-M16-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Meine Adresse ist in [Stadt] und ich bin achtundzwanzig Jahre alt.",
+      "bn": "আমার ঠিকানা [Stadt]-এ এবং আমার বয়স আটাশ বছর।",
+      "grammar": "Adresse + Zahlen + Alter",
+      "alt": [
+        "Ich bin [Alter] Jahre alt und buchstabiere meine Adresse."
+      ]
+    },
+    {
+      "id": "A1-M16-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Ich habe einen Bruder und eine Schwester, aber meine Eltern wohnen in Dhaka.",
+      "bn": "আমার একজন ভাই ও একজন বোন আছে, কিন্তু আমার বাবা-মা ঢাকায় থাকেন।",
+      "grammar": "Familie + haben + Akkusativ + aber",
+      "alt": [
+        "Meine Familie ist groß und mein Vater wohnt in Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M16-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Ich möchte eine Suppe, ein Brot ohne Käse und ein Wasser für mich.",
+      "bn": "আমি একটি স্যুপ, পনির ছাড়া রুটি এবং আমার জন্য এক গ্লাস পানি চাই।",
+      "grammar": "möchten + Akkusativ + ohne / für",
+      "alt": [
+        "Zum Frühstück esse ich gern Obst und trinke einen Tee."
+      ]
+    },
+    {
+      "id": "A1-M16-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Im Supermarkt nehme ich zwei Kilo Äpfel und drei Flaschen Milch und bezahle bar.",
+      "bn": "সুপারমার্কেটে আমি দুই কেজি আপেল ও তিন বোতল দুধ নিই এবং নগদে টাকা দিই।",
+      "grammar": "nehmen + Plural (Äpfel / Flaschen) + bar",
+      "alt": [
+        "Wie viel kosten die Tomaten? Ich bezahle mit Karte."
+      ]
+    },
+    {
+      "id": "A1-M16-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Meine Wohnung hat zwei Zimmer und einen Balkon, aber es gibt keinen Schrank.",
+      "bn": "আমার ফ্ল্যাটে দুটি ঘর ও একটি বারান্দা আছে, কিন্তু কোনো আলমারি নেই।",
+      "grammar": "es gibt + Negation (keinen) + aber",
+      "alt": [
+        "Das Wohnzimmer ist groß und das Schlafzimmer ist hell."
+      ]
+    },
+    {
+      "id": "A1-M16-E07",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Am Montag stehe ich um sechs Uhr auf und kaufe am Abend ein.",
+      "bn": "সোমবার আমি সকাল ছয়টায় ঘুম থেকে উঠি এবং সন্ধ্যায় বাজার করি।",
+      "grammar": "am + Wochentag/Tageszeit + trennbare Verben",
+      "alt": [
+        "Am Wochenende schlafe ich lange und sehe am Abend fern."
+      ]
+    },
+    {
+      "id": "A1-M16-E08",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Ich bin Ingenieur von Beruf und arbeite seit drei Jahren bei einer Firma.",
+      "bn": "আমি পেশায় একজন প্রকৌশলী এবং তিন বছর ধরে একটি কোম্পানিতে কাজ করছি।",
+      "grammar": "Beruf (ohne Artikel) + seit / bei + Dativ",
+      "alt": [
+        "Ich bin Lehrerin und suche eine Arbeit in Deutschland."
+      ]
+    },
+    {
+      "id": "A1-M16-E09",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Ich fahre mit der U-Bahn zum Bahnhof oder gehe zu Fuß zur Apotheke.",
+      "bn": "আমি মেট্রোরেলে স্টেশনে যাই অথবা হেঁটে ফার্মেসিতে যাই।",
+      "grammar": "Dativ (mit der / zum / zur) + oder",
+      "alt": [
+        "Wie komme ich vom Bahnhof zur Bank?"
+      ]
+    },
+    {
+      "id": "A1-M16-E10",
+      "sec": "E",
+      "from_m": "10",
+      "de": "Mein Hals tut weh, ich habe Fieber und muss morgen zum Arzt gehen.",
+      "bn": "আমার গলায় ব্যথা, জ্বর আছে এবং আগামীকাল আমাকে ডাক্তারের কাছে যেতে হবে।",
+      "grammar": "Gesundheit + Modalverb müssen",
+      "alt": [
+        "Ich kann heute nicht kommen, denn ich habe Kopfschmerzen."
+      ]
+    },
+    {
+      "id": "A1-M16-E11",
+      "sec": "E",
+      "from_m": "11",
+      "de": "Im Sommer ist die Sonne warm und ich spiele am Wochenende gern Fußball.",
+      "bn": "গ্রীষ্মকালে রোদ উষ্ণ থাকে এবং সপ্তাহান্তে আমি ফুটবল খেলতে পছন্দ করি।",
+      "grammar": "Jahreszeit + am Wochenende + gern",
+      "alt": [
+        "Im Winter ist es kalt, aber ich lese gern und höre Musik."
+      ]
+    },
+    {
+      "id": "A1-M16-E12",
+      "sec": "E",
+      "from_m": "12",
+      "de": "Gestern habe ich meinen Geburtstag gefeiert und wir haben gegessen, getrunken und gespielt.",
+      "bn": "গতকাল আমি আমার জন্মদিন উদযাপন করেছি এবং আমরা খেয়েছি, পান করেছি ও খেলেছি।",
+      "grammar": "Perfekt (haben + Partizip II)",
+      "alt": [
+        "Am Samstag bin ich mit dem Zug nach Köln gefahren."
+      ]
+    },
+    {
+      "id": "A1-M16-E13",
+      "sec": "E",
+      "from_m": "13",
+      "de": "Dieses Hemd in Blau gefällt mir sehr, ich möchte es für das Fest nehmen.",
+      "bn": "নীল রঙের এই শার্টটি আমার খুব পছন্দ, আমি উৎসবের জন্য এটি নিতে চাই।",
+      "grammar": "dies- + gefallen (mir) + Pronomen (es)",
+      "alt": [
+        "Welcher Pullover gefällt dir? Dieser Pullover in Grün gefällt mir."
+      ]
+    },
+    {
+      "id": "A1-M16-E14",
+      "sec": "E",
+      "from_m": "14",
+      "de": "Im Juni war ich in Wien und will nächstes Jahr nach Deutschland reisen.",
+      "bn": "জুন মাসে আমি ভিয়েনায় ছিলাম এবং আগামী বছর জার্মানিতে ভ্রমণ করতে চাই।",
+      "grammar": "Präteritum war + Modalverb wollen + nach",
+      "alt": [
+        "Wir waren in der Schweiz und hatten drei Tage Urlaub."
+      ]
+    },
+    {
+      "id": "A1-M16-E15",
+      "sec": "E",
+      "from_m": "15",
+      "de": "Am fünften Mai muss ich mich beim Amt anmelden und das Formular unterschreiben.",
+      "bn": "৫ মে আমাকে সরকারি অফিসে নিবন্ধন করতে এবং ফর্মে স্বাক্ষর করতে হবে।",
+      "grammar": "am + Ordinalzahl + sich anmelden + Formular",
+      "alt": [
+        "Hier darf man nicht rauchen! Füllen Sie bitte das Formular aus!"
+      ]
+    }
+  ]
+}

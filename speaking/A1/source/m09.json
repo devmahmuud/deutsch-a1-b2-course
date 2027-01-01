@@ -1,0 +1,383 @@
+{
+  "module": 9,
+  "roleplay_scenario_bn": "আপনি মিউনিখে একটি হোটেলে আছেন এবং রেলস্টেশনে যাওয়ার পথ জিজ্ঞেস করছেন। AI হোটেলের রিসেপশনিস্টের ভূমিকায় কথা বলবে।",
+  "monologue_prompt_bn": "আপনার বাসার আশেপাশে কী কী আছে এবং আপনি কীভাবে শহরে ও কাজে যাতায়াত করেন তা ৬টি বাক্যে বলুন।",
+  "items": [
+    {
+      "id": "A1-M09-A01",
+      "sec": "A",
+      "de": "Entschuldigung, wie komme ich zum Bahnhof?",
+      "bn": "মাফ করবেন, রেলস্টেশনে কীভাবে যাব?",
+      "grammar": "Dativ: zum (zu + dem)",
+      "alt": [
+        "Entschuldigung, wo ist der Bahnhof?",
+        "Wie komme ich zur Haltestelle?"
+      ]
+    },
+    {
+      "id": "A1-M09-A02",
+      "sec": "A",
+      "de": "Ich gehe zu Fuß zur Post.",
+      "bn": "আমি হেঁটে পোস্ট অফিসে যাই।",
+      "grammar": "Dativ: zu Fuß / zur (zu + der)",
+      "alt": [
+        "Ich gehe zu Fuß zur Bank.",
+        "Ich gehe zur Apotheke."
+      ]
+    },
+    {
+      "id": "A1-M09-A03",
+      "sec": "A",
+      "de": "Wir fahren mit dem Bus zur Arbeit.",
+      "bn": "আমরা বাসে করে কাজে যাই।",
+      "grammar": "Dativ: mit dem + zur",
+      "alt": [
+        "Wir fahren mit der U-Bahn zur Arbeit.",
+        "Ich nehme den Bus zur Arbeit."
+      ]
+    },
+    {
+      "id": "A1-M09-A04",
+      "sec": "A",
+      "de": "Ich möchte eine Fahrkarte für den Zug kaufen.",
+      "bn": "আমি ট্রেনের জন্য একটি টিকিট কিনতে চাই।",
+      "grammar": "möchten + für (Akk.)",
+      "alt": [
+        "Ich kaufe eine Fahrkarte für den Bus.",
+        "Ich möchte eine Fahrkarte nach München."
+      ]
+    },
+    {
+      "id": "A1-M09-A05",
+      "sec": "A",
+      "de": "Gehen Sie geradeaus bis zur Ampel und dann rechts.",
+      "bn": "ট্রাফিক লাইট পর্যন্ত সোজা যান, তারপর ডানে।",
+      "grammar": "Sie-Imperativ + Dativ (zur)",
+      "alt": [
+        "Gehen Sie geradeaus und dann links.",
+        "Nehmen Sie die erste Straße rechts."
+      ]
+    },
+    {
+      "id": "A1-M09-A06",
+      "sec": "A",
+      "de": "Ab dem Bahnhof fahren wir mit dem Zug.",
+      "bn": "রেলস্টেশন থেকে আমরা ট্রেনে যাই।",
+      "grammar": "Dativ: ab dem / mit dem",
+      "alt": [
+        "Ab Montag gehe ich zu Fuß zur Arbeit.",
+        "Ab der Haltestelle nehme ich die U-Bahn."
+      ]
+    },
+    {
+      "id": "A1-M09-B01",
+      "sec": "B",
+      "q_de": "Wo ist die Apotheke?",
+      "q_bn": "ফার্মেসি কোথায়?",
+      "de": "Die Apotheke ist bei der Ampel rechts.",
+      "bn": "ফার্মেসি ট্রাফিক লাইটের কাছে ডানে।",
+      "grammar": "Wo ist + Dativ (bei der)",
+      "alt": [
+        "Die Apotheke ist links.",
+        "Gehen Sie geradeaus und dann rechts."
+      ]
+    },
+    {
+      "id": "A1-M09-B02",
+      "sec": "B",
+      "q_de": "Wie komme ich zur Bank?",
+      "q_bn": "আমি ব্যাংকে কীভাবে যাব?",
+      "de": "Gehen Sie geradeaus und dann die zweite Straße links.",
+      "bn": "সোজা যান এবং তারপর দ্বিতীয় রাস্তা দিয়ে বাঁয়ে।",
+      "grammar": "Sie-Imperativ + zweite Straße",
+      "alt": [
+        "Nehmen Sie die erste Straße links.",
+        "Gehen Sie bis zur Ampel und dann links."
+      ]
+    },
+    {
+      "id": "A1-M09-B03",
+      "sec": "B",
+      "q_de": "Ist die Haltestelle weit?",
+      "q_bn": "স্টপেজ কি দূরে?",
+      "de": "Nein, nur fünf Minuten zu Fuß.",
+      "bn": "না, হেঁটে মাত্র পাঁচ মিনিট।",
+      "grammar": "zu Fuß + Zeitangabe",
+      "alt": [
+        "Nein, nur drei Minuten zu Fuß.",
+        "Ja, nehmen Sie bitte den Bus."
+      ]
+    },
+    {
+      "id": "A1-M09-B04",
+      "sec": "B",
+      "q_de": "Wie kommen Sie zur Arbeit?",
+      "q_bn": "আপনি কীভাবে কাজে আসেন?",
+      "de": "Ich nehme die U-Bahn und dann gehe ich zu Fuß.",
+      "bn": "আমি পাতাল রেল (মেট্রো) নিই এবং তারপর হেঁটে যাই।",
+      "grammar": "nehmen (Akk.) + V2 (dann)",
+      "alt": [
+        "Ich gehe zu Fuß zur Arbeit.",
+        "Wir fahren mit dem Bus zur Arbeit."
+      ]
+    },
+    {
+      "id": "A1-M09-B05",
+      "sec": "B",
+      "q_de": "Was kostet eine Fahrkarte zum Bahnhof?",
+      "q_bn": "রেলস্টেশনের একটি টিকিটের দাম কত?",
+      "de": "Die Fahrkarte kostet drei Euro fünfzig.",
+      "bn": "টিকিটটির দাম তিন ইউরো পঞ্চাশ সেন্ট।",
+      "grammar": "kosten + Preis + Dativ (zum)",
+      "alt": [
+        "Sie kostet zwei Euro achtzig.",
+        "Die Fahrkarte kostet vier Euro."
+      ]
+    },
+    {
+      "id": "A1-M09-B06",
+      "sec": "B",
+      "q_de": "Woher kommen Sie jetzt?",
+      "q_bn": "আপনি এখন কোথা থেকে আসছেন?",
+      "de": "Ich komme vom Bahnhof und gehe zum Hotel.",
+      "bn": "আমি রেলস্টেশন থেকে আসছি এবং হোটেলে যাচ্ছি।",
+      "grammar": "Dativ: vom (von + dem) / zum",
+      "alt": [
+        "Ich komme von der Post.",
+        "Ich komme aus dem Supermarkt."
+      ]
+    },
+    {
+      "id": "A1-M09-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Suchen Sie den Bahnhof oder die Post?",
+      "bn": "শুভ দিন! আপনি কি রেলস্টেশন নাকি পোস্ট অফিস খুঁজছেন?",
+      "grammar": "Ja/Nein-Frage + oder + Akk."
+    },
+    {
+      "id": "A1-M09-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Guten Tag! Entschuldigung, wie komme ich zum Bahnhof?",
+      "bn": "শুভ দিন! মাফ করবেন, রেলস্টেশনে কীভাবে যাব?",
+      "grammar": "W-Frage + Dativ (zum)",
+      "alt": [
+        "Guten Tag! Wo ist der Bahnhof?",
+        "Entschuldigung, ist der Bahnhof weit?"
+      ]
+    },
+    {
+      "id": "A1-M09-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Gehen Sie geradeaus bis zur Ampel und dann die dritte Straße links.",
+      "bn": "ট্রাফিক লাইট পর্যন্ত সোজা যান এবং তারপর তৃতীয় রাস্তা দিয়ে বাঁয়ে।",
+      "grammar": "Sie-Imperativ + dritte Straße"
+    },
+    {
+      "id": "A1-M09-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ist der Bahnhof weit vom Hotel?",
+      "bn": "হোটেল থেকে রেলস্টেশন কি দূরে?",
+      "grammar": "Ja/Nein-Frage + Dativ (vom)",
+      "alt": [
+        "Ist das weit?",
+        "Ist es weit zu Fuß?"
+      ]
+    },
+    {
+      "id": "A1-M09-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Nein, nur zehn Minuten zu Fuß. Oder Sie fahren mit dem Bus.",
+      "bn": "না, হেঁটে মাত্র দশ মিনিট। অথবা আপনি বাসে যেতে পারেন।",
+      "grammar": "zu Fuß / oder + Dativ (mit dem)"
+    },
+    {
+      "id": "A1-M09-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Vielen Dank! Ich nehme den Bus. Auf Wiedersehen!",
+      "bn": "অনেক ধন্যবাদ! আমি বাস নেব। বিদায়!",
+      "grammar": "Dank + nehmen (Akk.)",
+      "alt": [
+        "Vielen Dank! Ich gehe zu Fuß. Auf Wiedersehen!",
+        "Danke schön! Tschüss!"
+      ]
+    },
+    {
+      "id": "A1-M09-D01",
+      "sec": "D",
+      "de": "Ich wohne in München beim Bahnhof.",
+      "bn": "আমি মিউনিখে রেলস্টেশনের কাছে থাকি।",
+      "grammar": "Dativ: beim (bei + dem)",
+      "alt": [
+        "Ich wohne in [Stadt] bei der Post."
+      ]
+    },
+    {
+      "id": "A1-M09-D02",
+      "sec": "D",
+      "de": "Die Haltestelle ist nur zwei Minuten zu Fuß.",
+      "bn": "বাস স্টপেজ হেঁটে মাত্র দুই মিনিট।",
+      "grammar": "sein + zu Fuß",
+      "alt": [
+        "Die U-Bahn ist nur fünf Minuten zu Fuß."
+      ]
+    },
+    {
+      "id": "A1-M09-D03",
+      "sec": "D",
+      "de": "Bei der Ampel sind eine Bank und eine Apotheke.",
+      "bn": "ট্রাফিক লাইটের কাছে একটি ব্যাংক এবং একটি ফার্মেসি আছে।",
+      "grammar": "Dativ: bei der + V2",
+      "alt": [
+        "Links ist eine Bank und rechts ist die Post."
+      ]
+    },
+    {
+      "id": "A1-M09-D04",
+      "sec": "D",
+      "de": "Von Montag bis Freitag nehme ich den Bus zur Arbeit.",
+      "bn": "সোমবার থেকে শুক্রবার পর্যন্ত আমি কাজে যেতে বাস নিই।",
+      "grammar": "von … bis + Akk. + Dativ (zur)",
+      "alt": [
+        "Von Montag bis Freitag gehe ich zu Fuß zur Arbeit."
+      ]
+    },
+    {
+      "id": "A1-M09-D05",
+      "sec": "D",
+      "de": "Nach der Arbeit gehe ich zur Post oder zum Supermarkt.",
+      "bn": "কাজের পর আমি পোস্ট অফিস বা সুপারমার্কেটে যাই।",
+      "grammar": "Dativ: nach der / zur / zum",
+      "alt": [
+        "Nach der Arbeit gehe ich zur Bank."
+      ]
+    },
+    {
+      "id": "A1-M09-D06",
+      "sec": "D",
+      "de": "Eine Fahrkarte für den Bus ist nicht teuer.",
+      "bn": "বাসের একটি টিকিট ব্যয়বহুল নয়।",
+      "grammar": "für + Akk. + Negation (nicht)",
+      "alt": [
+        "Die Fahrkarte kostet nur drei Euro."
+      ]
+    },
+    {
+      "id": "A1-M09-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Morgen! Ich heiße [Name] und komme aus Bangladesch.",
+      "bn": "সুপ্রভাত! আমার নাম [Name] এবং আমি বাংলাদেশ থেকে এসেছি।",
+      "grammar": "heißen + kommen aus (Dat.)",
+      "alt": [
+        "Guten Tag! Ich bin [Name] und komme aus Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M09-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Meine Adresse ist [Straße] zwölf und meine Telefonnummer ist [Nummer].",
+      "bn": "আমার ঠিকানা [Straße] ১২ এবং আমার ফোন নম্বর [Nummer]।",
+      "grammar": "Possessiv + Zahlen",
+      "alt": [
+        "Ich bin sechsundzwanzig Jahre alt und wohne in München."
+      ]
+    },
+    {
+      "id": "A1-M09-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Ich wohne mit meiner Familie und meinen Kindern in [Stadt].",
+      "bn": "আমি আমার পরিবার ও সন্তানদের সাথে [Stadt]-এ থাকি।",
+      "grammar": "Dativ: mit meiner + Plural -n (Kindern)",
+      "alt": [
+        "Ich wohne mit meiner Frau und meinem Sohn in Deutschland."
+      ]
+    },
+    {
+      "id": "A1-M09-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Ich möchte einen Kaffee ohne Zucker und ein Brötchen mit Käse.",
+      "bn": "আমি চিনি ছাড়া এক কাপ কফি আর পনির দিয়ে একটি ব্রেডরোল চাই।",
+      "grammar": "möchten + Akk. (ohne) + Dativ (mit)",
+      "alt": [
+        "Ich möchte einen Tee mit Milch und ein Brot."
+      ]
+    },
+    {
+      "id": "A1-M09-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Ich kaufe eine Fahrkarte und bezahle mit Karte.",
+      "bn": "আমি একটি টিকিট কিনি এবং কার্ডে টাকা পরিশোধ করি।",
+      "grammar": "Akkusativ + mit Karte / bar",
+      "alt": [
+        "Ich bezahle die Fahrkarte bar."
+      ]
+    },
+    {
+      "id": "A1-M09-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "In meiner Wohnung gibt es zwei Zimmer und einen Balkon.",
+      "bn": "আমার বাসায় দুটি ঘর এবং একটি বারান্দা আছে।",
+      "grammar": "Dativ (in meiner) + es gibt (Akk.)",
+      "alt": [
+        "Meine Wohnung ist klein, aber sehr hell."
+      ]
+    },
+    {
+      "id": "A1-M09-E07",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Ich stehe um sechs Uhr auf und frühstücke um halb sieben.",
+      "bn": "আমি সকাল ছয়টায় ঘুম থেকে উঠি এবং সাড়ে ছয়টায় নাশতা করি।",
+      "grammar": "Trennbares Verb (aufstehen) + Uhrzeit",
+      "alt": [
+        "Ich stehe um sieben Uhr auf und frühstücke um halb acht."
+      ]
+    },
+    {
+      "id": "A1-M09-E08",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Ich arbeite als Elektriker bei einer Firma in Deutschland.",
+      "bn": "আমি জার্মানিতে একটি কোম্পানিতে ইলেকট্রিশিয়ান হিসেবে কাজ করি।",
+      "grammar": "als + Beruf (ohne Artikel) + bei einer (Dat.)",
+      "alt": [
+        "Ich arbeite als Pfleger bei einem Arbeitgeber.",
+        "Ich arbeite als Koch in einem Hotel."
+      ]
+    },
+    {
+      "id": "A1-M09-E09",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Ich lerne seit sechs Monaten Deutsch und suche eine Arbeit.",
+      "bn": "আমি ছয় মাস ধরে জার্মান শিখছি এবং একটি চাকরি খুঁজছি।",
+      "grammar": "Dativ Plural -n: seit sechs Monaten",
+      "alt": [
+        "Ich wohne seit zwei Jahren in Deutschland.",
+        "Ich arbeite seit drei Wochen bei meiner Firma."
+      ]
+    },
+    {
+      "id": "A1-M09-E10",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Meine Mutter kommt aus dem Haus und geht zur Apotheke.",
+      "bn": "আমার মা বাসা থেকে বের হচ্ছেন এবং ফার্মেসিতে যাচ্ছেন।",
+      "grammar": "Dativ: aus dem / zur",
+      "alt": [
+        "Mein Vater kommt von meinem Bruder und geht zum Bahnhof."
+      ]
+    }
+  ]
+}

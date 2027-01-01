@@ -1,0 +1,325 @@
+{
+  "module": 7,
+  "roleplay_scenario_bn": "একজন বন্ধুর সাথে দৈনন্দিন রুটিন নিয়ে আলাপ: আপনি কখন ঘুম থেকে ওঠেন, কখন নাস্তা করেন, কখন কাজ ও বাজার করেন এবং রাতে কখন টিভি দেখে ঘুমান—তা বলছেন।",
+  "monologue_prompt_bn": "আপনার একটি সাধারণ দিনের রুটিন বর্ণনা করুন—সকালে ওঠা, নাস্তা, কাজ, বাজার, রান্না, টিভি দেখা এবং ঘুমানো—একটানা ৫টি জার্মান বাক্যে বলুন।",
+  "items": [
+    {
+      "id": "A1-M07-A01",
+      "sec": "A",
+      "de": "Ich stehe um sechs Uhr auf.",
+      "bn": "আমি সকাল ছয়টায় ঘুম থেকে উঠি।",
+      "grammar": "G-A1-07 · Trennbares Verb (aufstehen) + um ... Uhr",
+      "alt": [
+        "Um sechs Uhr stehe ich auf."
+      ]
+    },
+    {
+      "id": "A1-M07-A02",
+      "sec": "A",
+      "de": "Um halb neun beginnt meine Arbeit.",
+      "bn": "সাড়ে আটটায় আমার কাজ শুরু হয়।",
+      "grammar": "G-A1-07 · V2-Inversion + halb neun",
+      "alt": [
+        "Meine Arbeit beginnt um acht Uhr."
+      ]
+    },
+    {
+      "id": "A1-M07-A03",
+      "sec": "A",
+      "de": "Am Abend kaufe ich ein.",
+      "bn": "সন্ধ্যায় আমি বাজার করি।",
+      "grammar": "G-A1-07 · V2-Inversion (Am Abend) + Trennbares Verb (einkaufen)",
+      "alt": [
+        "Ich kaufe um achtzehn Uhr ein."
+      ]
+    },
+    {
+      "id": "A1-M07-A04",
+      "sec": "A",
+      "de": "Morgen sehe ich fern.",
+      "bn": "আগামীকাল আমি টিভি দেখি।",
+      "grammar": "G-A1-07 · V2-Inversion + Trennbares Verb (fernsehen)",
+      "alt": [
+        "Ich sehe um zwanzig Uhr fern."
+      ]
+    },
+    {
+      "id": "A1-M07-A05",
+      "sec": "A",
+      "de": "Am Wochenende arbeiten wir nicht.",
+      "bn": "সপ্তাহান্তে আমরা কাজ করি না।",
+      "grammar": "G-A1-07 · am Wochenende + V2-Inversion",
+      "alt": [
+        "Montag bis Freitag arbeiten wir bis sechzehn Uhr."
+      ]
+    },
+    {
+      "id": "A1-M07-B01",
+      "sec": "B",
+      "q_de": "Entschuldigung, wie spät ist es?",
+      "q_bn": "মাফ করবেন, এখন কয়টা বাজে?",
+      "de": "Es ist Viertel nach drei.",
+      "bn": "এখন সোয়া তিনটা বাজে।",
+      "grammar": "G-A1-07 · Uhrzeit (Viertel nach)",
+      "alt": [
+        "Es ist halb neun.",
+        "Es ist Viertel vor vier."
+      ]
+    },
+    {
+      "id": "A1-M07-B02",
+      "sec": "B",
+      "q_de": "Wann stehst du auf?",
+      "q_bn": "তুমি কখন ঘুম থেকে ওঠো?",
+      "de": "Ich stehe um Viertel vor sieben auf.",
+      "bn": "আমি পৌনে সাতটায় ঘুম থেকে উঠি।",
+      "grammar": "G-A1-07 · aufstehen (du/ich) + Viertel vor",
+      "alt": [
+        "Ich stehe um sieben Uhr auf."
+      ]
+    },
+    {
+      "id": "A1-M07-B03",
+      "sec": "B",
+      "q_de": "Wann frühstücken Sie?",
+      "q_bn": "আপনি কখন নাস্তা করেন?",
+      "de": "Um halb acht frühstücke ich.",
+      "bn": "আমি সাড়ে সাতটায় নাস্তা করি।",
+      "grammar": "G-A1-07 · frühstücken + V2-Inversion",
+      "alt": [
+        "Wir frühstücken um sieben Uhr."
+      ]
+    },
+    {
+      "id": "A1-M07-B04",
+      "sec": "B",
+      "q_de": "Wann beginnt deine Arbeit?",
+      "q_bn": "তোমার কাজ কখন শুরু হয়?",
+      "de": "Sie beginnt um neun Uhr und ich arbeite bis siebzehn Uhr.",
+      "bn": "কাজ নয়টায় শুরু হয় এবং আমি বিকেল পাঁচটা পর্যন্ত কাজ করি।",
+      "grammar": "G-A1-07 · beginnen + arbeiten + bis",
+      "alt": [
+        "Meine Arbeit beginnt um acht Uhr."
+      ]
+    },
+    {
+      "id": "A1-M07-B05",
+      "sec": "B",
+      "q_de": "Arbeiten Sie am Wochenende?",
+      "q_bn": "আপনি কি সপ্তাহান্তে কাজ করেন?",
+      "de": "Nein, am Samstag und am Sonntag schlafen wir bis neun Uhr.",
+      "bn": "না, শনিবার ও রবিবার আমরা নয়টা পর্যন্ত ঘুমাই।",
+      "grammar": "G-A1-07 · am Samstag/Sonntag + schlafen",
+      "alt": [
+        "Nein, am Samstag arbeiten wir nicht."
+      ]
+    },
+    {
+      "id": "A1-M07-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Wann stehst du auf?",
+      "bn": "হ্যালো! তুমি কখন ঘুম থেকে ওঠো?",
+      "grammar": "G-A1-07 · Trennbares Verb (aufstehen, du)"
+    },
+    {
+      "id": "A1-M07-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Hallo! Ich stehe um sechs Uhr auf. Es ist sehr früh.",
+      "bn": "হ্যালো! আমি ছয়টায় ঘুম থেকে উঠি। এটা খুব সকাল।",
+      "grammar": "G-A1-07 · aufstehen + früh",
+      "alt": [
+        "Um halb sieben stehe ich auf."
+      ]
+    },
+    {
+      "id": "A1-M07-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "So früh! Und wann frühstückst du?",
+      "bn": "এত সকালে! আর তুমি কখন নাস্তা করো?",
+      "grammar": "G-A1-07 · frühstücken (du)"
+    },
+    {
+      "id": "A1-M07-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich frühstücke um halb sieben. Um acht Uhr beginnt meine Arbeit.",
+      "bn": "আমি সাড়ে ছয়টায় নাস্তা করি। আটটায় আমার কাজ শুরু হয়।",
+      "grammar": "G-A1-07 · frühstücken + V2-Inversion",
+      "alt": [
+        "Um sieben Uhr frühstücke ich."
+      ]
+    },
+    {
+      "id": "A1-M07-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Was machst du am Abend?",
+      "bn": "সন্ধ্যায় তুমি কী করো?",
+      "grammar": "G-A1-07 · W-Frage + am Abend"
+    },
+    {
+      "id": "A1-M07-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Am Abend kaufe ich ein und um neunzehn Uhr koche ich.",
+      "bn": "সন্ধ্যায় আমি বাজার করি আর সন্ধ্যা সাতটায় রান্না করি।",
+      "grammar": "G-A1-07 · V2-Inversion (Am Abend) + einkaufen + kochen",
+      "alt": [
+        "Ich kaufe ein, koche und sehe fern."
+      ]
+    },
+    {
+      "id": "A1-M07-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Siehst du um zwanzig Uhr fern?",
+      "bn": "তুমি কি রাত আটটায় টিভি দেখো?",
+      "grammar": "G-A1-07 · Trennbares Verb (fernsehen, du siehst)"
+    },
+    {
+      "id": "A1-M07-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, um zwanzig Uhr sehe ich fern. Um zweiundzwanzig Uhr schlafen wir.",
+      "bn": "হ্যাঁ, রাত আটটায় আমি টিভি দেখি। রাত দশটায় আমরা ঘুমাই।",
+      "grammar": "G-A1-07 · fernsehen + schlafen + V2-Inversion",
+      "alt": [
+        "Nein, ich sehe nicht fern."
+      ]
+    },
+    {
+      "id": "A1-M07-D01",
+      "sec": "D",
+      "de": "Um halb sieben stehe ich auf und frühstücke.",
+      "bn": "সাড়ে ছয়টায় আমি ঘুম থেকে উঠি এবং নাস্তা করি।",
+      "grammar": "G-A1-07 · V2-Inversion + aufstehen + frühstücken"
+    },
+    {
+      "id": "A1-M07-D02",
+      "sec": "D",
+      "de": "Montag bis Freitag beginnt meine Arbeit um acht Uhr.",
+      "bn": "সোমবার থেকে শুক্রবার আমার কাজ সকাল আটটায় শুরু হয়।",
+      "grammar": "G-A1-07 · Wochentage + V2-Inversion + beginnen"
+    },
+    {
+      "id": "A1-M07-D03",
+      "sec": "D",
+      "de": "Ich arbeite bis sechzehn Uhr und kaufe um siebzehn Uhr ein.",
+      "bn": "আমি বিকেল চারটা পর্যন্ত কাজ করি এবং পাঁচটায় বাজার করি।",
+      "grammar": "G-A1-07 · arbeiten + bis + einkaufen"
+    },
+    {
+      "id": "A1-M07-D04",
+      "sec": "D",
+      "de": "Um achtzehn Uhr kochen wir und um zwanzig Uhr sehen wir fern.",
+      "bn": "সন্ধ্যা ছয়টায় আমরা রান্না করি এবং রাত আটটায় টিভি দেখি।",
+      "grammar": "G-A1-07 · V2-Inversion + kochen + fernsehen (wir)"
+    },
+    {
+      "id": "A1-M07-D05",
+      "sec": "D",
+      "de": "Es ist spät, um dreiundzwanzig Uhr schlafen wir.",
+      "bn": "অনেক রাত হয়েছে, রাত এগারোটায় আমরা ঘুমাই।",
+      "grammar": "G-A1-07 · spät + V2-Inversion + schlafen"
+    },
+    {
+      "id": "A1-M07-E01",
+      "sec": "E",
+      "from_m": "01+07",
+      "de": "Guten Morgen! Ich heiße [Name] und stehe früh auf.",
+      "bn": "সুপ্রভাত! আমার নাম [Name] এবং আমি ভোরে ঘুম থেকে উঠি।",
+      "grammar": "G-A1-01 + G-A1-07 · Begrüßung + aufstehen",
+      "alt": [
+        "Hallo! Ich bin [Name] und stehe um sechs Uhr auf."
+      ]
+    },
+    {
+      "id": "A1-M07-E02",
+      "sec": "E",
+      "from_m": "02+07",
+      "de": "Am Dienstag und am Mittwoch lerne ich um neunzehn Uhr.",
+      "bn": "মঙ্গলবার ও বুধবার আমি সন্ধ্যা সাতটায় পড়াশোনা করি।",
+      "grammar": "G-A1-02 (lernen) + G-A1-07 · am + Wochentage + V2-Inversion",
+      "alt": [
+        "Ich lerne am Dienstag um achtzehn Uhr."
+      ]
+    },
+    {
+      "id": "A1-M07-E03",
+      "sec": "E",
+      "from_m": "03+07",
+      "de": "Mein Bruder steht um sieben Uhr auf und meine Mutter kocht.",
+      "bn": "আমার ভাই সাতটায় ঘুম থেকে ওঠে এবং আমার মা রান্না করেন।",
+      "grammar": "G-A1-03 (Familie) + G-A1-07 · aufstehen (steht) + kochen (kocht)",
+      "alt": [
+        "Meine Schwester steht um acht Uhr auf."
+      ]
+    },
+    {
+      "id": "A1-M07-E04",
+      "sec": "E",
+      "from_m": "03+07",
+      "de": "Unsere Kinder frühstücken um sieben Uhr und sehen nicht fern.",
+      "bn": "আমাদের বাচ্চারা সাতটায় নাস্তা করে এবং টিভি দেখে না।",
+      "grammar": "G-A1-03 + G-A1-06 + G-A1-07 · Kinder + frühstücken + fernsehen"
+    },
+    {
+      "id": "A1-M07-E05",
+      "sec": "E",
+      "from_m": "04+07",
+      "de": "Um halb acht frühstücke ich Brot, Käse und Tee ohne Zucker.",
+      "bn": "সাড়ে সাতটায় আমি রুটি, পনির আর চিনি ছাড়া চা দিয়ে নাস্তা করি।",
+      "grammar": "G-A1-04 (ohne) + G-A1-07 · frühstücken + V2-Inversion",
+      "alt": [
+        "Ich trinke Kaffee mit Milch und esse ein Brötchen."
+      ]
+    },
+    {
+      "id": "A1-M07-E06",
+      "sec": "E",
+      "from_m": "04+07",
+      "de": "Am Donnerstag koche ich Reis mit Hähnchen für meine Familie.",
+      "bn": "বৃহস্পতিবার আমি আমার পরিবারের জন্য মুরগির মাংস দিয়ে ভাত রান্না করি।",
+      "grammar": "G-M-01 (für) + G-A1-04 + G-A1-07 · am Donnerstag + kochen",
+      "alt": [
+        "Ich koche Suppe mit Gemüse."
+      ]
+    },
+    {
+      "id": "A1-M07-E07",
+      "sec": "E",
+      "from_m": "05+07",
+      "de": "Am Freitag kaufe ich Obst, Tomaten und zwei Flaschen Wasser ein.",
+      "bn": "শুক্রবার আমি ফল, টমেটো আর দুই বোতল পানি বাজার করি।",
+      "grammar": "G-A1-05 (Plural) + G-A1-07 · am Freitag + einkaufen",
+      "alt": [
+        "Am Samstag kaufen wir Äpfel und Brot ein."
+      ]
+    },
+    {
+      "id": "A1-M07-E08",
+      "sec": "E",
+      "from_m": "05+07",
+      "de": "Am Samstag kauft mein Vater Fisch und bezahlt mit Karte.",
+      "bn": "শনিবার আমার বাবা মাছ কেনেন এবং কার্ডে টাকা পরিশোধ করেন।",
+      "grammar": "G-A1-05 (bezahlen) + G-A1-07 · am Samstag + V2-Inversion",
+      "alt": [
+        "Ich bezahle bar, nicht mit Karte."
+      ]
+    },
+    {
+      "id": "A1-M07-E09",
+      "sec": "E",
+      "from_m": "06+07",
+      "de": "Die Küche ist klein, aber am Sonntag kochen wir zusammen.",
+      "bn": "রান্নাঘরটি ছোট, কিন্তু রবিবার আমরা একসাথে রান্না করি।",
+      "grammar": "G-A1-06 (Küche/klein/aber) + G-A1-07 · am Sonntag + V2-Inversion",
+      "alt": [
+        "Es gibt keinen Balkon, aber das Wohnzimmer ist hell."
+      ]
+    }
+  ]
+}

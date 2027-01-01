@@ -1,0 +1,325 @@
+{
+  "module": 6,
+  "roleplay_scenario_bn": "জার্মানিতে নতুন ফ্ল্যাট ভাড়া নেওয়া: আপনি বাড়িওয়ালার সাথে ফ্ল্যাটের রুম, বারান্দা, আসবাবপত্র এবং মাসিক ভাড়া নিয়ে কথা বলছেন।",
+  "monologue_prompt_bn": "আপনার ফ্ল্যাটের বর্ণনা দিন—কয়টি রুম আছে, কোন ঘরটি কেমন, কী কী আসবাব আছে, কী নেই এবং ভাড়া কেমন—একটানা ৫টি জার্মান বাক্যে বলুন।",
+  "items": [
+    {
+      "id": "A1-M06-A01",
+      "sec": "A",
+      "de": "Meine Wohnung hat zwei Zimmer, eine Küche und ein Bad.",
+      "bn": "আমার ফ্ল্যাটে দুটি রুম, একটি রান্নাঘর এবং একটি বাথরুম আছে।",
+      "grammar": "G-A1-03 + G-A1-06 · Wohnung beschreiben (haben + Akk.)",
+      "alt": [
+        "Unsere Wohnung hat drei Zimmer, eine Küche und ein Bad."
+      ]
+    },
+    {
+      "id": "A1-M06-A02",
+      "sec": "A",
+      "de": "Es gibt einen Balkon, aber kein Wohnzimmer.",
+      "bn": "একটি বারান্দা আছে, কিন্তু কোনো বসার ঘর নেই।",
+      "grammar": "G-A1-06 · es gibt + Akk. (einen / kein)",
+      "alt": [
+        "Es gibt ein Wohnzimmer, aber keinen Balkon."
+      ]
+    },
+    {
+      "id": "A1-M06-A03",
+      "sec": "A",
+      "de": "Die Wohnung ist nicht groß, aber sie ist sehr hell.",
+      "bn": "ফ্ল্যাটটি বড় নয়, কিন্তু এটি খুব আলো-ঝলমলে।",
+      "grammar": "G-A1-06 · nicht + Adjektiv + aber",
+      "alt": [
+        "Die Wohnung ist klein, aber sehr hell."
+      ]
+    },
+    {
+      "id": "A1-M06-A04",
+      "sec": "A",
+      "de": "Ich habe kein Haus und kein Auto.",
+      "bn": "আমার কোনো বাড়ি নেই এবং কোনো গাড়িও নেই।",
+      "grammar": "G-A1-06 · Negation mit kein (Neutrum)",
+      "alt": [
+        "Wir haben ein Haus, aber kein Auto."
+      ]
+    },
+    {
+      "id": "A1-M06-A05",
+      "sec": "A",
+      "de": "Die Miete ist sechshundertfünfzig Euro warm.",
+      "bn": "ভাড়া ছয়শ পঞ্চাশ ইউরো, হিটিং খরচসহ।",
+      "grammar": "G-A1-06 · Miete + warm",
+      "alt": [
+        "Die Miete ist nicht teuer."
+      ]
+    },
+    {
+      "id": "A1-M06-B01",
+      "sec": "B",
+      "q_de": "Wie groß ist Ihre Wohnung?",
+      "q_bn": "আপনার ফ্ল্যাটটি কত বড়?",
+      "de": "Sie ist klein, aber sehr gut.",
+      "bn": "এটি ছোট, কিন্তু খুব ভালো।",
+      "grammar": "G-A1-06 · Adjektive (klein/groß) + aber",
+      "alt": [
+        "Meine Wohnung ist groß und hell."
+      ]
+    },
+    {
+      "id": "A1-M06-B02",
+      "sec": "B",
+      "q_de": "Gibt es einen Balkon?",
+      "q_bn": "সেখানে কি বারান্দা আছে?",
+      "de": "Nein, es gibt keinen Balkon.",
+      "bn": "না, কোনো বারান্দা নেই।",
+      "grammar": "G-A1-06 · Gibt es + keinen (Mask. Akk.)",
+      "alt": [
+        "Ja, es gibt einen Balkon."
+      ]
+    },
+    {
+      "id": "A1-M06-B03",
+      "sec": "B",
+      "q_de": "Gibt es eine Küche?",
+      "q_bn": "সেখানে কি রান্নাঘর আছে?",
+      "de": "Ja, es gibt eine Küche, aber sie ist nicht groß.",
+      "bn": "হ্যাঁ, একটি রান্নাঘর আছে, তবে সেটি বড় নয়।",
+      "grammar": "G-A1-06 · es gibt eine + nicht + Adjektiv",
+      "alt": [
+        "Nein, es gibt keine Küche."
+      ]
+    },
+    {
+      "id": "A1-M06-B04",
+      "sec": "B",
+      "q_de": "Ist das Schlafzimmer dunkel?",
+      "q_bn": "শোবার ঘরটি কি অন্ধকার?",
+      "de": "Nein, das Schlafzimmer ist nicht dunkel. Es ist hell.",
+      "bn": "না, শোবার ঘরটি অন্ধকার নয়। এটি আলো-ঝলমলে।",
+      "grammar": "G-A1-06 · Negation mit nicht (dunkel/hell)",
+      "alt": [
+        "Ja, das Schlafzimmer ist sehr dunkel."
+      ]
+    },
+    {
+      "id": "A1-M06-B05",
+      "sec": "B",
+      "q_de": "Hat das Schlafzimmer ein Bett und einen Schrank?",
+      "q_bn": "শোবার ঘরে কি একটি বিছানা আর একটি আলমারি আছে?",
+      "de": "Ja, es gibt ein Bett und einen Schrank.",
+      "bn": "হ্যাঁ, একটি বিছানা আর একটি আলমারি আছে।",
+      "grammar": "G-A1-06 · es gibt + ein (Neut.) / einen (Mask.)",
+      "alt": [
+        "Es gibt ein Bett, aber keinen Schrank."
+      ]
+    },
+    {
+      "id": "A1-M06-B06",
+      "sec": "B",
+      "q_de": "Wie hoch ist die Miete?",
+      "q_bn": "ভাড়া কত?",
+      "de": "Die Miete ist tausend Euro warm.",
+      "bn": "ভাড়া এক হাজার ইউরো, হিটিং খরচসহ।",
+      "grammar": "G-A1-06 · Miete + tausend Euro",
+      "alt": [
+        "Sechshundertfünfzig Euro warm."
+      ]
+    },
+    {
+      "id": "A1-M06-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Das ist die Wohnung.",
+      "bn": "শুভ দিন! এই হলো ফ্ল্যাটটি।",
+      "grammar": "G-A1-01 + G-A1-06 · Begrüßung + die Wohnung"
+    },
+    {
+      "id": "A1-M06-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Guten Tag! Wie groß ist die Wohnung?",
+      "bn": "শুভ দিন! ফ্ল্যাটটি কত বড়?",
+      "grammar": "G-A1-06 · W-Frage (Wie groß)"
+    },
+    {
+      "id": "A1-M06-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Sie hat zwei Zimmer, ein Wohnzimmer, eine Küche und ein Bad.",
+      "bn": "এতে দুটি রুম, একটি বসার ঘর, একটি রান্নাঘর আর একটি বাথরুম আছে।",
+      "grammar": "G-A1-06 · Wohnung beschreiben (haben + Akk.)"
+    },
+    {
+      "id": "A1-M06-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Das Wohnzimmer ist sehr hell! Gibt es einen Balkon?",
+      "bn": "বসার ঘরটি খুব আলো-ঝলমলে! বারান্দা আছে কি?",
+      "grammar": "G-A1-06 · Gibt es + einen (Mask. Akk.)",
+      "alt": [
+        "Hat die Wohnung einen Balkon?"
+      ]
+    },
+    {
+      "id": "A1-M06-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Nein, es gibt keinen Balkon, aber einen Tisch und einen Stuhl.",
+      "bn": "না, কোনো বারান্দা নেই, তবে একটি টেবিল ও একটি চেয়ার আছে।",
+      "grammar": "G-A1-06 · keinen / einen (Mask. Akk.)"
+    },
+    {
+      "id": "A1-M06-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Und gibt es ein Bett? Wie hoch ist die Miete?",
+      "bn": "আর বিছানা আছে কি? ভাড়া কত?",
+      "grammar": "G-A1-06 · Gibt es + ein + Wie hoch",
+      "alt": [
+        "Wie hoch ist die Miete, bitte?"
+      ]
+    },
+    {
+      "id": "A1-M06-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, es gibt ein Bett. Die Miete ist sechshundertfünfzig Euro warm.",
+      "bn": "হ্যাঁ, একটি বিছানা আছে। ভাড়া ছয়শ পঞ্চাশ ইউরো, হিটিং খরচসহ।",
+      "grammar": "G-A1-06 · es gibt + Miete"
+    },
+    {
+      "id": "A1-M06-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Das ist nicht teuer. Ich nehme die Wohnung, danke!",
+      "bn": "এটা দামি নয়। আমি ফ্ল্যাটটি নিচ্ছি, ধন্যবাদ!",
+      "grammar": "G-A1-06 (nicht) + G-A1-05 (nehmen)",
+      "alt": [
+        "Die Miete ist billig. Ich nehme die Wohnung."
+      ]
+    },
+    {
+      "id": "A1-M06-D01",
+      "sec": "D",
+      "de": "Meine Wohnung ist nicht groß, aber sehr hell und gut.",
+      "bn": "আমার ফ্ল্যাটটি বড় নয়, তবে খুব আলো-ঝলমলে ও ভালো।",
+      "grammar": "G-A1-06 · nicht + Adjektive + aber"
+    },
+    {
+      "id": "A1-M06-D02",
+      "sec": "D",
+      "de": "Es gibt ein Wohnzimmer, ein Schlafzimmer, eine Küche und ein Bad.",
+      "bn": "এতে একটি বসার ঘর, একটি শোবার ঘর, একটি রান্নাঘর ও একটি বাথরুম আছে।",
+      "grammar": "G-A1-06 · es gibt + Akkusativ"
+    },
+    {
+      "id": "A1-M06-D03",
+      "sec": "D",
+      "de": "Das Wohnzimmer hat einen Tisch und einen Stuhl.",
+      "bn": "বসার ঘরে একটি টেবিল আর একটি চেয়ার আছে।",
+      "grammar": "G-A1-04 + G-A1-06 · haben + einen (Mask. Akk.)"
+    },
+    {
+      "id": "A1-M06-D04",
+      "sec": "D",
+      "de": "Das Schlafzimmer hat ein Bett und einen Schrank.",
+      "bn": "শোবার ঘরে একটি বিছানা আর একটি আলমারি আছে।",
+      "grammar": "G-A1-04 + G-A1-06 · haben + ein / einen"
+    },
+    {
+      "id": "A1-M06-D05",
+      "sec": "D",
+      "de": "Es gibt keinen Balkon, aber die Miete ist billig.",
+      "bn": "কোনো বারান্দা নেই, তবে ভাড়া সস্তা।",
+      "grammar": "G-A1-06 · es gibt keinen + aber"
+    },
+    {
+      "id": "A1-M06-E01",
+      "sec": "E",
+      "from_m": "01+06",
+      "de": "Hallo! Ich heiße [Name] und ich komme nicht aus München.",
+      "bn": "হ্যালো! আমার নাম [Name] এবং আমি মিউনিখ থেকে আসিনি।",
+      "grammar": "G-A1-01 + G-A1-06 · Negation mit nicht",
+      "alt": [
+        "Ich komme aus Bangladesch, nicht aus Deutschland."
+      ]
+    },
+    {
+      "id": "A1-M06-E02",
+      "sec": "E",
+      "from_m": "02+06",
+      "de": "Ich habe eine Telefonnummer, aber keine Adresse.",
+      "bn": "আমার একটি ফোন নম্বর আছে, কিন্তু কোনো ঠিকানা নেই।",
+      "grammar": "G-A1-02 + G-A1-06 · Telefonnummer/Adresse + keine",
+      "alt": [
+        "Ich buchstabiere meine Adresse."
+      ]
+    },
+    {
+      "id": "A1-M06-E03",
+      "sec": "E",
+      "from_m": "03+06",
+      "de": "Ich bin ledig und habe keine Kinder.",
+      "bn": "আমি অবিবাহিত এবং আমার কোনো সন্তান নেই।",
+      "grammar": "G-A1-03 + G-A1-06 · ledig + keine (Plural)",
+      "alt": [
+        "Ich bin verheiratet, aber wir haben keine Kinder."
+      ]
+    },
+    {
+      "id": "A1-M06-E04",
+      "sec": "E",
+      "from_m": "03+06",
+      "de": "Ich habe einen Bruder, aber keine Schwester.",
+      "bn": "আমার একজন ভাই আছে, কিন্তু কোনো বোন নেই।",
+      "grammar": "G-A1-03 + G-A1-06 · haben + einen / keine",
+      "alt": [
+        "Ich habe eine Schwester, aber keinen Bruder."
+      ]
+    },
+    {
+      "id": "A1-M06-E05",
+      "sec": "E",
+      "from_m": "04+06",
+      "de": "Ich esse kein Fleisch, aber ich esse Gemüse und Fisch.",
+      "bn": "আমি মাংস খাই না, তবে আমি সবজি আর মাছ খাই।",
+      "grammar": "G-A1-04 + G-A1-06 · essen + kein (Neutrum)",
+      "alt": [
+        "Ich esse kein Hähnchen und keinen Fisch."
+      ]
+    },
+    {
+      "id": "A1-M06-E06",
+      "sec": "E",
+      "from_m": "04+06",
+      "de": "Ich trinke keinen Kaffee. Ich möchte einen Tee ohne Milch.",
+      "bn": "আমি কফি পান করি না। আমি দুধ ছাড়া এক কাপ চা চাই।",
+      "grammar": "G-A1-04 + G-A1-06 · keinen (Mask.) + möchten + ohne",
+      "alt": [
+        "Ich trinke keinen Tee, aber Wasser."
+      ]
+    },
+    {
+      "id": "A1-M06-E07",
+      "sec": "E",
+      "from_m": "05+06",
+      "de": "Der Supermarkt hat keine Tomaten, aber er hat Äpfel.",
+      "bn": "সুপারমার্কেটে কোনো টমেটো নেই, কিন্তু আপেল আছে।",
+      "grammar": "G-A1-05 + G-A1-06 · keine (Plural) + Äpfel",
+      "alt": [
+        "Es gibt keine Äpfel, aber Tomaten."
+      ]
+    },
+    {
+      "id": "A1-M06-E08",
+      "sec": "E",
+      "from_m": "05+06",
+      "de": "Ich habe keine Karte. Ich bezahle bar.",
+      "bn": "আমার কাছে কোনো কার্ড নেই। আমি নগদে টাকা দিচ্ছি।",
+      "grammar": "G-A1-05 + G-A1-06 · keine Karte + bar bezahlen",
+      "alt": [
+        "Ich bezahle nicht mit Karte, ich bezahle bar."
+      ]
+    }
+  ]
+}

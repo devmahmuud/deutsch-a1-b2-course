@@ -1,0 +1,310 @@
+{
+  "module": 5,
+  "roleplay_scenario_bn": "একটি জার্মান সুপারমার্কেটে কেনাকাটা: আপনি আপেল ও পানি কিনছেন, দাম জিজ্ঞেস করছেন, ব্যাগ নিচ্ছেন এবং ক্যাশ কাউন্টারে টাকা পরিশোধ করছেন।",
+  "monologue_prompt_bn": "আপনি সুপারমার্কেট থেকে কী কী কিনছেন, সব মিলিয়ে দাম কত হলো এবং কীভাবে টাকা পরিশোধ করছেন—তা একটানা ৪টি জার্মান বাক্যে বলুন।",
+  "items": [
+    {
+      "id": "A1-M05-A01",
+      "sec": "A",
+      "de": "Ich nehme ein Kilo Äpfel, bitte.",
+      "bn": "আমি এক কেজি আপেল নেব, দয়া করে।",
+      "grammar": "G-A1-05 · nehmen + Plural (Äpfel)",
+      "alt": [
+        "Ich nehme zwei Kilo Äpfel, bitte.",
+        "Ich möchte ein Kilo Äpfel, bitte."
+      ]
+    },
+    {
+      "id": "A1-M05-A02",
+      "sec": "A",
+      "de": "Wie viel kostet das?",
+      "bn": "এটার দাম কত?",
+      "grammar": "G-A1-05 · Preisfrage (kosten)",
+      "alt": [
+        "Was kostet das?",
+        "Was kostet das zusammen?"
+      ]
+    },
+    {
+      "id": "A1-M05-A03",
+      "sec": "A",
+      "de": "Ich bezahle mit Karte, bitte.",
+      "bn": "আমি কার্ডে টাকা দেব, দয়া করে।",
+      "grammar": "G-A1-05 · bezahlen + mit Karte",
+      "alt": [
+        "Ich bezahle bar, bitte."
+      ]
+    },
+    {
+      "id": "A1-M05-A04",
+      "sec": "A",
+      "de": "Die Tomaten sind billig, und der Fisch ist teuer.",
+      "bn": "টমেটোগুলো সস্তা, আর মাছ দামি।",
+      "grammar": "G-A1-05 · Plural (die Tomaten) + billig/teuer",
+      "alt": [
+        "Die Äpfel sind billig."
+      ]
+    },
+    {
+      "id": "A1-M05-B01",
+      "sec": "B",
+      "q_de": "Entschuldigung, was kosten die Tomaten?",
+      "q_bn": "মাফ করবেন, টমেটোর দাম কত?",
+      "de": "Ein Kilo Tomaten kostet zwei Euro fünfzig.",
+      "bn": "এক কেজি টমেটোর দাম দুই ইউরো পঞ্চাশ সেন্ট।",
+      "grammar": "G-A1-05 · Plural (Tomaten) + kosten + Euro",
+      "alt": [
+        "Die Tomaten kosten zwei Euro fünfzig."
+      ]
+    },
+    {
+      "id": "A1-M05-B02",
+      "sec": "B",
+      "q_de": "Wie viel kostet ein Brötchen?",
+      "q_bn": "একটি ব্র্যোতশেনের (ছোট রুটি) দাম কত?",
+      "de": "Ein Brötchen kostet fünfzig Cent.",
+      "bn": "একটি ব্র্যোতশেনের দাম পঞ্চাশ সেন্ট।",
+      "grammar": "G-A1-05 · kosten + Cent",
+      "alt": [
+        "Das Brötchen kostet vierzig Cent."
+      ]
+    },
+    {
+      "id": "A1-M05-B03",
+      "sec": "B",
+      "q_de": "Was nimmst du?",
+      "q_bn": "তুমি কী নিচ্ছ?",
+      "de": "Ich nehme zwei Flaschen Wasser und eine Tüte.",
+      "bn": "আমি দুই বোতল পানি আর একটি ব্যাগ নিচ্ছি।",
+      "grammar": "G-A1-05 · nehmen (du nimmst / ich nehme) + Plural (Flaschen)",
+      "alt": [
+        "Ich nehme eine Flasche Wasser."
+      ]
+    },
+    {
+      "id": "A1-M05-B04",
+      "sec": "B",
+      "q_de": "Was nimmt dein Bruder?",
+      "q_bn": "তোমার ভাই কী নিচ্ছে?",
+      "de": "Er nimmt Brot, Käse und zwei Flaschen Milch.",
+      "bn": "সে রুটি, পনির আর দুই বোতল দুধ নিচ্ছে।",
+      "grammar": "G-A1-05 · nehmen (er nimmt) + Plural",
+      "alt": [
+        "Mein Bruder nimmt Brot und Käse."
+      ]
+    },
+    {
+      "id": "A1-M05-B05",
+      "sec": "B",
+      "q_de": "Bezahlen Sie bar?",
+      "q_bn": "আপনি কি নগদে টাকা পরিশোধ করবেন?",
+      "de": "Ja, ich bezahle bar.",
+      "bn": "হ্যাঁ, আমি নগদে টাকা পরিশোধ করব।",
+      "grammar": "G-A1-05 · Ja/Nein-Frage + bezahlen (bar)",
+      "alt": [
+        "Nein, ich bezahle mit Karte."
+      ]
+    },
+    {
+      "id": "A1-M05-B06",
+      "sec": "B",
+      "q_de": "Was kaufen Sie?",
+      "q_bn": "আপনি কী কিনছেন?",
+      "de": "Wir kaufen Obst, Gemüse und Fleisch.",
+      "bn": "আমরা ফল, সবজি আর মাংস কিনছি।",
+      "grammar": "G-A1-05 · kaufen (wir/Sie)",
+      "alt": [
+        "Ich kaufe Äpfel und Tomaten."
+      ]
+    },
+    {
+      "id": "A1-M05-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Was möchten Sie?",
+      "bn": "শুভ দিন! আপনি কী চান?",
+      "grammar": "G-A1-04 · Begrüßung + möchten"
+    },
+    {
+      "id": "A1-M05-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Guten Tag! Was kosten die Äpfel?",
+      "bn": "শুভ দিন! আপেলের দাম কত?",
+      "grammar": "G-A1-05 · Plural (die Äpfel) + kosten",
+      "alt": [
+        "Entschuldigung, wie viel kosten die Äpfel?"
+      ]
+    },
+    {
+      "id": "A1-M05-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ein Kilo kostet drei Euro zwanzig.",
+      "bn": "এক কেজির দাম তিন ইউরো বিশ সেন্ট।",
+      "grammar": "G-A1-05 · Preisangabe (Euro + Cent)"
+    },
+    {
+      "id": "A1-M05-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich nehme zwei Kilo Äpfel und eine Flasche Wasser, bitte.",
+      "bn": "আমি দুই কেজি আপেল আর এক বোতল পানি নেব, দয়া করে।",
+      "grammar": "G-A1-05 · ich nehme + Kilo + Flasche",
+      "alt": [
+        "Ich nehme ein Kilo Äpfel, bitte."
+      ]
+    },
+    {
+      "id": "A1-M05-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Sonst noch etwas? Möchten Sie eine Tüte?",
+      "bn": "আর কিছু লাগবে? আপনি কি একটি ব্যাগ চান?",
+      "grammar": "G-A1-04 · möchten + Akkusativ (eine Tüte)"
+    },
+    {
+      "id": "A1-M05-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, eine Tüte bitte. Was kostet das zusammen?",
+      "bn": "হ্যাঁ, দয়া করে একটি ব্যাগ দিন। সব মিলিয়ে কত হলো?",
+      "grammar": "G-A1-05 · Preisfrage (zusammen)",
+      "alt": [
+        "Nein, danke. Wie viel kostet das zusammen?"
+      ]
+    },
+    {
+      "id": "A1-M05-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Das kostet acht Euro fünfzig. Bezahlen Sie mit Karte?",
+      "bn": "মোট আট ইউরো পঞ্চাশ সেন্ট। আপনি কি কার্ডে টাকা দেবেন?",
+      "grammar": "G-A1-05 · bezahlen + mit Karte"
+    },
+    {
+      "id": "A1-M05-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, natürlich! Ich bezahle mit Karte. Danke und auf Wiedersehen!",
+      "bn": "হ্যাঁ, অবশ্যই! আমি কার্ডে দিচ্ছি। ধন্যবাদ এবং বিদায়!",
+      "grammar": "G-A1-05 · bezahlen + G-A1-01 · Abschied",
+      "alt": [
+        "Nein, ich bezahle bar. Danke, tschüss!"
+      ]
+    },
+    {
+      "id": "A1-M05-D01",
+      "sec": "D",
+      "de": "Der Supermarkt ist billig und hat eine Kasse.",
+      "bn": "সুপারমার্কেটটি সস্তা এবং এতে একটি ক্যাশ কাউন্টার আছে।",
+      "grammar": "G-A1-05 · der Supermarkt + die Kasse + billig"
+    },
+    {
+      "id": "A1-M05-D02",
+      "sec": "D",
+      "de": "Ich kaufe Tomaten, Äpfel, Reis und zwei Flaschen Milch.",
+      "bn": "আমি টমেটো, আপেল, চাল আর দুই বোতল দুধ কিনছি।",
+      "grammar": "G-A1-05 · kaufen + Plural (-n, Umlaut)"
+    },
+    {
+      "id": "A1-M05-D03",
+      "sec": "D",
+      "de": "Alles zusammen kostet zwölf Euro dreißig.",
+      "bn": "সব মিলিয়ে বারো ইউরো ত্রিশ সেন্ট দাম হয়েছে।",
+      "grammar": "G-A1-05 · alles zusammen + kosten"
+    },
+    {
+      "id": "A1-M05-D04",
+      "sec": "D",
+      "de": "Ich nehme eine Tüte und bezahle bar.",
+      "bn": "আমি একটি ব্যাগ নিচ্ছি এবং নগদে টাকা পরিশোধ করছি।",
+      "grammar": "G-A1-05 · nehmen + bezahlen (bar)"
+    },
+    {
+      "id": "A1-M05-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Morgen! Ich heiße [Name] und komme aus Bangladesch.",
+      "bn": "সুপ্রভাত! আমার নাম [Name] এবং আমি বাংলাদেশ থেকে এসেছি।",
+      "grammar": "G-A1-01 · Begrüßung + heißen + kommen aus",
+      "alt": [
+        "Hallo! Ich bin [Name] und komme aus Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M05-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Ich bin sechsundzwanzig Jahre alt. Ich buchstabiere [Name].",
+      "bn": "আমার বয়স ছাব্বিশ বছর। আমি [Name]-এর বানান বলছি।",
+      "grammar": "G-A1-02 · Alter (Zahlen) + buchstabieren",
+      "alt": [
+        "Ich bin zwanzig Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M05-E03",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Meine Telefonnummer ist null eins fünf acht drei zwei.",
+      "bn": "আমার ফোন নম্বর শূন্য এক পাঁচ আট তিন দুই।",
+      "grammar": "G-A1-02 · Telefonnummer + Zahlen"
+    },
+    {
+      "id": "A1-M05-E04",
+      "sec": "E",
+      "from_m": "03+05",
+      "de": "Meine Eltern haben zwei Kinder und zwei Autos.",
+      "bn": "আমার বাবা-মায়ের দুটি সন্তান এবং দুটি গাড়ি আছে।",
+      "grammar": "G-A1-03 + G-A1-05 · haben + Plural (-er, -s)",
+      "alt": [
+        "Wir haben zwei Kinder und ein Auto."
+      ]
+    },
+    {
+      "id": "A1-M05-E05",
+      "sec": "E",
+      "from_m": "03+05",
+      "de": "Mein Bruder ist verheiratet und meine zwei Schwestern sind ledig.",
+      "bn": "আমার ভাই বিবাহিত এবং আমার দুই বোন অবিবাহিত।",
+      "grammar": "G-A1-03 + G-A1-05 · Familie + sein + Plural",
+      "alt": [
+        "Ich bin ledig und habe zwei Schwestern."
+      ]
+    },
+    {
+      "id": "A1-M05-E06",
+      "sec": "E",
+      "from_m": "04+05",
+      "de": "Ich esse Reis mit Gemüse und nehme ein Glas Wasser.",
+      "bn": "আমি সবজি দিয়ে ভাত খাই এবং এক গ্লাস পানি নিচ্ছি।",
+      "grammar": "G-A1-04 + G-A1-05 · essen + nehmen",
+      "alt": [
+        "Wir essen Hähnchen mit Reis und trinken Tee."
+      ]
+    },
+    {
+      "id": "A1-M05-E07",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Ich möchte einen Kaffee ohne Zucker für meinen Vater.",
+      "bn": "আমি আমার বাবার জন্য চিনি ছাড়া এক কাপ কফি চাই।",
+      "grammar": "G-A1-04 + G-M-01 · möchten + Akkusativ (einen/meinen) + ohne/für",
+      "alt": [
+        "Ich möchte eine Suppe und ein Brötchen."
+      ]
+    },
+    {
+      "id": "A1-M05-E08",
+      "sec": "E",
+      "from_m": "02+05",
+      "de": "Die drei Tische kosten einhundert Euro und sind teuer.",
+      "bn": "তিনটি টেবিলের দাম একশ ইউরো এবং সেগুলো দামি।",
+      "grammar": "G-A1-05 · Plural (die Tische, -e) + kosten + teuer",
+      "alt": [
+        "Ein Tisch kostet fünfzig Euro."
+      ]
+    }
+  ]
+}

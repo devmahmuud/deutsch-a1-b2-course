@@ -1,0 +1,302 @@
+{
+  "module": 2,
+  "roleplay_scenario_bn": "আপনি জার্মানির একটি কোর্স অফিসে নাম নিবন্ধন করছেন। অফিসের কর্মকর্তা আপনার নাম, নামের বানান এবং বয়স জানতে চাইছেন।",
+  "monologue_prompt_bn": "৪টি ছোট জার্মান বাক্যে একটানা নিজের ব্যক্তিগত তথ্য বলুন: নাম ও নামের বানান, বয়স, ঠিকানা এবং ফোন নম্বর।",
+  "items": [
+    {
+      "id": "A1-M02-A01",
+      "sec": "A",
+      "de": "Ich bin einundzwanzig Jahre alt.",
+      "bn": "আমার বয়স একুশ বছর।",
+      "grammar": "M02 · Age + einundzwanzig (21)",
+      "alt": [
+        "Ich bin zwanzig Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M02-A02",
+      "sec": "A",
+      "de": "Ich buchstabiere: [N-A-M-E].",
+      "bn": "আমি বানান করছি: [নাম]।",
+      "grammar": "G-A1-02 · Regular verb (ich buchstabiere)",
+      "alt": [
+        "Wir buchstabieren gut."
+      ]
+    },
+    {
+      "id": "A1-M02-A03",
+      "sec": "A",
+      "de": "Die Telefonnummer ist null, eins, sieben, fünf.",
+      "bn": "ফোন নম্বর হলো শূন্য, এক, সাত, পাঁচ।",
+      "grammar": "M02 · die Telefonnummer + Numbers",
+      "alt": [
+        "Die Telefonnummer ist null, eins, neun, acht."
+      ]
+    },
+    {
+      "id": "A1-M02-A04",
+      "sec": "A",
+      "de": "Die Adresse ist [Adresse], Dhaka.",
+      "bn": "ঠিকানা হলো [ঠিকানা], ঢাকা।",
+      "grammar": "M02 · die Adresse + sein",
+      "alt": [
+        "Die Adresse ist [Adresse], München."
+      ]
+    },
+    {
+      "id": "A1-M02-A05",
+      "sec": "A",
+      "de": "Ich lerne zwei, drei, vier, sechs, zehn.",
+      "bn": "আমি দুই, তিন, চার, ছয়, দশ শিখছি।",
+      "grammar": "G-A1-02 · Regular verb (ich lerne)",
+      "alt": [
+        "Wir lernen zwölf, dreißig und hundert."
+      ]
+    },
+    {
+      "id": "A1-M02-A06",
+      "sec": "A",
+      "de": "Anna ist dreißig und Rahim ist achtundzwanzig.",
+      "bn": "আনার বয়স ত্রিশ এবং রহিমের বয়স আটাশ।",
+      "grammar": "M02 · Numbers 21–99 (reversed tens)",
+      "alt": [
+        "Karim ist vierundzwanzig Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M02-B01",
+      "sec": "B",
+      "q_de": "Wie alt sind Sie?",
+      "q_bn": "আপনার বয়স কত?",
+      "de": "Ich bin fünfundzwanzig Jahre alt.",
+      "bn": "আমার বয়স পঁচিশ বছর।",
+      "grammar": "M02 · Formal Wie alt sind Sie?",
+      "alt": [
+        "Ich bin [Zahl] Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M02-B02",
+      "sec": "B",
+      "q_de": "Wie alt bist du?",
+      "q_bn": "তোমার বয়স কত?",
+      "de": "Ich bin zweiundzwanzig Jahre alt.",
+      "bn": "আমার বয়স বাইশ বছর।",
+      "grammar": "M02 · Informal Wie alt bist du?",
+      "alt": [
+        "Ich bin neunzehn Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M02-B03",
+      "sec": "B",
+      "q_de": "Wie buchstabieren Sie das, bitte?",
+      "q_bn": "দয়া করে এটি কীভাবে বানান করবেন?",
+      "de": "Ich buchstabiere es: [N-A-M-E].",
+      "bn": "আমি এটি বানান করছি: [নাম]।",
+      "grammar": "G-A1-02 · buchstabieren (Sie / ich)",
+      "alt": [
+        "Bitte: [N-A-M-E]."
+      ]
+    },
+    {
+      "id": "A1-M02-B04",
+      "sec": "B",
+      "q_de": "Wie ist Ihre Telefonnummer, bitte?",
+      "q_bn": "দয়া করে আপনার ফোন নম্বর কত?",
+      "de": "Null, eins, sieben, drei, vier, zwei, acht, fünf.",
+      "bn": "শূন্য, এক, সাত, তিন, চার, দুই, আট, পাঁচ।",
+      "grammar": "M02 · Phone number digits 0–9",
+      "alt": [
+        "Null, eins, neun, sechs, zwei, vier."
+      ]
+    },
+    {
+      "id": "A1-M02-B05",
+      "sec": "B",
+      "q_de": "Wie ist Ihre Adresse?",
+      "q_bn": "আপনার ঠিকানা কী?",
+      "de": "Die Adresse ist [Straße], zwölf, Dhaka.",
+      "bn": "ঠিকানা হলো [রাস্তা], বারো, ঢাকা।",
+      "grammar": "M02 · die Adresse + Number zwölf",
+      "alt": [
+        "Die Adresse ist [Straße], zwanzig, München."
+      ]
+    },
+    {
+      "id": "A1-M02-B06",
+      "sec": "B",
+      "q_de": "Lernst du zwanzig, dreißig und hundert?",
+      "q_bn": "তুমি কি বিশ, ত্রিশ এবং একশ শিখছ?",
+      "de": "Ja, ich lerne zwanzig, dreißig und hundert.",
+      "bn": "হ্যাঁ, আমি বিশ, ত্রিশ এবং একশ শিখছি।",
+      "grammar": "G-A1-02 · Regular verb lernen (du lernst / ich lerne)",
+      "alt": [
+        "Ja, wir lernen hundert und tausend."
+      ]
+    },
+    {
+      "id": "A1-M02-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Wie ist Ihr Name, bitte?",
+      "bn": "শুভ দিন! আপনার নাম কী, দয়া করে?",
+      "grammar": "M02 · Formal registration question"
+    },
+    {
+      "id": "A1-M02-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Guten Tag! Ich heiße Karim Hossain.",
+      "bn": "শুভ দিন! আমার নাম করিম হোসেন।",
+      "grammar": "M01+M02 · Giving full name",
+      "alt": [
+        "Guten Tag! Ich heiße [Name]."
+      ]
+    },
+    {
+      "id": "A1-M02-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Wie buchstabieren Sie das, bitte?",
+      "bn": "দয়া করে এটি কীভাবে বানান করবেন?",
+      "grammar": "G-A1-02 · buchstabieren (Sie)"
+    },
+    {
+      "id": "A1-M02-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich buchstabiere: [H-O-S-S-A-I-N].",
+      "bn": "আমি বানান করছি: [H-O-S-S-A-I-N]।",
+      "grammar": "G-A1-02 · ich buchstabiere",
+      "alt": [
+        "Ich buchstabiere: [N-A-M-E]."
+      ]
+    },
+    {
+      "id": "A1-M02-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Danke! Wie alt sind Sie?",
+      "bn": "ধন্যবাদ! আপনার বয়স কত?",
+      "grammar": "M02 · Wie alt sind Sie?"
+    },
+    {
+      "id": "A1-M02-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich bin achtundzwanzig Jahre alt.",
+      "bn": "আমার বয়স আটাশ বছর।",
+      "grammar": "M02 · Age statement",
+      "alt": [
+        "Ich bin [Zahl] Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M02-D01",
+      "sec": "D",
+      "de": "Hallo! Ich heiße [Name] und ich buchstabiere: [N-A-M-E].",
+      "bn": "হ্যালো! আমার নাম [নাম] এবং আমি বানান করছি: [নাম]।",
+      "grammar": "M01+M02 · Name + ich buchstabiere",
+      "alt": [
+        "Guten Tag! Ich bin [Name]."
+      ]
+    },
+    {
+      "id": "A1-M02-D02",
+      "sec": "D",
+      "de": "Ich bin [Zahl] Jahre alt und komme aus Bangladesch.",
+      "bn": "আমার বয়স [সংখ্যা] বছর এবং আমি বাংলাদেশ থেকে এসেছি।",
+      "grammar": "M01+M02 · Age + Origin",
+      "alt": [
+        "Ich bin dreiundzwanzig Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M02-D03",
+      "sec": "D",
+      "de": "Die Adresse ist [Straße], eins, Dhaka.",
+      "bn": "ঠিকানা হলো [রাস্তা], এক, ঢাকা।",
+      "grammar": "M02 · die Adresse + Number",
+      "alt": [
+        "Die Adresse ist [Straße], zehn, Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M02-D04",
+      "sec": "D",
+      "de": "Die Telefonnummer ist null, eins, sieben, acht, neun.",
+      "bn": "ফোন নম্বর হলো শূন্য, এক, সাত, আট, নয়।",
+      "grammar": "M02 · die Telefonnummer + Digits",
+      "alt": [
+        "Die Telefonnummer ist null, eins, sechs, vier."
+      ]
+    },
+    {
+      "id": "A1-M02-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Tag! Ich komme aus Dhaka und bin vierundzwanzig.",
+      "bn": "শুভ দিন! আমি ঢাকা থেকে এসেছি এবং আমার বয়স চব্বিশ।",
+      "grammar": "Spiral M01 (kommen/sein) + M02 (24)",
+      "alt": [
+        "Hallo! Ich komme aus Bangladesch und bin zwanzig."
+      ]
+    },
+    {
+      "id": "A1-M02-E02",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Du kommst aus München und du wohnst gut.",
+      "bn": "তুমি মিউনিখ থেকে এসেছ এবং তুমি ভালোভাবে থাকো।",
+      "grammar": "Spiral M01 (du kommst) + G-A1-02 (du wohnst)",
+      "alt": [
+        "Du kommst aus Deutschland und wohnst gut."
+      ]
+    },
+    {
+      "id": "A1-M02-E03",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Er heißt Karim, er ist dreißig und lernt gut.",
+      "bn": "তার নাম করিম, তার বয়স ত্রিশ এবং সে ভালোভাবে শেখে।",
+      "grammar": "Spiral M01 (er heißt/ist) + G-A1-02 (er lernt)",
+      "alt": [
+        "Er heißt Rahim und er lernt gut."
+      ]
+    },
+    {
+      "id": "A1-M02-E04",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Wir kommen aus Bangladesch und wir wohnen gut.",
+      "bn": "আমরা বাংলাদেশ থেকে এসেছি এবং আমরা ভালোভাবে থাকি।",
+      "grammar": "Spiral M01 (wir kommen) + G-A1-02 (wir wohnen)",
+      "alt": [
+        "Wir sind aus Dhaka und wohnen gut."
+      ]
+    },
+    {
+      "id": "A1-M02-E05",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Ihr seid aus Deutschland und ihr lernt gut.",
+      "bn": "তোমরা জার্মানি থেকে এসেছ এবং তোমরা ভালোভাবে শেখো।",
+      "grammar": "Spiral M01 (ihr seid) + G-A1-02 (ihr lernt)",
+      "alt": [
+        "Ihr seid aus München und ihr wohnt gut."
+      ]
+    },
+    {
+      "id": "A1-M02-E06",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Entschuldigung, wie ist Ihr Name? Freut mich!",
+      "bn": "মাফ করবেন, আপনার নাম কী? পরিচিত হয়ে ভালো লাগল!",
+      "grammar": "Spiral M01 (Entschuldigung/Freut mich) + M02 (Ihr Name)",
+      "alt": [
+        "Guten Abend! Wie ist Ihr Name, bitte?"
+      ]
+    }
+  ]
+}

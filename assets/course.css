@@ -222,3 +222,26 @@ td b{color:var(--route)}
 .app-footer{max-width:860px;margin:0 auto;padding:0 16px 40px;font-size:15px;color:var(--muted)}
 .app-footer a{text-decoration:underline;text-underline-offset:2px}
 .soon-card{margin-top:18px;border-left:6px solid var(--signal)}
+
+/* ---- 7th Speaking Milestone Tab ---- */
+.spk-head{background:var(--route-soft);border:1px solid var(--route);border-radius:12px;padding:14px;margin-bottom:14px}
+.spk-head h2{margin:0 0 4px;font-size:22px}
+.spk-badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.spk-badge{font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.spk-badge.ok{background:var(--route);border-color:var(--route);color:#fff}
+.spk-sec{margin-top:18px}
+.spk-sec h3{margin:0 0 4px;font-size:21px}
+.spk-list{display:grid;gap:8px;margin-top:10px}
+.spk-item{display:flex;align-items:flex-start;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.spk-item .spk-body{flex:1;min-width:0}
+.spk-item .spk-q{padding:6px 10px;border-radius:8px;background:var(--chip);margin-bottom:8px;font-size:15.5px}
+.spk-item .spk-q .g{font-weight:600}
+.spk-item .spk-a .g{font-weight:700;font-size:17.5px}
+.spk-item .spk-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+.spk-tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--chip);border:1px solid var(--line);color:var(--muted)}
+.spk-tag.spiral{background:var(--route-soft);border-color:var(--route);color:var(--route)}
+.spk-alt{font-size:13.5px;color:var(--muted);margin-top:4px}
+.spk-alt b{color:var(--ink);font-weight:600}
+.spk-hide-de .spk-a .g,.spk-hide-de .spk-de-hide{filter:blur(7px);user-select:none;cursor:pointer;transition:filter .2s}
+.spk-hide-de .spk-item.peek .spk-a .g,.spk-hide-de .line.peek .spk-de-hide{filter:none}
+.spk-hide-bn .spk-bn-hide{display:none}

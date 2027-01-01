@@ -1,0 +1,398 @@
+{
+  "module": 13,
+  "roleplay_scenario_bn": "আপনি জার্মানির একটি কাপড়ের দোকানে শীতের জন্য একটি জ্যাকেট ও শার্ট খুঁজছেন। বিক্রেতা (AI) আপনাকে সাইজ, রং ও ট্রায়াল (anprobieren) সম্পর্কে প্রশ্ন করবেন, আর আপনি পছন্দ জানিয়ে কিনবেন।",
+  "monologue_prompt_bn": "আপনার পছন্দের পোশাক, রং এবং গতকালের কাপড় কেনার অভিজ্ঞতা নিয়ে একটানা ৪টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A1-M13-A01",
+      "sec": "A",
+      "de": "Dieser Pullover ist blau und gefällt mir sehr gut.",
+      "bn": "এই সোয়েটারটি নীল এবং এটি আমার খুব পছন্দ হয়েছে।",
+      "grammar": "dies- (Nom. m.) + gefallen + Dativ (mir)",
+      "alt": [
+        "Dieser Pullover ist grün und gefällt mir sehr gut.",
+        "Der Pullover ist blau und gefällt mir."
+      ]
+    },
+    {
+      "id": "A1-M13-A02",
+      "sec": "A",
+      "de": "Ich suche eine Hose und eine Jacke in Schwarz.",
+      "bn": "আমি কালো রঙের একটি প্যান্ট ও একটি জ্যাকেট খুঁজছি।",
+      "grammar": "Akkusativ (eine) + Kleidung & Farben",
+      "alt": [
+        "Ich suche eine Jacke in Blau.",
+        "Ich suche eine Hose in Schwarz."
+      ]
+    },
+    {
+      "id": "A1-M13-A03",
+      "sec": "A",
+      "de": "Dieses Kleid ist gelb, aber es ist zu groß.",
+      "bn": "এই ড্রেসটি হলুদ, কিন্তু এটি বেশি বড়।",
+      "grammar": "dies- (Nom. n.) + Personalpronomen (es)",
+      "alt": [
+        "Dieses Kleid ist rot, aber es ist zu klein."
+      ]
+    },
+    {
+      "id": "A1-M13-A04",
+      "sec": "A",
+      "de": "Kann ich dieses T-Shirt und diesen Rock anprobieren?",
+      "bn": "আমি কি এই টি-শার্টটি এবং এই স্কার্টটি পরে দেখতে পারি?",
+      "grammar": "Modalverb können + dies- (Akk. n./m.)",
+      "alt": [
+        "Kann ich das anprobieren?",
+        "Kann ich diesen Rock anprobieren?"
+      ]
+    },
+    {
+      "id": "A1-M13-A05",
+      "sec": "A",
+      "de": "Diese Schuhe sind weiß und gefallen mir sehr.",
+      "bn": "এই জুতাগুলো সাদা এবং এগুলো আমার খুব পছন্দ হয়েছে।",
+      "grammar": "dies- (Pl.) + gefallen (Pl.) + Dativ (mir)",
+      "alt": [
+        "Die Schuhe sind schwarz und gefallen mir."
+      ]
+    },
+    {
+      "id": "A1-M13-A06",
+      "sec": "A",
+      "de": "Der Pullover ist schön, ich nehme ihn.",
+      "bn": "সোয়েটারটি সুন্দর, আমি এটা নিচ্ছি।",
+      "grammar": "Akkusativ-Pronomen (ihn)",
+      "alt": [
+        "Das Hemd ist schön, ich nehme es.",
+        "Die Jacke ist schön, ich nehme sie."
+      ]
+    },
+    {
+      "id": "A1-M13-B01",
+      "sec": "B",
+      "q_de": "Welche Größe haben Sie?",
+      "q_bn": "আপনার সাইজ কত?",
+      "de": "Ich habe Größe vierzig.",
+      "bn": "আমার সাইজ ৪০।",
+      "grammar": "welch- (Akk. f.) + Größe",
+      "alt": [
+        "Ich habe Größe achtunddreißig.",
+        "Ich habe Größe [Größe]."
+      ]
+    },
+    {
+      "id": "A1-M13-B02",
+      "sec": "B",
+      "q_de": "Wie gefällt dir dieses Hemd?",
+      "q_bn": "এই শার্টটি তোমার কেমন লাগছে?",
+      "de": "Es gefällt mir gut, aber es ist teuer.",
+      "bn": "এটি আমার ভালো লাগছে, কিন্তু দাম বেশি।",
+      "grammar": "gefallen + Dativ (dir / mir) + dies-",
+      "alt": [
+        "Es gefällt mir sehr gut.",
+        "Es gefällt mir nicht."
+      ]
+    },
+    {
+      "id": "A1-M13-B03",
+      "sec": "B",
+      "q_de": "Welchen Pullover nehmen Sie?",
+      "q_bn": "আপনি কোন সোয়েটারটি নিচ্ছেন?",
+      "de": "Ich nehme diesen Pullover in Grün.",
+      "bn": "আমি সবুজ রঙের এই সোয়েটারটি নিচ্ছি।",
+      "grammar": "welch- / dies- (Akk. m.)",
+      "alt": [
+        "Ich nehme ihn in Blau.",
+        "Ich nehme diesen Pullover in Rot."
+      ]
+    },
+    {
+      "id": "A1-M13-B04",
+      "sec": "B",
+      "q_de": "Gefällt ihm diese Jacke in Rot?",
+      "q_bn": "লাল রঙের এই জ্যাকেটটি কি তার পছন্দ হয়েছে?",
+      "de": "Ja, sie gefällt ihm sehr gut.",
+      "bn": "হ্যাঁ, এটি তার খুব পছন্দ হয়েছে।",
+      "grammar": "Personalpronomen (sie / ihm) + gefallen",
+      "alt": [
+        "Nein, sie gefällt ihm nicht.",
+        "Ja, sie gefällt ihm."
+      ]
+    },
+    {
+      "id": "A1-M13-B05",
+      "sec": "B",
+      "q_de": "Welches Kleid gefällt ihr?",
+      "q_bn": "কোন ড্রেসটি তার (মেয়েটির) পছন্দ?",
+      "de": "Dieses Kleid in Rot gefällt ihr sehr.",
+      "bn": "লাল রঙের এই ড্রেসটি তার খুব পছন্দ।",
+      "grammar": "welch- / dies- (Nom. n.) + Dativ (ihr)",
+      "alt": [
+        "Das Kleid in Gelb gefällt ihr.",
+        "Dieses Kleid gefällt ihr gut."
+      ]
+    },
+    {
+      "id": "A1-M13-B06",
+      "sec": "B",
+      "q_de": "Gefallen euch diese Schuhe?",
+      "q_bn": "তোমাদের কি এই জুতাগুলো পছন্দ হয়েছে?",
+      "de": "Ja, sie gefallen uns sehr gut.",
+      "bn": "হ্যাঁ, এগুলো আমাদের খুব পছন্দ হয়েছে।",
+      "grammar": "Dativ-Pronomen Plural (euch / uns) + gefallen",
+      "alt": [
+        "Nein, sie gefallen uns nicht.",
+        "Ja, sie gefallen uns."
+      ]
+    },
+    {
+      "id": "A1-M13-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Kann ich Ihnen helfen?",
+      "bn": "শুভ দিন! আমি কি আপনাকে সাহায্য করতে পারি?",
+      "grammar": "Modalverb können + Dativ (Ihnen) + helfen"
+    },
+    {
+      "id": "A1-M13-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, bitte. Ich suche eine Jacke für den Winter.",
+      "bn": "হ্যাঁ, দয়া করে। আমি শীতের জন্য একটি জ্যাকেট খুঁজছি।",
+      "grammar": "Akkusativ + Präposition für",
+      "alt": [
+        "Ja, ich suche Kleidung für den Winter.",
+        "Ja, bitte. Ich suche eine Jacke."
+      ]
+    },
+    {
+      "id": "A1-M13-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Welche Größe haben Sie?",
+      "bn": "আপনার সাইজ কত?",
+      "grammar": "welch- (Akk. f.)"
+    },
+    {
+      "id": "A1-M13-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Größe zweiundvierzig. Haben Sie diese Jacke auch in Blau?",
+      "bn": "সাইজ ৪২। এই জ্যাকেটটি কি নীল রঙেও আছে?",
+      "grammar": "dies- (Akk. f.) + Ja/Nein-Frage",
+      "alt": [
+        "Größe [Größe]. Haben Sie sie auch in Schwarz?"
+      ]
+    },
+    {
+      "id": "A1-M13-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ja, hier. Möchten Sie sie anprobieren?",
+      "bn": "হ্যাঁ, এই যে। আপনি কি এটি পরে দেখতে চান?",
+      "grammar": "möchten + Akkusativ-Pronomen (sie)"
+    },
+    {
+      "id": "A1-M13-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, gern. Kann ich auch dieses Hemd anprobieren?",
+      "bn": "হ্যাঁ, অবশ্যই। আমি কি এই শার্টটিও পরে দেখতে পারি?",
+      "grammar": "Modalverb können + dies- (Akk. n.)",
+      "alt": [
+        "Ja, gern. Ich möchte sie anprobieren."
+      ]
+    },
+    {
+      "id": "A1-M13-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Natürlich! Wie gefällt Ihnen diese Jacke?",
+      "bn": "অবশ্যই! এই জ্যাকেটটি আপনার কেমন লাগল?",
+      "grammar": "gefallen + Dativ (Ihnen) + dies-"
+    },
+    {
+      "id": "A1-M13-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Sie gefällt mir sehr gut. Ich nehme sie und bezahle mit Karte.",
+      "bn": "এটি আমার খুব পছন্দ হয়েছে। আমি এটি নিচ্ছি এবং কার্ডে টাকা দেব।",
+      "grammar": "gefallen + mir / Akk. sie / mit Karte",
+      "alt": [
+        "Sie gefällt mir. Ich nehme sie und bezahle bar."
+      ]
+    },
+    {
+      "id": "A1-M13-D01",
+      "sec": "D",
+      "de": "Ich kaufe gern Kleidung in Schwarz, Weiß und Blau.",
+      "bn": "আমি কালো, সাদা ও নীল রঙের পোশাক কিনতে পছন্দ করি।",
+      "grammar": "gern + Kleidung & Farben",
+      "alt": [
+        "Ich kaufe gern Kleidung in Blau und Grün."
+      ]
+    },
+    {
+      "id": "A1-M13-D02",
+      "sec": "D",
+      "de": "Gestern habe ich einen Rock und ein T-Shirt gekauft.",
+      "bn": "গতকাল আমি একটি স্কার্ট ও একটি টি-শার্ট কিনেছি।",
+      "grammar": "Perfekt (haben + gekauft) + Akkusativ",
+      "alt": [
+        "Gestern habe ich eine Hose und ein Hemd gekauft."
+      ]
+    },
+    {
+      "id": "A1-M13-D03",
+      "sec": "D",
+      "de": "Der Rock ist grün und gefällt mir sehr gut.",
+      "bn": "স্কার্টটি সবুজ এবং আমার খুব পছন্দ হয়েছে।",
+      "grammar": "gefallen + Dativ (mir)",
+      "alt": [
+        "Das Hemd ist weiß und gefällt mir sehr gut."
+      ]
+    },
+    {
+      "id": "A1-M13-D04",
+      "sec": "D",
+      "de": "Das T-Shirt kostet zehn Euro und ist sehr billig.",
+      "bn": "টি-শার্টটির দাম দশ ইউরো এবং এটি বেশ সস্তা।",
+      "grammar": "kosten + Adjektiv (Prädikativ)",
+      "alt": [
+        "Die Kleidung ist nicht teuer und gefällt mir."
+      ]
+    },
+    {
+      "id": "A1-M13-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Tag! Ich heiße [Name] und komme aus Bangladesch.",
+      "bn": "শুভ দিন! আমার নাম [Name] এবং আমি বাংলাদেশ থেকে এসেছি।",
+      "grammar": "heißen + kommen aus",
+      "alt": [
+        "Hallo! Ich bin [Name] und komme aus Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M13-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Ich bin fünfundzwanzig Jahre alt und wohne in [Stadt].",
+      "bn": "আমার বয়স পঁচিশ বছর এবং আমি [Stadt]-এ থাকি।",
+      "grammar": "sein + Zahlen + wohnen in",
+      "alt": [
+        "Ich bin [Alter] Jahre alt und lerne Deutsch."
+      ]
+    },
+    {
+      "id": "A1-M13-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Meine Schwester ist verheiratet und hat zwei Kinder.",
+      "bn": "আমার বোন বিবাহিত এবং তার দুটি সন্তান আছে।",
+      "grammar": "Possessivartikel (meine) + haben + Plural",
+      "alt": [
+        "Mein Bruder ist ledig und wohnt in Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M13-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Ich möchte einen Kaffee ohne Zucker und ein Brötchen mit Käse.",
+      "bn": "আমি চিনি ছাড়া এক কাপ কফি ও পনির দিয়ে একটি ব্রোটশেন চাই।",
+      "grammar": "möchten + Akkusativ + ohne / mit",
+      "alt": [
+        "Ich möchte einen Tee und eine Suppe."
+      ]
+    },
+    {
+      "id": "A1-M13-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Wie viel kostet dieser Pullover? Er kostet dreißig Euro.",
+      "bn": "এই সোয়েটারটির দাম কত? এটির দাম ত্রিশ ইউরো।",
+      "grammar": "W-Frage + dies- (Nom. m.) + kosten",
+      "alt": [
+        "Wie viel kostet diese Hose? Sie kostet vierzig Euro."
+      ]
+    },
+    {
+      "id": "A1-M13-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "In meiner Wohnung gibt es keinen Balkon, aber die Küche ist hell.",
+      "bn": "আমার ফ্ল্যাটে কোনো বারান্দা নেই, কিন্তু রান্নাঘরটি বেশ আলোকিত।",
+      "grammar": "es gibt + Negation (keinen) + aber",
+      "alt": [
+        "Meine Wohnung ist klein, aber sehr hell."
+      ]
+    },
+    {
+      "id": "A1-M13-E07",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Ich stehe um sieben Uhr auf und frühstücke mit meiner Familie.",
+      "bn": "আমি সকাল সাতটায় ঘুম থেকে উঠি এবং পরিবারের সাথে নাশতা করি।",
+      "grammar": "Trennbares Verb (aufstehen) + Uhrzeit",
+      "alt": [
+        "Um acht Uhr stehe ich auf und trinke Kaffee."
+      ]
+    },
+    {
+      "id": "A1-M13-E08",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Ich arbeite seit zwei Jahren als Elektriker bei einer Firma.",
+      "bn": "আমি দুই বছর ধরে একটি কোম্পানিতে ইলেকট্রিশিয়ান হিসেবে কাজ করছি।",
+      "grammar": "Beruf (ohne Artikel) + seit / bei + Dativ",
+      "alt": [
+        "Ich arbeite seit einem Jahr als Pflegerin."
+      ]
+    },
+    {
+      "id": "A1-M13-E09",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Mit welchem Bus fährst du? Ich fahre mit diesem Bus zum Bahnhof.",
+      "bn": "তুমি কোন বাসে যাচ্ছ? আমি এই বাসে স্টেশনে যাচ্ছি।",
+      "grammar": "mit + Dativ + welch-/dies- (Dat. m.)",
+      "alt": [
+        "Ich fahre mit der U-Bahn zur Arbeit."
+      ]
+    },
+    {
+      "id": "A1-M13-E10",
+      "sec": "E",
+      "from_m": "10",
+      "de": "Ich bin krank und muss heute zu Hause bleiben.",
+      "bn": "আমি অসুস্থ এবং আজ আমাকে বাসায় থাকতে হবে।",
+      "grammar": "Modalverb müssen + Infinitiv am Ende",
+      "alt": [
+        "Ich habe Fieber und kann heute nicht arbeiten."
+      ]
+    },
+    {
+      "id": "A1-M13-E11",
+      "sec": "E",
+      "from_m": "11",
+      "de": "Im Sommer ist es warm und ich schwimme sehr gern.",
+      "bn": "গ্রীষ্মকালে গরম থাকে এবং আমি সাঁতার কাটতে খুব পছন্দ করি।",
+      "grammar": "Jahreszeit (im) + gern",
+      "alt": [
+        "Im Winter ist es kalt und ich lese gern."
+      ]
+    },
+    {
+      "id": "A1-M13-E12",
+      "sec": "E",
+      "from_m": "12",
+      "de": "Gestern habe ich dich eingeladen und wir haben zusammen gekocht.",
+      "bn": "গতকাল আমি তোমাকে দাওয়াত দিয়েছিলাম এবং আমরা একসাথে রান্না করেছি।",
+      "grammar": "Perfekt + Akkusativ-Pronomen (dich)",
+      "alt": [
+        "Gestern habe ich ihnen den Pullover geschickt."
+      ]
+    }
+  ]
+}

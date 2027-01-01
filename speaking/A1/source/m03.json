@@ -1,0 +1,324 @@
+{
+  "module": 3,
+  "roleplay_scenario_bn": "জার্মান ক্লাসের বিরতিতে একজন সহপাঠী আপনার পরিবার, ভাই-বোন এবং বৈবাহিক অবস্থা সম্পর্কে জানতে চাইছেন।",
+  "monologue_prompt_bn": "৪টি ছোট জার্মান বাক্যে একটানা আপনার পরিবারের পরিচয় দিন: আপনার পরিবার কোথা থেকে এসেছে, মা-বাবার বয়স, ভাই-বোন এবং বৈবাহিক অবস্থা।",
+  "items": [
+    {
+      "id": "A1-M03-A01",
+      "sec": "A",
+      "de": "Das ist meine Familie.",
+      "bn": "এটি আমার পরিবার।",
+      "grammar": "G-A1-03 · Possessive meine (die Familie)",
+      "alt": [
+        "Meine Familie ist aus Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M03-A02",
+      "sec": "A",
+      "de": "Mein Vater heißt [Name] und meine Mutter heißt [Name].",
+      "bn": "আমার বাবার নাম [নাম] এবং আমার মায়ের নাম [নাম]।",
+      "grammar": "G-A1-03 · mein (der) vs. meine (die)",
+      "alt": [
+        "Der Vater heißt Rahim und die Mutter heißt Nadia."
+      ]
+    },
+    {
+      "id": "A1-M03-A03",
+      "sec": "A",
+      "de": "Ich habe einen Bruder und zwei Schwestern.",
+      "bn": "আমার একজন ভাই এবং দুজন বোন আছে।",
+      "grammar": "G-A1-04a + G-A1-05a · haben + einen / Plural",
+      "alt": [
+        "Ich habe eine Schwester und einen Bruder."
+      ]
+    },
+    {
+      "id": "A1-M03-A04",
+      "sec": "A",
+      "de": "Ich bin verheiratet und habe ein Kind.",
+      "bn": "আমি বিবাহিত এবং আমার একটি সন্তান আছে।",
+      "grammar": "G-A1-03 · verheiratet + haben + ein (das)",
+      "alt": [
+        "Ich bin ledig."
+      ]
+    },
+    {
+      "id": "A1-M03-A05",
+      "sec": "A",
+      "de": "Wir haben einen Sohn und eine Tochter.",
+      "bn": "আমাদের একটি ছেলে এবং একটি মেয়ে আছে।",
+      "grammar": "G-A1-04a · wir haben + einen / eine",
+      "alt": [
+        "Unser Sohn heißt Karim und unsere Tochter heißt Nadia."
+      ]
+    },
+    {
+      "id": "A1-M03-A06",
+      "sec": "A",
+      "de": "Die Eltern wohnen gut und sind aus Bangladesch.",
+      "bn": "মা-বাবা ভালোভাবে থাকেন এবং বাংলাদেশ থেকে এসেছেন।",
+      "grammar": "G-A1-05a · Plural article die (die Eltern)",
+      "alt": [
+        "Meine Eltern kommen aus Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M03-A07",
+      "sec": "A",
+      "de": "Der Mann ist verheiratet und die Frau ist ledig.",
+      "bn": "পুরুষটি বিবাহিত এবং নারীটি অবিবাহিত।",
+      "grammar": "G-A1-03 · der/die + verheiratet/ledig",
+      "alt": [
+        "Er ist verheiratet und sie ist ledig."
+      ]
+    },
+    {
+      "id": "A1-M03-B01",
+      "sec": "B",
+      "q_de": "Hast du Geschwister?",
+      "q_bn": "তোমার কি ভাই-বোন আছে?",
+      "de": "Ja, ich habe eine Schwester.",
+      "bn": "হ্যাঁ, আমার একজন বোন আছে।",
+      "grammar": "G-A1-03 · haben (hast du / ich habe)",
+      "alt": [
+        "Ja, ich habe einen Bruder."
+      ]
+    },
+    {
+      "id": "A1-M03-B02",
+      "sec": "B",
+      "q_de": "Sind Sie verheiratet?",
+      "q_bn": "আপনি কি বিবাহিত?",
+      "de": "Nein, ich bin ledig.",
+      "bn": "না, আমি অবিবাহিত।",
+      "grammar": "G-A1-01 + M03 · Marital status (ledig / geschieden)",
+      "alt": [
+        "Ja, ich bin verheiratet.",
+        "Nein, geschieden."
+      ]
+    },
+    {
+      "id": "A1-M03-B03",
+      "sec": "B",
+      "q_de": "Wie heißt deine Mutter?",
+      "q_bn": "তোমার মায়ের নাম কী?",
+      "de": "Meine Mutter heißt [Name].",
+      "bn": "আমার মায়ের নাম [নাম]।",
+      "grammar": "G-A1-03 · deine vs. meine (feminine)",
+      "alt": [
+        "Sie heißt [Name]."
+      ]
+    },
+    {
+      "id": "A1-M03-B04",
+      "sec": "B",
+      "q_de": "Wie heißt Ihr Mann?",
+      "q_bn": "আপনার স্বামীর নাম কী?",
+      "de": "Mein Mann heißt Rahim.",
+      "bn": "আমার স্বামীর নাম রহিম।",
+      "grammar": "G-A1-03 · Ihr vs. mein (masculine)",
+      "alt": [
+        "Mein Mann heißt [Name]."
+      ]
+    },
+    {
+      "id": "A1-M03-B05",
+      "sec": "B",
+      "q_de": "Hat dein Bruder ein Kind?",
+      "q_bn": "তোমার ভাইয়ের কি একটি সন্তান আছে?",
+      "de": "Ja, er hat einen Sohn.",
+      "bn": "হ্যাঁ, তার একটি ছেলে আছে।",
+      "grammar": "G-A1-03 + G-A1-04a · er hat + einen Sohn",
+      "alt": [
+        "Ja, er hat eine Tochter."
+      ]
+    },
+    {
+      "id": "A1-M03-B06",
+      "sec": "B",
+      "q_de": "Habt ihr Geschwister?",
+      "q_bn": "তোমাদের কি ভাই-বোন আছে?",
+      "de": "Ja, wir haben zwei Schwestern.",
+      "bn": "হ্যাঁ, আমাদের দুজন বোন আছে।",
+      "grammar": "G-A1-03 + G-A1-05a · ihr habt / wir haben",
+      "alt": [
+        "Ja, wir haben einen Bruder."
+      ]
+    },
+    {
+      "id": "A1-M03-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Hast du Geschwister?",
+      "bn": "হ্যালো! তোমার কি ভাই-বোন আছে?",
+      "grammar": "G-A1-03 · hast du (informal)"
+    },
+    {
+      "id": "A1-M03-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, ich habe einen Bruder und zwei Schwestern.",
+      "bn": "হ্যাঁ, আমার একজন ভাই আর দুজন বোন আছে।",
+      "grammar": "G-A1-04a + G-A1-05a · einen Bruder / zwei Schwestern",
+      "alt": [
+        "Ja, ich habe eine Schwester."
+      ]
+    },
+    {
+      "id": "A1-M03-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Bist du verheiratet?",
+      "bn": "তুমি কি বিবাহিত?",
+      "grammar": "G-A1-01 + M03 · verheiratet"
+    },
+    {
+      "id": "A1-M03-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, meine Frau heißt Nadia. Wir haben eine Tochter.",
+      "bn": "হ্যাঁ, আমার স্ত্রীর নাম নাদিয়া। আমাদের একটি মেয়ে আছে।",
+      "grammar": "G-A1-03 · meine Frau / wir haben",
+      "alt": [
+        "Nein, ich bin ledig."
+      ]
+    },
+    {
+      "id": "A1-M03-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Wie alt ist eure Tochter?",
+      "bn": "তোমাদের মেয়ের বয়স কত?",
+      "grammar": "G-A1-03 · Possessive eure (euer → eure)"
+    },
+    {
+      "id": "A1-M03-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Unsere Tochter ist drei Jahre alt.",
+      "bn": "আমাদের মেয়ের বয়স তিন বছর।",
+      "grammar": "G-A1-03 + M02 · unsere Tochter + Age",
+      "alt": [
+        "Sie ist drei Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M03-D01",
+      "sec": "D",
+      "de": "Meine Familie kommt aus Bangladesch.",
+      "bn": "আমার পরিবার বাংলাদেশ থেকে এসেছে।",
+      "grammar": "G-A1-03 + G-A1-02a · meine Familie + kommt",
+      "alt": [
+        "Meine Eltern kommen aus Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M03-D02",
+      "sec": "D",
+      "de": "Mein Vater ist sechzig und meine Mutter ist fünfundfünfzig.",
+      "bn": "আমার বাবার বয়স ষাট এবং আমার মায়ের বয়স পঞ্চান্ন।",
+      "grammar": "G-A1-03 + M02 · mein/meine + Numbers",
+      "alt": [
+        "Mein Vater heißt [Name]."
+      ]
+    },
+    {
+      "id": "A1-M03-D03",
+      "sec": "D",
+      "de": "Ich habe Geschwister: einen Bruder und eine Schwester.",
+      "bn": "আমার ভাই-বোন আছে: একজন ভাই এবং একজন বোন।",
+      "grammar": "G-A1-04a · haben + einen / eine",
+      "alt": [
+        "Ich habe zwei Schwestern."
+      ]
+    },
+    {
+      "id": "A1-M03-D04",
+      "sec": "D",
+      "de": "Ich bin verheiratet und meine Frau heißt [Name].",
+      "bn": "আমি বিবাহিত এবং আমার স্ত্রীর নাম [নাম]।",
+      "grammar": "G-A1-03 · verheiratet + meine Frau",
+      "alt": [
+        "Ich bin ledig und wohne gut."
+      ]
+    },
+    {
+      "id": "A1-M03-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Tag! Mein Bruder kommt aus Bangladesch.",
+      "bn": "শুভ দিন! আমার ভাই বাংলাদেশ থেকে এসেছে।",
+      "grammar": "Spiral M01 (kommen aus) + G-A1-03 (mein Bruder)",
+      "alt": [
+        "Hallo! Meine Schwester kommt aus Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M03-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Meine Schwester ist zweiundzwanzig Jahre alt.",
+      "bn": "আমার বোনের বয়স বাইশ বছর।",
+      "grammar": "Spiral M02 (Age/22) + G-A1-03 (meine Schwester)",
+      "alt": [
+        "Mein Bruder ist dreißig Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M03-E03",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Sein Sohn ist sieben und seine Tochter ist vier.",
+      "bn": "তার ছেলের বয়স সাত এবং তার মেয়ের বয়স চার।",
+      "grammar": "Spiral M02 (Numbers) + G-A1-03 (sein / seine)",
+      "alt": [
+        "Ihr Sohn ist zehn und ihre Tochter ist sechs."
+      ]
+    },
+    {
+      "id": "A1-M03-E04",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Eure Eltern wohnen gut und lernen gut.",
+      "bn": "তোমাদের মা-বাবা ভালোভাবে থাকেন এবং ভালোভাবে শেখেন।",
+      "grammar": "Spiral M02 (wohnen/lernen) + G-A1-03 (eure Eltern)",
+      "alt": [
+        "Unsere Eltern wohnen gut."
+      ]
+    },
+    {
+      "id": "A1-M03-E05",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Das Kind ist fünf Jahre alt und lernt gut.",
+      "bn": "শিশুটির বয়স পাঁচ বছর এবং সে ভালোভাবে শেখে।",
+      "grammar": "Spiral M02 (Age/lernt) + G-A1-03 (das Kind)",
+      "alt": [
+        "Mein Kind ist sechs Jahre alt."
+      ]
+    },
+    {
+      "id": "A1-M03-E06",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Entschuldigung, wie heißt Ihre Frau, bitte?",
+      "bn": "মাফ করবেন, দয়া করে আপনার স্ত্রীর নাম কী?",
+      "grammar": "Spiral M01 (Entschuldigung/heißen) + G-A1-03 (Ihre Frau)",
+      "alt": [
+        "Entschuldigung, wie heißt Ihr Sohn, bitte?"
+      ]
+    },
+    {
+      "id": "A1-M03-E07",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Ich buchstabiere: [N-A-D-I-A]. Das ist meine Frau.",
+      "bn": "আমি বানান করছি: [নাদিয়া]। ইনি আমার স্ত্রী।",
+      "grammar": "Spiral M02 (buchstabieren) + G-A1-03 (meine Frau)",
+      "alt": [
+        "Mein Mann heißt Karim. Ich buchstabiere: [K-A-R-I-M]."
+      ]
+    }
+  ]
+}

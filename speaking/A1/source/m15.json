@@ -1,0 +1,413 @@
+{
+  "module": 15,
+  "roleplay_scenario_bn": "আপনি জার্মানিতে নতুন এসেছেন এবং ঠিকানা নিবন্ধনের (Anmeldung) জন্য সরকারি অফিসে (Amt) গেছেন। কর্মকর্তা (AI) আপনার অ্যাপয়েন্টমেন্ট, পাসপোর্ট ও ফর্ম পূরণ নিয়ে নির্দেশনা দেবেন, আর আপনি ভদ্রভাবে উত্তর ও অনুমতি চাইবেন।",
+  "monologue_prompt_bn": "সরকারি অফিসে (Amt) ঠিকানা নিবন্ধন, ফর্ম পূরণ এবং অফিসের নিয়মকানুন নিয়ে একটানা ৫টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A1-M15-A01",
+      "sec": "A",
+      "de": "Guten Tag, ich möchte mich heute beim Amt anmelden.",
+      "bn": "শুভ দিন, আমি আজ সরকারি অফিসে আমার নাম/ঠিকানা নিবন্ধন করতে চাই।",
+      "grammar": "sich anmelden (mich) + möchten + beim Amt",
+      "alt": [
+        "Ich möchte mich anmelden.",
+        "Ich muss mich beim Amt anmelden."
+      ]
+    },
+    {
+      "id": "A1-M15-A02",
+      "sec": "A",
+      "de": "Hier darf man nicht rauchen, Rauchen ist verboten.",
+      "bn": "এখানে ধূমপান করা যাবে না, ধূমপান নিষিদ্ধ।",
+      "grammar": "dürfen + man + nicht / verboten",
+      "alt": [
+        "Hier darf man nicht rauchen.",
+        "Im Amt ist Rauchen verboten."
+      ]
+    },
+    {
+      "id": "A1-M15-A03",
+      "sec": "A",
+      "de": "Ich muss dieses Formular ausfüllen und unten unterschreiben.",
+      "bn": "আমাকে এই ফর্মটি পূরণ করতে এবং নিচে স্বাক্ষর করতে হবে।",
+      "grammar": "müssen + ausfüllen & unterschreiben",
+      "alt": [
+        "Ich habe das Formular ausgefüllt und unterschrieben."
+      ]
+    },
+    {
+      "id": "A1-M15-A04",
+      "sec": "A",
+      "de": "Mein Vorname ist [Vorname] und mein Nachname ist [Nachname].",
+      "bn": "আমার নামের প্রথম অংশ [Vorname] এবং পদবি [Nachname]।",
+      "grammar": "Formular-Daten (Vorname / Nachname)",
+      "alt": [
+        "Mein Vorname ist Rahim und mein Nachname ist Hossain."
+      ]
+    },
+    {
+      "id": "A1-M15-A05",
+      "sec": "A",
+      "de": "Das Amt ist heute geöffnet, aber morgen ist es geschlossen.",
+      "bn": "সরকারি অফিসটি আজ খোলা আছে, কিন্তু আগামীকাল বন্ধ থাকবে।",
+      "grammar": "Schilder: geöffnet vs. geschlossen",
+      "alt": [
+        "Die Bank ist von neun bis siebzehn Uhr geöffnet."
+      ]
+    },
+    {
+      "id": "A1-M15-A06",
+      "sec": "A",
+      "de": "Warte bitte hier! Sei pünktlich beim Termin!",
+      "bn": "দয়া করে এখানে অপেক্ষা করো এবং অ্যাপয়েন্টমেন্টে সময়মতো থেকো!",
+      "grammar": "du-Imperativ (warte / sei)",
+      "alt": [
+        "Warten Sie bitte hier!",
+        "Seien Sie bitte pünktlich!"
+      ]
+    },
+    {
+      "id": "A1-M15-B01",
+      "sec": "B",
+      "q_de": "Wie sind Ihr Geburtsdatum und Ihr Geburtsort?",
+      "q_bn": "আপনার জন্মতারিখ ও জন্মস্থান কী?",
+      "de": "Mein Geburtsdatum ist [Datum] und mein Geburtsort ist Dhaka.",
+      "bn": "আমার জন্মতারিখ [Datum] এবং আমার জন্মস্থান ঢাকা।",
+      "grammar": "Geburtsdatum & Geburtsort",
+      "alt": [
+        "Mein Geburtsort ist [Stadt] in Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M15-B02",
+      "sec": "B",
+      "q_de": "Wie ist Ihr Familienstand?",
+      "q_bn": "আপনার বৈবাহিক অবস্থা কী?",
+      "de": "Mein Familienstand ist ledig.",
+      "bn": "আমার বৈবাহিক অবস্থা অবিবাহিত।",
+      "grammar": "Familienstand (ledig / verheiratet / geschieden)",
+      "alt": [
+        "Ich bin verheiratet.",
+        "Ich bin ledig."
+      ]
+    },
+    {
+      "id": "A1-M15-B03",
+      "sec": "B",
+      "q_de": "Welche Staatsangehörigkeit haben Sie?",
+      "q_bn": "আপনার নাগরিকত্ব কী?",
+      "de": "Meine Staatsangehörigkeit ist Bangladesch.",
+      "bn": "আমার নাগরিকত্ব বাংলাদেশ।",
+      "grammar": "welch- + Staatsangehörigkeit",
+      "alt": [
+        "Ich komme aus Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M15-B04",
+      "sec": "B",
+      "q_de": "Darf ich hier warten?",
+      "q_bn": "আমি কি এখানে অপেক্ষা করতে পারি?",
+      "de": "Ja, natürlich! Nehmen Sie bitte Platz!",
+      "bn": "হ্যাঁ, অবশ্যই! দয়া করে বসুন!",
+      "grammar": "dürfen (darf) + Sie-Imperativ (Nehmen Sie)",
+      "alt": [
+        "Ja, bitte! Warten Sie hier fünf Minuten."
+      ]
+    },
+    {
+      "id": "A1-M15-B05",
+      "sec": "B",
+      "q_de": "Wo ist der Eingang und wo ist der Ausgang?",
+      "q_bn": "প্রবেশপথ কোথায় আর বের হওয়ার পথ কোথায়?",
+      "de": "Der Eingang ist links und der Ausgang ist rechts.",
+      "bn": "প্রবেশপথ বামে এবং বের হওয়ার পথ ডানে।",
+      "grammar": "Schilder: Eingang & Ausgang + Richtung",
+      "alt": [
+        "Der Eingang ist geradeaus und der Ausgang ist links."
+      ]
+    },
+    {
+      "id": "A1-M15-B06",
+      "sec": "B",
+      "q_de": "Was muss man für die Anmeldung haben?",
+      "q_bn": "ঠিকানা নিবন্ধনের জন্য কী থাকতে হবে?",
+      "de": "Man muss den Pass und das Formular haben.",
+      "bn": "নিবন্ধনের জন্য পাসপোর্ট ও ফর্ম থাকতে হবে।",
+      "grammar": "man + müssen + Anmeldung",
+      "alt": [
+        "Man muss den Ausweis und das Formular haben."
+      ]
+    },
+    {
+      "id": "A1-M15-B07",
+      "sec": "B",
+      "q_de": "Dürfen wir hier essen und trinken?",
+      "q_bn": "আমরা কি এখানে খেতে ও পান করতে পারি?",
+      "de": "Nein, hier dürft ihr leider nicht essen.",
+      "bn": "না, দুঃখিত, তোমরা এখানে খেতে পারবে না।",
+      "grammar": "dürfen (dürfen / dürft) + Negation",
+      "alt": [
+        "Nein, hier darf man nicht essen."
+      ]
+    },
+    {
+      "id": "A1-M15-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Wie kann ich Ihnen helfen?",
+      "bn": "শুভ দিন! আমি আপনাকে কীভাবে সাহায্য করতে পারি?",
+      "grammar": "Höfliche Frage + Dativ (Ihnen)"
+    },
+    {
+      "id": "A1-M15-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Guten Tag! Ich möchte mich anmelden. Ich habe einen Termin um zehn Uhr.",
+      "bn": "শুভ দিন! আমি ঠিকানা নিবন্ধন করতে চাই। দশটায় আমার অ্যাপয়েন্টমেন্ট আছে।",
+      "grammar": "sich anmelden + Termin + Uhrzeit",
+      "alt": [
+        "Ich bin hier für die Anmeldung."
+      ]
+    },
+    {
+      "id": "A1-M15-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Gut. Haben Sie Ihren Pass oder Ihren Ausweis?",
+      "bn": "ভালো। আপনার কি পাসপোর্ট অথবা পরিচয়পত্র আছে?",
+      "grammar": "Possessivartikel im Akkusativ (Ihren)"
+    },
+    {
+      "id": "A1-M15-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, hier sind mein Pass und mein Ausweis.",
+      "bn": "হ্যাঁ, এই যে আমার পাসপোর্ট ও আমার পরিচয়পত্র।",
+      "grammar": "Pass & Ausweis + Nominativ",
+      "alt": [
+        "Ja, hier ist mein Ausweis."
+      ]
+    },
+    {
+      "id": "A1-M15-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Danke. Füllen Sie bitte dieses Formular aus und unterschreiben Sie unten.",
+      "bn": "ধন্যবাদ। দয়া করে এই ফর্মটি পূরণ করুন এবং নিচে স্বাক্ষর করুন।",
+      "grammar": "Sie-Imperativ (trennbar ausfüllen + unterschreiben)"
+    },
+    {
+      "id": "A1-M15-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Darf ich bitte einen Kugelschreiber haben?",
+      "bn": "আমি কি দয়া করে একটি কলম পেতে পারি?",
+      "grammar": "Modalverb dürfen (Darf ich...) + Akkusativ",
+      "alt": [
+        "Kann ich einen Kugelschreiber haben?"
+      ]
+    },
+    {
+      "id": "A1-M15-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Natürlich, bitte! Schreiben Sie Ihr Geburtsdatum und Ihren Geburtsort!",
+      "bn": "অবশ্যই, নিন! আপনার জন্মতারিখ ও জন্মস্থান লিখুন!",
+      "grammar": "Sie-Imperativ (Schreiben Sie)"
+    },
+    {
+      "id": "A1-M15-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich habe alles ausgefüllt und unten unterschrieben. Vielen Dank!",
+      "bn": "আমি সব পূরণ করেছি এবং নিচে স্বাক্ষর করেছি। অনেক ধন্যবাদ!",
+      "grammar": "Perfekt (ausgefüllt / unterschrieben)",
+      "alt": [
+        "Hier ist das Formular. Vielen Dank!"
+      ]
+    },
+    {
+      "id": "A1-M15-D01",
+      "sec": "D",
+      "de": "Heute gehe ich zum Amt, ich habe um neun Uhr einen Termin.",
+      "bn": "আজ আমি সরকারি অফিসে যাচ্ছি, সকাল নয়টায় আমার অ্যাপয়েন্টমেন্ট আছে।",
+      "grammar": "zum Amt + Termin + Uhrzeit",
+      "alt": [
+        "Morgen habe ich einen Termin beim Amt."
+      ]
+    },
+    {
+      "id": "A1-M15-D02",
+      "sec": "D",
+      "de": "Beim Amt in Deutschland muss man sich anmelden.",
+      "bn": "জার্মানিতে সরকারি অফিসে ঠিকানা নিবন্ধন করতে হয়।",
+      "grammar": "man + müssen + sich anmelden",
+      "alt": [
+        "Ich muss mich in [Stadt] anmelden."
+      ]
+    },
+    {
+      "id": "A1-M15-D03",
+      "sec": "D",
+      "de": "Ich nehme meinen Pass, meinen Ausweis und einen Kugelschreiber mit.",
+      "bn": "আমি আমার পাসপোর্ট, পরিচয়পত্র ও একটি কলম সাথে নিই।",
+      "grammar": "Akkusativ (meinen / einen)",
+      "alt": [
+        "Ich habe meinen Pass und meinen Ausweis."
+      ]
+    },
+    {
+      "id": "A1-M15-D04",
+      "sec": "D",
+      "de": "Hier schreibe ich mein Geburtsdatum und meinen Geburtsort.",
+      "bn": "এখানে আমি আমার জন্মতারিখ ও জন্মস্থান লিখি।",
+      "grammar": "schreiben + Akkusativ (Geburtsdatum / Geburtsort)",
+      "alt": [
+        "Ich schreibe meinen Geburtsort und unterschreibe unten."
+      ]
+    },
+    {
+      "id": "A1-M15-D05",
+      "sec": "D",
+      "de": "Im Amt darf man nicht rauchen und man muss pünktlich sein.",
+      "bn": "অফিসে ধূমপান করা নিষেধ এবং সময়মতো থাকতে হয়।",
+      "grammar": "dürfen / müssen + man",
+      "alt": [
+        "Seien Sie pünktlich und nehmen Sie Platz!"
+      ]
+    },
+    {
+      "id": "A1-M15-E01",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Wie schreibt man das? Können Sie Ihre Adresse bitte buchstabieren?",
+      "bn": "এটি কীভাবে লেখে? আপনি কি দয়া করে আপনার ঠিকানা বানান করে বলবেন?",
+      "grammar": "man + buchstabieren + können",
+      "alt": [
+        "Wie schreibt man das? Können Sie das bitte buchstabieren?"
+      ]
+    },
+    {
+      "id": "A1-M15-E02",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Ich bin verheiratet und meine Frau wohnt auch in Deutschland.",
+      "bn": "আমি বিবাহিত এবং আমার স্ত্রীও জার্মানিতে থাকেন।",
+      "grammar": "Familienstand + Possessivartikel",
+      "alt": [
+        "Ich bin ledig und habe keine Kinder."
+      ]
+    },
+    {
+      "id": "A1-M15-E03",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Nimm ein Brötchen mit Käse und einen Kaffee!",
+      "bn": "পনির দিয়ে একটি ব্রোটশেন ও এক কাপ কফি নাও!",
+      "grammar": "du-Imperativ (Nimm) + Akkusativ",
+      "alt": [
+        "Nehmen Sie einen Tee ohne Zucker!"
+      ]
+    },
+    {
+      "id": "A1-M15-E04",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Gehen Sie bitte zur Kasse und bezahlen Sie mit Karte!",
+      "bn": "দয়া করে ক্যাশ কাউন্টারে যান এবং কার্ডে টাকা দিন!",
+      "grammar": "Sie-Imperativ + zur Kasse",
+      "alt": [
+        "Ich bezahle fünfzehn Euro mit Karte."
+      ]
+    },
+    {
+      "id": "A1-M15-E05",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Hier gibt es keinen Tisch, aber nehmen Sie bitte diesen Stuhl!",
+      "bn": "এখানে কোনো টেবিল নেই, তবে দয়া করে এই চেয়ারটি নিন!",
+      "grammar": "es gibt + kein + Sie-Imperativ",
+      "alt": [
+        "Es gibt hier keinen Tisch und keinen Stuhl."
+      ]
+    },
+    {
+      "id": "A1-M15-E06",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Komm mit! Wir kaufen heute um siebzehn Uhr ein.",
+      "bn": "সাথে এসো! আমরা আজ বিকেল পাঁচটায় বাজার করব।",
+      "grammar": "du-Imperativ (Komm mit) + trennbares Verb",
+      "alt": [
+        "Kommt mit! Wir kochen heute zusammen."
+      ]
+    },
+    {
+      "id": "A1-M15-E07",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Schicken Sie bitte Ihren Lebenslauf und Ihre Bewerbung zur Firma!",
+      "bn": "দয়া করে আপনার জীবনবৃত্তান্ত ও আবেদনপত্র কোম্পানিতে পাঠান!",
+      "grammar": "Sie-Imperativ + Bewerbung + zur Firma",
+      "alt": [
+        "Ich schicke meinen Lebenslauf zur Firma."
+      ]
+    },
+    {
+      "id": "A1-M15-E08",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Geh geradeaus bis zur Ampel und dann rechts zur Post!",
+      "bn": "ট্রাফিক সিগন্যাল পর্যন্ত সোজা যাও এবং তারপর ডানে পোস্ট অফিসে যাও!",
+      "grammar": "du-Imperativ (Geh) + Wegbeschreibung",
+      "alt": [
+        "Gehen Sie geradeaus bis zum Bahnhof!"
+      ]
+    },
+    {
+      "id": "A1-M15-E09",
+      "sec": "E",
+      "from_m": "10",
+      "de": "Frau Weber, ich bin krank und kann am Montag leider nicht kommen.",
+      "bn": "মিসেস ওয়েবার, আমি অসুস্থ এবং দুঃখিত, সোমবার আমি আসতে পারব না।",
+      "grammar": "Kurze Nachricht + können + krank",
+      "alt": [
+        "Ich bin krank und schicke die Krankmeldung."
+      ]
+    },
+    {
+      "id": "A1-M15-E10",
+      "sec": "E",
+      "from_m": "12",
+      "de": "Gestern habe ich mich beim Amt angemeldet und lange gewartet.",
+      "bn": "গতকাল আমি সরকারি অফিসে নিবন্ধন করেছি এবং অনেকক্ষণ অপেক্ষা করেছি।",
+      "grammar": "Perfekt (angemeldet / gewartet) + sich",
+      "alt": [
+        "Ich habe gestern dreißig Minuten beim Amt gewartet."
+      ]
+    },
+    {
+      "id": "A1-M15-E11",
+      "sec": "E",
+      "from_m": "13",
+      "de": "Füll dieses Formular aus und unterschreib es unten!",
+      "bn": "এই ফর্মটি পূরণ করো এবং নিচে স্বাক্ষর করো!",
+      "grammar": "du-Imperativ (ausfüllen / unterschreiben) + dies-",
+      "alt": [
+        "Füllen Sie dieses Formular aus!"
+      ]
+    },
+    {
+      "id": "A1-M15-E12",
+      "sec": "E",
+      "from_m": "14",
+      "de": "Wartet bitte! Ich war gestern beim Amt und hatte keinen Termin.",
+      "bn": "দয়া করে তোমরা অপেক্ষা করো! গতকাল আমি অফিসে ছিলাম এবং আমার অ্যাপয়েন্টমেন্ট ছিল না।",
+      "grammar": "ihr-Imperativ (Wartet) + war / hatte",
+      "alt": [
+        "Wir waren gestern beim Amt und hatten einen Termin."
+      ]
+    }
+  ]
+}

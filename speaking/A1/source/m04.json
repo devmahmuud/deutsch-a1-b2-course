@@ -1,0 +1,324 @@
+{
+  "module": 4,
+  "roleplay_scenario_bn": "আপনি জার্মানির একটি ক্যাফেতে বসে খাবার ও পানীয় অর্ডার করছেন। ওয়েটার আপনার কাছে জানতে চাইছেন আপনি কী খাবেন ও পান করবেন।",
+  "monologue_prompt_bn": "৪টি ছোট জার্মান বাক্যে একটানা বলুন আপনি নাস্তা ও খাবারে কী খান, কী পান করেন এবং আর কী অর্ডার করতে চান।",
+  "items": [
+    {
+      "id": "A1-M04-A01",
+      "sec": "A",
+      "de": "Ich möchte einen Kaffee ohne Zucker, bitte.",
+      "bn": "আমি চিনি ছাড়া একটি কফি চাই, দয়া করে।",
+      "grammar": "G-A1-04 + G-M-01 · möchten + einen + ohne",
+      "alt": [
+        "Ich möchte einen Tee mit Milch, bitte."
+      ]
+    },
+    {
+      "id": "A1-M04-A02",
+      "sec": "A",
+      "de": "Ich möchte eine Suppe und ein Brötchen.",
+      "bn": "আমি একটি স্যুপ এবং একটি ছোট রুটি (বান) চাই।",
+      "grammar": "G-A1-04 · Accusative eine (die) / ein (das)",
+      "alt": [
+        "Ich möchte Brot und Käse."
+      ]
+    },
+    {
+      "id": "A1-M04-A03",
+      "sec": "A",
+      "de": "Ich esse Reis mit Fisch und Gemüse.",
+      "bn": "আমি মাছ আর সবজি দিয়ে ভাত খাই।",
+      "grammar": "G-A1-04 · essen (ich esse)",
+      "alt": [
+        "Wir essen Reis mit Hähnchen."
+      ]
+    },
+    {
+      "id": "A1-M04-A04",
+      "sec": "A",
+      "de": "Ich trinke ein Glas Wasser und esse Obst.",
+      "bn": "আমি এক গ্লাস পানি পান করি এবং ফল খাই।",
+      "grammar": "G-A1-04 · Uncountable Wasser/Obst (ein Glas Wasser)",
+      "alt": [
+        "Wir trinken Wasser und essen einen Apfel."
+      ]
+    },
+    {
+      "id": "A1-M04-A05",
+      "sec": "A",
+      "de": "Der Kaffee ist für den Chef.",
+      "bn": "কফিটি বসের জন্য।",
+      "grammar": "G-M-01 + G-A1-04 · für + Accusative den",
+      "alt": [
+        "Der Tee ist für meinen Arbeitgeber."
+      ]
+    },
+    {
+      "id": "A1-M04-A06",
+      "sec": "A",
+      "de": "Anna ist gegen Fleisch, sie isst Gemüse.",
+      "bn": "আনা মাংসের বিপক্ষে, সে সবজি খায়।",
+      "grammar": "G-M-01 + M04 · gegen + irregular isst",
+      "alt": [
+        "Ich bin gegen Zucker."
+      ]
+    },
+    {
+      "id": "A1-M04-B01",
+      "sec": "B",
+      "q_de": "Was möchten Sie essen?",
+      "q_bn": "আপনি কী খেতে চান?",
+      "de": "Ich möchte Hähnchen mit Reis, bitte.",
+      "bn": "আমি ভাতের সাথে মুরগি চাই, দয়া করে।",
+      "grammar": "G-A1-04 · Was möchten Sie …?",
+      "alt": [
+        "Ich möchte Fisch mit Gemüse, bitte."
+      ]
+    },
+    {
+      "id": "A1-M04-B02",
+      "sec": "B",
+      "q_de": "Was möchten Sie trinken?",
+      "q_bn": "আপনি কী পান করতে চান?",
+      "de": "Ich möchte einen Tee, bitte.",
+      "bn": "আমি একটি চা চাই, দয়া করে।",
+      "grammar": "G-A1-04 · Accusative einen Tee",
+      "alt": [
+        "Ich möchte ein Glas Milch, bitte."
+      ]
+    },
+    {
+      "id": "A1-M04-B03",
+      "sec": "B",
+      "q_de": "Was isst du?",
+      "q_bn": "তুমি কী খাচ্ছ?",
+      "de": "Ich esse Brot mit Käse und einen Apfel.",
+      "bn": "আমি পনির দিয়ে রুটি আর একটি আপেল খাচ্ছি।",
+      "grammar": "G-A1-04 · irregular essen (du isst) + einen Apfel",
+      "alt": [
+        "Ich esse ein Brötchen mit Käse."
+      ]
+    },
+    {
+      "id": "A1-M04-B04",
+      "sec": "B",
+      "q_de": "Trinkst du Kaffee mit Milch?",
+      "q_bn": "তুমি কি দুধ দিয়ে কফি পান করো?",
+      "de": "Nein, ich trinke den Kaffee ohne Milch.",
+      "bn": "না, আমি দুধ ছাড়া কফিটি পান করি।",
+      "grammar": "G-A1-04 + G-M-01 · den Kaffee + ohne",
+      "alt": [
+        "Ja, ich trinke Kaffee mit Milch."
+      ]
+    },
+    {
+      "id": "A1-M04-B05",
+      "sec": "B",
+      "q_de": "Möchtet ihr ein Frühstück?",
+      "q_bn": "তোমরা কি সকালের নাস্তা চাও?",
+      "de": "Ja, wir möchten ein Frühstück mit Obst.",
+      "bn": "হ্যাঁ, আমরা ফলসহ সকালের নাস্তা চাই।",
+      "grammar": "G-A1-04 · ihr möchtet / wir möchten + ein Frühstück",
+      "alt": [
+        "Ja, wir möchten Brot, Käse und Tee."
+      ]
+    },
+    {
+      "id": "A1-M04-B06",
+      "sec": "B",
+      "q_de": "Sonst noch etwas?",
+      "q_bn": "আর কিছু লাগবে?",
+      "de": "Nein, danke. Das ist alles.",
+      "bn": "না, ধন্যবাদ। ব্যস, এই সবই।",
+      "grammar": "M04 · Polite ordering closing",
+      "alt": [
+        "Ja, ein Glas Wasser, bitte."
+      ]
+    },
+    {
+      "id": "A1-M04-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Was möchten Sie, bitte?",
+      "bn": "শুভ দিন! আপনি কী নেবেন, দয়া করে?",
+      "grammar": "G-A1-04 · Cafe ordering (Was möchten Sie?)"
+    },
+    {
+      "id": "A1-M04-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich möchte einen Tee und ein Brötchen, bitte.",
+      "bn": "আমি একটি চা এবং একটি ছোট রুটি চাই, দয়া করে।",
+      "grammar": "G-A1-04 · einen (der) + ein (das)",
+      "alt": [
+        "Ich möchte einen Kaffee und eine Suppe, bitte."
+      ]
+    },
+    {
+      "id": "A1-M04-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Mit Milch und Zucker?",
+      "bn": "দুধ আর চিনি দিয়ে?",
+      "grammar": "M04 · mit + uncountable nouns"
+    },
+    {
+      "id": "A1-M04-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Mit Milch, bitte, ohne Zucker.",
+      "bn": "দুধ দিয়ে দিন, চিনি ছাড়া।",
+      "grammar": "G-M-01 · ohne (Accusative preposition)",
+      "alt": [
+        "Ja, mit Milch und Zucker, bitte."
+      ]
+    },
+    {
+      "id": "A1-M04-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Sonst noch etwas?",
+      "bn": "আর কিছু?",
+      "grammar": "M04 · Ordering phrase"
+    },
+    {
+      "id": "A1-M04-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, ein Glas Wasser, bitte. Das ist alles.",
+      "bn": "হ্যাঁ, এক গ্লাস পানি, দয়া করে। ব্যস, এই সবই।",
+      "grammar": "M04 · ein Glas Wasser + Das ist alles",
+      "alt": [
+        "Nein, danke. Das ist alles."
+      ]
+    },
+    {
+      "id": "A1-M04-D01",
+      "sec": "D",
+      "de": "Ich esse ein Frühstück mit Brot und Käse.",
+      "bn": "আমি রুটি আর পনির দিয়ে সকালের নাস্তা করি।",
+      "grammar": "G-A1-04 · ich esse + ein Frühstück",
+      "alt": [
+        "Ich esse ein Brötchen und Obst."
+      ]
+    },
+    {
+      "id": "A1-M04-D02",
+      "sec": "D",
+      "de": "Ich trinke einen Tee mit Milch und Zucker.",
+      "bn": "আমি দুধ ও চিনি দিয়ে একটি চা পান করি।",
+      "grammar": "G-A1-04 · ich trinke + einen Tee",
+      "alt": [
+        "Ich trinke einen Kaffee ohne Zucker."
+      ]
+    },
+    {
+      "id": "A1-M04-D03",
+      "sec": "D",
+      "de": "Wir essen Reis, Fleisch, Fisch und Gemüse.",
+      "bn": "আমরা ভাত, মাংস, মাছ এবং সবজি খাই।",
+      "grammar": "M04 · wir essen + Food vocabulary",
+      "alt": [
+        "Wir essen Reis, Hähnchen und Gemüse."
+      ]
+    },
+    {
+      "id": "A1-M04-D04",
+      "sec": "D",
+      "de": "Ich möchte noch eine Suppe und einen Apfel.",
+      "bn": "আমি আরও একটি স্যুপ এবং একটি আপেল চাই।",
+      "grammar": "G-A1-04 · möchten + eine / einen",
+      "alt": [
+        "Ich möchte noch ein Glas Wasser."
+      ]
+    },
+    {
+      "id": "A1-M04-E01",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Wir kaufen einen Apfel für meinen Vater.",
+      "bn": "আমরা আমার বাবার জন্য একটি আপেল কিনছি।",
+      "grammar": "Spiral M03 (Vater) + G-M-01/G-M-03 (für meinen)",
+      "alt": [
+        "Wir kaufen den Kaffee für meinen Bruder."
+      ]
+    },
+    {
+      "id": "A1-M04-E02",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Meine Mutter isst Suppe und trinkt Wasser.",
+      "bn": "আমার মা স্যুপ খান এবং পানি পান করেন।",
+      "grammar": "Spiral M03 (meine Mutter) + M04 (isst / trinkt)",
+      "alt": [
+        "Mein Vater isst Fisch und trinkt Tee."
+      ]
+    },
+    {
+      "id": "A1-M04-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Unsere Kinder essen Obst und trinken Milch.",
+      "bn": "আমাদের সন্তানেরা ফল খায় এবং দুধ পান করে।",
+      "grammar": "Spiral M03 (unsere + Kinder) + M04 (essen/trinken)",
+      "alt": [
+        "Meine Kinder möchten ein Brötchen und Milch."
+      ]
+    },
+    {
+      "id": "A1-M04-E04",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Ich habe zwei Kinder, sie möchten zwei Brötchen.",
+      "bn": "আমার দুটি সন্তান আছে, ওরা দুটি ছোট রুটি চায়।",
+      "grammar": "Spiral M02 (zwei) + M03 (habe) + G-A1-04 (möchten)",
+      "alt": [
+        "Meine Kinder möchten vier Brötchen."
+      ]
+    },
+    {
+      "id": "A1-M04-E05",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Das Frühstück ist für deinen Bruder und deine Schwester.",
+      "bn": "সকালের নাস্তাটি তোমার ভাই এবং তোমার বোনের জন্য।",
+      "grammar": "Spiral M03 (Bruder/Schwester) + G-M-01/G-M-03 (für deinen/deine)",
+      "alt": [
+        "Das Wasser ist für seinen Sohn."
+      ]
+    },
+    {
+      "id": "A1-M04-E06",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Wir kommen durch Dhaka und essen Reis.",
+      "bn": "আমরা ঢাকার মধ্য দিয়ে আসি এবং ভাত খাই।",
+      "grammar": "Spiral M01 (kommen) + G-M-01 (durch)",
+      "alt": [
+        "Er kommt durch München und trinkt Kaffee."
+      ]
+    },
+    {
+      "id": "A1-M04-E07",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Möchtest du den Fisch für unseren Sohn?",
+      "bn": "তুমি কি আমাদের ছেলের জন্য মাছটি চাও?",
+      "grammar": "Spiral M03 (Sohn) + G-A1-04/G-M-03 (möchtest/den/unseren)",
+      "alt": [
+        "Möchtest du die Suppe für unsere Tochter?"
+      ]
+    },
+    {
+      "id": "A1-M04-E08",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Morgen! Das Obst ist für Ihren Arbeitgeber.",
+      "bn": "শুভ সকাল! ফলগুলো আপনার নিয়োগকর্তার জন্য।",
+      "grammar": "Spiral M01 (Guten Morgen) + G-M-01/G-M-03 (für Ihren)",
+      "alt": [
+        "Guten Tag! Der Kaffee ist für Ihren Chef."
+      ]
+    }
+  ]
+}

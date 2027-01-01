@@ -1,0 +1,378 @@
+{
+  "module": 11,
+  "roleplay_scenario_bn": "অফিসের বিরতিতে আপনার একজন জার্মান সহকর্মী আপনার শখ ও আজকের আবহাওয়া নিয়ে গল্প করছেন। AI সহকর্মীর ভূমিকায় কথা বলবে।",
+  "monologue_prompt_bn": "আপনার অবসর সময়, শখ এবং চারটি ঋতু (বসন্ত, গ্রীষ্ম, শরৎ, শীত) ও আবহাওয়া সম্পর্কে ৬টি বাক্যে বলুন।",
+  "items": [
+    {
+      "id": "A1-M11-A01",
+      "sec": "A",
+      "de": "In der Freizeit spiele ich gern Fußball und Cricket.",
+      "bn": "অবসর সময়ে আমি ফুটবল ও ক্রিকেট খেলতে পছন্দ করি।",
+      "grammar": "gern + V2-Wortstellung",
+      "alt": [
+        "Ich spiele gerne Fußball.",
+        "Mein Hobby ist Fußball."
+      ]
+    },
+    {
+      "id": "A1-M11-A02",
+      "sec": "A",
+      "de": "Ich lese gern zu Hause und höre gern Musik.",
+      "bn": "আমি বাসায় বই পড়তে আর গান শুনতে পছন্দ করি।",
+      "grammar": "lesen / hören + gern",
+      "alt": [
+        "Ich höre sehr gern Musik.",
+        "Wir lesen gern zu Hause und hören Musik."
+      ]
+    },
+    {
+      "id": "A1-M11-A03",
+      "sec": "A",
+      "de": "Ich schwimme gern und reise sehr gern mit meiner Familie.",
+      "bn": "আমি সাঁতার কাটতে আর পরিবারের সাথে ভ্রমণ করতে খুব পছন্দ করি।",
+      "grammar": "schwimmen / reisen + gern + Dativ",
+      "alt": [
+        "Ich reise gern nach Deutschland.",
+        "Wir schwimmen und reisen gern."
+      ]
+    },
+    {
+      "id": "A1-M11-A04",
+      "sec": "A",
+      "de": "Ich koche nicht gern, aber ich esse sehr gern.",
+      "bn": "আমি রান্না করতে পছন্দ করি না, কিন্তু খেতে খুব পছন্দ করি।",
+      "grammar": "nicht gern + aber",
+      "alt": [
+        "Ich kaufe nicht gern ein.",
+        "Ich sehe nicht gern fern."
+      ]
+    },
+    {
+      "id": "A1-M11-A05",
+      "sec": "A",
+      "de": "Mein Bruder liest gern und spricht sehr gut Deutsch.",
+      "bn": "আমার ভাই পড়তে পছন্দ করে এবং খুব ভালো জার্মান বলে।",
+      "grammar": "Vokalwechsel: liest (e→ie), spricht (e→i)",
+      "alt": [
+        "Meine Schwester fährt gern mit dem Zug.",
+        "Er schläft lange und liest gern."
+      ]
+    },
+    {
+      "id": "A1-M11-A06",
+      "sec": "A",
+      "de": "Heute ist das Wetter kalt und es regnet.",
+      "bn": "আজ আবহাওয়া ঠান্ডা এবং বৃষ্টি হচ্ছে।",
+      "grammar": "Wetter mit es (es regnet / kalt)",
+      "alt": [
+        "Das Wetter ist heute warm.",
+        "Der Sommer hat viel Sonne."
+      ]
+    },
+    {
+      "id": "A1-M11-B01",
+      "sec": "B",
+      "q_de": "Was machst du gern in der Freizeit?",
+      "q_bn": "অবসরে তুমি কী করতে পছন্দ করো?",
+      "de": "Ich höre gern Musik und spiele gern Fußball.",
+      "bn": "আমি গান শুনতে এবং ফুটবল খেলতে পছন্দ করি।",
+      "grammar": "W-Frage + gern",
+      "alt": [
+        "Ich lese gern und schwimme gern.",
+        "Ich spiele gern Cricket."
+      ]
+    },
+    {
+      "id": "A1-M11-B02",
+      "sec": "B",
+      "q_de": "Was ist dein Hobby?",
+      "q_bn": "তোমার শখ কী?",
+      "de": "Mein Hobby ist Reisen. Ich fahre gern mit dem Zug.",
+      "bn": "আমার শখ ভ্রমণ করা। আমি ট্রেনে যেতে পছন্দ করি।",
+      "grammar": "Hobby + fahren + Dativ (mit dem)",
+      "alt": [
+        "Mein Hobby ist Fußball.",
+        "Ich schwimme und lese sehr gern."
+      ]
+    },
+    {
+      "id": "A1-M11-B03",
+      "sec": "B",
+      "q_de": "Wie ist das Wetter heute?",
+      "q_bn": "আজ আবহাওয়া কেমন?",
+      "de": "Es regnet und es ist sehr kalt.",
+      "bn": "বৃষ্টি হচ্ছে এবং খুব ঠান্ডা।",
+      "grammar": "Wetter: Es regnet / Es ist kalt",
+      "alt": [
+        "Es ist warm und schön.",
+        "Es gibt heute viel Regen."
+      ]
+    },
+    {
+      "id": "A1-M11-B04",
+      "sec": "B",
+      "q_de": "Liest deine Schwester gern?",
+      "q_bn": "তোমার বোন কি বই পড়তে পছন্দ করে?",
+      "de": "Ja, sie liest sehr gern und hört auch gern Musik.",
+      "bn": "হ্যাঁ, সে খুব পড়তে পছন্দ করে আর গানও শুনতে ভালোবাসে।",
+      "grammar": "Vokalwechsel: liest (3. Pers. Sg.)",
+      "alt": [
+        "Nein, sie liest nicht gern.",
+        "Ja, sie liest gern zu Hause."
+      ]
+    },
+    {
+      "id": "A1-M11-B05",
+      "sec": "B",
+      "q_de": "Sprichst du gut Deutsch?",
+      "q_bn": "তুমি কি ভালো জার্মান বলো?",
+      "de": "Ich spreche schon ein bisschen Deutsch und lerne gern.",
+      "bn": "আমি ইতিমধ্যে একটু জার্মান বলি এবং আগ্রহ নিয়ে শিখি।",
+      "grammar": "Vokalwechsel: sprichst / spreche",
+      "alt": [
+        "Ja, ich spreche gut Deutsch.",
+        "Mein Kollege spricht sehr gut Deutsch."
+      ]
+    },
+    {
+      "id": "A1-M11-B06",
+      "sec": "B",
+      "q_de": "Fährst du gern mit dem Auto oder mit dem Zug?",
+      "q_bn": "তুমি কি গাড়িতে নাকি ট্রেনে ভ্রমণ করতে পছন্দ করো?",
+      "de": "Ich fahre sehr gern mit dem Zug.",
+      "bn": "আমি ট্রেনে যেতে খুব পছন্দ করি।",
+      "grammar": "Vokalwechsel: fährst / fahre + Dativ",
+      "alt": [
+        "Ich fahre gern mit dem Auto.",
+        "Ich fahre nicht gern mit dem Bus."
+      ]
+    },
+    {
+      "id": "A1-M11-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo [Name]! Was machst du gern in der Freizeit?",
+      "bn": "হ্যালো [Name]! অবসরে তুমি কী করতে পছন্দ করো?",
+      "grammar": "W-Frage + gern + Freizeit"
+    },
+    {
+      "id": "A1-M11-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Hallo! Ich spiele gern Cricket und ich lese auch gern.",
+      "bn": "হ্যালো! আমি ক্রিকেট খেলতে পছন্দ করি আর পড়তেও পছন্দ করি।",
+      "grammar": "spielen / lesen + gern",
+      "alt": [
+        "Hallo! Ich spiele gern Fußball und höre Musik."
+      ]
+    },
+    {
+      "id": "A1-M11-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Cricket? Das ist in Deutschland nicht so bekannt! Spielst du auch Fußball?",
+      "bn": "ক্রিকেট? জার্মানিতে এটা তেমন পরিচিত নয়! তুমি কি ফুটবলও খেলো?",
+      "grammar": "Negation (nicht so) + Ja/Nein-Frage"
+    },
+    {
+      "id": "A1-M11-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich weiß! Ja, ich spiele auch gern Fußball und schwimme gern.",
+      "bn": "আমি জানি! হ্যাঁ, আমি ফুটবলও খেলতে পছন্দ করি এবং সাঁতার কাটতে ভালোবাসি।",
+      "grammar": "wissen (ich weiß) + gern",
+      "alt": [
+        "Ich weiß. Ich spiele auch Fußball."
+      ]
+    },
+    {
+      "id": "A1-M11-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Schön! Wie ist das Wetter heute? Können wir Fußball spielen?",
+      "bn": "দারুণ! আজ আবহাওয়া কেমন? আমরা কি ফুটবল খেলতে পারি?",
+      "grammar": "Wetterfrage + können + Infinitiv"
+    },
+    {
+      "id": "A1-M11-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Nein, es regnet heute und es ist kalt. Ich bleibe zu Hause.",
+      "bn": "না, আজ বৃষ্টি হচ্ছে আর ঠান্ডা। আমি বাসায় থাকব।",
+      "grammar": "Wetter (es regnet / kalt) + bleiben",
+      "alt": [
+        "Nein, heute gibt es viel Regen. Wir hören Musik zu Hause."
+      ]
+    },
+    {
+      "id": "A1-M11-D01",
+      "sec": "D",
+      "de": "In meiner Freizeit spiele ich gern Fußball und höre Musik.",
+      "bn": "আমার অবসর সময়ে আমি ফুটবল খেলতে এবং গান শুনতে পছন্দ করি।",
+      "grammar": "Dativ (in meiner) + V2 + gern",
+      "alt": [
+        "In der Freizeit lese ich gern und schwimme."
+      ]
+    },
+    {
+      "id": "A1-M11-D02",
+      "sec": "D",
+      "de": "Bei Sonne schwimme ich gern oder fahre mit dem Zug.",
+      "bn": "রোদ থাকলে আমি সাঁতার কাটতে পছন্দ করি অথবা ট্রেনে ঘুরতে যাই।",
+      "grammar": "bei Sonne + V2 + oder",
+      "alt": [
+        "Bei Sonne gehe ich gern zu Fuß."
+      ]
+    },
+    {
+      "id": "A1-M11-D03",
+      "sec": "D",
+      "de": "Bei Regen bleibe ich zu Hause und lese sehr gern.",
+      "bn": "বৃষ্টি হলে আমি বাসায় থাকি এবং খুব আগ্রহ নিয়ে বই পড়ি।",
+      "grammar": "bei Regen + V2 + gern",
+      "alt": [
+        "Bei Regen höre ich Musik und koche."
+      ]
+    },
+    {
+      "id": "A1-M11-D04",
+      "sec": "D",
+      "de": "Der Frühling ist schön und der Sommer ist sehr warm.",
+      "bn": "বসন্ত সুন্দর এবং গ্রীষ্মকাল খুব গরম।",
+      "grammar": "Jahreszeiten + Adjektive",
+      "alt": [
+        "Es ist warm und es gibt viel Sonne."
+      ]
+    },
+    {
+      "id": "A1-M11-D05",
+      "sec": "D",
+      "de": "Der Herbst hat viel Regen und der Winter ist sehr kalt.",
+      "bn": "শরতে অনেক বৃষ্টি হয় এবং শীতকাল খুব ঠান্ডা।",
+      "grammar": "Jahreszeiten + haben / sein",
+      "alt": [
+        "Es regnet viel und es ist kalt."
+      ]
+    },
+    {
+      "id": "A1-M11-D06",
+      "sec": "D",
+      "de": "Meine Familie reist gern und wir sprechen zu Hause Deutsch.",
+      "bn": "আমার পরিবার ভ্রমণ করতে পছন্দ করে এবং আমরা বাসায় জার্মান বলি।",
+      "grammar": "reisen + gern + sprechen",
+      "alt": [
+        "Ihr lest gern und ihr fahrt gern nach München."
+      ]
+    },
+    {
+      "id": "A1-M11-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Hallo, ich heiße [Name]. Ich komme aus Dhaka in Bangladesch.",
+      "bn": "হ্যালো, আমার নাম [Name]। আমি বাংলাদেশের ঢাকা থেকে এসেছি।",
+      "grammar": "Vorstellung: heißen / kommen aus",
+      "alt": [
+        "Guten Tag! Ich bin [Name] und komme aus Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M11-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Ich bin fünfundzwanzig Jahre alt und wohne in Deutschland.",
+      "bn": "আমার বয়স পঁচিশ বছর এবং আমি জার্মানিতে থাকি।",
+      "grammar": "Alter + wohnen in",
+      "alt": [
+        "Ich bin dreißig Jahre alt und wohne in München."
+      ]
+    },
+    {
+      "id": "A1-M11-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Meine Eltern sind verheiratet und mein Bruder fährt gern Auto.",
+      "bn": "আমার মা-বাবা বিবাহিত এবং আমার ভাই গাড়ি চালাতে পছন্দ করে।",
+      "grammar": "Familie + Vokalwechsel (fährt gern)",
+      "alt": [
+        "Meine Schwester schwimmt gern und mein Vater liest gern."
+      ]
+    },
+    {
+      "id": "A1-M11-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Ich esse gern Reis mit Fisch und trinke gern Tee.",
+      "bn": "আমি মাছ-ভাত খেতে পছন্দ করি এবং চা পান করতে ভালোবাসি।",
+      "grammar": "essen / trinken + gern",
+      "alt": [
+        "Ich esse gern Hähnchen mit Gemüse."
+      ]
+    },
+    {
+      "id": "A1-M11-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Meine Mutter kauft gern Obst und Gemüse ein.",
+      "bn": "আমার মা ফল আর সবজি কেনাকাটা করতে পছন্দ করেন।",
+      "grammar": "Trennbares Verb (einkaufen) + gern",
+      "alt": [
+        "Ich kaufe nicht gern ein."
+      ]
+    },
+    {
+      "id": "A1-M11-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Unsere Wohnung hat einen Balkon. Bei Sonne frühstücke ich gern.",
+      "bn": "আমাদের বাসায় একটি বারান্দা আছে। রোদে আমি আনন্দের সাথে নাশতা করি।",
+      "grammar": "haben (Akk.) + bei Sonne + gern",
+      "alt": [
+        "Unser Haus ist groß und hell."
+      ]
+    },
+    {
+      "id": "A1-M11-E07",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Samstag und Sonntag schlafe ich lange und sehe gern fern.",
+      "bn": "শনিবার ও রবিবার আমি অনেকক্ষণ ঘুমাই এবং আগ্রহ নিয়ে টিভি দেখি।",
+      "grammar": "Wochenende + trennbares Verb (fernsehen) + gern",
+      "alt": [
+        "Mein Bruder schläft lange und sieht gern fern."
+      ]
+    },
+    {
+      "id": "A1-M11-E08",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Mein Kollege arbeitet als Ingenieur und spricht sehr gut Deutsch.",
+      "bn": "আমার সহকর্মী প্রকৌশলী হিসেবে কাজ করেন এবং খুব ভালো জার্মান বলেন।",
+      "grammar": "Beruf + Vokalwechsel (spricht)",
+      "alt": [
+        "Meine Kollegin arbeitet als Lehrerin und liest viel."
+      ]
+    },
+    {
+      "id": "A1-M11-E09",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Ich fahre mit der U-Bahn zum Bahnhof und kaufe eine Fahrkarte.",
+      "bn": "আমি মেট্রোতে করে রেলস্টেশনে যাই এবং একটি টিকিট কিনি।",
+      "grammar": "fahren + Dativ (mit der / zum)",
+      "alt": [
+        "Er fährt mit dem Bus zur Haltestelle."
+      ]
+    },
+    {
+      "id": "A1-M11-E10",
+      "sec": "E",
+      "from_m": "10",
+      "de": "Bei Fieber kann ich nicht schwimmen und muss zu Hause bleiben.",
+      "bn": "জ্বর থাকলে আমি সাঁতার কাটতে পারি না এবং আমাকে বাসায় থাকতে হয়।",
+      "grammar": "Modalverben: können / müssen + Infinitiv",
+      "alt": [
+        "Ich bin gesund und kann heute Fußball spielen."
+      ]
+    }
+  ]
+}

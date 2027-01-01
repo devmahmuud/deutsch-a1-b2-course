@@ -24,6 +24,9 @@ def run(cmd, check=True):
 def main():
     msg = " ".join(sys.argv[1:]).strip() or "Update Deutsch A1–B2 offline course & Anki FSRS-5"
     run(["python3", "grammar-audit/engine/build_esati_lexicon.py"])
+    run(["python3", "speaking/engine/build_inventory.py"])
+    run(["python3", "speaking/engine/verify_speaking.py"])
+    run(["python3", "speaking/engine/render_speaking.py"])
     run(["python3", "grammar-audit/engine/build_bundle.py"])
     run(["python3", "grammar-audit/engine/audit_grammar.py"])
     run(["git", "add", "-A"])

@@ -1,0 +1,265 @@
+{
+  "module": 1,
+  "roleplay_scenario_bn": "জার্মানির একটি ভাষা ক্লাসের প্রথম দিন। আপনি একজন নতুন সহপাঠী আনা ভেবারের (Anna Weber) সাথে ভদ্রভাবে পরিচিত হচ্ছেন।",
+  "monologue_prompt_bn": "৪টি ছোট জার্মান বাক্যে একটানা নিজের পরিচয় দিন: শুভেচ্ছা, আপনার নাম ও দেশ, আপনার শহর এবং বিদায়।",
+  "items": [
+    {
+      "id": "A1-M01-A01",
+      "sec": "A",
+      "de": "Guten Tag! Ich heiße [Name].",
+      "bn": "শুভ দিন! আমার নাম [নাম]।",
+      "grammar": "G-A1-01 · heißen (ich heiße) + Formal Greeting",
+      "alt": [
+        "Hallo! Ich bin [Name]."
+      ]
+    },
+    {
+      "id": "A1-M01-A02",
+      "sec": "A",
+      "de": "Guten Morgen! Wie geht es?",
+      "bn": "শুভ সকাল! কেমন আছেন?",
+      "grammar": "M01 · Greeting + Wie geht es?",
+      "alt": [
+        "Hallo! Wie geht es?"
+      ]
+    },
+    {
+      "id": "A1-M01-A03",
+      "sec": "A",
+      "de": "Guten Abend! Ich bin [Name].",
+      "bn": "শুভ সন্ধ্যা! আমি [নাম]।",
+      "grammar": "G-A1-01 · sein (ich bin)",
+      "alt": [
+        "Guten Abend! Ich heiße [Name]."
+      ]
+    },
+    {
+      "id": "A1-M01-A04",
+      "sec": "A",
+      "de": "Ich komme aus Bangladesch, aus Dhaka.",
+      "bn": "আমি বাংলাদেশের ঢাকা থেকে এসেছি।",
+      "grammar": "G-A1-02a · kommen (ich komme aus)",
+      "alt": [
+        "Ich komme aus Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M01-A05",
+      "sec": "A",
+      "de": "Er heißt Rahim und kommt aus Dhaka.",
+      "bn": "তার নাম রহিম এবং সে ঢাকা থেকে এসেছে।",
+      "grammar": "G-A1-02a · er heißt / er kommt",
+      "alt": [
+        "Er ist Rahim und kommt aus Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M01-A06",
+      "sec": "A",
+      "de": "Wir sind aus Bangladesch und ihr seid aus Deutschland.",
+      "bn": "আমরা বাংলাদেশ থেকে এসেছি এবং তোমরা জার্মানি থেকে এসেছ।",
+      "grammar": "G-A1-01 · sein (wir sind / ihr seid)",
+      "alt": [
+        "Wir kommen aus Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M01-A07",
+      "sec": "A",
+      "de": "Entschuldigung! Sind Sie Herr Ahmed?",
+      "bn": "মাফ করবেন! আপনি কি জনাব আহমেদ?",
+      "grammar": "G-A1-01 · Yes/No Question (Sind Sie …?)",
+      "alt": [
+        "Entschuldigung, sind Sie Herr Weber?"
+      ]
+    },
+    {
+      "id": "A1-M01-B01",
+      "sec": "B",
+      "q_de": "Guten Tag! Wie heißen Sie?",
+      "q_bn": "শুভ দিন! আপনার নাম কী?",
+      "de": "Ich heiße [Name]. Freut mich!",
+      "bn": "আমার নাম [নাম]। আপনার সাথে পরিচিত হয়ে ভালো লাগল!",
+      "grammar": "G-A1-01 · Formal Sie vs. ich + Freut mich!",
+      "alt": [
+        "Ich bin [Name]. Freut mich!"
+      ]
+    },
+    {
+      "id": "A1-M01-B02",
+      "sec": "B",
+      "q_de": "Hallo! Wie heißt du?",
+      "q_bn": "হ্যালো! তোমার নাম কী?",
+      "de": "Hallo! Ich heiße [Name]. Und du?",
+      "bn": "হ্যালো! আমার নাম [নাম]। আর তোমার?",
+      "grammar": "G-A1-01 · Informal du (du heißt)",
+      "alt": [
+        "Ich bin [Name]. Und wie heißt du?"
+      ]
+    },
+    {
+      "id": "A1-M01-B03",
+      "sec": "B",
+      "q_de": "Woher kommen Sie?",
+      "q_bn": "আপনি কোথা থেকে এসেছেন?",
+      "de": "Ich komme aus Bangladesch. Und Sie?",
+      "bn": "আমি বাংলাদেশ থেকে এসেছি। আর আপনি?",
+      "grammar": "G-A1-02a · Woher kommen Sie?",
+      "alt": [
+        "Ich komme aus Dhaka. Und Sie?"
+      ]
+    },
+    {
+      "id": "A1-M01-B04",
+      "sec": "B",
+      "q_de": "Kommst du aus Deutschland?",
+      "q_bn": "তুমি কি জার্মানি থেকে এসেছ?",
+      "de": "Nein, ich komme aus Bangladesch.",
+      "bn": "না, আমি বাংলাদেশ থেকে এসেছি।",
+      "grammar": "G-A1-02a · Yes/No Question (du kommst)",
+      "alt": [
+        "Nein, ich komme aus Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M01-B05",
+      "sec": "B",
+      "q_de": "Wie geht es?",
+      "q_bn": "কেমন আছেন?",
+      "de": "Gut, danke!",
+      "bn": "ভালো, ধন্যবাদ!",
+      "grammar": "M01 · Polite response (Gut, danke!)",
+      "alt": [
+        "Danke, es geht gut!"
+      ]
+    },
+    {
+      "id": "A1-M01-B06",
+      "sec": "B",
+      "q_de": "Bist du aus Dhaka?",
+      "q_bn": "তুমি কি ঢাকা থেকে এসেছ?",
+      "de": "Ja, ich bin aus Dhaka.",
+      "bn": "হ্যাঁ, আমি ঢাকা থেকে এসেছি।",
+      "grammar": "G-A1-01 · sein (bist du / ich bin)",
+      "alt": [
+        "Ja, ich komme aus Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M01-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Ich heiße Anna Weber. Wie heißen Sie?",
+      "bn": "শুভ দিন! আমার নাম আনা ভেবার। আপনার নাম কী?",
+      "grammar": "G-A1-01 · Formal introduction"
+    },
+    {
+      "id": "A1-M01-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Guten Tag! Ich heiße [Name].",
+      "bn": "শুভ দিন! আমার নাম [নাম]।",
+      "grammar": "G-A1-01 · ich heiße",
+      "alt": [
+        "Guten Tag! Ich bin [Name]."
+      ]
+    },
+    {
+      "id": "A1-M01-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Woher kommen Sie, bitte?",
+      "bn": "আপনি কোথা থেকে এসেছেন, দয়া করে?",
+      "grammar": "G-A1-02a · Woher kommen Sie?"
+    },
+    {
+      "id": "A1-M01-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Ich komme aus Bangladesch, aus Dhaka. Und Sie?",
+      "bn": "আমি বাংলাদেশের ঢাকা থেকে এসেছি। আর আপনি?",
+      "grammar": "G-A1-02a · kommen aus + Und Sie?",
+      "alt": [
+        "Ich komme aus Bangladesch. Und Sie?"
+      ]
+    },
+    {
+      "id": "A1-M01-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Ich komme aus Deutschland, aus München. Freut mich!",
+      "bn": "আমি জার্মানির মিউনিখ থেকে এসেছি। পরিচিত হয়ে ভালো লাগল!",
+      "grammar": "G-A1-02a · Origin + Freut mich!"
+    },
+    {
+      "id": "A1-M01-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Mich auch! Danke!",
+      "bn": "আমারও! ধন্যবাদ!",
+      "grammar": "M01 · Fixed phrase (Mich auch!)",
+      "alt": [
+        "Freut mich auch! Danke!"
+      ]
+    },
+    {
+      "id": "A1-M01-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Bitte! Auf Wiedersehen!",
+      "bn": "কোনো ব্যাপার না! বিদায়!",
+      "grammar": "M01 · Bitte + Formal goodbye"
+    },
+    {
+      "id": "A1-M01-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Auf Wiedersehen! Danke!",
+      "bn": "বিদায়! ধন্যবাদ!",
+      "grammar": "M01 · Formal goodbye",
+      "alt": [
+        "Auf Wiedersehen!"
+      ]
+    },
+    {
+      "id": "A1-M01-D01",
+      "sec": "D",
+      "de": "Hallo! Guten Tag!",
+      "bn": "হ্যালো! শুভ দিন!",
+      "grammar": "M01 · Opening greeting",
+      "alt": [
+        "Hallo! Guten Morgen!"
+      ]
+    },
+    {
+      "id": "A1-M01-D02",
+      "sec": "D",
+      "de": "Ich bin [Name] und komme aus Bangladesch.",
+      "bn": "আমি [নাম] এবং আমি বাংলাদেশ থেকে এসেছি।",
+      "grammar": "G-A1-01 + G-A1-02a · sein & kommen",
+      "alt": [
+        "Ich heiße [Name] und komme aus Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M01-D03",
+      "sec": "D",
+      "de": "Ich komme aus [Stadt]. Freut mich!",
+      "bn": "আমি [শহর] থেকে এসেছি। পরিচিত হয়ে ভালো লাগল!",
+      "grammar": "G-A1-02a · City of origin + Freut mich!",
+      "alt": [
+        "Ich bin aus [Stadt]. Freut mich!"
+      ]
+    },
+    {
+      "id": "A1-M01-D04",
+      "sec": "D",
+      "de": "Danke! Tschüss!",
+      "bn": "ধন্যবাদ! বিদায়!",
+      "grammar": "M01 · Informal goodbye (Tschüss!)",
+      "alt": [
+        "Danke! Auf Wiedersehen!"
+      ]
+    }
+  ]
+}

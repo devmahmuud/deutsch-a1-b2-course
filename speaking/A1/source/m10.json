@@ -1,0 +1,379 @@
+{
+  "module": 10,
+  "roleplay_scenario_bn": "আপনার জ্বর ও মাথাব্যথা হয়েছে। আপনি ডাক্তারের চেম্বারে গিয়েছেন এবং অফিসের জন্য সিক নোট (Krankmeldung) নেবেন। AI ডাক্তারের ভূমিকায় কথা বলবে।",
+  "monologue_prompt_bn": "আপনি আজ অসুস্থ। আপনার কী কী সমস্যা, ডাক্তারের অ্যাপয়েন্টমেন্ট এবং বাসায় বিশ্রাম নেওয়ার পরিকল্পনা ৬টি বাক্যে বলুন।",
+  "items": [
+    {
+      "id": "A1-M10-A01",
+      "sec": "A",
+      "de": "Ich bin heute krank und muss zum Arzt gehen.",
+      "bn": "আমি আজ অসুস্থ এবং আমাকে ডাক্তারের কাছে যেতে হবে।",
+      "grammar": "Modalverb: müssen + Infinitiv",
+      "alt": [
+        "Ich bin krank und muss zur Ärztin gehen.",
+        "Ich gehe heute zum Arzt."
+      ]
+    },
+    {
+      "id": "A1-M10-A02",
+      "sec": "A",
+      "de": "Mein Kopf tut weh und ich habe Fieber.",
+      "bn": "আমার মাথা ব্যথা করছে এবং আমার জ্বর আছে।",
+      "grammar": "weh tun (Sg.) + haben",
+      "alt": [
+        "Ich habe Kopfschmerzen und Fieber.",
+        "Mein Hals tut weh."
+      ]
+    },
+    {
+      "id": "A1-M10-A03",
+      "sec": "A",
+      "de": "Mein Rücken und mein Bauch tun weh.",
+      "bn": "আমার পিঠ আর পেট ব্যথা করছে।",
+      "grammar": "weh tun (Pl.: tun weh)",
+      "alt": [
+        "Mein Arm und mein Bein tun weh.",
+        "Meine Hand tut weh."
+      ]
+    },
+    {
+      "id": "A1-M10-A04",
+      "sec": "A",
+      "de": "Kann ich heute einen Termin beim Arzt bekommen?",
+      "bn": "আমি কি আজ ডাক্তারের একটি অ্যাপয়েন্টমেন্ট পেতে পারি?",
+      "grammar": "Modalverb: können + Akk. (einen Termin)",
+      "alt": [
+        "Kann ich morgen einen Termin haben?",
+        "Ich möchte einen Termin bei der Ärztin haben."
+      ]
+    },
+    {
+      "id": "A1-M10-A05",
+      "sec": "A",
+      "de": "Ich muss drei Tage zu Hause bleiben und viel trinken.",
+      "bn": "আমাকে তিন দিন বাসায় থাকতে হবে এবং বেশি করে পান করতে হবে।",
+      "grammar": "müssen + zu Hause bleiben",
+      "alt": [
+        "Ich bleibe zwei Tage zu Hause.",
+        "Ich muss viel Wasser und Tee trinken."
+      ]
+    },
+    {
+      "id": "A1-M10-A06",
+      "sec": "A",
+      "de": "Ich muss eine Tablette nehmen und viel schlafen.",
+      "bn": "আমাকে একটি ট্যাবলেট খেতে হবে এবং বেশি ঘুমাতে হবে।",
+      "grammar": "müssen + Infinitiv (nehmen / schlafen)",
+      "alt": [
+        "Ich kaufe eine Tablette in der Apotheke.",
+        "Ich nehme heute eine Tablette."
+      ]
+    },
+    {
+      "id": "A1-M10-B01",
+      "sec": "B",
+      "q_de": "Guten Tag! Was fehlt Ihnen?",
+      "q_bn": "শুভ দিন! আপনার কী সমস্যা?",
+      "de": "Mein Bauch tut weh und ich habe Fieber.",
+      "bn": "আমার পেট ব্যথা করছে এবং আমার জ্বর।",
+      "grammar": "Dativ (Ihnen) + weh tun",
+      "alt": [
+        "Ich habe Kopfschmerzen und Schmerzen.",
+        "Mein Zahn tut sehr weh."
+      ]
+    },
+    {
+      "id": "A1-M10-B02",
+      "sec": "B",
+      "q_de": "Seit wann sind Sie krank?",
+      "q_bn": "আপনি কবে থেকে অসুস্থ?",
+      "de": "Ich bin seit zwei Tagen krank.",
+      "bn": "আমি দুই দিন ধরে অসুস্থ।",
+      "grammar": "Dativ Plural -n: seit zwei Tagen",
+      "alt": [
+        "Seit drei Tagen.",
+        "Ich habe seit Montag Fieber."
+      ]
+    },
+    {
+      "id": "A1-M10-B03",
+      "sec": "B",
+      "q_de": "Können Sie heute arbeiten?",
+      "q_bn": "আপনি কি আজ কাজ করতে পারবেন?",
+      "de": "Nein, ich kann heute nicht arbeiten.",
+      "bn": "না, আমি আজ কাজ করতে পারব না।",
+      "grammar": "Modalverb: können + Negation",
+      "alt": [
+        "Nein, ich muss zu Hause bleiben.",
+        "Ja, morgen kann ich arbeiten."
+      ]
+    },
+    {
+      "id": "A1-M10-B04",
+      "sec": "B",
+      "q_de": "Müssen Sie zum Arzt gehen?",
+      "q_bn": "আপনাকে কি ডাক্তারের কাছে যেতে হবে?",
+      "de": "Ja, ich muss heute zur Ärztin gehen.",
+      "bn": "হ্যাঁ, আমাকে আজ ডাক্তারের (মহিলা) কাছে যেতে হবে।",
+      "grammar": "Modalverb: müssen + Dativ (zur)",
+      "alt": [
+        "Ja, ich habe um zehn Uhr einen Termin.",
+        "Nein, ich bin schon gesund."
+      ]
+    },
+    {
+      "id": "A1-M10-B05",
+      "sec": "B",
+      "q_de": "Tut Ihr Arm oder Ihr Bein weh?",
+      "q_bn": "আপনার বাহু নাকি পা ব্যথা করছে?",
+      "de": "Mein Arm und meine Hand tun weh.",
+      "bn": "আমার বাহু এবং আমার হাত ব্যথা করছে।",
+      "grammar": "Possessiv + tun weh (Pl.)",
+      "alt": [
+        "Mein Bein tut weh.",
+        "Mein Rücken tut sehr weh."
+      ]
+    },
+    {
+      "id": "A1-M10-B06",
+      "sec": "B",
+      "q_de": "Können Sie gut schlafen?",
+      "q_bn": "আপনি কি ভালো ঘুমাতে পারেন?",
+      "de": "Nein, mein Zahn tut weh. Ich kann nicht schlafen.",
+      "bn": "না, আমার দাঁত ব্যথা করছে। আমি ঘুমাতে পারি না।",
+      "grammar": "weh tun + können + nicht",
+      "alt": [
+        "Nein, mein Hals tut weh.",
+        "Ja, ich kann gut schlafen."
+      ]
+    },
+    {
+      "id": "A1-M10-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag, [Name]! Was fehlt Ihnen heute?",
+      "bn": "শুভ দিন, [Name]! আজ আপনার কী সমস্যা?",
+      "grammar": "Höflichkeitsform: Was fehlt Ihnen?"
+    },
+    {
+      "id": "A1-M10-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Guten Tag! Ich habe Kopfschmerzen, Fieber und mein Hals tut weh.",
+      "bn": "শুভ দিন! আমার মাথাব্যথা, জ্বর এবং গলা ব্যথা করছে।",
+      "grammar": "haben + weh tun",
+      "alt": [
+        "Guten Tag! Mein Kopf tut weh und ich bin krank.",
+        "Ich habe Fieber und Schmerzen."
+      ]
+    },
+    {
+      "id": "A1-M10-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Seit wann haben Sie Fieber und Schmerzen?",
+      "bn": "কবে থেকে আপনার জ্বর ও ব্যথা হচ্ছে?",
+      "grammar": "W-Frage: Seit wann?"
+    },
+    {
+      "id": "A1-M10-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Seit zwei Tagen. Kann ich morgen arbeiten?",
+      "bn": "দুই দিন ধরে। আমি কি কাল কাজ করতে পারব?",
+      "grammar": "seit + Dat. + können (Frage)",
+      "alt": [
+        "Seit drei Tagen. Muss ich zu Hause bleiben?"
+      ]
+    },
+    {
+      "id": "A1-M10-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Nein, Sie müssen drei Tage zu Hause bleiben und eine Tablette nehmen.",
+      "bn": "না, আপনাকে তিন দিন বাসায় থাকতে হবে এবং একটি ট্যাবলেট খেতে হবে।",
+      "grammar": "Modalverb: müssen + Infinitiv"
+    },
+    {
+      "id": "A1-M10-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Kann ich eine Krankmeldung für meinen Arbeitgeber bekommen?",
+      "bn": "আমি কি আমার নিয়োগকর্তার জন্য একটি সিক নোট পেতে পারি?",
+      "grammar": "können + für (Akk.) + bekommen",
+      "alt": [
+        "Vielen Dank! Ich möchte eine Krankmeldung für meine Firma."
+      ]
+    },
+    {
+      "id": "A1-M10-D01",
+      "sec": "D",
+      "de": "Ich bin heute sehr krank und habe Fieber.",
+      "bn": "আমি আজ খুব অসুস্থ এবং আমার জ্বর আছে।",
+      "grammar": "sein + haben",
+      "alt": [
+        "Heute bin ich krank."
+      ]
+    },
+    {
+      "id": "A1-M10-D02",
+      "sec": "D",
+      "de": "Mein Kopf, mein Hals und mein Rücken tun weh.",
+      "bn": "আমার মাথা, গলা এবং পিঠ ব্যথা করছে।",
+      "grammar": "Possessiv + tun weh (Pl.)",
+      "alt": [
+        "Ich habe Kopfschmerzen und mein Bauch tut weh."
+      ]
+    },
+    {
+      "id": "A1-M10-D03",
+      "sec": "D",
+      "de": "Ich habe um neun Uhr einen Termin beim Arzt.",
+      "bn": "সকাল নয়টায় ডাক্তারের সাথে আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+      "grammar": "Akk. (einen Termin) + Dativ (beim)",
+      "alt": [
+        "Ich gehe heute um zehn Uhr zur Ärztin."
+      ]
+    },
+    {
+      "id": "A1-M10-D04",
+      "sec": "D",
+      "de": "Ich kann heute nicht arbeiten und muss zu Hause bleiben.",
+      "bn": "আমি আজ কাজ করতে পারব না এবং আমাকে বাসায় থাকতে হবে।",
+      "grammar": "können + müssen + Infinitiv",
+      "alt": [
+        "Ich bleibe drei Tage zu Hause."
+      ]
+    },
+    {
+      "id": "A1-M10-D05",
+      "sec": "D",
+      "de": "Ich muss viel Tee trinken und eine Tablette nehmen.",
+      "bn": "আমাকে বেশি করে চা পান করতে হবে এবং একটি ট্যাবলেট খেতে হবে।",
+      "grammar": "müssen + Infinitiv",
+      "alt": [
+        "Ich muss viel Wasser trinken und schlafen."
+      ]
+    },
+    {
+      "id": "A1-M10-D06",
+      "sec": "D",
+      "de": "In drei Tagen bin ich gesund und kann arbeiten.",
+      "bn": "তিন দিনের মধ্যে আমি সুস্থ হয়ে যাব এবং কাজ করতে পারব।",
+      "grammar": "Dativ Pl. (Tagen) + können",
+      "alt": [
+        "Montag bin ich gesund und kann arbeiten."
+      ]
+    },
+    {
+      "id": "A1-M10-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Tag! Wie geht es Ihnen heute?",
+      "bn": "শুভ দিন! আজ আপনি কেমন আছেন?",
+      "grammar": "Begrüßung + Dativ (Ihnen)",
+      "alt": [
+        "Hallo! Wie geht es Ihnen?"
+      ]
+    },
+    {
+      "id": "A1-M10-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Können Sie bitte Ihre Adresse buchstabieren?",
+      "bn": "আপনি কি অনুগ্রহ করে আপনার ঠিকানা বানান করে বলতে পারবেন?",
+      "grammar": "Modalverb: können + buchstabieren",
+      "alt": [
+        "Wie ist Ihre Telefonnummer?"
+      ]
+    },
+    {
+      "id": "A1-M10-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Mein Sohn ist krank und bleibt heute zu Hause.",
+      "bn": "আমার ছেলে অসুস্থ এবং আজ বাসায় থাকছে।",
+      "grammar": "Possessiv + bleiben (3. Pers. Sg.)",
+      "alt": [
+        "Meine Tochter ist krank und muss zu Hause bleiben."
+      ]
+    },
+    {
+      "id": "A1-M10-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Ich kann heute kein Fleisch essen. Ich möchte nur Suppe.",
+      "bn": "আমি আজ মাংস খেতে পারছি না। আমি শুধু স্যুপ চাই।",
+      "grammar": "können + kein + möchten",
+      "alt": [
+        "Ich möchte eine Suppe und Tee."
+      ]
+    },
+    {
+      "id": "A1-M10-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Ich muss Brot und Obst kaufen. Wie viel kostet das?",
+      "bn": "আমাকে রুটি আর ফল কিনতে হবে। এটার দাম কত?",
+      "grammar": "müssen + kaufen + Preisfrage",
+      "alt": [
+        "Ich muss heute Gemüse kaufen."
+      ]
+    },
+    {
+      "id": "A1-M10-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Mein Zimmer ist hell. Ich kann gut schlafen.",
+      "bn": "আমার ঘরটি আলোকিত। আমি ভালো ঘুমাতে পারি।",
+      "grammar": "Adjektiv + können + schlafen",
+      "alt": [
+        "Mein Bett ist groß und ich kann gut schlafen."
+      ]
+    },
+    {
+      "id": "A1-M10-E07",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Ich muss von Montag bis Freitag um sechs Uhr aufstehen.",
+      "bn": "আমাকে সোমবার থেকে শুক্রবার পর্যন্ত সকাল ছয়টায় উঠতে হবে।",
+      "grammar": "müssen + trennbares Verb (aufstehen)",
+      "alt": [
+        "Ich muss morgen um sieben Uhr aufstehen."
+      ]
+    },
+    {
+      "id": "A1-M10-E08",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Ich arbeite als Pfleger und kann sehr gut Deutsch sprechen.",
+      "bn": "আমি নার্স/কেয়ারগিভার হিসেবে কাজ করি এবং খুব ভালো জার্মান বলতে পারি।",
+      "grammar": "Beruf + können + sprechen",
+      "alt": [
+        "Ich arbeite als Koch und kann gut kochen."
+      ]
+    },
+    {
+      "id": "A1-M10-E09",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Ich bin krank und kann nicht zu Fuß gehen.",
+      "bn": "আমি অসুস্থ এবং হেঁটে যেতে পারছি না।",
+      "grammar": "können + nicht + zu Fuß",
+      "alt": [
+        "Ich muss mit dem Bus zum Arzt fahren."
+      ]
+    },
+    {
+      "id": "A1-M10-E10",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Wie komme ich von der Haltestelle zur Apotheke?",
+      "bn": "স্টপেজ থেকে ফার্মেসিতে কীভাবে যাব?",
+      "grammar": "Dativ: von der / zur",
+      "alt": [
+        "Wir fahren mit der U-Bahn zur Apotheke."
+      ]
+    }
+  ]
+}

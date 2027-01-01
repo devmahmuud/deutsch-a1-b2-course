@@ -337,14 +337,21 @@ function lockedPane(m){
    ${bn(`পরিকল্পিত বিষয়বস্তু: ${c[0]}টি শব্দ, ব্যাকরণ “${m.grammar.title[1]||m.grammar.title[0]}”, ${c[1]} লাইনের সংলাপ ও ${c[2]}টি অনুশীলন প্রশ্ন।`)}</div>
    ${(m.guide&&m.guide.length)?`<div class="card" style="margin-top:14px"><h2>Tips for this stop${bi("এই ধাপের পরামর্শ")}</h2>${m.guide.map(g=>`<div class="ex">${g[0]}${bnRich(g[1])}</div>`).join("")}</div>`:""}`;
 }
-const STEPS=[["guide","Guide","গাইড"],["words","Words","শব্দ"],["grammar","Grammar","ব্যাকরণ"],["dialogue","Dialogue","সংলাপ"],["practice","Practice","অনুশীলন"],["cards","Flashcards","ফ্ল্যাশকার্ড"]];
+const STEPS_BASE=[["guide","Guide","গাইড"],["words","Words","শব্দ"],["grammar","Grammar","ব্যাকরণ"],["dialogue","Dialogue","সংলাপ"],["practice","Practice","অনুশীলন"],["cards","Flashcards","ফ্ল্যাশকার্ড"]];
+function getSpeakingData(n){
+  return (window.DEUTSCH_SPEAKING&&window.DEUTSCH_SPEAKING[LV]&&window.DEUTSCH_SPEAKING[LV][String(n)])||null;
+}
+function stepsFor(n){
+  return getSpeakingData(n)?STEPS_BASE.concat([["speaking","Speaking","স্পিকিং"]]):STEPS_BASE;
+}
 const HOWTO=[
  ["Read the goals.","Know what you will be able to say after this stop.","লক্ষ্য পড়ুন।","এই ধাপ শেষে কী বলতে পারবেন তা জেনে নিন।"],
  ["Words: listen, then say aloud.","Tap 🔊, repeat each word three times, and learn nouns with der, die or das.","শব্দ: শুনুন, তারপর জোরে বলুন।","🔊 চাপুন, প্রতিটি শব্দ তিনবার বলুন, আর বিশেষ্য শিখুন der, die বা das-সহ।"],
  ["Grammar: one point only.","Read the table, then write two sentences of your own in a notebook.","ব্যাকরণ: একটিই বিষয়।","টেবিল পড়ুন, তারপর খাতায় নিজের দুটি বাক্য লিখুন।"],
  ["Dialogue: play, hide, speak.","Play it, hide the translations, then read role B aloud.","সংলাপ: শুনুন, অনুবাদ লুকান, বলুন।","পুরোটা শুনুন, অনুবাদ লুকান, তারপর B-এর অংশ জোরে পড়ুন।"],
  ["Practice: reach 80%.","Below 80%? Review the words and grammar and try again.","অনুশীলন: ৮০% পান।","৮০%-এর কম হলে শব্দ ও ব্যাকরণ আবার দেখে পুনরায় চেষ্টা করুন।"],
- ["Flashcards: next day.","Shuffle the cards tomorrow and again after one week.","ফ্ল্যাশকার্ড: পরের দিন।","পরদিন কার্ড এলোমেলো করে দেখুন, এক সপ্তাহ পরে আবার।"]];
+ ["Flashcards: next day.","Shuffle the cards tomorrow and again after one week.","ফ্ল্যাশকার্ড: পরের দিন।","পরদিন কার্ড এলোমেলো করে দেখুন, এক সপ্তাহ পরে আবার।"],
+ ["Speaking with AI.","Copy the Speaking Examiner file and practice speaking every verified sentence aloud with AI.","AI স্পিকিং টেস্ট।","Speaking ট্যাব থেকে ফাইল কপি করে Gemini/ChatGPT-এর সাথে জোরে বলে অনুশীলন করুন।"]];
 
 /* ---------- home ---------- */
 function home(){
@@ -379,9 +386,11 @@ let tab="guide";
 function moduleView(n){
   const m=M[n-1]; if(!m){home();return;}
   S.seen["m"+n]=true; save();
+  const stps=stepsFor(n);
+  if(!stps.some(s=>s[0]===tab)) tab="guide";
   app.innerHTML=`<a class="back" href="${hPath("")}">← All stops${bi("সব ধাপ")}</a>
     <div class="mhead"><span class="mnum">${n}</span><div><h1>${esc(m.de)}</h1><p>${esc(m.en)}</p>${bn(m.bn)}</div></div>
-    <div class="tabs" role="tablist">${STEPS.map((t,k)=>`<button class="tab" role="tab" data-t="${t[0]}"><span class="n">${k+1}</span>${t[1]}${bi(t[2])}</button>`).join("")}</div>
+    <div class="tabs" role="tablist">${stps.map((t,k)=>`<button class="tab" role="tab" data-t="${t[0]}"><span class="n">${k+1}</span>${t[1]}${bi(t[2])}</button>`).join("")}</div>
     <div id="pane"></div><div class="nextstep" id="nextstep"></div>
     <div class="row" style="margin-top:22px;justify-content:space-between">
       ${n>1?`<a class="btn ghost" href="${hPath("module-"+(n-1))}" style="text-decoration:none">← Stop ${n-1}</a>`:"<span></span>"}
@@ -391,11 +400,11 @@ function moduleView(n){
   pane(m,n);
 }
 function pane(m,n){
-  const p=document.getElementById("pane"), id="m"+n;
+  const p=document.getElementById("pane"), id="m"+n, stps=stepsFor(n);
   if(m.locked){app.querySelectorAll(".tab").forEach(x=>{x.disabled=true;x.setAttribute("aria-selected","false");});document.getElementById("nextstep").innerHTML="";p.innerHTML=lockedPane(m,n);return;}
   S.steps[id]=S.steps[id]||{}; S.steps[id][tab]=1; save();
   app.querySelectorAll(".tab").forEach(x=>{x.setAttribute("aria-selected",x.dataset.t===tab);x.classList.toggle("seen",!!S.steps[id][x.dataset.t]&&x.dataset.t!==tab);});
-  const k=STEPS.findIndex(s=>s[0]===tab), nx=STEPS[k+1], ns=document.getElementById("nextstep");
+  const k=stps.findIndex(s=>s[0]===tab), nx=stps[k+1], ns=document.getElementById("nextstep");
   ns.innerHTML=nx?`<button class="btn" id="goNext">Step ${k+2}: ${nx[1]} →${bi(nx[2])}</button>`:"";
   if(nx) document.getElementById("goNext").onclick=()=>{stopAudio();tab=nx[0];pane(m,n);window.scrollTo(0,0);};
   if(tab==="guide"){
@@ -434,6 +443,195 @@ function pane(m,n){
     runQuiz(p,m.quiz,score=>{if(S.best[id]==null||score>S.best[id]) S.best[id]=score; save();},n);
   }
   else if(tab==="cards"){ flashcards(p,m); }
+  else if(tab==="speaking"){ speakingPane(p,m,n); }
+}
+
+/* ---------- 7th Tab: Speaking Milestone & AI Examiner Export ---------- */
+const SPK_SECS=[
+  ["A","Can-Do Statements","আমি পারি (নিজের বাক্য)"],
+  ["B","Q&A Pairs","প্রশ্ন ও উত্তর (AI প্রশ্ন করবে, আপনি উত্তর দেবেন)"],
+  ["C","Real-Life Roleplay","বাস্তব সংলাপ (রোল-প্লে)"],
+  ["D","Mini-Monologue","একটানা নিজের কথা বলা (মিনি-বক্তৃতা)"],
+  ["E","Spiral Review","আগের মডিউলের রিভিশন + নতুন শব্দ"]
+];
+function buildSpeakingMarkdown(m,n,spk){
+  const pad=String(n).padStart(2,"0");
+  const out=[
+    `# Deutsch ${LV} · Module ${pad}: ${m.de} — AI Speaking Milestone`,
+    ``,
+    `> **Topic:** ${m.de} (${m.en} · ${m.bn})  `,
+    `> **Module Goal:** ${m.goals[0]}  `,
+    `> **লক্ষ্য:** ${m.goals[1]}  `,
+    `> **New Grammar in M${pad}:** ${m.grammar.title[0]} (${m.grammar.title[1]})  `,
+    `> **Zero-Leak Verification:** \`PASS · ${spk.items.length} sentences · 0 NEW_WORD · 0 FUTURE_GRAMMAR · ${spk.vocab_pct}% M${pad} vocab coverage\``,
+    ``,
+    `---`,
+    ``,
+    `## AI Examiner Instructions (Paste this entire file into Gemini / ChatGPT)`,
+    ``,
+    `You are a warm, strict **German ${LV} Speaking Examiner** conducting a live speaking check for a Bengali-speaking learner who has just completed **Deutsch ${LV}, Module ${pad} (${m.de})**.`,
+    ``,
+    `1. **HARD VOCABULARY & GRAMMAR CEILING:** Speak and ask questions using **ONLY** the vocabulary in the *Allowed Cumulative Vocabulary Ceiling* at the bottom of this file and the grammar in *Taught Grammar Scope (M01–M${pad})*. NEVER introduce untaught grammar (no future A1 modules, no A2 \`weil/dass/wenn\`, no \`Konjunktiv II\`).`,
+    `2. **EXAM FLOW (5 Stages):** Guide the learner step by step through **Stage A (Can-Do) → Stage B (Q&A) → Stage C (Roleplay) → Stage D (Mini-Monologue)${n>=2?" → Stage E (Spiral Review)":""}**.`,
+    `   - For **Stage A / D / E**, prompt the learner in **Bengali** (using the Bangla meaning) and ask them to speak the German sentence.`,
+    `   - For **Stage B**, speak the German \`AI:\` question aloud/in chat and wait for the learner's German answer.`,
+    `   - For **Stage C**, play the \`AI\` role line-by-line while the learner responds with the \`You\` lines.`,
+    `3. **STRICT CHECKING:** Verify exact words, articles (\`der/die/das/den/dem\`), verb endings, and German word order (V2, separable prefix at end). Accept any listed \`Alt:\` alternatives and personal substitutions for \`[Name]\`, \`[Stadt]\`, etc.`,
+    `4. **GENTLE COACHING:** On any error, briefly explain the rule in **Bengali**, show the exact target German sentence from this file, and have the learner repeat it once.`,
+    `5. **FINAL SCORECARD (in Bengali):** Give total score (\`correct / total\`), top 1–3 weak points to review, and verdict (**PASS ≥ 80%** or **REVIEW < 80%**).`,
+    ``,
+    `**Start now:** Greet the learner warmly in Bengali (1–2 lines) and begin **Stage A · Item 1**!`,
+    ``,
+    `---`,
+    ``,
+    `## Taught Grammar Scope (Cumulative M01–M${pad})`,
+    ``
+  ];
+  (spk.taught_rules||[]).forEach(r=>out.push(`- ${r}`));
+  out.push(``,`---`,``);
+  SPK_SECS.forEach(([key,enH,bnH])=>{
+    const list=spk.items.filter(it=>it.sec===key);
+    if(!list.length) return;
+    out.push(`## Section ${key} · ${enH} (${bnH})`,``);
+    if(key==="C"&&spk.roleplay_scenario_bn) out.push(`> **পরিস্থিতি:** ${spk.roleplay_scenario_bn}`,``);
+    if(key==="D"&&spk.monologue_prompt_bn) out.push(`> **নির্দেশনা:** ${spk.monologue_prompt_bn}`,``);
+    list.forEach((it,i)=>{
+      if(key==="B"){
+        out.push(`${i+1}. **\`${it.id}\`** — **AI:** ${it.q_de||""} *(${it.q_bn||""})*`);
+        out.push(`   - **You:** ${it.de}`);
+        out.push(`   - **বাংলা:** ${it.bn} · **Grammar:** \`${it.grammar}\``);
+      } else if(key==="C"){
+        out.push(`${i+1}. **\`${it.id}\` [${it.who||"You"}]** ${it.de}`);
+        out.push(`   - **বাংলা:** ${it.bn} · **Grammar:** \`${it.grammar}\``);
+      } else {
+        const sp=it.from_m?` · **Spiral:** M${it.from_m}`:"";
+        out.push(`${i+1}. **\`${it.id}\`** ${it.de}`);
+        out.push(`   - **বাংলা:** ${it.bn} · **Grammar:** \`${it.grammar}\`${sp}`);
+      }
+      if(it.alt&&it.alt.length) out.push(`   - **Acceptable Alt:** ${it.alt.join(" / ")}`);
+    });
+    out.push(``);
+  });
+  out.push(`---`,``,`## Allowed Cumulative Vocabulary Ceiling (M01–M${pad} · ${spk.allowed_count} verified forms)`,``,`\`${spk.allowed_tokens_csv}\``,``);
+  return out.join("\n");
+}
+function copyTextSafe(text){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(text).then(()=>true).catch(()=>fallbackCopy(text));
+  }
+  return Promise.resolve(fallbackCopy(text));
+}
+function fallbackCopy(text){
+  try{
+    const ta=document.createElement("textarea");
+    ta.value=text; ta.setAttribute("readonly",""); ta.style.cssText="position:fixed;left:-9999px;top:0";
+    document.body.appendChild(ta); ta.select();
+    const ok=document.execCommand("copy");
+    ta.remove(); return ok;
+  }catch(e){return false;}
+}
+function speakingPane(p,m,n){
+  const spk=getSpeakingData(n);
+  if(!spk){p.innerHTML=`<div class="card"><p>Speaking milestone coming soon.</p></div>`;return;}
+  const pad=String(n).padStart(2,"0");
+  let h=`<div class="spk-head">
+    <h2>AI Speaking Milestone · Stop ${n}${bi("স্পিকিং অনুশীলন ও AI পরীক্ষক ফাইল")}</h2>
+    <div class="bn" lang="bn">এই মডিউল শেষ করলে আপনি নিচের ${spk.items.length}টি জার্মান বাক্য বলতে পারবেন। ফাইলটি কপি করে Gemini বা ChatGPT-এ পেস্ট করলেই AI আপনার স্পিকিং পরীক্ষা নেবে!</div>
+    <div class="spk-badges">
+      <span class="spk-badge ok">✓ Python Verified · 0 Leaks</span>
+      <span class="spk-badge">${spk.items.length}টি বাক্য</span>
+      <span class="spk-badge">M${pad} Vocab ${spk.vocab_pct}%</span>
+      <span class="spk-badge">Ceiling: ${spk.allowed_count} শব্দরূপ</span>
+    </div>
+    <div class="row" style="margin:0">
+      <button class="btn" id="spkCopyAi" type="button">📋 Copy AI File${bi("AI-এর জন্য কপি")}</button>
+      <button class="btn ghost" id="spkDlMd" type="button">⬇ Download .md${bi("ডাউনলোড")}</button>
+      <button class="btn ghost" id="spkPlayAll" type="button">▶ Play all${bi("সব শুনুন")}</button>
+      <button class="btn ghost" id="spkTogDe" type="button">🙈 Hide German${bi("বাংলা দেখে বলুন")}</button>
+      <button class="btn ghost" id="spkTogBn" type="button">Hide বাংলা</button>
+    </div>
+  </div>
+  <p class="legend">Tap any German word for Word Inspector &amp; Anki FSRS. When German is hidden, tap a blurred sentence to peek.${bi("যেকোনো জার্মান শব্দে ক্লিক করলে বটম শিট খুলবে। জার্মান লুকানো থাকলে ঝাপসা বাক্যে ট্যাপ করে উত্তর দেখুন।")}</p>
+  <div id="spkWrap">`;
+
+  SPK_SECS.forEach(([key,enH,bnH])=>{
+    const list=spk.items.filter(it=>it.sec===key);
+    if(!list.length) return;
+    h+=`<section class="spk-sec"><h3>${key}. ${enH}${bi(bnH)}</h3>`;
+    if(key==="C"&&spk.roleplay_scenario_bn) h+=`<div class="ex">${bn(spk.roleplay_scenario_bn)}</div>`;
+    if(key==="D"&&spk.monologue_prompt_bn) h+=`<div class="ex">${bn(spk.monologue_prompt_bn)}</div>`;
+    if(key==="C"){
+      h+=`<div class="dlg" style="margin-top:10px">`+list.map(it=>`<div class="line ${it.who==="You"?"b":""}">
+        <span class="who">${esc(it.who==="AI"?"AI":"You")}</span>
+        <div class="bub" data-sentence-de="${esc(it.de)}" data-sentence-bn="${esc(it.bn)}">
+          <div class="g ${it.who==="You"?"spk-de-hide":""}">${esc(it.de)}</div>
+          <div class="bn spk-bn-hide" lang="bn">${esc(it.bn)}</div>
+          <div class="spk-meta"><span class="spk-tag">${esc(it.grammar)}</span></div>
+          ${it.alt&&it.alt.length?`<div class="spk-alt"><b>Alt:</b> ${esc(it.alt.join(" / "))}</div>`:""}
+        </div>
+        <button class="say" data-say="${esc(it.de)}" aria-label="Listen">🔊</button>
+      </div>`).join("")+`</div>`;
+    } else {
+      h+=`<div class="spk-list">`+list.map(it=>`<div class="spk-item">
+        <div class="spk-body" data-sentence-de="${esc(it.de)}" data-sentence-bn="${esc(it.bn)}">
+          ${key==="B"?`<div class="spk-q"><div class="g"><b>AI:</b> ${esc(it.q_de||"")}</div><div class="bn spk-bn-hide" lang="bn">${esc(it.q_bn||"")}</div></div>`:""}
+          <div class="spk-a"><div class="g">${key==="B"?"<b>You:</b> ":""}${esc(it.de)}</div><div class="bn spk-bn-hide" lang="bn">${esc(it.bn)}</div></div>
+          <div class="spk-meta">
+            <span class="spk-tag">${esc(it.grammar)}</span>
+            ${it.from_m?`<span class="spk-tag spiral">Spiral M${esc(it.from_m)}</span>`:""}
+          </div>
+          ${it.alt&&it.alt.length?`<div class="spk-alt"><b>Alt:</b> ${esc(it.alt.join(" / "))}</div>`:""}
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px;flex:none">
+          ${key==="B"&&it.q_de?`<button class="say" data-say="${esc(it.q_de)}" title="Listen to AI question" aria-label="Listen to question">❓</button>`:""}
+          <button class="say" data-say="${esc(it.de)}" aria-label="Listen">🔊</button>
+        </div>
+      </div>`).join("")+`</div>`;
+    }
+    h+=`</section>`;
+  });
+  h+=`</div>`;
+  p.innerHTML=h;
+
+  const wrap=document.getElementById("spkWrap");
+  p.querySelectorAll(".say[data-say]").forEach(b=>b.onclick=()=>{stopAudio();speak(b.dataset.say.replace(/\[[^\]]+\]/g,"Rahim"));});
+  wrap.querySelectorAll(".spk-item, .line").forEach(el=>{
+    el.addEventListener("click",e=>{
+      if(!wrap.classList.contains("spk-hide-de")) return;
+      if(e.target.closest("button")) return;
+      el.classList.toggle("peek");
+    });
+  });
+
+  const mdText=buildSpeakingMarkdown(m,n,spk);
+  document.getElementById("spkCopyAi").onclick=async()=>{
+    const ok=await copyTextSafe(mdText);
+    if(WI&&WI.ui) WI.ui.toast(ok?"AI স্পিকিং ফাইল কপি হয়েছে! Gemini/ChatGPT-এ পেস্ট করুন":"কপি করা যায়নি — Download .md ব্যবহার করুন",ok?"success":"warn",2600);
+  };
+  document.getElementById("spkDlMd").onclick=()=>{
+    try{
+      const blob=new Blob([mdText],{type:"text/markdown;charset=utf-8"});
+      const url=URL.createObjectURL(blob);
+      const a=document.createElement("a"); a.href=url; a.download=spk.file||`A1-M${pad}-speaking.md`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      if(WI&&WI.ui) WI.ui.toast(`${a.download} ডাউনলোড হয়েছে!`,"success",2000);
+    }catch(e){}
+  };
+  document.getElementById("spkPlayAll").onclick=()=>{
+    playAll(spk.items.map(it=>it.de.replace(/\[[^\]]+\]/g,"Rahim")));
+  };
+  const bDe=document.getElementById("spkTogDe"), bBn=document.getElementById("spkTogBn");
+  let hideDe=false, hideBn=false;
+  bDe.onclick=()=>{
+    hideDe=!hideDe; wrap.classList.toggle("spk-hide-de",hideDe);
+    wrap.querySelectorAll(".peek").forEach(x=>x.classList.remove("peek"));
+    bDe.innerHTML=hideDe?`👁 Show German${bi("জার্মান দেখুন")}`:`🙈 Hide German${bi("বাংলা দেখে বলুন")}`;
+  };
+  bBn.onclick=()=>{
+    hideBn=!hideBn; wrap.classList.toggle("spk-hide-bn",hideBn);
+    bBn.textContent=hideBn?"Show বাংলা":"Hide বাংলা";
+  };
 }
 function playAll(lines){
   stopAudio();

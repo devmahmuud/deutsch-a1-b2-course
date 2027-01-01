@@ -1,0 +1,390 @@
+{
+  "module": 14,
+  "roleplay_scenario_bn": "আপনি ও আপনার জার্মান বন্ধু (AI) ছুটি (Urlaub), ভ্রমণ, দেশ ও ভাষা নিয়ে কথা বলছেন। বন্ধু আপনার গত ছুটি ও আগামী বছরের ভ্রমণ পরিকল্পনা জানতে চাইবেন।",
+  "monologue_prompt_bn": "আপনি কোন কোন ভাষা বলেন, গত ছুটিতে কোথায় ছিলেন এবং আগামী বছর কোন দেশে যেতে চান — তা নিয়ে একটানা ৪টি জার্মান বাক্য বলুন।",
+  "items": [
+    {
+      "id": "A1-M14-A01",
+      "sec": "A",
+      "de": "Ich spreche Bengalisch, Englisch und ein bisschen Deutsch.",
+      "bn": "আমি বাংলা, ইংরেজি এবং একটু জার্মান বলি।",
+      "grammar": "sprechen + Sprachen",
+      "alt": [
+        "Ich spreche Bengalisch und lerne Deutsch."
+      ]
+    },
+    {
+      "id": "A1-M14-A02",
+      "sec": "A",
+      "de": "Im Sommer war ich im Urlaub in Österreich.",
+      "bn": "গ্রীষ্মকালে আমি ছুটিতে অস্ট্রিয়ায় ছিলাম।",
+      "grammar": "Präteritum sein (war) + in + Land",
+      "alt": [
+        "Im Juni war ich im Urlaub in Wien.",
+        "Im Winter war ich in Österreich."
+      ]
+    },
+    {
+      "id": "A1-M14-A03",
+      "sec": "A",
+      "de": "Die Reise war schön, aber ich hatte nur fünf Tage Zeit.",
+      "bn": "ভ্রমণটি সুন্দর ছিল, কিন্তু আমার হাতে মাত্র পাঁচ দিন সময় ছিল।",
+      "grammar": "Präteritum war & hatte + aber",
+      "alt": [
+        "Der Urlaub war toll, aber ich hatte nur drei Tage Zeit."
+      ]
+    },
+    {
+      "id": "A1-M14-A04",
+      "sec": "A",
+      "de": "Nächstes Jahr will ich nach Deutschland fahren und in München arbeiten.",
+      "bn": "আগামী বছর আমি জার্মানিতে যেতে এবং মিউনিখে কাজ করতে চাই।",
+      "grammar": "Modalverb wollen + nach + Land",
+      "alt": [
+        "Nächstes Jahr will ich nach Deutschland fahren."
+      ]
+    },
+    {
+      "id": "A1-M14-A05",
+      "sec": "A",
+      "de": "Wir waren in der Schweiz und hatten ein Zimmer im Hotel.",
+      "bn": "আমরা সুইজারল্যান্ডে ছিলাম এবং একটি হোটেলে আমাদের ঘর ছিল।",
+      "grammar": "Präteritum waren/hatten + in der Schweiz",
+      "alt": [
+        "Wir waren in der Schweiz und das Hotel war sehr schön."
+      ]
+    },
+    {
+      "id": "A1-M14-A06",
+      "sec": "A",
+      "de": "Mein Pass und mein Koffer sind schon im Auto.",
+      "bn": "আমার পাসপোর্ট ও আমার স্যুটকেস ইতিমধ্যেই গাড়িতে আছে।",
+      "grammar": "Possessivartikel (mein) + Pass & Koffer",
+      "alt": [
+        "Ich habe meinen Pass und meinen Koffer."
+      ]
+    },
+    {
+      "id": "A1-M14-B01",
+      "sec": "B",
+      "q_de": "Wo warst du im Urlaub?",
+      "q_bn": "ছুটিতে তুমি কোথায় ছিলে?",
+      "de": "Ich war in Österreich, in Wien.",
+      "bn": "আমি অস্ট্রিয়ার ভিয়েনায় ছিলাম।",
+      "grammar": "Präteritum sein (warst / war) + in",
+      "alt": [
+        "Ich war in Deutschland, in München.",
+        "Ich war in der Schweiz."
+      ]
+    },
+    {
+      "id": "A1-M14-B02",
+      "sec": "B",
+      "q_de": "Wie war das Hotel in Wien?",
+      "q_bn": "ভিয়েনার হোটেলটি কেমন ছিল?",
+      "de": "Das Hotel war klein, aber sehr hell und billig.",
+      "bn": "হোটেলটি ছোট ছিল, কিন্তু বেশ আলোকিত ও সস্তা ছিল।",
+      "grammar": "Präteritum war + Adjektive",
+      "alt": [
+        "Das Hotel war groß und sehr gut."
+      ]
+    },
+    {
+      "id": "A1-M14-B03",
+      "sec": "B",
+      "q_de": "Welche Sprachen sprichst du?",
+      "q_bn": "তুমি কোন কোন ভাষা বলো?",
+      "de": "Ich spreche Bengalisch, Englisch und Deutsch.",
+      "bn": "আমি বাংলা, ইংরেজি ও জার্মান বলি।",
+      "grammar": "welch- (Pl.) + sprechen (Vokalwechsel)",
+      "alt": [
+        "Ich spreche Bengalisch und ein bisschen Deutsch."
+      ]
+    },
+    {
+      "id": "A1-M14-B04",
+      "sec": "B",
+      "q_de": "Hattest du gestern viel Zeit?",
+      "q_bn": "গতকাল তোমার কি অনেক সময় ছিল?",
+      "de": "Nein, ich hatte keine Zeit, ich habe gearbeitet.",
+      "bn": "না, আমার কোনো সময় ছিল না, আমি কাজ করেছি।",
+      "grammar": "Präteritum hattest / hatte + kein + Perfekt",
+      "alt": [
+        "Ja, ich hatte gestern viel Zeit.",
+        "Nein, ich hatte nur zehn Minuten Zeit."
+      ]
+    },
+    {
+      "id": "A1-M14-B05",
+      "sec": "B",
+      "q_de": "In welches Land willst du nächstes Jahr reisen?",
+      "q_bn": "আগামী বছর তুমি কোন দেশে ভ্রমণ করতে চাও?",
+      "de": "Ich will in die Schweiz und nach Österreich reisen.",
+      "bn": "আমি সুইজারল্যান্ড ও অস্ট্রিয়ায় ভ্রমণ করতে চাই।",
+      "grammar": "Modalverb wollen + in die Schweiz / nach",
+      "alt": [
+        "Ich will nach Deutschland reisen."
+      ]
+    },
+    {
+      "id": "A1-M14-B06",
+      "sec": "B",
+      "q_de": "Wie kommst du zum Flughafen?",
+      "q_bn": "তুমি বিমানবন্দরে কীভাবে যাবে?",
+      "de": "Ich fahre mit dem Zug zum Flughafen.",
+      "bn": "আমি ট্রেনে করে বিমানবন্দরে যাব।",
+      "grammar": "Dativ (mit dem / zum) + Flughafen",
+      "alt": [
+        "Ich fahre mit dem Bus zum Flughafen."
+      ]
+    },
+    {
+      "id": "A1-M14-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo! Wo warst du im Urlaub?",
+      "bn": "হ্যালো! ছুটিতে তুমি কোথায় ছিলে?",
+      "grammar": "Präteritum sein (warst) + im Urlaub"
+    },
+    {
+      "id": "A1-M14-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Hallo! Ich war mit meiner Familie in München.",
+      "bn": "হ্যালো! আমি আমার পরিবারের সাথে মিউনিখে ছিলাম।",
+      "grammar": "Präteritum war + mit + Dativ",
+      "alt": [
+        "Ich war eine Woche in Österreich."
+      ]
+    },
+    {
+      "id": "A1-M14-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Toll! Wie waren das Wetter und das Hotel?",
+      "bn": "দারুণ! আবহাওয়া আর হোটেল কেমন ছিল?",
+      "grammar": "Präteritum war + Wetter & Hotel"
+    },
+    {
+      "id": "A1-M14-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Das Wetter war warm und wir hatten zwei Zimmer im Hotel.",
+      "bn": "আবহাওয়া উষ্ণ ছিল এবং হোটেলে আমাদের দুটি ঘর ছিল।",
+      "grammar": "Präteritum war / hatten",
+      "alt": [
+        "Es war warm und das Hotel war toll."
+      ]
+    },
+    {
+      "id": "A1-M14-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Und was wollt ihr nächstes Jahr machen?",
+      "bn": "আর আগামী বছর তোমরা কী করতে চাও?",
+      "grammar": "Modalverb wollen (ihr wollt)"
+    },
+    {
+      "id": "A1-M14-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Wir wollen in die Schweiz reisen und drei Tage in Wien bleiben.",
+      "bn": "আমরা সুইজারল্যান্ডে ভ্রমণ করতে এবং তিন দিন ভিয়েনায় থাকতে চাই।",
+      "grammar": "wollen + in die Schweiz / bleiben",
+      "alt": [
+        "Wir wollen nach Österreich reisen."
+      ]
+    },
+    {
+      "id": "A1-M14-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Reist ihr mit dem Zug oder mit dem Flugzeug?",
+      "bn": "তোমরা কি ট্রেনে না বিমানে ভ্রমণ করবে?",
+      "grammar": "mit + Dativ + Flugzeug"
+    },
+    {
+      "id": "A1-M14-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Wir reisen mit dem Flugzeug und nehmen nur einen Koffer mit.",
+      "bn": "আমরা বিমানে ভ্রমণ করব এবং সাথে মাত্র একটি স্যুটকেস নেব।",
+      "grammar": "mit dem Flugzeug + Akkusativ (einen Koffer)",
+      "alt": [
+        "Wir reisen mit dem Zug."
+      ]
+    },
+    {
+      "id": "A1-M14-D01",
+      "sec": "D",
+      "de": "Ich komme aus Bangladesch und spreche Bengalisch, Englisch und Deutsch.",
+      "bn": "আমি বাংলাদেশ থেকে এসেছি এবং বাংলা, ইংরেজি ও জার্মান বলি।",
+      "grammar": "aus + Land + sprechen + Sprachen",
+      "alt": [
+        "Mein Land ist Bangladesch und ich spreche drei Sprachen."
+      ]
+    },
+    {
+      "id": "A1-M14-D02",
+      "sec": "D",
+      "de": "Im Urlaub war ich in Deutschland und hatte zwei Wochen Zeit.",
+      "bn": "ছুটিতে আমি জার্মানিতে ছিলাম এবং আমার হাতে দুই সপ্তাহ সময় ছিল।",
+      "grammar": "Präteritum war & hatte",
+      "alt": [
+        "Im Juni war ich eine Woche in Wien."
+      ]
+    },
+    {
+      "id": "A1-M14-D03",
+      "sec": "D",
+      "de": "Das Land gefällt mir sehr und die Sprache ist auch gut.",
+      "bn": "দেশটি আমার খুব পছন্দ হয়েছে এবং ভাষাটিও ভালো।",
+      "grammar": "Land & Sprache + gefallen + Dativ",
+      "alt": [
+        "Deutschland gefällt mir sehr gut."
+      ]
+    },
+    {
+      "id": "A1-M14-D04",
+      "sec": "D",
+      "de": "Nächstes Jahr will ich mit dem Flugzeug nach München reisen.",
+      "bn": "আগামী বছর আমি বিমানে করে মিউনিখে ভ্রমণ করতে চাই।",
+      "grammar": "wollen + mit dem Flugzeug + nach",
+      "alt": [
+        "Nächstes Jahr will ich in Deutschland arbeiten."
+      ]
+    },
+    {
+      "id": "A1-M14-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Morgen! Wie geht es Ihnen? Mir geht es gut, danke.",
+      "bn": "শুভ সকাল! আপনি কেমন আছেন? আমি ভালো আছি, ধন্যবাদ।",
+      "grammar": "Begrüßung + Dativ (Ihnen / mir)",
+      "alt": [
+        "Hallo! Wie geht es dir? Gut, danke."
+      ]
+    },
+    {
+      "id": "A1-M14-E02",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Meine Eltern wohnen in Dhaka, aber mein Bruder wohnt in Köln.",
+      "bn": "আমার বাবা-মা ঢাকায় থাকেন, কিন্তু আমার ভাই কোলনে থাকে।",
+      "grammar": "Possessivartikel + wohnen in + aber",
+      "alt": [
+        "Meine Familie wohnt in Bangladesch."
+      ]
+    },
+    {
+      "id": "A1-M14-E03",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Zum Frühstück esse ich gern Brot mit Käse und trinke Tee.",
+      "bn": "সকালের নাশতায় আমি পনির দিয়ে রুটি খেতে ও চা পান করতে পছন্দ করি।",
+      "grammar": "essen / trinken + gern",
+      "alt": [
+        "Ich esse gern Reis mit Fisch und Gemüse."
+      ]
+    },
+    {
+      "id": "A1-M14-E04",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Im Supermarkt kaufe ich ein Kilo Äpfel und zwei Flaschen Wasser.",
+      "bn": "সুপারমার্কেটে আমি এক কেজি আপেল ও দুই বোতল পানি কিনি।",
+      "grammar": "Plural (Äpfel / Flaschen) + kaufen",
+      "alt": [
+        "Ich nehme ein Kilo Tomaten und bezahle bar."
+      ]
+    },
+    {
+      "id": "A1-M14-E05",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Unsere Wohnung hat drei Zimmer, eine Küche und ein Bad.",
+      "bn": "আমাদের ফ্ল্যাটে তিনটি ঘর, একটি রান্নাঘর এবং একটি বাথরুম আছে।",
+      "grammar": "haben + Akkusativ + Wohnen",
+      "alt": [
+        "Die Miete ist sechshundertfünfzig Euro im Monat."
+      ]
+    },
+    {
+      "id": "A1-M14-E06",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Um halb sieben stehe ich auf und um acht Uhr beginnt die Arbeit.",
+      "bn": "সাড়ে ছয়টায় আমি ঘুম থেকে উঠি এবং আটটায় কাজ শুরু হয়।",
+      "grammar": "V2-Wortstellung + Trennbares Verb",
+      "alt": [
+        "Ich arbeite von acht bis siebzehn Uhr."
+      ]
+    },
+    {
+      "id": "A1-M14-E07",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Mein Kollege arbeitet als Koch und ich arbeite als Fahrer.",
+      "bn": "আমার সহকর্মী বাবুর্চি হিসেবে কাজ করে এবং আমি ড্রাইভার হিসেবে কাজ করি।",
+      "grammar": "arbeiten (-t Stamm) + als + Beruf",
+      "alt": [
+        "Meine Kollegin arbeitet als Lehrerin."
+      ]
+    },
+    {
+      "id": "A1-M14-E08",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Gehen Sie geradeaus und dann die zweite Straße links zur Apotheke.",
+      "bn": "সোজা যান এবং তারপর দ্বিতীয় রাস্তা দিয়ে বামে ফার্মেসিতে যান।",
+      "grammar": "Sie-Imperativ + Wegbeschreibung + Dativ",
+      "alt": [
+        "Die Bank ist rechts und die Post ist links."
+      ]
+    },
+    {
+      "id": "A1-M14-E09",
+      "sec": "E",
+      "from_m": "10",
+      "de": "Ich habe Kopfschmerzen und muss heute eine Tablette nehmen.",
+      "bn": "আমার মাথাব্যথা আছে এবং আজ আমাকে একটি ট্যাবলেট খেতে হবে।",
+      "grammar": "Modalverb müssen + Gesundheit",
+      "alt": [
+        "Mein Rücken tut weh und ich habe einen Termin beim Arzt."
+      ]
+    },
+    {
+      "id": "A1-M14-E10",
+      "sec": "E",
+      "from_m": "11",
+      "de": "In meiner Freizeit spiele ich gern Fußball und höre Musik.",
+      "bn": "আমার অবসর সময়ে আমি ফুটবল খেলতে ও গান শুনতে পছন্দ করি।",
+      "grammar": "gern + Freizeitaktivitäten",
+      "alt": [
+        "Im Herbst regnet es und ich lese gern."
+      ]
+    },
+    {
+      "id": "A1-M14-E11",
+      "sec": "E",
+      "from_m": "12",
+      "de": "Gestern bin ich zum Bahnhof gegangen und habe eine Fahrkarte gekauft.",
+      "bn": "গতকাল আমি স্টেশনে গিয়েছিলাম এবং একটি টিকিট কিনেছি।",
+      "grammar": "Perfekt mit sein & haben",
+      "alt": [
+        "Gestern bin ich mit dem Bus zum Flughafen gefahren."
+      ]
+    },
+    {
+      "id": "A1-M14-E12",
+      "sec": "E",
+      "from_m": "13",
+      "de": "Ich nehme diese Jacke für die Reise, sie gefällt mir sehr.",
+      "bn": "ভ্রমণের জন্য আমি এই জ্যাকেটটি নিচ্ছি, এটি আমার খুব পছন্দ।",
+      "grammar": "dies- + für + gefallen + Dativ (mir)",
+      "alt": [
+        "Dieser Pullover ist warm, ich nehme ihn für die Reise."
+      ]
+    }
+  ]
+}

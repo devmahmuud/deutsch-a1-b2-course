@@ -1,0 +1,402 @@
+{
+  "module": 12,
+  "roleplay_scenario_bn": "আপনার বন্ধু আন্না আপনাকে তাঁর জন্মদিনের দাওয়াত দিচ্ছেন এবং গতকাল আপনি কী করেছেন তা জানতে চাইছেন। AI আন্নার ভূমিকায় কথা বলবে।",
+  "monologue_prompt_bn": "গতকাল আপনি সকাল থেকে সন্ধ্যা পর্যন্ত কী কী করেছেন এবং আপনার সামনের জন্মদিনের দাওয়াত সম্পর্কে Perfekt ব্যবহার করে ৬টি বাক্যে বলুন।",
+  "items": [
+    {
+      "id": "A1-M12-A01",
+      "sec": "A",
+      "de": "Ich habe im Juni Geburtstag und lade meine Familie ein.",
+      "bn": "জুন মাসে আমার জন্মদিন এবং আমি আমার পরিবারকে দাওয়াত দিচ্ছি।",
+      "grammar": "im + Monat + trennbares Verb (einladen)",
+      "alt": [
+        "Ich habe im Januar Geburtstag.",
+        "Ich möchte Anna und Karim einladen."
+      ]
+    },
+    {
+      "id": "A1-M12-A02",
+      "sec": "A",
+      "de": "Vielen Dank für die Einladung! Ich komme sehr gern.",
+      "bn": "দাওয়াতের জন্য অনেক ধন্যবাদ! আমি অবশ্যই আসব।",
+      "grammar": "für + Akk. + gern",
+      "alt": [
+        "Ja, gern! Ich habe Zeit.",
+        "Toll! Ich komme gern."
+      ]
+    },
+    {
+      "id": "A1-M12-A03",
+      "sec": "A",
+      "de": "Leider habe ich heute keine Zeit. Ich muss arbeiten.",
+      "bn": "দুঃখিত, আজ আমার সময় নেই। আমাকে কাজ করতে হবে।",
+      "grammar": "V2 (Leider) + kein + müssen",
+      "alt": [
+        "Leider nicht. Ich bin krank.",
+        "Leider kann ich morgen nicht kommen."
+      ]
+    },
+    {
+      "id": "A1-M12-A04",
+      "sec": "A",
+      "de": "Gestern habe ich gearbeitet und dann Sport gemacht.",
+      "bn": "গতকাল আমি কাজ করেছি এবং তারপর ব্যায়াম/খেলাধুলা করেছি।",
+      "grammar": "Perfekt: haben + gearbeitet / gemacht",
+      "alt": [
+        "Gestern habe ich viel gearbeitet.",
+        "Ich habe gestern Deutsch gelernt und gelesen."
+      ]
+    },
+    {
+      "id": "A1-M12-A05",
+      "sec": "A",
+      "de": "Ich bin gestern mit dem Zug nach Köln gefahren.",
+      "bn": "আমি গতকাল ট্রেনে করে কোলনে গিয়েছি।",
+      "grammar": "Perfekt: sein + gefahren",
+      "alt": [
+        "Wir sind im Dezember nach München gefahren.",
+        "Ich bin gestern ins Kino gegangen."
+      ]
+    },
+    {
+      "id": "A1-M12-A06",
+      "sec": "A",
+      "de": "Gestern habe ich Brot gekauft, gekocht und Reis gegessen.",
+      "bn": "গতকাল আমি রুটি কিনেছি, রান্না করেছি এবং ভাত খেয়েছি।",
+      "grammar": "Perfekt: haben + gekauft / gekocht / gegessen",
+      "alt": [
+        "Ich habe Gemüse gekauft und Suppe gekocht.",
+        "Ich habe gestern Tee getrunken und Hähnchen gegessen."
+      ]
+    },
+    {
+      "id": "A1-M12-B01",
+      "sec": "B",
+      "q_de": "Hast du morgen Zeit? Ich habe Geburtstag.",
+      "q_bn": "আগামীকাল তোমার কি সময় আছে? আমার জন্মদিন।",
+      "de": "Ja, gern! Um wie viel Uhr beginnt es?",
+      "bn": "হ্যাঁ, অবশ্যই! কয়টায় শুরু হবে?",
+      "grammar": "Einladung annehmen + Uhrzeitfrage",
+      "alt": [
+        "Ja, sehr gern! Vielen Dank für die Einladung!",
+        "Leider nicht. Ich muss morgen arbeiten."
+      ]
+    },
+    {
+      "id": "A1-M12-B02",
+      "sec": "B",
+      "q_de": "Kannst du Samstag ins Kino kommen?",
+      "q_bn": "তুমি কি শনিবার সিনেমায় আসতে পারবে?",
+      "de": "Leider nicht. Ich habe Samstag keine Zeit.",
+      "bn": "দুঃখিত, পারব না। শনিবার আমার সময় নেই।",
+      "grammar": "Absage: Leider nicht + kein",
+      "alt": [
+        "Leider kann ich nicht.",
+        "Ja, gern! Bis Samstag!"
+      ]
+    },
+    {
+      "id": "A1-M12-B03",
+      "sec": "B",
+      "q_de": "Wann hast du Geburtstag?",
+      "q_bn": "তোমার জন্মদিন কবে?",
+      "de": "Ich habe im Dezember Geburtstag.",
+      "bn": "ডিসেম্বর মাসে আমার জন্মদিন।",
+      "grammar": "im + Monat",
+      "alt": [
+        "Mein Geburtstag ist im Januar.",
+        "Mein Geburtstag ist im Juni."
+      ]
+    },
+    {
+      "id": "A1-M12-B04",
+      "sec": "B",
+      "q_de": "Was hast du gestern gemacht?",
+      "q_bn": "গতকাল তুমি কী করেছ?",
+      "de": "Ich habe gearbeitet und dann bin ich ins Kino gegangen.",
+      "bn": "আমি কাজ করেছি এবং তারপর সিনেমায় গিয়েছি।",
+      "grammar": "Perfekt: haben + gearbeitet / sein + gegangen",
+      "alt": [
+        "Ich habe eingekauft und Musik gehört.",
+        "Ich habe Sport gemacht und ein bisschen ferngesehen."
+      ]
+    },
+    {
+      "id": "A1-M12-B05",
+      "sec": "B",
+      "q_de": "Wann bist du heute aufgestanden?",
+      "q_bn": "আজ তুমি কখন ঘুম থেকে উঠেছ?",
+      "de": "Ich bin heute um sechs Uhr aufgestanden und habe gefrühstückt.",
+      "bn": "আমি আজ সকাল ছয়টায় উঠেছি এবং নাশতা করেছি।",
+      "grammar": "Perfekt: sein + aufgestanden / haben + gefrühstückt",
+      "alt": [
+        "Ich bin um sieben Uhr aufgestanden.",
+        "Ich habe heute lange geschlafen."
+      ]
+    },
+    {
+      "id": "A1-M12-B06",
+      "sec": "B",
+      "q_de": "Was hast du gestern gegessen und getrunken?",
+      "q_bn": "গতকাল তুমি কী খেয়েছ এবং পান করেছ?",
+      "de": "Ich habe Reis mit Gemüse gegessen und Tee getrunken.",
+      "bn": "আমি সবজি দিয়ে ভাত খেয়েছি এবং চা পান করেছি।",
+      "grammar": "Perfekt: haben + gegessen / getrunken",
+      "alt": [
+        "Ich habe Suppe gegessen und Wasser getrunken.",
+        "Ich habe Brot mit Käse gegessen und Kaffee getrunken."
+      ]
+    },
+    {
+      "id": "A1-M12-B07",
+      "sec": "B",
+      "q_de": "Wie lange bist du schon in Deutschland?",
+      "q_bn": "তুমি কতদিন ধরে জার্মানিতে আছ?",
+      "de": "Ich bin schon ein Jahr und einen Monat in Deutschland.",
+      "bn": "আমি ইতিমধ্যে এক বছর এক মাস ধরে জার্মানিতে আছি।",
+      "grammar": "Zeitdauer: Jahr / Monat",
+      "alt": [
+        "Ich bin eine Woche in Köln gewesen.",
+        "Ich wohne seit einem Jahr in München."
+      ]
+    },
+    {
+      "id": "A1-M12-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Hallo [Name]! Hast du Samstag Zeit? Ich habe Geburtstag und lade meine Familie ein.",
+      "bn": "হ্যালো [Name]! শনিবার তোমার কি সময় আছে? আমার জন্মদিন এবং আমি আমার পরিবারকে দাওয়াত দিচ্ছি।",
+      "grammar": "Einladung + trennbares Verb (einladen)"
+    },
+    {
+      "id": "A1-M12-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Hallo Anna! Vielen Dank für die Einladung! Ja, gern!",
+      "bn": "হ্যালো আন্না! দাওয়াতের জন্য অনেক ধন্যবাদ! হ্যাঁ, অবশ্যই!",
+      "grammar": "Einladung annehmen (Ja, gern!)",
+      "alt": [
+        "Ja, sehr gern! Um wie viel Uhr?"
+      ]
+    },
+    {
+      "id": "A1-M12-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Toll! Um sieben Uhr in meiner Wohnung. Was hast du gestern gemacht?",
+      "bn": "দারুণ! সাতটায় আমার বাসায়। গতকাল তুমি কী করেছ?",
+      "grammar": "Uhrzeit + Perfekt-Frage (hast … gemacht)"
+    },
+    {
+      "id": "A1-M12-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Gestern habe ich gearbeitet und dann habe ich im Supermarkt eingekauft.",
+      "bn": "গতকাল আমি কাজ করেছি এবং তারপর সুপারমার্কেটে বাজার করেছি।",
+      "grammar": "Perfekt: gearbeitet / eingekauft",
+      "alt": [
+        "Ich habe gearbeitet und dann bin ich ins Kino gegangen."
+      ]
+    },
+    {
+      "id": "A1-M12-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Sehr gut! Bist du auch nach Köln gefahren?",
+      "bn": "খুব ভালো! তুমি কি কোলনেও গিয়েছিলে?",
+      "grammar": "Perfekt-Frage: bist … gefahren"
+    },
+    {
+      "id": "A1-M12-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Nein, ich bin zu Hause geblieben und habe Sport gemacht. Bis bald!",
+      "bn": "না, আমি বাসায় ছিলাম এবং ব্যায়াম/খেলাধুলা করেছি। শীঘ্রই দেখা হবে!",
+      "grammar": "Perfekt: bin geblieben / habe gemacht + Bis bald!",
+      "alt": [
+        "Nein, aber morgen fahre ich nach Köln. Bis bald!"
+      ]
+    },
+    {
+      "id": "A1-M12-D01",
+      "sec": "D",
+      "de": "Gestern bin ich um sieben Uhr aufgestanden und habe gefrühstückt.",
+      "bn": "গতকাল আমি সকাল সাতটায় ঘুম থেকে উঠেছি এবং নাশতা করেছি।",
+      "grammar": "Perfekt: sein + aufgestanden / haben + gefrühstückt",
+      "alt": [
+        "Gestern bin ich früh aufgestanden und habe Kaffee getrunken."
+      ]
+    },
+    {
+      "id": "A1-M12-D02",
+      "sec": "D",
+      "de": "Ich habe bis vier Uhr bei meiner Firma gearbeitet.",
+      "bn": "আমি বিকেল চারটা পর্যন্ত আমার কোম্পানিতে কাজ করেছি।",
+      "grammar": "Perfekt: haben + gearbeitet + Dativ (bei meiner)",
+      "alt": [
+        "Ich habe bis fünf Uhr gearbeitet."
+      ]
+    },
+    {
+      "id": "A1-M12-D03",
+      "sec": "D",
+      "de": "Nach der Arbeit bin ich zum Supermarkt gegangen und habe eingekauft.",
+      "bn": "কাজের পর আমি সুপারমার্কেটে গিয়েছি এবং বাজার করেছি।",
+      "grammar": "Perfekt: bin gegangen / habe eingekauft",
+      "alt": [
+        "Nach der Arbeit habe ich eingekauft."
+      ]
+    },
+    {
+      "id": "A1-M12-D04",
+      "sec": "D",
+      "de": "Zu Hause habe ich Fisch gekocht, Reis gegessen und Wasser getrunken.",
+      "bn": "বাসায় আমি মাছ রান্না করেছি, ভাত খেয়েছি এবং পানি পান করেছি।",
+      "grammar": "Perfekt: gekocht / gegessen / getrunken",
+      "alt": [
+        "Zu Hause habe ich Suppe gekocht und gegessen."
+      ]
+    },
+    {
+      "id": "A1-M12-D05",
+      "sec": "D",
+      "de": "Dann habe ich ein bisschen Deutsch gelernt und Musik gehört.",
+      "bn": "তারপর আমি একটু জার্মান শিখেছি এবং গান শুনেছি।",
+      "grammar": "Perfekt: gelernt / gehört",
+      "alt": [
+        "Dann habe ich gelesen und ferngesehen."
+      ]
+    },
+    {
+      "id": "A1-M12-D06",
+      "sec": "D",
+      "de": "Samstag hat meine Schwester Geburtstag. Ich habe schon eine Einladung bekommen.",
+      "bn": "শনিবার আমার বোনের জন্মদিন। আমি ইতিমধ্যে দাওয়াত পেয়েছি।",
+      "grammar": "Perfekt ohne ge-: habe … bekommen",
+      "alt": [
+        "Im Juni habe ich Geburtstag und lade meine Familie ein."
+      ]
+    },
+    {
+      "id": "A1-M12-E01",
+      "sec": "E",
+      "from_m": "01",
+      "de": "Guten Abend! Ich bin gestern aus Bangladesch nach Deutschland gekommen.",
+      "bn": "শুভ সন্ধ্যা! আমি গতকাল বাংলাদেশ থেকে জার্মানিতে এসেছি।",
+      "grammar": "Perfekt: bin … gekommen",
+      "alt": [
+        "Ich bin im Januar nach Deutschland gekommen."
+      ]
+    },
+    {
+      "id": "A1-M12-E02",
+      "sec": "E",
+      "from_m": "02",
+      "de": "Ich habe heute meine Telefonnummer und meine Adresse geschickt.",
+      "bn": "আমি আজ আমার ফোন নম্বর এবং ঠিকানা পাঠিয়েছি।",
+      "grammar": "Perfekt: habe … geschickt",
+      "alt": [
+        "Ich habe gestern meine Adresse geschickt."
+      ]
+    },
+    {
+      "id": "A1-M12-E03",
+      "sec": "E",
+      "from_m": "03",
+      "de": "Meine Eltern haben eine Woche in München gewohnt.",
+      "bn": "আমার মা-বাবা এক সপ্তাহ মিউনিখে থেকেছেন।",
+      "grammar": "Perfekt: haben … gewohnt + Woche",
+      "alt": [
+        "Mein Bruder hat ein Jahr in Köln gewohnt."
+      ]
+    },
+    {
+      "id": "A1-M12-E04",
+      "sec": "E",
+      "from_m": "04",
+      "de": "Mein Vater hat gestern Kaffee ohne Milch getrunken und Brot gegessen.",
+      "bn": "আমার বাবা গতকাল দুধ ছাড়া কফি পান করেছেন এবং রুটি খেয়েছেন।",
+      "grammar": "Perfekt: hat … getrunken / gegessen",
+      "alt": [
+        "Meine Mutter hat Tee mit Zucker getrunken."
+      ]
+    },
+    {
+      "id": "A1-M12-E05",
+      "sec": "E",
+      "from_m": "05",
+      "de": "Ich habe im Supermarkt Äpfel gekauft und mit Karte bezahlt.",
+      "bn": "আমি সুপারমার্কেটে আপেল কিনেছি এবং কার্ডে টাকা দিয়েছি।",
+      "grammar": "Perfekt: gekauft / bezahlt (ohne ge-)",
+      "alt": [
+        "Ich habe Brot gekauft und bar bezahlt."
+      ]
+    },
+    {
+      "id": "A1-M12-E06",
+      "sec": "E",
+      "from_m": "06",
+      "de": "Ich habe einen Monat eine Wohnung mit Balkon gesucht.",
+      "bn": "আমি এক মাস ধরে বারান্দাসহ একটি বাসা খুঁজেছি।",
+      "grammar": "Perfekt: habe … gesucht + Monat",
+      "alt": [
+        "Wir haben eine Wohnung mit Küche gesucht."
+      ]
+    },
+    {
+      "id": "A1-M12-E07",
+      "sec": "E",
+      "from_m": "07",
+      "de": "Gestern habe ich um acht Uhr ferngesehen und lange geschlafen.",
+      "bn": "গতকাল আমি আটটায় টিভি দেখেছি এবং অনেকক্ষণ ঘুমিয়েছি।",
+      "grammar": "Perfekt: ferngesehen (trennbar) / geschlafen",
+      "alt": [
+        "Sonntag habe ich lange geschlafen und ferngesehen."
+      ]
+    },
+    {
+      "id": "A1-M12-E08",
+      "sec": "E",
+      "from_m": "08",
+      "de": "Ich habe im Januar meine Bewerbung und meinen Lebenslauf geschickt.",
+      "bn": "আমি জানুয়ারি মাসে আমার আবেদনপত্র এবং সিভি পাঠিয়েছি।",
+      "grammar": "im + Monat + Perfekt (geschickt)",
+      "alt": [
+        "Ich habe als Elektriker gearbeitet und gut Deutsch gesprochen."
+      ]
+    },
+    {
+      "id": "A1-M12-E09",
+      "sec": "E",
+      "from_m": "09",
+      "de": "Ich habe eine Fahrkarte gekauft und bin mit dem Bus zum Bahnhof gefahren.",
+      "bn": "আমি একটি টিকিট কিনেছি এবং বাসে করে রেলস্টেশনে গিয়েছি।",
+      "grammar": "Perfekt (haben + sein) + Dativ (mit dem / zum)",
+      "alt": [
+        "Ich habe den Bus genommen und bin zur Post gegangen."
+      ]
+    },
+    {
+      "id": "A1-M12-E10",
+      "sec": "E",
+      "from_m": "10",
+      "de": "Gestern bin ich beim Arzt gewesen und habe eine Krankmeldung bekommen.",
+      "bn": "গতকাল আমি ডাক্তারের কাছে গিয়েছিলাম এবং একটি সিক নোট পেয়েছি।",
+      "grammar": "Perfekt: bin … gewesen / habe … bekommen",
+      "alt": [
+        "Ich habe Fieber gehabt und bin zu Hause geblieben."
+      ]
+    },
+    {
+      "id": "A1-M12-E11",
+      "sec": "E",
+      "from_m": "11",
+      "de": "Im Sommer bin ich viel geschwommen und habe gern Fußball gespielt.",
+      "bn": "গ্রীষ্মকালে আমি অনেক সাঁতার কেটেছি এবং আগ্রহ নিয়ে ফুটবল খেলেছি।",
+      "grammar": "im Sommer + Perfekt (bin geschwommen / habe gespielt)",
+      "alt": [
+        "Im Frühling bin ich viel gereist und habe gern gelesen."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "module": 8,
+  "roleplay_scenario_bn": "জার্মান কোম্পানিতে চাকরির প্রাথমিক ইন্টারভিউ: নিয়োগকর্তা আপনার পেশা, কাজের অভিজ্ঞতা ও জার্মান ভাষা সম্পর্কে জিজ্ঞেস করছেন এবং আপনার সিভি পাঠাতে বলছেন।",
+  "monologue_prompt_bn": "নিজের পেশা, কত বছর ধরে কোথায় কাজ করছেন, আপনার অভিজ্ঞতা, জার্মান শেখা এবং চাকরির আবেদন সম্পর্কে একটানা ৫টি জার্মান বাক্যে বলুন।",
+  "items": [
+    {
+      "id": "A1-M08-A01",
+      "sec": "A",
+      "de": "Ich bin Elektriker von Beruf.",
+      "bn": "পেশায় আমি একজন ইলেকট্রিশিয়ান।",
+      "grammar": "G-A1-08 · Beruf ohne Artikel",
+      "alt": [
+        "Ich bin [Beruf].",
+        "Ich arbeite als Elektriker."
+      ]
+    },
+    {
+      "id": "A1-M08-A02",
+      "sec": "A",
+      "de": "Ich arbeite seit fünf Jahren als Schweißer.",
+      "bn": "আমি পাঁচ বছর ধরে ওয়েল্ডার হিসেবে কাজ করছি।",
+      "grammar": "G-A1-08 + G-M-02 · seit + Jahren + als",
+      "alt": [
+        "Ich arbeite seit sechs Jahren als Fahrer."
+      ]
+    },
+    {
+      "id": "A1-M08-A03",
+      "sec": "A",
+      "de": "Meine Kollegin ist Pflegerin und mein Kollege ist Koch.",
+      "bn": "আমার নারী সহকর্মী একজন কেয়ারগিভার এবং আমার পুরুষ সহকর্মী একজন রাঁধুনি।",
+      "grammar": "G-A1-08 · Beruf ohne Artikel + Feminin -in",
+      "alt": [
+        "Sie ist Köchin und er ist Pfleger."
+      ]
+    },
+    {
+      "id": "A1-M08-A04",
+      "sec": "A",
+      "de": "Ich suche Arbeit bei der Firma in München.",
+      "bn": "আমি মিউনিখের কোম্পানিটিতে কাজ খুঁজছি।",
+      "grammar": "G-M-02 · bei + Dativ (bei der Firma) + suchen",
+      "alt": [
+        "Ich arbeite bei [Firma] in Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M08-A05",
+      "sec": "A",
+      "de": "Ich schicke meine Bewerbung und meinen Lebenslauf.",
+      "bn": "আমি আমার চাকরির আবেদন ও সিভি পাঠাচ্ছি।",
+      "grammar": "G-A1-04 + G-A1-08 · schicken + Akkusativ",
+      "alt": [
+        "Ich schicke meinen Lebenslauf."
+      ]
+    },
+    {
+      "id": "A1-M08-B01",
+      "sec": "B",
+      "q_de": "Was sind Sie von Beruf?",
+      "q_bn": "আপনার পেশা কী?",
+      "de": "Ich bin Koch, aber ich suche jetzt Arbeit in Deutschland.",
+      "bn": "আমি একজন রাঁধুনি, তবে আমি এখন জার্মানিতে কাজ খুঁজছি।",
+      "grammar": "G-A1-08 · Was sind Sie von Beruf? + suchen",
+      "alt": [
+        "Ich bin Köchin von Beruf.",
+        "Ich bin Ingenieur."
+      ]
+    },
+    {
+      "id": "A1-M08-B02",
+      "sec": "B",
+      "q_de": "Wie lange arbeitest du schon als Fahrer?",
+      "q_bn": "তুমি কত দিন ধরে ড্রাইভার হিসেবে কাজ করছ?",
+      "de": "Ich arbeite schon seit drei Jahren als Fahrer.",
+      "bn": "আমি তিন বছর ধরে ড্রাইভার হিসেবে কাজ করছি।",
+      "grammar": "G-A1-08 (arbeitest) + G-M-02 (seit drei Jahren)",
+      "alt": [
+        "Seit sechs Jahren arbeite ich als Fahrer."
+      ]
+    },
+    {
+      "id": "A1-M08-B03",
+      "sec": "B",
+      "q_de": "Was arbeitet deine Schwester?",
+      "q_bn": "তোমার বোন কী কাজ করে?",
+      "de": "Sie arbeitet als Lehrerin in Dhaka.",
+      "bn": "সে ঢাকায় শিক্ষিকা হিসেবে কাজ করে।",
+      "grammar": "G-A1-08 · arbeiten (er/sie arbeitet) + Feminin -in",
+      "alt": [
+        "Sie ist Ärztin.",
+        "Meine Schwester arbeitet als Ingenieurin."
+      ]
+    },
+    {
+      "id": "A1-M08-B04",
+      "sec": "B",
+      "q_de": "Haben Sie Erfahrung als Pfleger?",
+      "q_bn": "কেয়ারগিভার হিসেবে আপনার কি অভিজ্ঞতা আছে?",
+      "de": "Ja, ich habe vier Jahre Erfahrung.",
+      "bn": "হ্যাঁ, আমার চার বছরের অভিজ্ঞতা আছে।",
+      "grammar": "G-A1-08 · Erfahrung haben",
+      "alt": [
+        "Ja, ich habe fünf Jahre Erfahrung als Pflegerin."
+      ]
+    },
+    {
+      "id": "A1-M08-B05",
+      "sec": "B",
+      "q_de": "Wie viel Gehalt bezahlt die Firma?",
+      "q_bn": "কোম্পানি কত বেতন দেয়?",
+      "de": "Das Gehalt ist hoch und mein Arbeitgeber ist sehr gut.",
+      "bn": "বেতন ভালো (উচ্চ) এবং আমার নিয়োগকর্তা খুব ভালো।",
+      "grammar": "G-A1-08 · das Gehalt + der Arbeitgeber",
+      "alt": [
+        "Das Gehalt ist nicht sehr hoch."
+      ]
+    },
+    {
+      "id": "A1-M08-C01",
+      "sec": "C",
+      "who": "AI",
+      "de": "Guten Tag! Was sind Sie von Beruf?",
+      "bn": "শুভ দিন! আপনার পেশা কী?",
+      "grammar": "G-A1-08 · Beruf erfragen"
+    },
+    {
+      "id": "A1-M08-C02",
+      "sec": "C",
+      "who": "You",
+      "de": "Guten Tag! Ich bin Elektriker und arbeite jetzt in Dhaka.",
+      "bn": "শুভ দিন! আমি একজন ইলেকট্রিশিয়ান এবং এখন ঢাকায় কাজ করি।",
+      "grammar": "G-A1-08 · Beruf ohne Artikel + arbeiten in",
+      "alt": [
+        "Ich bin [Beruf] und arbeite in [Stadt]."
+      ]
+    },
+    {
+      "id": "A1-M08-C03",
+      "sec": "C",
+      "who": "AI",
+      "de": "Wie lange arbeiten Sie schon als Elektriker?",
+      "bn": "কত দিন ধরে আপনি ইলেকট্রিশিয়ান হিসেবে কাজ করছেন?",
+      "grammar": "G-A1-08 · Wie lange + als"
+    },
+    {
+      "id": "A1-M08-C04",
+      "sec": "C",
+      "who": "You",
+      "de": "Seit sechs Jahren. Ich habe viel Erfahrung.",
+      "bn": "ছয় বছর ধরে। আমার অনেক অভিজ্ঞতা আছে।",
+      "grammar": "G-M-02 (seit sechs Jahren) + G-A1-08 · Erfahrung",
+      "alt": [
+        "Ich arbeite seit zwei Jahren als Elektriker."
+      ]
+    },
+    {
+      "id": "A1-M08-C05",
+      "sec": "C",
+      "who": "AI",
+      "de": "Sprechen Sie Deutsch?",
+      "bn": "আপনি কি জার্মান বলতে পারেন?",
+      "grammar": "G-A1-08 · sprechen (Sie) + Deutsch"
+    },
+    {
+      "id": "A1-M08-C06",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, ein bisschen. Ich lerne jetzt Deutsch.",
+      "bn": "হ্যাঁ, একটু। আমি এখন জার্মান শিখছি।",
+      "grammar": "G-A1-02 (lernen) + G-A1-08 · ein bisschen Deutsch",
+      "alt": [
+        "Wir sprechen ein bisschen Deutsch."
+      ]
+    },
+    {
+      "id": "A1-M08-C07",
+      "sec": "C",
+      "who": "AI",
+      "de": "Sehr gut! Schicken Sie uns bitte Ihren Lebenslauf und Ihre Bewerbung.",
+      "bn": "খুব ভালো! দয়া করে আমাদের আপনার সিভি ও চাকরির আবেদন পাঠান।",
+      "grammar": "G-A1-15a · Höflicher Sie-Imperativ (Schicken Sie)"
+    },
+    {
+      "id": "A1-M08-C08",
+      "sec": "C",
+      "who": "You",
+      "de": "Ja, natürlich! Ich schicke meine Bewerbung morgen. Danke und auf Wiedersehen!",
+      "bn": "হ্যাঁ, অবশ্যই! আমি আগামীকাল আমার আবেদন পাঠাচ্ছি। ধন্যবাদ এবং বিদায়!",
+      "grammar": "G-A1-08 (schicken) + G-A1-01 · Abschied",
+      "alt": [
+        "Danke! Ich schicke meinen Lebenslauf morgen."
+      ]
+    },
+    {
+      "id": "A1-M08-D01",
+      "sec": "D",
+      "de": "Ich heiße [Name] und bin [Beruf] von Beruf.",
+      "bn": "আমার নাম [Name] এবং পেশায় আমি একজন [Beruf]।",
+      "grammar": "G-A1-01 + G-A1-08 · Vorstellung + Beruf ohne Artikel"
+    },
+    {
+      "id": "A1-M08-D02",
+      "sec": "D",
+      "de": "Ich arbeite schon seit sechs Jahren bei [Firma] in Dhaka.",
+      "bn": "আমি ছয় বছর ধরে ঢাকার [Firma]-তে কাজ করছি।",
+      "grammar": "G-M-02 · seit + Jahren + bei + in"
+    },
+    {
+      "id": "A1-M08-D03",
+      "sec": "D",
+      "de": "Ich habe viel Erfahrung, und meine Arbeit ist sehr gut.",
+      "bn": "আমার অনেক অভিজ্ঞতা আছে, এবং আমার কাজ খুব ভালো।",
+      "grammar": "G-A1-08 · Erfahrung + Arbeit"
+    },
+    {
+      "id": "A1-M08-D04",
+      "sec": "D",
+      "de": "Jetzt lerne ich Deutsch und suche Arbeit in Deutschland.",
+      "bn": "এখন আমি জার্মান শিখছি এবং জার্মানিতে কাজ খুঁজছি।",
+      "grammar": "G-A1-07 (V2) + G-A1-08 · Deutsch lernen + Arbeit suchen"
+    },
+    {
+      "id": "A1-M08-D05",
+      "sec": "D",
+      "de": "Morgen schicke ich meinen Lebenslauf und meine Bewerbung.",
+      "bn": "আগামীকাল আমি আমার সিভি ও চাকরির আবেদন পাঠাচ্ছি।",
+      "grammar": "G-A1-07 (V2) + G-A1-08 · schicken + Akkusativ"
+    },
+    {
+      "id": "A1-M08-E01",
+      "sec": "E",
+      "from_m": "01+08",
+      "de": "Ich komme aus Bangladesch, aber ich wohne jetzt in München.",
+      "bn": "আমি বাংলাদেশ থেকে এসেছি, তবে আমি এখন মিউনিখে থাকি।",
+      "grammar": "G-A1-01 + G-A1-02 + G-A1-08 · kommen aus / wohnen in",
+      "alt": [
+        "Ich komme aus Dhaka und wohne jetzt in Deutschland."
+      ]
+    },
+    {
+      "id": "A1-M08-E02",
+      "sec": "E",
+      "from_m": "02+08",
+      "de": "Ich bin achtundzwanzig Jahre alt. Mein Arbeitgeber hat meine Telefonnummer.",
+      "bn": "আমার বয়স আটাশ বছর। আমার নিয়োগকর্তার কাছে আমার ফোন নম্বর আছে।",
+      "grammar": "G-A1-02 (Zahlen/Telefonnummer) + G-A1-08 · Arbeitgeber",
+      "alt": [
+        "Meine Adresse ist in Dhaka."
+      ]
+    },
+    {
+      "id": "A1-M08-E03",
+      "sec": "E",
+      "from_m": "03+08",
+      "de": "Mein Vater ist Arzt und meine Mutter ist Köchin.",
+      "bn": "আমার বাবা একজন ডাক্তার এবং আমার মা একজন রাঁধুনি।",
+      "grammar": "G-A1-03 (Familie) + G-A1-08 · Beruf ohne Artikel + -in",
+      "alt": [
+        "Mein Bruder ist Lehrer und meine Schwester ist Fahrerin."
+      ]
+    },
+    {
+      "id": "A1-M08-E04",
+      "sec": "E",
+      "from_m": "03+08",
+      "de": "Meine Frau ist Ingenieurin und arbeitet bei uns in Dhaka.",
+      "bn": "আমার স্ত্রী একজন ইঞ্জিনিয়ার এবং আমাদের সাথে ঢাকায় কাজ করেন।",
+      "grammar": "G-A1-03 + G-A1-08 + G-M-02 · -in + arbeitet + bei uns",
+      "alt": [
+        "Mein Mann ist Ingenieur und arbeitet in München."
+      ]
+    },
+    {
+      "id": "A1-M08-E05",
+      "sec": "E",
+      "from_m": "04+08",
+      "de": "Nehmen Sie bitte einen Kaffee und ein Brötchen für das Frühstück.",
+      "bn": "দয়া করে সকালের নাস্তার জন্য এক কাপ কফি ও একটি ব্র্যোতশেন নিন।",
+      "grammar": "G-A1-15a (Sie-Imperativ) + G-A1-04 · Akkusativ + für",
+      "alt": [
+        "Nehmen Sie bitte einen Tee ohne Zucker."
+      ]
+    },
+    {
+      "id": "A1-M08-E06",
+      "sec": "E",
+      "from_m": "05+08",
+      "de": "Mein Kollege kauft Brot und Käse und bezahlt mit Karte.",
+      "bn": "আমার সহকর্মী রুটি ও পনির কেনেন এবং কার্ডে টাকা পরিশোধ করেন।",
+      "grammar": "G-A1-05 (kaufen/bezahlen) + G-A1-08 · Kollege",
+      "alt": [
+        "Meine Kollegin kauft Äpfel und bezahlt bar."
+      ]
+    },
+    {
+      "id": "A1-M08-E07",
+      "sec": "E",
+      "from_m": "06+08",
+      "de": "Ich suche eine Wohnung in München, aber die Miete ist teuer.",
+      "bn": "আমি মিউনিখে একটি ফ্ল্যাট খুঁজছি, কিন্তু ভাড়া বেশি।",
+      "grammar": "G-A1-06 (Wohnung/Miete) + G-A1-08 · suchen + in",
+      "alt": [
+        "Die Wohnung in München hat keinen Balkon."
+      ]
+    },
+    {
+      "id": "A1-M08-E08",
+      "sec": "E",
+      "from_m": "07+08",
+      "de": "Ich arbeite Montag bis Freitag von acht bis sechzehn Uhr.",
+      "bn": "আমি সোমবার থেকে শুক্রবার সকাল আটটা থেকে বিকেল চারটা পর্যন্ত কাজ করি।",
+      "grammar": "G-A1-07 (Wochentage) + G-A1-08 · von ... bis",
+      "alt": [
+        "Von neun bis siebzehn Uhr arbeite ich beim Arbeitgeber."
+      ]
+    },
+    {
+      "id": "A1-M08-E09",
+      "sec": "E",
+      "from_m": "07+08",
+      "de": "Kommen Sie bitte am Montag um neun Uhr! Wir sprechen Deutsch.",
+      "bn": "দয়া করে সোমবার নয়টায় আসুন! আমরা জার্মান বলব।",
+      "grammar": "G-A1-15a (Sie-Imperativ) + G-A1-07 (am Montag/Uhr) + G-A1-08 (sprechen)",
+      "alt": [
+        "Kommen Sie bitte am Dienstag um zehn Uhr!"
+      ]
+    }
+  ]
+}
