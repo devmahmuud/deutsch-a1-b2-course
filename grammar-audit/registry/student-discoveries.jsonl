@@ -1,0 +1,1 @@
+{"id":"SD-000","date":"2027-01-01","level":"A1","module":1,"location":"template","snippet":"Example entry — real student-spotted micro-grammar discoveries will be appended below as SD-001, SD-002, ...","topic":"Template entry (ignored by audit engine)","tier":1,"status":"template","resolution":"Use python3 grammar-audit/engine/log_discovery.py to append new discoveries."}

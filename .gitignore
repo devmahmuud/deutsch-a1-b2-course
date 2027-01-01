@@ -1,0 +1,12 @@
+# Keep raw scraped reference sources & PDFs strictly local
+A1/raw/
+A2/raw/
+B1/raw/
+B2/raw/
+
+# Python / OS / Editor scratch
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp

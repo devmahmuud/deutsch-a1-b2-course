@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Deutsch A1–B2 – Offline German Course (English & বাংলা)",
+  "short_name": "Deutsch A1–B2",
+  "description": "Complete offline German A1, A2, B1 and B2 interactive coursebooks (52 modules) with English and Bangla translations, audio, grammar, dialogues, quizzes and flashcards.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FBFBF8",
+  "theme_color": "#1F2A37",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "generated_at": "2027-01-01 08:15:08",
+  "rules_total": 61,
+  "open_student_discoveries": 0,
+  "levels": {
+    "A1": {
+      "modules": 16,
+      "pass": 29,
+      "never_explained": 0,
+      "early_leaks": 0,
+      "no_quiz": 0,
+      "structural_hygiene_notes": 0,
+      "open_discoveries": 0
+    },
+    "A2": {
+      "modules": 12,
+      "pass": 30,
+      "never_explained": 1,
+      "early_leaks": 9,
+      "no_quiz": 0,
+      "structural_hygiene_notes": 0,
+      "open_discoveries": 0
+    },
+    "B1": {
+      "modules": 12,
+      "pass": 43,
+      "never_explained": 0,
+      "early_leaks": 8,
+      "no_quiz": 0,
+      "structural_hygiene_notes": 0,
+      "open_discoveries": 0
+    },
+    "B2": {
+      "modules": 12,
+      "pass": 45,
+      "never_explained": 0,
+      "early_leaks": 0,
+      "no_quiz": 0,
+      "structural_hygiene_notes": 0,
+      "open_discoveries": 0
+    }
+  }
+}
